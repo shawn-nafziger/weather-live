@@ -11,20 +11,20 @@
   "lon": -76.1919,
   "history": "Same site as the official Norfolk record"
  },
- "as_of_utc": "2026-11-28T22:07:51Z",
+ "as_of_utc": "2026-11-28T23:08:00Z",
  "now": {
-  "time_utc": "2026-11-28T21:45:00Z",
-  "temp_c": 14,
-  "temp_f": 57.2,
+  "time_utc": "2026-11-28T22:30:00Z",
+  "temp_c": 11,
+  "temp_f": 51.8,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 2,
-  "humidity_pct": 44.21,
+  "humidity_pct": 53.83,
   "wind_kmh": 14.83,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-11-28",
-  "readings": 13,
+  "readings": 14,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -90,33 +90,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-11-28",
-    "high_f": 62,
-    "would_rank": {
-     "value_f": 62,
-     "warm_rank": 53,
-     "cool_rank": 93,
-     "years": 153,
-     "first_year": 1874,
-     "tied_years": [
-      1905,
-      1915,
-      1982,
-      1991,
-      2004,
-      2008,
-      2019,
-      2020
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2024,
-     "record": false,
-     "phrase": "typical for November 28"
-    }
-   },
    {
     "period": "Sunday",
     "date": "2026-11-29",
@@ -257,6 +230,28 @@
      "record": false,
      "phrase": "16th warmest December 4 high (tied) of 153 since 1874, warmest since 2020"
     }
+   },
+   {
+    "period": "Saturday",
+    "date": "2026-12-05",
+    "high_f": 69,
+    "would_rank": {
+     "value_f": 69,
+     "warm_rank": 13,
+     "cool_rank": 138,
+     "years": 153,
+     "first_year": 1874,
+     "tied_years": [
+      1951,
+      1958,
+      2013
+     ],
+     "standing": "warm",
+     "notable": true,
+     "since": 2013,
+     "record": false,
+     "phrase": "13th warmest December 5 high (tied) of 153 since 1874, warmest since 2013"
+    }
    }
   ]
  },
@@ -264,15 +259,6 @@
   "issued_utc": "2026-11-28T20:05:09Z",
   "grid": "AKQ/93,55",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-11-28T17:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 62,
-    "temp_c": 16.67,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-11-28T18:00:00-05:00",
@@ -389,19 +375,21 @@
     "temp_c": 13.89,
     "precip_chance_pct": 67,
     "short_forecast": "Rain Showers Likely"
+   },
+   {
+    "name": "Saturday",
+    "start": "2026-12-05T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 69,
+    "temp_c": 20.56,
+    "precip_chance_pct": 67,
+    "short_forecast": "Rain Showers Likely"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-11-28T20:05:09Z",
   "hours": [
-   {
-    "start": "2026-11-28T17:00:00-05:00",
-    "temp_f": 58,
-    "temp_c": 14.44,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Sunny"
-   },
    {
     "start": "2026-11-28T18:00:00-05:00",
     "temp_f": 55,
@@ -728,6 +716,13 @@
     "start": "2026-11-30T16:00:00-05:00",
     "temp_f": 61,
     "temp_c": 16.11,
+    "precip_chance_pct": 1,
+    "short_forecast": "Mostly Sunny"
+   },
+   {
+    "start": "2026-11-30T17:00:00-05:00",
+    "temp_f": 59,
+    "temp_c": 15.0,
     "precip_chance_pct": 1,
     "short_forecast": "Mostly Sunny"
    }
