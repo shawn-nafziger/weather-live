@@ -11,20 +11,20 @@
   "lon": -87.9044,
   "history": "Same site as the official Milwaukee record"
  },
- "as_of_utc": "2026-11-29T12:08:02Z",
+ "as_of_utc": "2026-11-29T13:07:54Z",
  "now": {
-  "time_utc": "2026-11-29T11:30:00Z",
-  "temp_c": 6,
-  "temp_f": 42.8,
+  "time_utc": "2026-11-29T12:35:00Z",
+  "temp_c": 7,
+  "temp_f": 44.6,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 3,
-  "humidity_pct": 81.08,
+  "humidity_pct": 75.69,
   "wind_kmh": 5.54,
-  "description": "Light Rain"
+  "description": "Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-11-29",
-  "readings": 3,
+  "readings": 4,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -85,26 +85,27 @@
   },
   "forecast_highs": [
    {
-    "period": "Sunday",
+    "period": "Today",
     "date": "2026-11-29",
-    "high_f": 45,
+    "high_f": 46,
     "would_rank": {
-     "value_f": 45,
-     "warm_rank": 30,
-     "cool_rank": 123,
+     "value_f": 46,
+     "warm_rank": 25,
+     "cool_rank": 127,
      "years": 156,
      "first_year": 1871,
      "tied_years": [
-      1912,
-      1919,
-      1986,
-      2017
+      1914,
+      1922,
+      1939,
+      1951,
+      1987
      ],
      "standing": "warm",
      "notable": true,
      "since": 2022,
      "record": false,
-     "phrase": "30th warmest November 29 high (tied) of 156 since 1871, warmest since 2022"
+     "phrase": "25th warmest November 29 high (tied) of 156 since 1871, warmest since 2022"
     }
    },
    {
@@ -247,29 +248,20 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-11-29T10:31:43Z",
+  "issued_utc": "2026-11-29T11:32:03Z",
   "grid": "MKX/89,61",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-11-29T05:00:00-06:00",
-    "is_daytime": false,
-    "temp_f": 39,
-    "temp_c": 3.89,
-    "precip_chance_pct": 16,
-    "short_forecast": "Slight Chance Light Rain"
-   },
-   {
-    "name": "Sunday",
+    "name": "Today",
     "start": "2026-11-29T06:00:00-06:00",
     "is_daytime": true,
-    "temp_f": 45,
-    "temp_c": 7.22,
+    "temp_f": 46,
+    "temp_c": 7.78,
     "precip_chance_pct": 66,
     "short_forecast": "Light Rain Likely"
    },
    {
-    "name": "Sunday Night",
+    "name": "Tonight",
     "start": "2026-11-29T18:00:00-06:00",
     "is_daytime": false,
     "temp_f": 24,
@@ -375,19 +367,21 @@
     "temp_c": 7.22,
     "precip_chance_pct": 3,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "name": "Saturday Night",
+    "start": "2026-12-05T18:00:00-06:00",
+    "is_daytime": false,
+    "temp_f": 32,
+    "temp_c": 0.0,
+    "precip_chance_pct": 4,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-11-29T11:32:03Z",
   "hours": [
-   {
-    "start": "2026-11-29T06:00:00-06:00",
-    "temp_f": 43,
-    "temp_c": 6.11,
-    "precip_chance_pct": 26,
-    "short_forecast": "Chance Light Rain"
-   },
    {
     "start": "2026-11-29T07:00:00-06:00",
     "temp_f": 42,
@@ -714,6 +708,13 @@
     "start": "2026-12-01T05:00:00-06:00",
     "temp_f": 28,
     "temp_c": -2.22,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2026-12-01T06:00:00-06:00",
+    "temp_f": 29,
+    "temp_c": -1.67,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Cloudy"
    }
