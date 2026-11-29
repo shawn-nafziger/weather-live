@@ -11,7 +11,7 @@
   "lon": -73.9667,
   "history": "Same site as the official New York record"
  },
- "as_of_utc": "2026-11-29T11:07:50Z",
+ "as_of_utc": "2026-11-29T12:08:02Z",
  "now": {
   "time_utc": "2026-11-29T09:51:00Z",
   "temp_c": 7.2,
@@ -41,53 +41,52 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-11-27",
-   "is_yesterday": false,
-   "high_f": 57,
-   "low_f": 45,
+   "date": "2026-11-28",
+   "is_yesterday": true,
+   "high_f": 51,
+   "low_f": 43,
    "high_rank": {
-    "value_f": 57,
-    "warm_rank": 32,
-    "cool_rank": 120,
+    "value_f": 51,
+    "warm_rank": 62,
+    "cool_rank": 95,
+    "years": 158,
+    "first_year": 1869,
+    "tied_years": [
+     1909,
+     1992
+    ],
+    "standing": "warm",
+    "notable": false,
+    "since": 2022,
+    "record": false,
+    "phrase": "typical for November 28"
+   },
+   "low_rank": {
+    "value_f": 43,
+    "warm_rank": 30,
+    "cool_rank": 121,
     "years": 158,
     "first_year": 1869,
     "tied_years": [
      1878,
-     1906,
-     1975,
-     1986,
-     1992,
-     1995,
-     2001
+     1893,
+     1908,
+     1915,
+     1989,
+     1994,
+     1999,
+     2000
     ],
     "standing": "warm",
     "notable": true,
-    "since": 2022,
+    "since": 2020,
     "record": false,
-    "phrase": "32nd warmest November 27 high (tied) of 158 since 1869, warmest since 2022"
-   },
-   "low_rank": {
-    "value_f": 45,
-    "warm_rank": 22,
-    "cool_rank": 133,
-    "years": 158,
-    "first_year": 1869,
-    "tied_years": [
-     1887,
-     1973,
-     1983,
-     1992
-    ],
-    "standing": "warm",
-    "notable": true,
-    "since": 2022,
-    "record": false,
-    "phrase": "22nd warmest November 27 low (tied) of 158 since 1869, warmest since 2022"
+    "phrase": "30th warmest November 28 low (tied) of 158 since 1869, warmest since 2020"
    }
   },
   "forecast_highs": [
    {
-    "period": "Sunday",
+    "period": "Today",
     "date": "2026-11-29",
     "high_f": 54,
     "would_rank": {
@@ -246,20 +245,11 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-11-29T10:02:42Z",
+  "issued_utc": "2026-11-29T10:38:38Z",
   "grid": "OKX/34,45",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-11-29T05:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 43,
-    "temp_c": 6.11,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
-   {
-    "name": "Sunday",
+    "name": "Today",
     "start": "2026-11-29T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 54,
@@ -268,7 +258,7 @@
     "short_forecast": "Mostly Sunny"
    },
    {
-    "name": "Sunday Night",
+    "name": "Tonight",
     "start": "2026-11-29T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 51,
@@ -374,19 +364,21 @@
     "temp_c": 16.67,
     "precip_chance_pct": 82,
     "short_forecast": "Light Rain"
+   },
+   {
+    "name": "Saturday Night",
+    "start": "2026-12-05T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 41,
+    "temp_c": 5.0,
+    "precip_chance_pct": 27,
+    "short_forecast": "Chance Light Rain"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-11-29T10:38:38Z",
   "hours": [
-   {
-    "start": "2026-11-29T06:00:00-05:00",
-    "temp_f": 43,
-    "temp_c": 6.11,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "start": "2026-11-29T07:00:00-05:00",
     "temp_f": 43,
@@ -715,6 +707,13 @@
     "temp_c": 3.89,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-01T06:00:00-05:00",
+    "temp_f": 39,
+    "temp_c": 3.89,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },

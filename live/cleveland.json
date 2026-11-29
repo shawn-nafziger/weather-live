@@ -11,16 +11,16 @@
   "lon": -81.8519,
   "history": "Same site as the official Cleveland record"
  },
- "as_of_utc": "2026-11-29T11:07:50Z",
+ "as_of_utc": "2026-11-29T12:08:02Z",
  "now": {
-  "time_utc": "2026-11-29T09:51:00Z",
-  "temp_c": 3.3,
-  "temp_f": 37.9,
-  "precision": "tenths of a degree",
-  "dewpoint_c": 0,
-  "humidity_pct": 78.97,
-  "wind_kmh": 9.36,
-  "description": "Mostly Clear"
+  "time_utc": "2026-11-29T11:30:00Z",
+  "temp_c": 4,
+  "temp_f": 39.2,
+  "precision": "nearest whole \u00b0C",
+  "dewpoint_c": 1,
+  "humidity_pct": 80.8,
+  "wind_kmh": 9.25,
+  "description": ""
  },
  "today_so_far": {
   "date_local": "2026-11-29",
@@ -46,52 +46,53 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-11-27",
-   "is_yesterday": false,
-   "high_f": 42,
-   "low_f": 37,
+   "date": "2026-11-28",
+   "is_yesterday": true,
+   "high_f": 45,
+   "low_f": 36,
    "high_rank": {
-    "value_f": 42,
-    "warm_rank": 81,
-    "cool_rank": 71,
-    "years": 155,
-    "first_year": 1872,
-    "tied_years": [
-     1884,
-     1940,
-     1943,
-     2000
-    ],
-    "standing": "cool",
-    "notable": false,
-    "since": 2025,
-    "record": false,
-    "phrase": "typical for November 27"
-   },
-   "low_rank": {
-    "value_f": 37,
-    "warm_rank": 34,
-    "cool_rank": 115,
+    "value_f": 45,
+    "warm_rank": 54,
+    "cool_rank": 97,
     "years": 154,
     "first_year": 1871,
     "tied_years": [
-     1877,
-     1896,
-     1906,
-     1914,
-     1976,
-     1981
+     1893,
+     1899,
+     1939,
+     2020
     ],
     "standing": "warm",
     "notable": false,
+    "since": 2020,
+    "record": false,
+    "phrase": "typical for November 28"
+   },
+   "low_rank": {
+    "value_f": 36,
+    "warm_rank": 28,
+    "cool_rank": 122,
+    "years": 156,
+    "first_year": 1871,
+    "tied_years": [
+     1921,
+     1944,
+     1964,
+     1981,
+     1983,
+     2016,
+     2019
+    ],
+    "standing": "warm",
+    "notable": true,
     "since": 2022,
     "record": false,
-    "phrase": "typical for November 27"
+    "phrase": "28th warmest November 28 low (tied) of 156 since 1871, warmest since 2022"
    }
   },
   "forecast_highs": [
    {
-    "period": "Sunday",
+    "period": "Today",
     "date": "2026-11-29",
     "high_f": 50,
     "would_rank": {
@@ -251,16 +252,7 @@
   "grid": "CLE/78,60",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-11-29T03:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 34,
-    "temp_c": 1.11,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy"
-   },
-   {
-    "name": "Sunday",
+    "name": "Today",
     "start": "2026-11-29T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 50,
@@ -269,7 +261,7 @@
     "short_forecast": "Mostly Cloudy then Light Rain"
    },
    {
-    "name": "Sunday Night",
+    "name": "Tonight",
     "start": "2026-11-29T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 38,
@@ -375,19 +367,21 @@
     "temp_c": 10.0,
     "precip_chance_pct": 45,
     "short_forecast": "Chance Light Rain"
+   },
+   {
+    "name": "Saturday Night",
+    "start": "2026-12-05T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 34,
+    "temp_c": 1.11,
+    "precip_chance_pct": 11,
+    "short_forecast": "Mostly Cloudy"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-11-29T07:46:47Z",
   "hours": [
-   {
-    "start": "2026-11-29T06:00:00-05:00",
-    "temp_f": 35,
-    "temp_c": 1.67,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Sunny"
-   },
    {
     "start": "2026-11-29T07:00:00-05:00",
     "temp_f": 36,
@@ -716,6 +710,13 @@
     "temp_c": -1.11,
     "precip_chance_pct": 0,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "start": "2026-12-01T06:00:00-05:00",
+    "temp_f": 29,
+    "temp_c": -1.67,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },

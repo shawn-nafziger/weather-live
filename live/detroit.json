@@ -11,15 +11,15 @@
   "lon": -83.3308,
   "history": "Same site as the official Detroit record"
  },
- "as_of_utc": "2026-11-29T11:07:50Z",
+ "as_of_utc": "2026-11-29T12:08:02Z",
  "now": {
-  "time_utc": "2026-11-29T09:53:00Z",
-  "temp_c": 0.6,
-  "temp_f": 33.1,
-  "precision": "tenths of a degree",
-  "dewpoint_c": -0.6,
-  "humidity_pct": 91.67,
-  "wind_kmh": 9.36,
+  "time_utc": "2026-11-29T11:30:00Z",
+  "temp_c": 2,
+  "temp_f": 35.6,
+  "precision": "nearest whole \u00b0C",
+  "dewpoint_c": 1,
+  "humidity_pct": 93.09,
+  "wind_kmh": 7.42,
   "description": "Partly Cloudy"
  },
  "today_so_far": {
@@ -46,56 +46,51 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-11-27",
-   "is_yesterday": false,
-   "high_f": 41,
-   "low_f": 35,
+   "date": "2026-11-28",
+   "is_yesterday": true,
+   "high_f": 47,
+   "low_f": 33,
    "high_rank": {
-    "value_f": 41,
-    "warm_rank": 70,
-    "cool_rank": 76,
+    "value_f": 47,
+    "warm_rank": 35,
+    "cool_rank": 116,
     "years": 153,
     "first_year": 1874,
     "tied_years": [
-     1874,
-     1883,
-     1899,
-     1924,
-     1928,
-     1933,
-     1983,
-     1991
+     1911,
+     1915,
+     1954
+    ],
+    "standing": "warm",
+    "notable": false,
+    "since": 2017,
+    "record": false,
+    "phrase": "typical for November 28"
+   },
+   "low_rank": {
+    "value_f": 33,
+    "warm_rank": 39,
+    "cool_rank": 109,
+    "years": 153,
+    "first_year": 1874,
+    "tied_years": [
+     1900,
+     1910,
+     1984,
+     2003,
+     2019,
+     2024
     ],
     "standing": "warm",
     "notable": false,
     "since": 2024,
     "record": false,
-    "phrase": "typical for November 27"
-   },
-   "low_rank": {
-    "value_f": 35,
-    "warm_rank": 34,
-    "cool_rank": 114,
-    "years": 153,
-    "first_year": 1874,
-    "tied_years": [
-     1899,
-     1906,
-     1916,
-     1976,
-     1992,
-     2015
-    ],
-    "standing": "warm",
-    "notable": false,
-    "since": 2022,
-    "record": false,
-    "phrase": "typical for November 27"
+    "phrase": "typical for November 28"
    }
   },
   "forecast_highs": [
    {
-    "period": "Sunday",
+    "period": "Today",
     "date": "2026-11-29",
     "high_f": 48,
     "would_rank": {
@@ -264,16 +259,7 @@
   "grid": "DTX/57,28",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-11-29T04:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 36,
-    "temp_c": 2.22,
-    "precip_chance_pct": 1,
-    "short_forecast": "Partly Cloudy"
-   },
-   {
-    "name": "Sunday",
+    "name": "Today",
     "start": "2026-11-29T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 48,
@@ -282,7 +268,7 @@
     "short_forecast": "Light Rain"
    },
    {
-    "name": "Sunday Night",
+    "name": "Tonight",
     "start": "2026-11-29T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 37,
@@ -388,19 +374,21 @@
     "temp_c": 8.89,
     "precip_chance_pct": 16,
     "short_forecast": "Slight Chance Light Rain then Mostly Cloudy"
+   },
+   {
+    "name": "Saturday Night",
+    "start": "2026-12-05T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 31,
+    "temp_c": -0.56,
+    "precip_chance_pct": 6,
+    "short_forecast": "Mostly Cloudy"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-11-29T08:24:09Z",
   "hours": [
-   {
-    "start": "2026-11-29T06:00:00-05:00",
-    "temp_f": 36,
-    "temp_c": 2.22,
-    "precip_chance_pct": 1,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-11-29T07:00:00-05:00",
     "temp_f": 36,
@@ -729,6 +717,13 @@
     "temp_c": -2.78,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2026-12-01T06:00:00-05:00",
+    "temp_f": 26,
+    "temp_c": -3.33,
+    "precip_chance_pct": 0,
+    "short_forecast": "Partly Sunny"
    }
   ]
  },

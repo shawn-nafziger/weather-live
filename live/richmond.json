@@ -11,16 +11,16 @@
   "lon": -77.3233,
   "history": "Same site as the official Richmond record"
  },
- "as_of_utc": "2026-11-29T11:07:50Z",
+ "as_of_utc": "2026-11-29T12:08:02Z",
  "now": {
-  "time_utc": "2026-11-29T10:55:00Z",
+  "time_utc": "2026-11-29T11:30:00Z",
   "temp_c": 3,
   "temp_f": 37.4,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 1,
   "humidity_pct": 86.7,
   "wind_kmh": 0,
-  "description": "Clear"
+  "description": ""
  },
  "today_so_far": {
   "date_local": "2026-11-29",
@@ -51,51 +51,51 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-11-27",
-   "is_yesterday": false,
-   "high_f": 53,
-   "low_f": 44,
+   "date": "2026-11-28",
+   "is_yesterday": true,
+   "high_f": 62,
+   "low_f": 43,
    "high_rank": {
-    "value_f": 53,
-    "warm_rank": 82,
-    "cool_rank": 45,
+    "value_f": 62,
+    "warm_rank": 43,
+    "cool_rank": 83,
     "years": 130,
     "first_year": 1897,
     "tied_years": [
-     1940,
-     1982,
-     2009,
-     2016
+     1911,
+     1921,
+     1939,
+     1957,
+     2021
     ],
-    "standing": "cool",
+    "standing": "warm",
     "notable": false,
-    "since": 2021,
+    "since": 2024,
     "record": false,
-    "phrase": "typical for November 27"
+    "phrase": "typical for November 28"
    },
    "low_rank": {
-    "value_f": 44,
+    "value_f": 43,
     "warm_rank": 23,
-    "cool_rank": 103,
+    "cool_rank": 104,
     "years": 130,
     "first_year": 1897,
     "tied_years": [
-     1948,
-     1960,
-     1965,
-     1992,
-     2022
+     1920,
+     1957,
+     2003,
+     2020
     ],
     "standing": "warm",
     "notable": true,
-    "since": 2022,
+    "since": 2020,
     "record": false,
-    "phrase": "23rd warmest November 27 low (tied) of 130 since 1897, warmest since 2022"
+    "phrase": "23rd warmest November 28 low (tied) of 130 since 1897, warmest since 2020"
    }
   },
   "forecast_highs": [
    {
-    "period": "Sunday",
+    "period": "Today",
     "date": "2026-11-29",
     "high_f": 62,
     "would_rank": {
@@ -256,16 +256,7 @@
   "grid": "AKQ/50,76",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-11-29T04:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 37,
-    "temp_c": 2.78,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy"
-   },
-   {
-    "name": "Sunday",
+    "name": "Today",
     "start": "2026-11-29T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 62,
@@ -274,7 +265,7 @@
     "short_forecast": "Partly Sunny"
    },
    {
-    "name": "Sunday Night",
+    "name": "Tonight",
     "start": "2026-11-29T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 51,
@@ -380,19 +371,21 @@
     "temp_c": 21.11,
     "precip_chance_pct": 79,
     "short_forecast": "Rain Showers"
+   },
+   {
+    "name": "Saturday Night",
+    "start": "2026-12-05T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 42,
+    "temp_c": 5.56,
+    "precip_chance_pct": 14,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-11-29T08:59:41Z",
   "hours": [
-   {
-    "start": "2026-11-29T06:00:00-05:00",
-    "temp_f": 38,
-    "temp_c": 3.33,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Sunny"
-   },
    {
     "start": "2026-11-29T07:00:00-05:00",
     "temp_f": 38,
@@ -721,6 +714,13 @@
     "temp_c": 0.56,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-01T06:00:00-05:00",
+    "temp_f": 32,
+    "temp_c": 0.0,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },

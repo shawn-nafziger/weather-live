@@ -11,16 +11,16 @@
   "lon": -86.3186,
   "history": "Same station as the official South Bend record (South Bend airport). Also the nearest official city record to Goshen, about 27 miles; a candidate for Goshen's hourly readings (question D2)"
  },
- "as_of_utc": "2026-11-29T11:07:50Z",
+ "as_of_utc": "2026-11-29T12:08:02Z",
  "now": {
-  "time_utc": "2026-11-29T09:54:00Z",
-  "temp_c": 3.9,
-  "temp_f": 39.0,
-  "precision": "tenths of a degree",
-  "dewpoint_c": 2.8,
-  "humidity_pct": 92.53,
-  "wind_kmh": 7.56,
-  "description": "Cloudy"
+  "time_utc": "2026-11-29T11:30:00Z",
+  "temp_c": 6,
+  "temp_f": 42.8,
+  "precision": "nearest whole \u00b0C",
+  "dewpoint_c": 4,
+  "humidity_pct": 87.0,
+  "wind_kmh": 12.96,
+  "description": "Light Rain and Fog/Mist"
  },
  "today_so_far": {
   "date_local": "2026-11-29",
@@ -34,6 +34,11 @@
   "low_c": 3.9,
   "low_f": 39.0,
   "low_time_utc": "2026-11-29T09:54:00Z",
+  "peak_between_reports": {
+   "at_least_f": 41.9,
+   "about_f": 42.8,
+   "time_utc": "2026-11-29T11:30:00Z"
+  },
   "dip_between_reports": {
    "at_most_f": 38.3,
    "about_f": 37.4,
@@ -46,43 +51,51 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-11-27",
-   "is_yesterday": false,
-   "high_f": 43,
-   "low_f": 33,
+   "date": "2026-11-28",
+   "is_yesterday": true,
+   "high_f": 51,
+   "low_f": 32,
    "high_rank": {
-    "value_f": 43,
-    "warm_rank": 57,
-    "cool_rank": 72,
-    "years": 130,
+    "value_f": 51,
+    "warm_rank": 19,
+    "cool_rank": 110,
+    "years": 131,
     "first_year": 1894,
     "tied_years": [
-     1910,
-     1929
+     1937,
+     1983,
+     1987
     ],
     "standing": "warm",
-    "notable": false,
-    "since": 2024,
+    "notable": true,
+    "since": 2017,
     "record": false,
-    "phrase": "typical for November 27"
+    "phrase": "19th warmest November 28 high (tied) of 131 since 1894, warmest since 2017"
    },
    "low_rank": {
-    "value_f": 33,
-    "warm_rank": 39,
+    "value_f": 32,
+    "warm_rank": 32,
     "cool_rank": 89,
     "years": 131,
     "first_year": 1894,
     "tied_years": [
-     1908,
-     1988,
-     1991,
-     2020
+     1906,
+     1907,
+     1917,
+     1921,
+     1923,
+     1945,
+     1960,
+     1966,
+     1981,
+     1985,
+     1990
     ],
     "standing": "warm",
     "notable": false,
-    "since": 2024,
+    "since": 2022,
     "record": false,
-    "phrase": "typical for November 27"
+    "phrase": "typical for November 28"
    }
   },
   "forecast_highs": [
@@ -245,7 +258,7 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-11-29T10:29:58Z",
+  "issued_utc": "2026-11-29T11:29:37Z",
   "grid": "IWX/27,64",
   "periods": [
    {
@@ -377,19 +390,12 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2026-11-29T08:29:55Z",
+  "issued_utc": "2026-11-29T11:29:37Z",
   "hours": [
    {
-    "start": "2026-11-29T06:00:00-05:00",
-    "temp_f": 37,
-    "temp_c": 2.78,
-    "precip_chance_pct": 58,
-    "short_forecast": "Light Rain Likely"
-   },
-   {
     "start": "2026-11-29T07:00:00-05:00",
-    "temp_f": 37,
-    "temp_c": 2.78,
+    "temp_f": 38,
+    "temp_c": 3.33,
     "precip_chance_pct": 69,
     "short_forecast": "Light Rain Likely"
    },
@@ -714,6 +720,13 @@
     "temp_c": -3.89,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2026-12-01T06:00:00-05:00",
+    "temp_f": 25,
+    "temp_c": -3.89,
+    "precip_chance_pct": 0,
+    "short_forecast": "Partly Sunny"
    }
   ]
  },
