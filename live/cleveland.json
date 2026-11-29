@@ -11,20 +11,20 @@
   "lon": -81.8519,
   "history": "Same site as the official Cleveland record"
  },
- "as_of_utc": "2026-11-29T14:07:54Z",
+ "as_of_utc": "2026-11-29T15:08:00Z",
  "now": {
-  "time_utc": "2026-11-29T13:50:00Z",
-  "temp_c": 4,
-  "temp_f": 39.2,
+  "time_utc": "2026-11-29T14:30:00Z",
+  "temp_c": 5,
+  "temp_f": 41.0,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 1,
-  "humidity_pct": 80.8,
-  "wind_kmh": 14.83,
+  "dewpoint_c": 2,
+  "humidity_pct": 80.94,
+  "wind_kmh": 11.12,
   "description": "Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-11-29",
-  "readings": 5,
+  "readings": 6,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -34,6 +34,11 @@
   "low_c": 2.8,
   "low_f": 37.0,
   "low_time_utc": "2026-11-29T08:51:00Z",
+  "peak_between_reports": {
+   "at_least_f": 40.1,
+   "about_f": 41.0,
+   "time_utc": "2026-11-29T14:25:00Z"
+  },
   "dip_between_reports": {
    "at_most_f": 36.5,
    "about_f": 35.6,
@@ -94,16 +99,23 @@
    {
     "period": "Today",
     "date": "2026-11-29",
-    "high_f": 50,
+    "high_f": 48,
     "would_rank": {
-     "value_f": 50,
-     "warm_rank": 33,
-     "cool_rank": 122,
+     "value_f": 48,
+     "warm_rank": 37,
+     "cool_rank": 111,
      "years": 156,
      "first_year": 1871,
      "tied_years": [
-      1939,
-      1997
+      1893,
+      1895,
+      1913,
+      1930,
+      1932,
+      1938,
+      1957,
+      2007,
+      2012
      ],
      "standing": "warm",
      "notable": false,
@@ -248,17 +260,17 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-11-29T07:46:47Z",
+  "issued_utc": "2026-11-29T14:16:33Z",
   "grid": "CLE/78,60",
   "periods": [
    {
     "name": "Today",
-    "start": "2026-11-29T06:00:00-05:00",
+    "start": "2026-11-29T10:00:00-05:00",
     "is_daytime": true,
-    "temp_f": 50,
-    "temp_c": 10.0,
+    "temp_f": 48,
+    "temp_c": 8.89,
     "precip_chance_pct": 92,
-    "short_forecast": "Mostly Cloudy then Light Rain"
+    "short_forecast": "Light Rain"
    },
    {
     "name": "Tonight",
@@ -380,76 +392,69 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2026-11-29T07:46:47Z",
+  "issued_utc": "2026-11-29T14:16:33Z",
   "hours": [
    {
-    "start": "2026-11-29T09:00:00-05:00",
-    "temp_f": 40,
-    "temp_c": 4.44,
-    "precip_chance_pct": 7,
-    "short_forecast": "Cloudy"
-   },
-   {
     "start": "2026-11-29T10:00:00-05:00",
-    "temp_f": 42,
-    "temp_c": 5.56,
-    "precip_chance_pct": 8,
+    "temp_f": 41,
+    "temp_c": 5.0,
+    "precip_chance_pct": 13,
     "short_forecast": "Cloudy"
    },
    {
     "start": "2026-11-29T11:00:00-05:00",
-    "temp_f": 45,
-    "temp_c": 7.22,
-    "precip_chance_pct": 12,
-    "short_forecast": "Mostly Cloudy"
+    "temp_f": 44,
+    "temp_c": 6.67,
+    "precip_chance_pct": 15,
+    "short_forecast": "Slight Chance Light Rain"
    },
    {
     "start": "2026-11-29T12:00:00-05:00",
-    "temp_f": 48,
-    "temp_c": 8.89,
-    "precip_chance_pct": 16,
+    "temp_f": 46,
+    "temp_c": 7.78,
+    "precip_chance_pct": 17,
     "short_forecast": "Slight Chance Light Rain"
    },
    {
     "start": "2026-11-29T13:00:00-05:00",
-    "temp_f": 49,
-    "temp_c": 9.44,
+    "temp_f": 48,
+    "temp_c": 8.89,
     "precip_chance_pct": 20,
     "short_forecast": "Slight Chance Light Rain"
    },
    {
     "start": "2026-11-29T14:00:00-05:00",
-    "temp_f": 49,
-    "temp_c": 9.44,
+    "temp_f": 48,
+    "temp_c": 8.89,
     "precip_chance_pct": 43,
     "short_forecast": "Chance Light Rain"
    },
    {
     "start": "2026-11-29T15:00:00-05:00",
-    "temp_f": 50,
-    "temp_c": 10.0,
+    "temp_f": 48,
+    "temp_c": 8.89,
     "precip_chance_pct": 65,
     "short_forecast": "Light Rain Likely"
    },
    {
     "start": "2026-11-29T16:00:00-05:00",
-    "temp_f": 48,
-    "temp_c": 8.89,
+    "temp_f": 47,
+    "temp_c": 8.33,
     "precip_chance_pct": 88,
     "short_forecast": "Light Rain"
    },
    {
     "start": "2026-11-29T17:00:00-05:00",
-    "temp_f": 48,
-    "temp_c": 8.89,
+    "temp_f": 46,
+    "temp_c": 7.78,
     "precip_chance_pct": 92,
     "short_forecast": "Light Rain"
    },
    {
     "start": "2026-11-29T18:00:00-05:00",
-    "temp_f": 47,
-    "temp_c": 8.33,
-    "precip_chance_pct": 96,
+    "temp_f": 46,
+    "temp_c": 7.78,
+    "precip_chance_pct": 95,
     "short_forecast": "Light Rain"
    },
    {
@@ -717,6 +722,13 @@
     "temp_c": -0.56,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "start": "2026-12-01T09:00:00-05:00",
+    "temp_f": 34,
+    "temp_c": 1.11,
+    "precip_chance_pct": 0,
+    "short_forecast": "Partly Sunny"
    }
   ]
  },
