@@ -11,34 +11,23 @@
   "lon": -95.3607,
   "history": "Same site as the official Houston record"
  },
- "as_of_utc": "2026-11-29T05:07:52Z",
+ "as_of_utc": "2026-11-29T06:07:49Z",
  "now": {
-  "time_utc": "2026-11-29T04:40:00Z",
+  "time_utc": "2026-11-29T05:40:00Z",
   "temp_c": 21,
   "temp_f": 69.8,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 19,
   "humidity_pct": 88.35,
-  "wind_kmh": 16.67,
+  "wind_kmh": 14.83,
   "description": "Partly Cloudy"
  },
  "today_so_far": {
-  "date_local": "2026-11-28",
-  "readings": 14,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 24.4,
-  "high_f": 75.9,
-  "high_time_utc": "2026-11-28T21:53:00Z",
-  "low_c": 6.1,
-  "low_f": 43.0,
-  "low_time_utc": "2026-11-28T09:53:00Z",
-  "peak_between_reports": {
-   "at_least_f": 77.9,
-   "about_f": 78.8,
-   "time_utc": "2026-11-28T20:45:00Z"
-  }
+  "date_local": "2026-11-29",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Houston area (ThreadEx; Bush Intercontinental airport)",
@@ -47,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-11-27",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 65,
    "low_f": 39,
    "high_rank": {
@@ -90,23 +79,6 @@
     "record": false,
     "phrase": "20th coldest November 27 low (tied) of 136 since 1889, coldest since 2023"
    }
-  },
-  "today_high_so_far": {
-   "value_f": 76,
-   "warm_rank": 26,
-   "cool_rank": 107,
-   "years": 135,
-   "first_year": 1889,
-   "tied_years": [
-    1964,
-    1965,
-    1997
-   ],
-   "standing": "warm",
-   "notable": true,
-   "since": 2017,
-   "record": false,
-   "phrase": "already the 26th warmest November 28 high (tied) of 135 since 1889, warmest since 2017"
   },
   "forecast_highs": [
    {
@@ -286,16 +258,16 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-11-29T04:01:16Z",
+  "issued_utc": "2026-11-29T04:31:21Z",
   "grid": "HGX/63,104",
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-11-28T22:00:00-06:00",
+    "start": "2026-11-28T23:00:00-06:00",
     "is_daytime": false,
     "temp_f": 62,
     "temp_c": 16.67,
-    "precip_chance_pct": 2,
+    "precip_chance_pct": 1,
     "short_forecast": "Partly Cloudy"
    },
    {
@@ -420,13 +392,6 @@
  "hourly": {
   "issued_utc": "2026-11-29T04:31:21Z",
   "hours": [
-   {
-    "start": "2026-11-28T23:00:00-06:00",
-    "temp_f": 67,
-    "temp_c": 19.44,
-    "precip_chance_pct": 1,
-    "short_forecast": "Partly Cloudy"
-   },
    {
     "start": "2026-11-29T00:00:00-06:00",
     "temp_f": 67,
@@ -753,6 +718,13 @@
     "start": "2026-11-30T22:00:00-06:00",
     "temp_f": 49,
     "temp_c": 9.44,
+    "precip_chance_pct": 0,
+    "short_forecast": "Clear"
+   },
+   {
+    "start": "2026-11-30T23:00:00-06:00",
+    "temp_f": 48,
+    "temp_c": 8.89,
     "precip_chance_pct": 0,
     "short_forecast": "Clear"
    }

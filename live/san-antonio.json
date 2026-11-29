@@ -11,34 +11,23 @@
   "lon": -98.4636,
   "history": "Same site as the official San Antonio record"
  },
- "as_of_utc": "2026-11-29T05:07:52Z",
+ "as_of_utc": "2026-11-29T06:07:49Z",
  "now": {
-  "time_utc": "2026-11-29T04:40:00Z",
-  "temp_c": 17,
-  "temp_f": 62.6,
+  "time_utc": "2026-11-29T05:40:00Z",
+  "temp_c": 16,
+  "temp_f": 60.8,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 13,
-  "humidity_pct": 77.31,
-  "wind_kmh": 9.25,
+  "humidity_pct": 82.39,
+  "wind_kmh": 0,
   "description": "Clear"
  },
  "today_so_far": {
-  "date_local": "2026-11-28",
-  "readings": 14,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 23.3,
-  "high_f": 73.9,
-  "high_time_utc": "2026-11-28T21:51:00Z",
-  "low_c": 5.6,
-  "low_f": 42.1,
-  "low_time_utc": "2026-11-28T10:51:00Z",
-  "dip_between_reports": {
-   "at_most_f": 40.1,
-   "about_f": 39.2,
-   "time_utc": "2026-11-28T12:50:00Z"
-  }
+  "date_local": "2026-11-29",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "San Antonio area (ThreadEx; airport)",
@@ -47,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-11-27",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 67,
    "low_f": 39,
    "high_rank": {
@@ -270,12 +259,12 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-11-29T04:18:38Z",
+  "issued_utc": "2026-11-29T04:42:19Z",
   "grid": "EWX/128,59",
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-11-28T22:00:00-06:00",
+    "start": "2026-11-28T23:00:00-06:00",
     "is_daytime": false,
     "temp_f": 55,
     "temp_c": 12.78,
@@ -404,13 +393,6 @@
  "hourly": {
   "issued_utc": "2026-11-29T04:42:19Z",
   "hours": [
-   {
-    "start": "2026-11-28T23:00:00-06:00",
-    "temp_f": 62,
-    "temp_c": 16.67,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
    {
     "start": "2026-11-29T00:00:00-06:00",
     "temp_f": 61,
@@ -737,6 +719,13 @@
     "start": "2026-11-30T22:00:00-06:00",
     "temp_f": 46,
     "temp_c": 7.78,
+    "precip_chance_pct": 0,
+    "short_forecast": "Clear"
+   },
+   {
+    "start": "2026-11-30T23:00:00-06:00",
+    "temp_f": 45,
+    "temp_c": 7.22,
     "precip_chance_pct": 0,
     "short_forecast": "Clear"
    }
