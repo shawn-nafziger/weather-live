@@ -11,20 +11,20 @@
   "lon": -82.5403,
   "history": "Same site as the official Tampa record"
  },
- "as_of_utc": "2026-11-28T23:08:00Z",
+ "as_of_utc": "2026-11-29T00:06:26Z",
  "now": {
-  "time_utc": "2026-11-28T22:30:00Z",
+  "time_utc": "2026-11-28T23:55:00Z",
   "temp_c": 20,
   "temp_f": 68.0,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 14,
   "humidity_pct": 68.38,
-  "wind_kmh": 0,
+  "wind_kmh": 5.54,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-11-28",
-  "readings": 11,
+  "readings": 12,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -91,28 +91,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-11-28",
-    "high_f": 67,
-    "would_rank": {
-     "value_f": 67,
-     "warm_rank": 113,
-     "cool_rank": 22,
-     "years": 137,
-     "first_year": 1890,
-     "tied_years": [
-      1904,
-      1939,
-      2002
-     ],
-     "standing": "cool",
-     "notable": true,
-     "since": 2025,
-     "record": false,
-     "phrase": "22nd coolest November 28 high (tied) of 137 since 1890, coolest since 2025"
-    }
-   },
    {
     "period": "Sunday",
     "date": "2026-11-29",
@@ -261,6 +239,32 @@
      "record": false,
      "phrase": "8th warmest December 4 high (tied) of 137 since 1890, warmest since 2016"
     }
+   },
+   {
+    "period": "Saturday",
+    "date": "2026-12-05",
+    "high_f": 80,
+    "would_rank": {
+     "value_f": 80,
+     "warm_rank": 21,
+     "cool_rank": 110,
+     "years": 137,
+     "first_year": 1890,
+     "tied_years": [
+      1890,
+      1909,
+      1942,
+      1947,
+      1975,
+      1999,
+      2021
+     ],
+     "standing": "warm",
+     "notable": true,
+     "since": 2025,
+     "record": false,
+     "phrase": "21st warmest December 5 high (tied) of 137 since 1890, warmest since 2025"
+    }
    }
   ]
  },
@@ -268,15 +272,6 @@
   "issued_utc": "2026-11-28T19:52:14Z",
   "grid": "TBW/68,98",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-11-28T15:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 67,
-    "temp_c": 19.44,
-    "precip_chance_pct": 3,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "name": "Tonight",
     "start": "2026-11-28T18:00:00-05:00",
@@ -393,19 +388,21 @@
     "temp_c": 22.22,
     "precip_chance_pct": 29,
     "short_forecast": "Scattered Rain Showers"
+   },
+   {
+    "name": "Saturday",
+    "start": "2026-12-05T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 80,
+    "temp_c": 26.67,
+    "precip_chance_pct": 18,
+    "short_forecast": "Isolated Rain Showers"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-11-28T19:52:14Z",
   "hours": [
-   {
-    "start": "2026-11-28T18:00:00-05:00",
-    "temp_f": 67,
-    "temp_c": 19.44,
-    "precip_chance_pct": 3,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-11-28T19:00:00-05:00",
     "temp_f": 66,
@@ -732,6 +729,13 @@
     "start": "2026-11-30T17:00:00-05:00",
     "temp_f": 71,
     "temp_c": 21.67,
+    "precip_chance_pct": 16,
+    "short_forecast": "Isolated Rain Showers"
+   },
+   {
+    "start": "2026-11-30T18:00:00-05:00",
+    "temp_f": 70,
+    "temp_c": 21.11,
     "precip_chance_pct": 16,
     "short_forecast": "Isolated Rain Showers"
    }

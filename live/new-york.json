@@ -11,20 +11,20 @@
   "lon": -73.9667,
   "history": "Same site as the official New York record"
  },
- "as_of_utc": "2026-11-28T23:08:00Z",
+ "as_of_utc": "2026-11-29T00:06:26Z",
  "now": {
-  "time_utc": "2026-11-28T21:51:00Z",
-  "temp_c": 10,
-  "temp_f": 50.0,
+  "time_utc": "2026-11-28T22:51:00Z",
+  "temp_c": 9.4,
+  "temp_f": 48.9,
   "precision": "tenths of a degree",
   "dewpoint_c": 2.2,
-  "humidity_pct": 58.37,
-  "wind_kmh": null,
+  "humidity_pct": 60.76,
+  "wind_kmh": 22.32,
   "description": ""
  },
  "today_so_far": {
   "date_local": "2026-11-28",
-  "readings": 11,
+  "readings": 12,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -86,27 +86,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-11-28",
-    "high_f": 51,
-    "would_rank": {
-     "value_f": 51,
-     "warm_rank": 62,
-     "cool_rank": 95,
-     "years": 158,
-     "first_year": 1869,
-     "tied_years": [
-      1909,
-      1992
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2022,
-     "record": false,
-     "phrase": "typical for November 28"
-    }
-   },
    {
     "period": "Sunday",
     "date": "2026-11-29",
@@ -242,6 +221,27 @@
      "record": false,
      "phrase": "12th warmest December 4 high (tied) of 158 since 1869, warmest since 2012"
     }
+   },
+   {
+    "period": "Saturday",
+    "date": "2026-12-05",
+    "high_f": 62,
+    "would_rank": {
+     "value_f": 62,
+     "warm_rank": 6,
+     "cool_rank": 151,
+     "years": 158,
+     "first_year": 1869,
+     "tied_years": [
+      1960,
+      1994
+     ],
+     "standing": "warm",
+     "notable": true,
+     "since": 2001,
+     "record": false,
+     "phrase": "6th warmest December 5 high (tied) of 158 since 1869, warmest since 2001"
+    }
    }
   ]
  },
@@ -249,15 +249,6 @@
   "issued_utc": "2026-11-28T19:16:33Z",
   "grid": "OKX/34,45",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-11-28T14:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 51,
-    "temp_c": 10.56,
-    "precip_chance_pct": 3,
-    "short_forecast": "Mostly Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-11-28T18:00:00-05:00",
@@ -374,19 +365,21 @@
     "temp_c": 11.11,
     "precip_chance_pct": 75,
     "short_forecast": "Light Rain"
+   },
+   {
+    "name": "Saturday",
+    "start": "2026-12-05T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 62,
+    "temp_c": 16.67,
+    "precip_chance_pct": 73,
+    "short_forecast": "Light Rain Likely"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-11-28T19:16:33Z",
   "hours": [
-   {
-    "start": "2026-11-28T18:00:00-05:00",
-    "temp_f": 49,
-    "temp_c": 9.44,
-    "precip_chance_pct": 2,
-    "short_forecast": "Partly Cloudy"
-   },
    {
     "start": "2026-11-28T19:00:00-05:00",
     "temp_f": 49,
@@ -715,6 +708,13 @@
     "temp_c": 10.56,
     "precip_chance_pct": 2,
     "short_forecast": "Sunny"
+   },
+   {
+    "start": "2026-11-30T18:00:00-05:00",
+    "temp_f": 49,
+    "temp_c": 9.44,
+    "precip_chance_pct": 2,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },
