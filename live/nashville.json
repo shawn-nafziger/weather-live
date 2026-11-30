@@ -11,16 +11,16 @@
   "lon": -86.6892,
   "history": "Same site as the official Nashville record"
  },
- "as_of_utc": "2026-11-29T23:07:50Z",
+ "as_of_utc": "2026-11-30T00:07:57Z",
  "now": {
-  "time_utc": "2026-11-29T22:55:00Z",
+  "time_utc": "2026-11-29T23:50:00Z",
   "temp_c": 15,
   "temp_f": 59.0,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 13,
-  "humidity_pct": 87.84,
-  "wind_kmh": null,
-  "description": "Mostly Cloudy"
+  "dewpoint_c": 11,
+  "humidity_pct": 77.0,
+  "wind_kmh": 20.38,
+  "description": "Partly Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-11-29",
@@ -35,9 +35,9 @@
   "low_f": 48.0,
   "low_time_utc": "2026-11-29T14:38:00Z",
   "peak_between_reports": {
-   "at_least_f": 58.1,
-   "about_f": 59.0,
-   "time_utc": "2026-11-29T22:30:00Z"
+   "at_least_f": 59.9,
+   "about_f": 60.8,
+   "time_utc": "2026-11-29T23:05:00Z"
   }
  },
  "record": {
@@ -94,27 +94,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-11-29",
-    "high_f": 63,
-    "would_rank": {
-     "value_f": 63,
-     "warm_rank": 26,
-     "cool_rank": 126,
-     "years": 153,
-     "first_year": 1874,
-     "tied_years": [
-      1893,
-      1931
-     ],
-     "standing": "warm",
-     "notable": true,
-     "since": 2022,
-     "record": false,
-     "phrase": "26th warmest November 29 high (tied) of 153 since 1874, warmest since 2022"
-    }
-   },
    {
     "period": "Monday",
     "date": "2026-11-30",
@@ -244,6 +223,27 @@
      "record": false,
      "phrase": "typical for December 5"
     }
+   },
+   {
+    "period": "Sunday",
+    "date": "2026-12-06",
+    "high_f": 59,
+    "would_rank": {
+     "value_f": 59,
+     "warm_rank": 50,
+     "cool_rank": 103,
+     "years": 154,
+     "first_year": 1873,
+     "tied_years": [
+      1960,
+      1961
+     ],
+     "standing": "warm",
+     "notable": false,
+     "since": 2022,
+     "record": false,
+     "phrase": "typical for December 6"
+    }
    }
   ]
  },
@@ -251,15 +251,6 @@
   "issued_utc": "2026-11-29T21:41:25Z",
   "grid": "OHX/54,55",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-11-29T15:00:00-06:00",
-    "is_daytime": true,
-    "temp_f": 63,
-    "temp_c": 17.22,
-    "precip_chance_pct": 95,
-    "short_forecast": "Showers And Thunderstorms"
-   },
    {
     "name": "Tonight",
     "start": "2026-11-29T18:00:00-06:00",
@@ -376,19 +367,21 @@
     "temp_c": 5.56,
     "precip_chance_pct": 3,
     "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "name": "Sunday",
+    "start": "2026-12-06T06:00:00-06:00",
+    "is_daytime": true,
+    "temp_f": 59,
+    "temp_c": 15.0,
+    "precip_chance_pct": 20,
+    "short_forecast": "Mostly Cloudy then Slight Chance Rain Showers"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-11-29T21:41:25Z",
   "hours": [
-   {
-    "start": "2026-11-29T17:00:00-06:00",
-    "temp_f": 60,
-    "temp_c": 15.56,
-    "precip_chance_pct": 24,
-    "short_forecast": "Slight Chance Showers And Thunderstorms"
-   },
    {
     "start": "2026-11-29T18:00:00-06:00",
     "temp_f": 58,
@@ -715,6 +708,13 @@
     "start": "2026-12-01T16:00:00-06:00",
     "temp_f": 54,
     "temp_c": 12.22,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
+   },
+   {
+    "start": "2026-12-01T17:00:00-06:00",
+    "temp_f": 51,
+    "temp_c": 10.56,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    }
