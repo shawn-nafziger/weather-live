@@ -11,29 +11,29 @@
   "lon": -77.3233,
   "history": "Same site as the official Richmond record"
  },
- "as_of_utc": "2026-11-30T11:07:50Z",
+ "as_of_utc": "2026-11-30T12:08:03Z",
  "now": {
-  "time_utc": "2026-11-30T10:45:00Z",
-  "temp_c": 11,
-  "temp_f": 51.8,
+  "time_utc": "2026-11-30T11:50:00Z",
+  "temp_c": 10,
+  "temp_f": 50.0,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 10,
-  "humidity_pct": 93.55,
-  "wind_kmh": 11.12,
-  "description": "Mostly Cloudy"
+  "dewpoint_c": 9,
+  "humidity_pct": 93.5,
+  "wind_kmh": 12.96,
+  "description": "Fog/Mist"
  },
  "today_so_far": {
   "date_local": "2026-11-30",
-  "readings": 6,
+  "readings": 10,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
   "high_c": 11.1,
   "high_f": 52.0,
   "high_time_utc": "2026-11-30T05:54:00Z",
-  "low_c": 10.6,
-  "low_f": 51.1,
-  "low_time_utc": "2026-11-30T06:54:00Z"
+  "low_c": 8.9,
+  "low_f": 48.0,
+  "low_time_utc": "2026-11-30T11:36:00Z"
  },
  "record": {
   "series": "Richmond area (ThreadEx; airport)",
@@ -41,46 +41,48 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-11-28",
-   "is_yesterday": false,
-   "high_f": 62,
-   "low_f": 43,
+   "date": "2026-11-29",
+   "is_yesterday": true,
+   "high_f": 63,
+   "low_f": 36,
    "high_rank": {
-    "value_f": 62,
-    "warm_rank": 43,
-    "cool_rank": 83,
+    "value_f": 63,
+    "warm_rank": 29,
+    "cool_rank": 100,
     "years": 130,
     "first_year": 1897,
     "tied_years": [
-     1911,
-     1921,
-     1939,
-     1957,
-     2021
+     1919,
+     1934
     ],
     "standing": "warm",
     "notable": false,
-    "since": 2024,
+    "since": 2017,
     "record": false,
-    "phrase": "typical for November 28"
+    "phrase": "typical for November 29"
    },
    "low_rank": {
-    "value_f": 43,
-    "warm_rank": 23,
-    "cool_rank": 104,
+    "value_f": 36,
+    "warm_rank": 42,
+    "cool_rank": 80,
     "years": 130,
     "first_year": 1897,
     "tied_years": [
-     1920,
-     1957,
-     2003,
+     1906,
+     1907,
+     1935,
+     1963,
+     1971,
+     1990,
+     1998,
+     2019,
      2020
     ],
     "standing": "warm",
-    "notable": true,
+    "notable": false,
     "since": 2020,
     "record": false,
-    "phrase": "23rd warmest November 28 low (tied) of 130 since 1897, warmest since 2020"
+    "phrase": "typical for November 29"
    }
   },
   "forecast_highs": [
@@ -377,13 +379,6 @@
  "hourly": {
   "issued_utc": "2026-11-30T09:43:29Z",
   "hours": [
-   {
-    "start": "2026-11-30T06:00:00-05:00",
-    "temp_f": 55,
-    "temp_c": 12.78,
-    "precip_chance_pct": 31,
-    "short_forecast": "Chance Rain Showers"
-   },
    {
     "start": "2026-11-30T07:00:00-05:00",
     "temp_f": 56,
@@ -712,6 +707,13 @@
     "temp_c": -0.56,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-02T06:00:00-05:00",
+    "temp_f": 30,
+    "temp_c": -1.11,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },

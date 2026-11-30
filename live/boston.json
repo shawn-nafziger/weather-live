@@ -11,33 +11,33 @@
   "lon": -71.0106,
   "history": "Same site as the official Boston record"
  },
- "as_of_utc": "2026-11-30T11:07:50Z",
+ "as_of_utc": "2026-11-30T12:08:03Z",
  "now": {
-  "time_utc": "2026-11-30T10:45:00Z",
-  "temp_c": 11,
-  "temp_f": 51.8,
+  "time_utc": "2026-11-30T11:50:00Z",
+  "temp_c": 12,
+  "temp_f": 53.6,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 9,
-  "humidity_pct": 87.48,
-  "wind_kmh": null,
+  "dewpoint_c": 11,
+  "humidity_pct": 93.6,
+  "wind_kmh": 29.63,
   "description": "Light Rain"
  },
  "today_so_far": {
   "date_local": "2026-11-30",
-  "readings": 3,
+  "readings": 4,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 10,
-  "high_f": 50.0,
-  "high_time_utc": "2026-11-30T08:54:00Z",
+  "high_c": 10.6,
+  "high_f": 51.1,
+  "high_time_utc": "2026-11-30T10:54:00Z",
   "low_c": 8.3,
   "low_f": 46.9,
   "low_time_utc": "2026-11-30T05:54:00Z",
   "peak_between_reports": {
-   "at_least_f": 50.9,
-   "about_f": 51.8,
-   "time_utc": "2026-11-30T10:10:00Z"
+   "at_least_f": 52.7,
+   "about_f": 53.6,
+   "time_utc": "2026-11-30T11:45:00Z"
   }
  },
  "record": {
@@ -46,54 +46,47 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-11-28",
-   "is_yesterday": false,
-   "high_f": 50,
+   "date": "2026-11-29",
+   "is_yesterday": true,
+   "high_f": 57,
    "low_f": 43,
    "high_rank": {
-    "value_f": 50,
-    "warm_rank": 55,
-    "cool_rank": 93,
+    "value_f": 57,
+    "warm_rank": 25,
+    "cool_rank": 128,
     "years": 155,
     "first_year": 1872,
     "tied_years": [
-     1895,
-     1907,
-     1939,
-     1966,
-     1975,
-     1992,
-     1999,
-     2000
+     1915,
+     1973,
+     1986
     ],
     "standing": "warm",
-    "notable": false,
-    "since": 2022,
+    "notable": true,
+    "since": 2017,
     "record": false,
-    "phrase": "typical for November 28"
+    "phrase": "25th warmest November 29 high (tied) of 155 since 1872, warmest since 2017"
    },
    "low_rank": {
     "value_f": 43,
-    "warm_rank": 14,
-    "cool_rank": 138,
+    "warm_rank": 10,
+    "cool_rank": 144,
     "years": 155,
     "first_year": 1872,
     "tied_years": [
-     1959,
-     1979,
-     2000,
-     2003
+     1984,
+     1991
     ],
     "standing": "warm",
     "notable": true,
     "since": 2011,
     "record": false,
-    "phrase": "14th warmest November 28 low (tied) of 155 since 1872, warmest since 2011"
+    "phrase": "10th warmest November 29 low (tied) of 155 since 1872, warmest since 2011"
    }
   },
   "forecast_highs": [
    {
-    "period": "Monday",
+    "period": "Today",
     "date": "2026-11-30",
     "high_f": 58,
     "would_rank": {
@@ -266,16 +259,7 @@
   "grid": "BOX/73,101",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-11-30T04:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 46,
-    "temp_c": 7.78,
-    "precip_chance_pct": 65,
-    "short_forecast": "Chance Light Rain"
-   },
-   {
-    "name": "Monday",
+    "name": "Today",
     "start": "2026-11-30T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 58,
@@ -284,7 +268,7 @@
     "short_forecast": "Light Rain"
    },
    {
-    "name": "Monday Night",
+    "name": "Tonight",
     "start": "2026-11-30T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 36,
@@ -390,19 +374,21 @@
     "temp_c": 7.78,
     "precip_chance_pct": 6,
     "short_forecast": "Sunny"
+   },
+   {
+    "name": "Sunday Night",
+    "start": "2026-12-06T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 39,
+    "temp_c": 3.89,
+    "precip_chance_pct": 12,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-11-30T09:15:04Z",
   "hours": [
-   {
-    "start": "2026-11-30T06:00:00-05:00",
-    "temp_f": 52,
-    "temp_c": 11.11,
-    "precip_chance_pct": 86,
-    "short_forecast": "Light Rain"
-   },
    {
     "start": "2026-11-30T07:00:00-05:00",
     "temp_f": 53,
@@ -731,6 +717,13 @@
     "temp_c": 2.22,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2026-12-02T06:00:00-05:00",
+    "temp_f": 36,
+    "temp_c": 2.22,
+    "precip_chance_pct": 0,
+    "short_forecast": "Partly Sunny"
    }
   ]
  },

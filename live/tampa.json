@@ -11,20 +11,20 @@
   "lon": -82.5403,
   "history": "Same site as the official Tampa record"
  },
- "as_of_utc": "2026-11-30T11:07:50Z",
+ "as_of_utc": "2026-11-30T12:08:03Z",
  "now": {
-  "time_utc": "2026-11-30T10:40:00Z",
+  "time_utc": "2026-11-30T11:50:00Z",
   "temp_c": 22,
   "temp_f": 71.6,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 21,
-  "humidity_pct": 94.06,
-  "wind_kmh": 11.12,
-  "description": "Partly Cloudy"
+  "dewpoint_c": 22,
+  "humidity_pct": 100,
+  "wind_kmh": 5.54,
+  "description": "Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-11-30",
-  "readings": 5,
+  "readings": 7,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -41,48 +41,56 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-11-28",
-   "is_yesterday": false,
-   "high_f": 71,
-   "low_f": 58,
+   "date": "2026-11-29",
+   "is_yesterday": true,
+   "high_f": 75,
+   "low_f": 60,
    "high_rank": {
-    "value_f": 71,
-    "warm_rank": 103,
-    "cool_rank": 32,
+    "value_f": 75,
+    "warm_rank": 64,
+    "cool_rank": 65,
     "years": 137,
     "first_year": 1890,
     "tied_years": [
-     1898,
-     1924,
-     1974
-    ],
-    "standing": "cool",
-    "notable": false,
-    "since": 2025,
-    "record": false,
-    "phrase": "typical for November 28"
-   },
-   "low_rank": {
-    "value_f": 58,
-    "warm_rank": 65,
-    "cool_rank": 70,
-    "years": 137,
-    "first_year": 1890,
-    "tied_years": [
-     1964,
-     2004,
-     2012
+     1916,
+     1940,
+     1943,
+     1949,
+     1971,
+     1999,
+     2005,
+     2008,
+     2024
     ],
     "standing": "warm",
     "notable": false,
-    "since": 2024,
+    "since": 2025,
     "record": false,
-    "phrase": "typical for November 28"
+    "phrase": "typical for November 29"
+   },
+   "low_rank": {
+    "value_f": 60,
+    "warm_rank": 42,
+    "cool_rank": 91,
+    "years": 137,
+    "first_year": 1890,
+    "tied_years": [
+     1895,
+     1916,
+     1977,
+     2008,
+     2011
+    ],
+    "standing": "warm",
+    "notable": false,
+    "since": 2022,
+    "record": false,
+    "phrase": "typical for November 29"
    }
   },
   "forecast_highs": [
    {
-    "period": "Monday",
+    "period": "Today",
     "date": "2026-11-30",
     "high_f": 75,
     "would_rank": {
@@ -269,16 +277,7 @@
   "grid": "TBW/68,98",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-11-30T04:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 69,
-    "temp_c": 20.56,
-    "precip_chance_pct": 38,
-    "short_forecast": "Scattered Rain Showers"
-   },
-   {
-    "name": "Monday",
+    "name": "Today",
     "start": "2026-11-30T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 75,
@@ -287,7 +286,7 @@
     "short_forecast": "Chance Rain Showers"
    },
    {
-    "name": "Monday Night",
+    "name": "Tonight",
     "start": "2026-11-30T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 63,
@@ -393,19 +392,21 @@
     "temp_c": 26.67,
     "precip_chance_pct": 6,
     "short_forecast": "Partly Sunny"
+   },
+   {
+    "name": "Sunday Night",
+    "start": "2026-12-06T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 70,
+    "temp_c": 21.11,
+    "precip_chance_pct": 7,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-11-30T09:32:00Z",
   "hours": [
-   {
-    "start": "2026-11-30T06:00:00-05:00",
-    "temp_f": 71,
-    "temp_c": 21.67,
-    "precip_chance_pct": 42,
-    "short_forecast": "Scattered Rain Showers"
-   },
    {
     "start": "2026-11-30T07:00:00-05:00",
     "temp_f": 71,
@@ -734,6 +735,13 @@
     "temp_c": 18.33,
     "precip_chance_pct": 9,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "start": "2026-12-02T06:00:00-05:00",
+    "temp_f": 65,
+    "temp_c": 18.33,
+    "precip_chance_pct": 9,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },
