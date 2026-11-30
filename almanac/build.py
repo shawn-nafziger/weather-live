@@ -1035,7 +1035,7 @@ def records_nearby_html(slug, with_records, n=6):
     """Links to the records pages of the nearest places that have one."""
     here = CITIES[slug]
     others = sorted((miles_between(here, CITIES[s]), s) for s in with_records if s != slug)[:n]
-    return "".join(f'<li><a href="../../{s}/records/">{html.escape(CITIES[s]["name"])}, {CITIES[s]["st"]} records</a> · {d:,.0f} miles</li>'
+    return "".join(f'<li><a href="../../{s}/records/">{html.escape(CITIES[s]["name"])}, {html.escape(CITIES[s]["state"])} records</a> · {d:,.0f} miles</li>'
                    for d, s in others)
 
 

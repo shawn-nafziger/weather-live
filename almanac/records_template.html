@@ -54,6 +54,8 @@ h2 { font-size: clamp(26px, 4.6vw, 38px); }
 h3 { font: 600 16px/1.35 var(--font-body); margin: 0; }
 .kicker { font: 500 12px/1.2 var(--font-data); letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); margin: 0 0 14px; }
 .dek { font-size: 21px; line-height: 1.45; color: var(--ink-2); margin: 20px 0 0; max-width: 34em; }
+.why { font-size: 17px; line-height: 1.55; color: var(--ink-2); margin: 14px 0 0; max-width: 38em; }
+.chart-title { font: 600 16px/1.35 var(--font-body); color: var(--ink); margin: 0 0 8px; max-width: 40em; }
 .byline { font: 400 13px/1.5 var(--font-data); color: var(--ink-3); margin: 22px 0 0; display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; }
 .chip { display: inline-flex; align-items: center; gap: 6px; font: 500 11px/1 var(--font-data); letter-spacing: .1em; text-transform: uppercase;
   color: var(--ink); background: var(--chip-final); padding: 6px 9px; border-radius: 999px; }
@@ -407,7 +409,8 @@ main > *, section > *, .mlist > *, details.month > * { min-width: 0; }
     <p class="kicker"><a class="up" href="../../">Almanac</a> · <a class="up" href="../">{{CITY}}, {{STATE}}</a> · Records</p>
     <h1>{{CITY}} Weather Records</h1>
     <p class="dek">{{DEK}}</p>
-    <p class="byline"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L19 7"/></svg>Data through {{ASOF_WORDS}}</span><span>{{PUBLISHED}}</span><span>Updated daily</span><span>Source: NOAA RCC-ACIS</span></p>
+    <p class="why">{{WHY}}</p>
+    <p class="byline"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L19 7"/></svg>Data through {{ASOF_WORDS}}</span><span>{{PUBLISHED}}</span><span>Updated daily</span><span>Source: NOAA</span></p>
   <!-- share-top:start --><p class="share-top"><button type="button" class="share-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 8l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>Share</button><button type="button" class="save-btn" data-save="page" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.6-6.5 4.6v-16a1 1 0 0 1 1-1z"/></svg><span class="save-t">Save</span></button><span class="share-msg" role="status" hidden></span><span class="save-msg" role="status" hidden></span></p><!-- share-top:end -->
   </header>
 
@@ -418,16 +421,18 @@ main > *, section > *, .mlist > *, details.month > * { min-width: 0; }
     <div class="prose">
       <h2>{{T_YEAR}}</h2>
       <p>{{P_YEAR}}</p>
+      <p>{{P_YEAR2}}</p>
       <p id="p-today">{{P_TODAY}}</p>
     </div>
     <figure id="records-year" class="figure" style="margin:0">
-      <div class="chart" id="c-band" data-label="{{T_YEAR}}"></div>
+      <p class="chart-title">{{CHART_TITLE}}</p>
+      <div class="chart" id="c-band" data-label="{{CHART_TITLE}}"></div>
       <div class="keys" id="k-band">
-        <span class="k-sig line"><b>Orange line:</b> each day's record high</span>
-        <span class="k-navy line"><b>Blue line:</b> each day's record low; every reading on record for that date falls in the gray between them</span>
-        <span class="k-band"><b>Light blue band:</b> the normal low and high, 1991–2020</span>
+        <span class="k-sig line"><b>Orange line:</b> the record high for each day</span>
+        <span class="k-navy line"><b>Blue line:</b> the record low for each day. Every temperature ever measured on that date falls in the gray between them.</span>
+        <span class="k-band"><b>Light blue band:</b> a typical low and high for the date (the 1991–2020 average)</span>
       </div>
-      <p class="source">Table view: the day tables below (record high, record low and normal for every date). Source: NOAA official record via RCC-ACIS. Station: {{RECORD_NAME}}. Whole °F, as recorded.</p>
+      <p class="source">The tables below list every number in this chart. Source: NOAA. Weather station: {{RECORD_NAME}}. Whole degrees Fahrenheit, as recorded.</p>
     </figure>
     {{TODAY_STRIP}}
   </section>
@@ -484,8 +489,8 @@ main > *, section > *, .mlist > *, details.month > * { min-width: 0; }
   <section class="method">
     <h3>How to read these records</h3>
     <ul>
-      <li>Temperatures are whole degrees Fahrenheit, as NOAA records them. A record shared by several years lists every year. Records count every day through the latest final day, so a record set yesterday appears here today.</li>
-      <li>A date's record is shown only when at least 30 years have a value for it. Normals are 1991–2020 averages, smoothed over 15 days.</li>
+      <li>Temperatures are whole degrees Fahrenheit, as NOAA records them. When several years share a record, every year is listed. Records include every day through yesterday, so a record set yesterday shows here today.</li>
+      <li>A date's record is shown only when at least 30 years have a reading for it. The typical high and low are 1991–2020 averages, smoothed over 15 days.</li>
       <li><strong>Unadjusted readings.</strong> {{CAVEAT}}</li>
     </ul>
     <p><a href="../../how-it-works/">How the Almanac works: sources, ranks and how every claim is checked →</a></p>
@@ -518,7 +523,7 @@ main > *, section > *, .mlist > *, details.month > * { min-width: 0; }
 </main>
 
 <footer class="site-foot">
-  <span>Data: NOAA official daily records via <a href="https://www.rcc-acis.org/">RCC-ACIS</a> (public domain). Analysis and design: Shawn Nafziger, Tall Order Digital.</span>
+  <span>Data: official daily records from NOAA, via the <a href="https://www.rcc-acis.org/">Regional Climate Centers</a> (public domain). Analysis and design: Shawn Nafziger, Tall Order Digital.</span>
   <span>No cookies. Visits are counted anonymously (<a href="{{MAIN}}about/#privacy">privacy</a>).</span>
   <span>© 2026 Tall Order Digital LLC. Charts and text may be shared with credit and a link.</span>
   <p class="sub-foot"><a href="{{MAIN}}subscribe/">Get the weekly email</a></p>
@@ -550,10 +555,10 @@ const BY = Object.fromEntries(D.daily.map(r => [r.md, r]));
   const hiY = r.hi_y.join(", "), loY = r.lo_y.join(", ");
   if (strip) strip.innerHTML = `<span class="lab">Today · ${MON[mon]} ${day}</span><span>Record high <b class="t-hi">${deg(r.hi)}°F</b> (${hiY})</span>` +
     `<span>Record low <b class="t-lo">${deg(r.lo)}°F</b> (${loY})</span><a href="#m-${MONTH[mon].toLowerCase()}">All of ${MONTH[mon]} ↓</a>`;
-  if (p) p.innerHTML = `Today's records, ${MONTH[mon]} ${day}: a high of <strong>${deg(r.hi)}°F</strong> (${andList(r.hi_y.map(String))}) ` +
-    `and a low of <strong>${deg(r.lo)}°F</strong> (${andList(r.lo_y.map(String))}).`;
-  if (clause) clause.innerHTML = `; today, ${MONTH[mon]} ${day}, the record high is ${deg(r.hi)}°F (${andList(r.hi_y.map(String))}) ` +
-    `and the record low ${deg(r.lo)}°F (${andList(r.lo_y.map(String))})`;
+  if (p) p.innerHTML = `Today, ${MONTH[mon]} ${day}, the record high is <strong>${deg(r.hi)}°F</strong> (${andList(r.hi_y.map(String))}) ` +
+    `and the record low is <strong>${deg(r.lo)}°F</strong> (${andList(r.lo_y.map(String))}). That's from ${r.n} years of readings for this date.`;
+  if (clause) clause.innerHTML = `Today's are ${deg(r.hi)}°F (${andList(r.hi_y.map(String))}) ` +
+    `and ${deg(r.lo)}°F (${andList(r.lo_y.map(String))}).`;
   document.querySelectorAll("tr.today").forEach(tr => tr.classList.remove("today"));
   const row = $("d-" + md); if (row) row.classList.add("today");
   document.querySelectorAll("details.month").forEach((d, i) => d.open = i === mon);
