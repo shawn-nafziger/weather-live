@@ -11,23 +11,29 @@
   "lon": -78.736,
   "history": "Same site as the official Buffalo record"
  },
- "as_of_utc": "2026-11-30T05:07:49Z",
+ "as_of_utc": "2026-11-30T06:07:51Z",
  "now": {
-  "time_utc": "2026-11-30T04:55:00Z",
+  "time_utc": "2026-11-30T05:55:00Z",
   "temp_c": 8,
   "temp_f": 46.4,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 5,
   "humidity_pct": 81.35,
-  "wind_kmh": 14.83,
-  "description": "Cloudy"
+  "wind_kmh": 11.12,
+  "description": "Light Rain"
  },
  "today_so_far": {
   "date_local": "2026-11-30",
-  "readings": 0,
+  "readings": 7,
   "basis": "5-minute readings (whole \u00b0C, approximate)",
   "approximate": true,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
+  "high_c": 8,
+  "high_f": 46.4,
+  "high_time_utc": "2026-11-30T05:00:00Z",
+  "low_c": 8,
+  "low_f": 46.4,
+  "low_time_utc": "2026-11-30T05:00:00Z"
  },
  "record": {
   "series": "Buffalo area (ThreadEx; airport)",
@@ -103,21 +109,18 @@
    {
     "period": "Tuesday",
     "date": "2026-12-01",
-    "high_f": 41,
+    "high_f": 42,
     "would_rank": {
-     "value_f": 41,
-     "warm_rank": 57,
-     "cool_rank": 89,
+     "value_f": 42,
+     "warm_rank": 53,
+     "cool_rank": 96,
      "years": 152,
      "first_year": 1873,
      "tied_years": [
-      1885,
-      1906,
-      1928,
-      1931,
-      1975,
-      1987,
-      1991
+      1891,
+      1978,
+      1984,
+      2008
      ],
      "standing": "warm",
      "notable": false,
@@ -170,25 +173,21 @@
    {
     "period": "Friday",
     "date": "2026-12-04",
-    "high_f": 54,
+    "high_f": 53,
     "would_rank": {
-     "value_f": 54,
-     "warm_rank": 18,
-     "cool_rank": 132,
+     "value_f": 53,
+     "warm_rank": 23,
+     "cool_rank": 131,
      "years": 154,
      "first_year": 1873,
      "tied_years": [
-      1932,
-      1955,
-      1970,
-      1994,
-      2013
+      1887
      ],
      "standing": "warm",
      "notable": true,
      "since": 2013,
      "record": false,
-     "phrase": "18th warmest December 4 high (tied) of 154 since 1873, warmest since 2013"
+     "phrase": "23rd warmest December 4 high (tied) of 154 since 1873, warmest since 2013"
     }
    },
    {
@@ -214,20 +213,19 @@
    {
     "period": "Sunday",
     "date": "2026-12-06",
-    "high_f": 43,
+    "high_f": 44,
     "would_rank": {
-     "value_f": 43,
-     "warm_rank": 40,
-     "cool_rank": 108,
+     "value_f": 44,
+     "warm_rank": 35,
+     "cool_rank": 114,
      "years": 153,
      "first_year": 1873,
      "tied_years": [
-      1894,
-      1916,
-      1961,
-      1962,
-      1993,
-      2006
+      1881,
+      1892,
+      1924,
+      1941,
+      2022
      ],
      "standing": "warm",
      "notable": false,
@@ -239,12 +237,12 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-11-30T02:57:35Z",
+  "issued_utc": "2026-11-30T05:57:24Z",
   "grid": "BUF/40,50",
   "periods": [
    {
-    "name": "Tonight",
-    "start": "2026-11-29T22:00:00-05:00",
+    "name": "Overnight",
+    "start": "2026-11-30T01:00:00-05:00",
     "is_daytime": false,
     "temp_f": 41,
     "temp_c": 5.0,
@@ -257,7 +255,7 @@
     "is_daytime": true,
     "temp_f": 44,
     "temp_c": 6.67,
-    "precip_chance_pct": 88,
+    "precip_chance_pct": 82,
     "short_forecast": "Rain Showers then Mostly Cloudy"
    },
    {
@@ -266,17 +264,17 @@
     "is_daytime": false,
     "temp_f": 31,
     "temp_c": -0.56,
-    "precip_chance_pct": 5,
+    "precip_chance_pct": 4,
     "short_forecast": "Partly Cloudy"
    },
    {
     "name": "Tuesday",
     "start": "2026-12-01T06:00:00-05:00",
     "is_daytime": true,
-    "temp_f": 41,
-    "temp_c": 5.0,
+    "temp_f": 42,
+    "temp_c": 5.56,
     "precip_chance_pct": 4,
-    "short_forecast": "Mostly Sunny"
+    "short_forecast": "Partly Sunny"
    },
    {
     "name": "Tuesday Night",
@@ -300,8 +298,8 @@
     "name": "Wednesday Night",
     "start": "2026-12-02T18:00:00-05:00",
     "is_daytime": false,
-    "temp_f": 41,
-    "temp_c": 5.0,
+    "temp_f": 40,
+    "temp_c": 4.44,
     "precip_chance_pct": 1,
     "short_forecast": "Mostly Cloudy"
    },
@@ -320,16 +318,16 @@
     "is_daytime": false,
     "temp_f": 38,
     "temp_c": 3.33,
-    "precip_chance_pct": 9,
+    "precip_chance_pct": 4,
     "short_forecast": "Mostly Cloudy"
    },
    {
     "name": "Friday",
     "start": "2026-12-04T06:00:00-05:00",
     "is_daytime": true,
-    "temp_f": 54,
-    "temp_c": 12.22,
-    "precip_chance_pct": 53,
+    "temp_f": 53,
+    "temp_c": 11.67,
+    "precip_chance_pct": 40,
     "short_forecast": "Chance Rain Showers"
    },
    {
@@ -338,7 +336,7 @@
     "is_daytime": false,
     "temp_f": 41,
     "temp_c": 5.0,
-    "precip_chance_pct": 87,
+    "precip_chance_pct": 92,
     "short_forecast": "Rain Showers"
    },
    {
@@ -347,25 +345,25 @@
     "is_daytime": true,
     "temp_f": 48,
     "temp_c": 8.89,
-    "precip_chance_pct": 58,
+    "precip_chance_pct": 75,
     "short_forecast": "Rain Showers Likely"
    },
    {
     "name": "Saturday Night",
     "start": "2026-12-05T18:00:00-05:00",
     "is_daytime": false,
-    "temp_f": 30,
-    "temp_c": -1.11,
-    "precip_chance_pct": 21,
+    "temp_f": 32,
+    "temp_c": 0.0,
+    "precip_chance_pct": 15,
     "short_forecast": "Slight Chance Rain Showers then Mostly Cloudy"
    },
    {
     "name": "Sunday",
     "start": "2026-12-06T06:00:00-05:00",
     "is_daytime": true,
-    "temp_f": 43,
-    "temp_c": 6.11,
-    "precip_chance_pct": 10,
+    "temp_f": 44,
+    "temp_c": 6.67,
+    "precip_chance_pct": 9,
     "short_forecast": "Partly Sunny"
    }
   ]
@@ -373,13 +371,6 @@
  "hourly": {
   "issued_utc": "2026-11-30T02:57:35Z",
   "hours": [
-   {
-    "start": "2026-11-30T00:00:00-05:00",
-    "temp_f": 46,
-    "temp_c": 7.78,
-    "precip_chance_pct": 92,
-    "short_forecast": "Rain Showers"
-   },
    {
     "start": "2026-11-30T01:00:00-05:00",
     "temp_f": 45,
@@ -706,6 +697,13 @@
     "start": "2026-12-01T23:00:00-05:00",
     "temp_f": 34,
     "temp_c": 1.11,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2026-12-02T00:00:00-05:00",
+    "temp_f": 33,
+    "temp_c": 0.56,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Cloudy"
    }
