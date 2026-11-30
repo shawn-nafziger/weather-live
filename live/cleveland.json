@@ -11,39 +11,23 @@
   "lon": -81.8519,
   "history": "Same site as the official Cleveland record"
  },
- "as_of_utc": "2026-11-30T04:07:48Z",
+ "as_of_utc": "2026-11-30T05:07:49Z",
  "now": {
-  "time_utc": "2026-11-30T03:55:00Z",
+  "time_utc": "2026-11-30T04:55:00Z",
   "temp_c": 9,
   "temp_f": 48.2,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 8,
   "humidity_pct": 93.45,
-  "wind_kmh": 11.12,
+  "wind_kmh": 12.96,
   "description": "Light Rain and Fog/Mist"
  },
  "today_so_far": {
-  "date_local": "2026-11-29",
-  "readings": 16,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 11.1,
-  "high_f": 52.0,
-  "high_time_utc": "2026-11-29T17:51:00Z",
-  "low_c": 2.8,
-  "low_f": 37.0,
-  "low_time_utc": "2026-11-29T08:51:00Z",
-  "peak_between_reports": {
-   "at_least_f": 52.7,
-   "about_f": 53.6,
-   "time_utc": "2026-11-29T18:30:00Z"
-  },
-  "dip_between_reports": {
-   "at_most_f": 36.5,
-   "about_f": 35.6,
-   "time_utc": "2026-11-29T09:45:00Z"
-  }
+  "date_local": "2026-11-30",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Cleveland area (ThreadEx; airport)",
@@ -52,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-11-28",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 45,
    "low_f": 36,
    "high_rank": {
@@ -94,23 +78,6 @@
     "record": false,
     "phrase": "28th warmest November 28 low (tied) of 156 since 1871, warmest since 2022"
    }
-  },
-  "today_high_so_far": {
-   "value_f": 52,
-   "warm_rank": 28,
-   "cool_rank": 126,
-   "years": 156,
-   "first_year": 1871,
-   "tied_years": [
-    1874,
-    1899,
-    1970
-   ],
-   "standing": "warm",
-   "notable": true,
-   "since": 2022,
-   "record": false,
-   "phrase": "already the 28th warmest November 29 high (tied) of 156 since 1871, warmest since 2022"
   },
   "forecast_highs": [
    {
@@ -280,7 +247,7 @@
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-11-29T18:00:00-05:00",
+    "start": "2026-11-29T19:00:00-05:00",
     "is_daytime": false,
     "temp_f": 38,
     "temp_c": 3.33,
@@ -409,13 +376,6 @@
  "hourly": {
   "issued_utc": "2026-11-29T20:01:23Z",
   "hours": [
-   {
-    "start": "2026-11-29T23:00:00-05:00",
-    "temp_f": 45,
-    "temp_c": 7.22,
-    "precip_chance_pct": 98,
-    "short_forecast": "Light Rain"
-   },
    {
     "start": "2026-11-30T00:00:00-05:00",
     "temp_f": 45,
@@ -740,6 +700,13 @@
    },
    {
     "start": "2026-12-01T22:00:00-05:00",
+    "temp_f": 34,
+    "temp_c": 1.11,
+    "precip_chance_pct": 0,
+    "short_forecast": "Partly Cloudy"
+   },
+   {
+    "start": "2026-12-01T23:00:00-05:00",
     "temp_f": 34,
     "temp_c": 1.11,
     "precip_chance_pct": 0,

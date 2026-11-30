@@ -11,29 +11,23 @@
   "lon": -85.7365,
   "history": "Same site as the official Louisville record"
  },
- "as_of_utc": "2026-11-30T04:07:48Z",
+ "as_of_utc": "2026-11-30T05:07:49Z",
  "now": {
-  "time_utc": "2026-11-30T03:55:00Z",
-  "temp_c": 9,
-  "temp_f": 48.2,
+  "time_utc": "2026-11-30T04:55:00Z",
+  "temp_c": 8,
+  "temp_f": 46.4,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 8,
-  "humidity_pct": 93.45,
-  "wind_kmh": null,
+  "dewpoint_c": 6,
+  "humidity_pct": 87.19,
+  "wind_kmh": 24.08,
   "description": "Light Rain"
  },
  "today_so_far": {
-  "date_local": "2026-11-29",
-  "readings": 29,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 12.8,
-  "high_f": 55.0,
-  "high_time_utc": "2026-11-30T02:30:00Z",
-  "low_c": 7.8,
-  "low_f": 46.0,
-  "low_time_utc": "2026-11-29T08:56:00Z"
+  "date_local": "2026-11-30",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Louisville area (ThreadEx; airport)",
@@ -42,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-11-28",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 58,
    "low_f": 36,
    "high_rank": {
@@ -244,12 +238,12 @@
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-11-29T21:00:00-05:00",
+    "start": "2026-11-29T20:00:00-05:00",
     "is_daytime": false,
     "temp_f": 41,
     "temp_c": 5.0,
-    "precip_chance_pct": 65,
-    "short_forecast": "Showers And Thunderstorms Likely"
+    "precip_chance_pct": 80,
+    "short_forecast": "Showers And Thunderstorms"
    },
    {
     "name": "Monday",
@@ -373,13 +367,6 @@
  "hourly": {
   "issued_utc": "2026-11-30T01:41:12Z",
   "hours": [
-   {
-    "start": "2026-11-29T23:00:00-05:00",
-    "temp_f": 52,
-    "temp_c": 11.11,
-    "precip_chance_pct": 60,
-    "short_forecast": "Rain Showers Likely"
-   },
    {
     "start": "2026-11-30T00:00:00-05:00",
     "temp_f": 49,
@@ -706,6 +693,13 @@
     "start": "2026-12-01T22:00:00-05:00",
     "temp_f": 44,
     "temp_c": 6.67,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-01T23:00:00-05:00",
+    "temp_f": 43,
+    "temp_c": 6.11,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
    }

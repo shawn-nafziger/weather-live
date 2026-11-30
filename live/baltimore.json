@@ -11,39 +11,23 @@
   "lon": -76.684,
   "history": "Same site as the official Baltimore record"
  },
- "as_of_utc": "2026-11-30T04:07:48Z",
+ "as_of_utc": "2026-11-30T05:07:49Z",
  "now": {
-  "time_utc": "2026-11-30T03:55:00Z",
+  "time_utc": "2026-11-30T04:55:00Z",
   "temp_c": 11,
   "temp_f": 51.8,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 8,
   "humidity_pct": 81.75,
-  "wind_kmh": 5.54,
+  "wind_kmh": 14.83,
   "description": "Light Rain"
  },
  "today_so_far": {
-  "date_local": "2026-11-29",
-  "readings": 15,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 16.1,
-  "high_f": 61.0,
-  "high_time_utc": "2026-11-29T17:54:00Z",
-  "low_c": 2.8,
-  "low_f": 37.0,
-  "low_time_utc": "2026-11-29T07:54:00Z",
-  "peak_between_reports": {
-   "at_least_f": 61.7,
-   "about_f": 62.6,
-   "time_utc": "2026-11-29T17:40:00Z"
-  },
-  "dip_between_reports": {
-   "at_most_f": 34.7,
-   "about_f": 33.8,
-   "time_utc": "2026-11-29T11:30:00Z"
-  }
+  "date_local": "2026-11-30",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Baltimore area (ThreadEx; BWI airport)",
@@ -52,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-11-28",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 59,
    "low_f": 35,
    "high_rank": {
@@ -96,22 +80,6 @@
     "record": false,
     "phrase": "typical for November 28"
    }
-  },
-  "today_high_so_far": {
-   "value_f": 61,
-   "warm_rank": 17,
-   "cool_rank": 137,
-   "years": 155,
-   "first_year": 1872,
-   "tied_years": [
-    1879,
-    1963
-   ],
-   "standing": "warm",
-   "notable": true,
-   "since": 2017,
-   "record": false,
-   "phrase": "already the 17th warmest November 29 high (tied) of 155 since 1872, warmest since 2017"
   },
   "forecast_highs": [
    {
@@ -416,13 +384,6 @@
  "hourly": {
   "issued_utc": "2026-11-30T02:52:54Z",
   "hours": [
-   {
-    "start": "2026-11-29T23:00:00-05:00",
-    "temp_f": 50,
-    "temp_c": 10.0,
-    "precip_chance_pct": 94,
-    "short_forecast": "Light Rain"
-   },
    {
     "start": "2026-11-30T00:00:00-05:00",
     "temp_f": 48,
@@ -749,6 +710,13 @@
     "start": "2026-12-01T22:00:00-05:00",
     "temp_f": 38,
     "temp_c": 3.33,
+    "precip_chance_pct": 0,
+    "short_forecast": "Partly Cloudy"
+   },
+   {
+    "start": "2026-12-01T23:00:00-05:00",
+    "temp_f": 37,
+    "temp_c": 2.78,
     "precip_chance_pct": 0,
     "short_forecast": "Partly Cloudy"
    }
