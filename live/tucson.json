@@ -11,15 +11,15 @@
   "lon": -110.9564,
   "history": "Same site as the official Tucson record"
  },
- "as_of_utc": "2026-12-01T13:07:56Z",
+ "as_of_utc": "2026-12-01T14:08:04Z",
  "now": {
-  "time_utc": "2026-12-01T12:50:00Z",
+  "time_utc": "2026-12-01T13:20:00Z",
   "temp_c": 14,
   "temp_f": 57.2,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 0,
-  "humidity_pct": 38.29,
-  "wind_kmh": 7.42,
+  "dewpoint_c": -1,
+  "humidity_pct": 35.6,
+  "wind_kmh": 0,
   "description": "Clear"
  },
  "today_so_far": {
@@ -89,7 +89,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Tuesday",
+    "period": "Today",
     "date": "2026-12-01",
     "high_f": 78,
     "would_rank": {
@@ -261,16 +261,7 @@
   "grid": "TWC/91,45",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-01T03:00:00-07:00",
-    "is_daytime": false,
-    "temp_f": 52,
-    "temp_c": 11.11,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
-   {
-    "name": "Tuesday",
+    "name": "Today",
     "start": "2026-12-01T06:00:00-07:00",
     "is_daytime": true,
     "temp_f": 78,
@@ -279,7 +270,7 @@
     "short_forecast": "Partly Sunny then Patchy Blowing Dust"
    },
    {
-    "name": "Tuesday Night",
+    "name": "Tonight",
     "start": "2026-12-01T18:00:00-07:00",
     "is_daytime": false,
     "temp_f": 51,
@@ -385,19 +376,21 @@
     "temp_c": 17.22,
     "precip_chance_pct": 18,
     "short_forecast": "Slight Chance Rain Showers"
+   },
+   {
+    "name": "Monday Night",
+    "start": "2026-12-07T18:00:00-07:00",
+    "is_daytime": false,
+    "temp_f": 37,
+    "temp_c": 2.78,
+    "precip_chance_pct": 17,
+    "short_forecast": "Slight Chance Rain Showers then Mostly Clear"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-01T09:22:28Z",
   "hours": [
-   {
-    "start": "2026-12-01T06:00:00-07:00",
-    "temp_f": 53,
-    "temp_c": 11.67,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-01T07:00:00-07:00",
     "temp_f": 52,
@@ -726,6 +719,13 @@
     "temp_c": 8.89,
     "precip_chance_pct": 8,
     "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2026-12-03T06:00:00-07:00",
+    "temp_f": 48,
+    "temp_c": 8.89,
+    "precip_chance_pct": 8,
+    "short_forecast": "Partly Sunny"
    }
   ]
  },

@@ -11,15 +11,15 @@
   "lon": -122.6092,
   "history": "Same site as the official Portland record"
  },
- "as_of_utc": "2026-12-01T13:07:56Z",
+ "as_of_utc": "2026-12-01T14:08:04Z",
  "now": {
-  "time_utc": "2026-12-01T12:50:00Z",
-  "temp_c": 10,
-  "temp_f": 50.0,
+  "time_utc": "2026-12-01T13:20:00Z",
+  "temp_c": 9,
+  "temp_f": 48.2,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 7,
-  "humidity_pct": 81.62,
-  "wind_kmh": 0,
+  "humidity_pct": 87.29,
+  "wind_kmh": 9.25,
   "description": "Mostly Cloudy"
  },
  "today_so_far": {
@@ -38,6 +38,11 @@
    "at_least_f": 50.9,
    "about_f": 51.8,
    "time_utc": "2026-12-01T08:05:00Z"
+  },
+  "dip_between_reports": {
+   "at_most_f": 49.1,
+   "about_f": 48.2,
+   "time_utc": "2026-12-01T13:20:00Z"
   }
  },
  "record": {
@@ -85,7 +90,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Tuesday",
+    "period": "Today",
     "date": "2026-12-01",
     "high_f": 50,
     "would_rank": {
@@ -266,20 +271,11 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-01T12:41:14Z",
+  "issued_utc": "2026-12-01T13:41:03Z",
   "grid": "PQR/116,107",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-01T05:00:00-08:00",
-    "is_daytime": false,
-    "temp_f": 47,
-    "temp_c": 8.33,
-    "precip_chance_pct": 25,
-    "short_forecast": "Chance Light Rain"
-   },
-   {
-    "name": "Tuesday",
+    "name": "Today",
     "start": "2026-12-01T06:00:00-08:00",
     "is_daytime": true,
     "temp_f": 50,
@@ -288,7 +284,7 @@
     "short_forecast": "Chance Light Rain"
    },
    {
-    "name": "Tuesday Night",
+    "name": "Tonight",
     "start": "2026-12-01T18:00:00-08:00",
     "is_daytime": false,
     "temp_f": 40,
@@ -394,19 +390,21 @@
     "temp_c": 7.22,
     "precip_chance_pct": 11,
     "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "name": "Monday Night",
+    "start": "2026-12-07T18:00:00-08:00",
+    "is_daytime": false,
+    "temp_f": 38,
+    "temp_c": 3.33,
+    "precip_chance_pct": 30,
+    "short_forecast": "Chance Light Rain"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-01T11:41:18Z",
+  "issued_utc": "2026-12-01T12:41:14Z",
   "hours": [
-   {
-    "start": "2026-12-01T05:00:00-08:00",
-    "temp_f": 47,
-    "temp_c": 8.33,
-    "precip_chance_pct": 25,
-    "short_forecast": "Chance Light Rain"
-   },
    {
     "start": "2026-12-01T06:00:00-08:00",
     "temp_f": 47,
@@ -731,6 +729,13 @@
    },
    {
     "start": "2026-12-03T04:00:00-08:00",
+    "temp_f": 42,
+    "temp_c": 5.56,
+    "precip_chance_pct": 84,
+    "short_forecast": "Light Rain"
+   },
+   {
+    "start": "2026-12-03T05:00:00-08:00",
     "temp_f": 42,
     "temp_c": 5.56,
     "precip_chance_pct": 84,
