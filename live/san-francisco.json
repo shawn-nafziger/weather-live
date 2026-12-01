@@ -11,20 +11,20 @@
   "lon": -122.3656,
   "history": "About 18 km from the official San Francisco record's site, so today and the forecast aren't ranked against it"
  },
- "as_of_utc": "2026-12-01T12:08:07Z",
+ "as_of_utc": "2026-12-01T13:07:56Z",
  "now": {
-  "time_utc": "2026-12-01T11:50:00Z",
+  "time_utc": "2026-12-01T12:50:00Z",
   "temp_c": 13,
   "temp_f": 55.4,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 12,
   "humidity_pct": 93.65,
   "wind_kmh": null,
-  "description": "Mostly Cloudy"
+  "description": "Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-01",
-  "readings": 6,
+  "readings": 9,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -41,39 +41,46 @@
   "available": true,
   "rank_today": false,
   "latest_final": {
-   "date": "2026-11-29",
-   "is_yesterday": false,
-   "high_f": 68,
-   "low_f": 57,
+   "date": "2026-11-30",
+   "is_yesterday": true,
+   "high_f": 62,
+   "low_f": 56,
    "high_rank": {
-    "value_f": 68,
-    "warm_rank": 3,
-    "cool_rank": 79,
+    "value_f": 62,
+    "warm_rank": 19,
+    "cool_rank": 56,
     "years": 82,
     "first_year": 1945,
     "tied_years": [
-     1995
+     1969,
+     1986,
+     1989,
+     1991,
+     2008,
+     2009,
+     2014,
+     2020
     ],
     "standing": "warm",
-    "notable": true,
-    "since": 2009,
+    "notable": false,
+    "since": 2023,
     "record": false,
-    "phrase": "3rd warmest November 29 high (tied) of 82 since 1945, warmest since 2009"
+    "phrase": "typical for November 30"
    },
    "low_rank": {
-    "value_f": 57,
+    "value_f": 56,
     "warm_rank": 1,
     "cool_rank": 81,
     "years": 82,
     "first_year": 1945,
     "tied_years": [
-     2014
+     2012
     ],
     "standing": "warm",
     "notable": true,
-    "since": 2014,
+    "since": 2012,
     "record": true,
-    "phrase": "ties the record for warmest November 29 low on record (82 years since 1945)"
+    "phrase": "ties the record for warmest November 30 low on record (82 years since 1945)"
    }
   },
   "note": "Today's readings come from a different station than this record, so today and the forecast aren't ranked against it."
@@ -213,13 +220,6 @@
  "hourly": {
   "issued_utc": "2026-12-01T09:57:17Z",
   "hours": [
-   {
-    "start": "2026-12-01T04:00:00-08:00",
-    "temp_f": 53,
-    "temp_c": 11.67,
-    "precip_chance_pct": 12,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-01T05:00:00-08:00",
     "temp_f": 53,
@@ -548,6 +548,13 @@
     "temp_c": 11.11,
     "precip_chance_pct": 1,
     "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2026-12-03T04:00:00-08:00",
+    "temp_f": 52,
+    "temp_c": 11.11,
+    "precip_chance_pct": 64,
+    "short_forecast": "Light Rain Likely"
    }
   ]
  },

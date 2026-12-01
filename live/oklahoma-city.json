@@ -11,33 +11,33 @@
   "lon": -97.6003,
   "history": "Same site as the official Oklahoma City record"
  },
- "as_of_utc": "2026-12-01T12:08:07Z",
+ "as_of_utc": "2026-12-01T13:07:56Z",
  "now": {
-  "time_utc": "2026-12-01T11:50:00Z",
-  "temp_c": 4,
-  "temp_f": 39.2,
+  "time_utc": "2026-12-01T12:50:00Z",
+  "temp_c": 3,
+  "temp_f": 37.4,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": null,
   "humidity_pct": null,
-  "wind_kmh": 14.83,
+  "wind_kmh": 9.25,
   "description": ""
  },
  "today_so_far": {
   "date_local": "2026-12-01",
-  "readings": 4,
+  "readings": 5,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
   "high_c": 7.8,
   "high_f": 46.0,
   "high_time_utc": "2026-12-01T06:52:00Z",
-  "low_c": 5.6,
-  "low_f": 42.1,
-  "low_time_utc": "2026-12-01T10:52:00Z",
+  "low_c": 4.4,
+  "low_f": 39.9,
+  "low_time_utc": "2026-12-01T11:52:00Z",
   "dip_between_reports": {
-   "at_most_f": 40.1,
-   "about_f": 39.2,
-   "time_utc": "2026-12-01T11:50:00Z"
+   "at_most_f": 38.3,
+   "about_f": 37.4,
+   "time_utc": "2026-12-01T12:20:00Z"
   }
  },
  "record": {
@@ -46,52 +46,56 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-11-29",
-   "is_yesterday": false,
-   "high_f": 52,
-   "low_f": 33,
+   "date": "2026-11-30",
+   "is_yesterday": true,
+   "high_f": 58,
+   "low_f": 27,
    "high_rank": {
-    "value_f": 52,
-    "warm_rank": 87,
-    "cool_rank": 45,
+    "value_f": 58,
+    "warm_rank": 58,
+    "cool_rank": 76,
     "years": 137,
     "first_year": 1890,
     "tied_years": [
-     1915,
-     1948,
-     1977,
-     1983,
-     2004,
-     2008
+     1954,
+     1976,
+     1986,
+     1990
     ],
-    "standing": "cool",
+    "standing": "warm",
     "notable": false,
-    "since": 2020,
+    "since": 2021,
     "record": false,
-    "phrase": "typical for November 29"
+    "phrase": "typical for November 30"
    },
    "low_rank": {
-    "value_f": 33,
-    "warm_rank": 69,
-    "cool_rank": 65,
+    "value_f": 27,
+    "warm_rank": 100,
+    "cool_rank": 28,
     "years": 137,
     "first_year": 1890,
     "tied_years": [
-     1923,
-     1934,
-     1953,
-     2020
+     1910,
+     1918,
+     1919,
+     1937,
+     1947,
+     1965,
+     1992,
+     2000,
+     2001,
+     2010
     ],
     "standing": "cool",
     "notable": false,
     "since": 2025,
     "record": false,
-    "phrase": "typical for November 29"
+    "phrase": "typical for November 30"
    }
   },
   "forecast_highs": [
    {
-    "period": "Tuesday",
+    "period": "Today",
     "date": "2026-12-01",
     "high_f": 64,
     "would_rank": {
@@ -255,16 +259,7 @@
   "grid": "OUN/94,90",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-01T00:00:00-06:00",
-    "is_daytime": false,
-    "temp_f": 42,
-    "temp_c": 5.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
-   },
-   {
-    "name": "Tuesday",
+    "name": "Today",
     "start": "2026-12-01T06:00:00-06:00",
     "is_daytime": true,
     "temp_f": 64,
@@ -273,7 +268,7 @@
     "short_forecast": "Mostly Sunny"
    },
    {
-    "name": "Tuesday Night",
+    "name": "Tonight",
     "start": "2026-12-01T18:00:00-06:00",
     "is_daytime": false,
     "temp_f": 47,
@@ -379,19 +374,21 @@
     "temp_c": 8.33,
     "precip_chance_pct": 2,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "name": "Monday Night",
+    "start": "2026-12-07T18:00:00-06:00",
+    "is_daytime": false,
+    "temp_f": 30,
+    "temp_c": -1.11,
+    "precip_chance_pct": 8,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-01T06:27:09Z",
   "hours": [
-   {
-    "start": "2026-12-01T06:00:00-06:00",
-    "temp_f": 43,
-    "temp_c": 6.11,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "start": "2026-12-01T07:00:00-06:00",
     "temp_f": 42,
@@ -719,6 +716,13 @@
     "temp_f": 55,
     "temp_c": 12.78,
     "precip_chance_pct": 71,
+    "short_forecast": "Rain Showers Likely"
+   },
+   {
+    "start": "2026-12-03T06:00:00-06:00",
+    "temp_f": 55,
+    "temp_c": 12.78,
+    "precip_chance_pct": 68,
     "short_forecast": "Rain Showers Likely"
    }
   ]

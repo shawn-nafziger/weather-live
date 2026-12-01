@@ -11,33 +11,38 @@
   "lon": -90.2508,
   "history": "Same site as the official New Orleans record"
  },
- "as_of_utc": "2026-12-01T12:08:07Z",
+ "as_of_utc": "2026-12-01T13:07:56Z",
  "now": {
-  "time_utc": "2026-12-01T11:50:00Z",
+  "time_utc": "2026-12-01T12:50:00Z",
   "temp_c": 6,
   "temp_f": 42.8,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 6,
-  "humidity_pct": 100,
+  "dewpoint_c": 5,
+  "humidity_pct": 93.3,
   "wind_kmh": 0,
-  "description": "Clear"
+  "description": "Shallow Fog"
  },
  "today_so_far": {
   "date_local": "2026-12-01",
-  "readings": 3,
+  "readings": 4,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
   "high_c": 6.7,
   "high_f": 44.1,
   "high_time_utc": "2026-12-01T08:53:00Z",
-  "low_c": 6.1,
-  "low_f": 43.0,
-  "low_time_utc": "2026-12-01T09:53:00Z",
+  "low_c": 5.6,
+  "low_f": 42.1,
+  "low_time_utc": "2026-12-01T11:53:00Z",
   "peak_between_reports": {
    "at_least_f": 45.5,
    "about_f": 46.4,
    "time_utc": "2026-12-01T06:10:00Z"
+  },
+  "dip_between_reports": {
+   "at_most_f": 41.9,
+   "about_f": 41.0,
+   "time_utc": "2026-12-01T12:25:00Z"
   }
  },
  "record": {
@@ -46,49 +51,45 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-11-29",
-   "is_yesterday": false,
-   "high_f": 76,
-   "low_f": 55,
+   "date": "2026-11-30",
+   "is_yesterday": true,
+   "high_f": 58,
+   "low_f": 43,
    "high_rank": {
-    "value_f": 76,
-    "warm_rank": 15,
-    "cool_rank": 63,
+    "value_f": 58,
+    "warm_rank": 68,
+    "cool_rank": 13,
     "years": 81,
     "first_year": 1946,
     "tied_years": [
-     1967,
-     1970,
-     1998,
-     2014
+     2024
     ],
-    "standing": "warm",
+    "standing": "cool",
     "notable": true,
-    "since": 2022,
+    "since": 2024,
     "record": false,
-    "phrase": "15th warmest November 29 high (tied) of 81 since 1946, warmest since 2022"
+    "phrase": "13th coolest November 30 high (tied) of 81 since 1946, coolest since 2024"
    },
    "low_rank": {
-    "value_f": 55,
-    "warm_rank": 20,
-    "cool_rank": 59,
+    "value_f": 43,
+    "warm_rank": 50,
+    "cool_rank": 30,
     "years": 81,
     "first_year": 1946,
     "tied_years": [
-     1986,
-     1998,
-     2018
+     1971,
+     2021
     ],
-    "standing": "warm",
+    "standing": "cool",
     "notable": false,
-    "since": 2022,
+    "since": 2021,
     "record": false,
-    "phrase": "typical for November 29"
+    "phrase": "typical for November 30"
    }
   },
   "forecast_highs": [
    {
-    "period": "Tuesday",
+    "period": "Today",
     "date": "2026-12-01",
     "high_f": 65,
     "would_rank": {
@@ -240,20 +241,11 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-01T10:25:53Z",
+  "issued_utc": "2026-12-01T12:25:06Z",
   "grid": "LIX/61,90",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-01T05:00:00-06:00",
-    "is_daytime": false,
-    "temp_f": 44,
-    "temp_c": 6.67,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy"
-   },
-   {
-    "name": "Tuesday",
+    "name": "Today",
     "start": "2026-12-01T06:00:00-06:00",
     "is_daytime": true,
     "temp_f": 65,
@@ -262,7 +254,7 @@
     "short_forecast": "Sunny"
    },
    {
-    "name": "Tuesday Night",
+    "name": "Tonight",
     "start": "2026-12-01T18:00:00-06:00",
     "is_daytime": false,
     "temp_f": 48,
@@ -368,30 +360,32 @@
     "temp_c": 20.0,
     "precip_chance_pct": 16,
     "short_forecast": "Slight Chance Rain Showers then Partly Sunny"
+   },
+   {
+    "name": "Monday Night",
+    "start": "2026-12-07T18:00:00-06:00",
+    "is_daytime": false,
+    "temp_f": 55,
+    "temp_c": 12.78,
+    "precip_chance_pct": 4,
+    "short_forecast": "Mostly Cloudy"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-01T11:25:14Z",
+  "issued_utc": "2026-12-01T12:25:06Z",
   "hours": [
    {
-    "start": "2026-12-01T06:00:00-06:00",
-    "temp_f": 44,
-    "temp_c": 6.67,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
-   {
     "start": "2026-12-01T07:00:00-06:00",
-    "temp_f": 45,
-    "temp_c": 7.22,
+    "temp_f": 46,
+    "temp_c": 7.78,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    },
    {
     "start": "2026-12-01T08:00:00-06:00",
-    "temp_f": 48,
-    "temp_c": 8.89,
+    "temp_f": 49,
+    "temp_c": 9.44,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    },
@@ -404,8 +398,8 @@
    },
    {
     "start": "2026-12-01T10:00:00-06:00",
-    "temp_f": 57,
-    "temp_c": 13.89,
+    "temp_f": 55,
+    "temp_c": 12.78,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    },
@@ -709,6 +703,13 @@
     "temp_c": 15.56,
     "precip_chance_pct": 1,
     "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2026-12-03T06:00:00-06:00",
+    "temp_f": 61,
+    "temp_c": 16.11,
+    "precip_chance_pct": 22,
+    "short_forecast": "Slight Chance Rain Showers"
    }
   ]
  },
