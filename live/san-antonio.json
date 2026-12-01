@@ -11,20 +11,20 @@
   "lon": -98.4636,
   "history": "Same site as the official San Antonio record"
  },
- "as_of_utc": "2026-12-01T00:08:02Z",
+ "as_of_utc": "2026-12-01T01:08:03Z",
  "now": {
-  "time_utc": "2026-11-30T23:25:00Z",
-  "temp_c": 13,
-  "temp_f": 55.4,
+  "time_utc": "2026-12-01T00:45:00Z",
+  "temp_c": 11,
+  "temp_f": 51.8,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -1,
-  "humidity_pct": 38.0,
+  "dewpoint_c": 1,
+  "humidity_pct": 50.11,
   "wind_kmh": 12.96,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-11-30",
-  "readings": 11,
+  "readings": 12,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -87,31 +87,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-11-30",
-    "high_f": 64,
-    "would_rank": {
-     "value_f": 64,
-     "warm_rank": 93,
-     "cool_rank": 44,
-     "years": 142,
-     "first_year": 1885,
-     "tied_years": [
-      1897,
-      1928,
-      1937,
-      2011,
-      2024,
-      2025
-     ],
-     "standing": "cool",
-     "notable": false,
-     "since": 2025,
-     "record": false,
-     "phrase": "typical for November 30"
-    }
-   },
    {
     "period": "Tuesday",
     "date": "2026-12-01",
@@ -268,22 +243,40 @@
      "record": false,
      "phrase": "28th warmest December 6 high (tied) of 142 since 1885, warmest since 2025"
     }
+   },
+   {
+    "period": "Monday",
+    "date": "2026-12-07",
+    "high_f": 68,
+    "would_rank": {
+     "value_f": 68,
+     "warm_rank": 58,
+     "cool_rank": 77,
+     "years": 142,
+     "first_year": 1885,
+     "tied_years": [
+      1906,
+      1933,
+      1951,
+      1954,
+      1967,
+      1974,
+      1986,
+      2021
+     ],
+     "standing": "warm",
+     "notable": false,
+     "since": 2025,
+     "record": false,
+     "phrase": "typical for December 7"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-11-30T23:18:22Z",
+  "issued_utc": "2026-12-01T00:18:39Z",
   "grid": "EWX/128,59",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-11-30T17:00:00-06:00",
-    "is_daytime": true,
-    "temp_f": 64,
-    "temp_c": 17.78,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-11-30T18:00:00-06:00",
@@ -400,23 +393,25 @@
     "temp_c": 10.56,
     "precip_chance_pct": 4,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "name": "Monday",
+    "start": "2026-12-07T06:00:00-06:00",
+    "is_daytime": true,
+    "temp_f": 68,
+    "temp_c": 20.0,
+    "precip_chance_pct": 7,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-11-30T22:44:34Z",
+  "issued_utc": "2026-12-01T00:42:19Z",
   "hours": [
    {
-    "start": "2026-11-30T18:00:00-06:00",
-    "temp_f": 56,
-    "temp_c": 13.33,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
-   {
     "start": "2026-11-30T19:00:00-06:00",
-    "temp_f": 53,
-    "temp_c": 11.67,
+    "temp_f": 55,
+    "temp_c": 12.78,
     "precip_chance_pct": 0,
     "short_forecast": "Clear"
    },
@@ -436,8 +431,8 @@
    },
    {
     "start": "2026-11-30T22:00:00-06:00",
-    "temp_f": 48,
-    "temp_c": 8.89,
+    "temp_f": 47,
+    "temp_c": 8.33,
     "precip_chance_pct": 0,
     "short_forecast": "Clear"
    },
@@ -741,6 +736,13 @@
     "temp_c": 23.89,
     "precip_chance_pct": 0,
     "short_forecast": "Partly Sunny"
+   },
+   {
+    "start": "2026-12-02T18:00:00-06:00",
+    "temp_f": 73,
+    "temp_c": 22.78,
+    "precip_chance_pct": 9,
+    "short_forecast": "Mostly Cloudy"
    }
   ]
  },

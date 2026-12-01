@@ -11,20 +11,20 @@
   "lon": -94.7306,
   "history": "Same site as the official Kansas City record"
  },
- "as_of_utc": "2026-12-01T00:08:02Z",
+ "as_of_utc": "2026-12-01T01:08:03Z",
  "now": {
-  "time_utc": "2026-11-30T22:53:00Z",
-  "temp_c": 8.3,
-  "temp_f": 46.9,
+  "time_utc": "2026-11-30T23:53:00Z",
+  "temp_c": 6.1,
+  "temp_f": 43.0,
   "precision": "tenths of a degree",
   "dewpoint_c": 0.6,
-  "humidity_pct": 58.35,
-  "wind_kmh": 18.36,
-  "description": "Mostly Cloudy"
+  "humidity_pct": 67.83,
+  "wind_kmh": 14.76,
+  "description": ""
  },
  "today_so_far": {
   "date_local": "2026-11-30",
-  "readings": 10,
+  "readings": 11,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -91,28 +91,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-11-30",
-    "high_f": 51,
-    "would_rank": {
-     "value_f": 51,
-     "warm_rank": 52,
-     "cool_rank": 85,
-     "years": 139,
-     "first_year": 1888,
-     "tied_years": [
-      1904,
-      1997,
-      2023
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2023,
-     "record": false,
-     "phrase": "typical for November 30"
-    }
-   },
    {
     "period": "Tuesday",
     "date": "2026-12-01",
@@ -256,6 +234,32 @@
      "record": false,
      "phrase": "typical for December 6"
     }
+   },
+   {
+    "period": "Monday",
+    "date": "2026-12-07",
+    "high_f": 45,
+    "would_rank": {
+     "value_f": 45,
+     "warm_rank": 62,
+     "cool_rank": 71,
+     "years": 139,
+     "first_year": 1888,
+     "tied_years": [
+      1901,
+      1924,
+      1925,
+      1971,
+      1974,
+      1985,
+      1988
+     ],
+     "standing": "warm",
+     "notable": false,
+     "since": 2024,
+     "record": false,
+     "phrase": "typical for December 7"
+    }
    }
   ]
  },
@@ -263,15 +267,6 @@
   "issued_utc": "2026-11-30T22:46:57Z",
   "grid": "EAX/38,60",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-11-30T17:00:00-06:00",
-    "is_daytime": true,
-    "temp_f": 51,
-    "temp_c": 10.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-11-30T18:00:00-06:00",
@@ -388,19 +383,21 @@
     "temp_c": 1.67,
     "precip_chance_pct": 36,
     "short_forecast": "Chance Light Rain then Mostly Cloudy"
+   },
+   {
+    "name": "Monday",
+    "start": "2026-12-07T06:00:00-06:00",
+    "is_daytime": true,
+    "temp_f": 45,
+    "temp_c": 7.22,
+    "precip_chance_pct": 7,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-11-30T22:46:57Z",
   "hours": [
-   {
-    "start": "2026-11-30T18:00:00-06:00",
-    "temp_f": 45,
-    "temp_c": 7.22,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy"
-   },
    {
     "start": "2026-11-30T19:00:00-06:00",
     "temp_f": 43,
@@ -729,6 +726,13 @@
     "temp_c": 15.56,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "start": "2026-12-02T18:00:00-06:00",
+    "temp_f": 58,
+    "temp_c": 14.44,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Cloudy"
    }
   ]
  },
