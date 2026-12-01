@@ -207,6 +207,19 @@ html { scroll-padding-top: calc(var(--header-h) + 12px); }
    and under, so between about 420 and 600px the menu ran off the right edge, hiding Subscribe, search and the theme button. */
 .site-bar { flex-wrap: wrap; row-gap: 4px; }
 .site-bar .site-nav { margin-left: auto; }
+/* When the menu sits under the logo (under 780px, where it no longer fits beside it; Nov 30, 2026): 12px more space under
+   the logo, so the Saved badge doesn't crowd "DIGITAL", and the menu runs the full width, starting under the left edge
+   of the logo's orange bar and ending at the right margin (spread evenly on phones, 480px and under). */
+@media (max-width: 779px) {
+  .site-bar { row-gap: 16px; }
+  .site-bar .site-nav { flex: 1 1 100%; margin-left: 0; justify-content: space-between; }
+}
+/* Wider than a phone, spreading every item evenly leaves big gaps between the topics: keep the topics together on the
+   left and the site links on the right. */
+@media (min-width: 481px) and (max-width: 779px) {
+  .site-bar .site-nav { justify-content: flex-start; }
+  .site-bar .site-nav .nav-about { margin-left: auto; }
+}
 /* Subscribe (Nov 4, 2026): the one outlined menu item, so the weekly email is easy to find. Ink, never orange
    (orange is reserved for data meaning). Text on wider screens, an envelope icon on phones. */
 .site-nav .nav-sub { display: inline-flex; align-items: center; gap: 6px; padding: 7px 11px; margin: -8px 0;
