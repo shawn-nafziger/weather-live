@@ -327,12 +327,12 @@ def change_sentences(C, Cs, change):
         short = f"{Cs} frost-free season is {weeks_words(total)} {word} than in the mid-1980s."
     elif change["class"] == "edge":
         word = "longer" if total > 0 else "shorter"
-        p = (f"Probably, but it's not certain: {Cs} frost-free season looks {weeks_words(total)} {word} than in the "
-             f"mid-1980s, but a change that size could still be luck.")
+        p = (f"Probably: {Cs} frost-free season looks {weeks_words(total)} {word} than in the mid-1980s, "
+             f"a change almost too big to be luck.")
         short = ""
     else:
-        p = (f"Not clearly. {Cs} frost-free season goes up and down from year to year, but over the last 40 years "
-             f"it hasn't changed by more than luck could explain.")
+        p = (f"Not clearly. {Cs} frost-free season goes up and down from year to year, and the change over the "
+             f"last 40 years could still be luck.")
         short = ""
     p += (" These numbers come from one thermometer, usually at an airport. Towns growing up around it can keep "
           "nights warmer too, so the data can't say how much of any change is the climate.")
@@ -377,6 +377,10 @@ def check(fd):
         if ch["class"] != "signal" and (lo > 0 or hi < 0):
             raise FrostError("a real change is described as unclear")
         t = fd["text"]
+        phrase = {"signal": "a change too big to be luck", "edge": "almost too big to be luck",
+                  "noise": "could still be luck"}[ch["class"]]
+        if phrase not in t["p_change"]:
+            raise FrostError(f"change sentence lacks {phrase!r}")
         if ch["class"] == "signal" and weeks_words(ch["total"]) not in t["p_change"]:
             raise FrostError("change sentence doesn't match the trend")
     t = fd["text"]
@@ -492,8 +496,8 @@ def render_frost(fd, seo_head, nearby, tabs, main_site, template):
     ch = fd["change"]
     if ch:
         key = {"signal": ('k-sig line', 'Orange line', 'the trend: a change too big to be luck'),
-               "edge": ('k-edge line', 'Light orange line', 'the trend: probably a change, but it could still be luck'),
-               "noise": ('k-noise line', 'Gray line', 'the trend: too small to tell from no change')}[ch["class"]]
+               "edge": ('k-edge line', 'Light orange line', 'the trend: almost too big to be luck'),
+               "noise": ('k-noise line', 'Gray line', 'the trend: could still be luck')}[ch["class"]]
         change_fig = (
             f'<figure id="frost-free-season" class="figure" style="margin:0">'
             f'<p class="fig-title">{html.escape(t["t_change"])}</p>'

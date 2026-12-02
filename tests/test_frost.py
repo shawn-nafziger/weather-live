@@ -48,10 +48,10 @@ class TestNumbers(unittest.TestCase):
             self.assertIn(frost.md(fd["last_typ"]), t["h1"])
             self.assertIn(frost.md(fd["first_typ"]), t["dek"])
             ch = fd["change"]
-            if ch and ch["class"] == "signal":
-                self.assertIn("too big to be luck", t["p_change"])
-            elif ch:
-                self.assertNotIn("too big to be luck", t["p_change"])
+            if ch:   # Shawn's three luck phrases (Dec 2, 2026)
+                phrase = {"signal": "a change too big to be luck", "edge": "almost too big to be luck",
+                          "noise": "could still be luck"}[ch["class"]]
+                self.assertIn(phrase, t["p_change"])
             self.assertLessEqual(len(fd["title"]) + len(frost.SUFFIX), frost.TITLE_MAX)
             self.assertLessEqual(len(fd["description"]), 160)
 
