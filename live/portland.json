@@ -11,38 +11,33 @@
   "lon": -122.6092,
   "history": "Same site as the official Portland record"
  },
- "as_of_utc": "2026-12-02T11:07:56Z",
+ "as_of_utc": "2026-12-02T12:08:00Z",
  "now": {
-  "time_utc": "2026-12-02T10:55:00Z",
-  "temp_c": 4,
-  "temp_f": 39.2,
-  "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 4,
-  "humidity_pct": 100,
-  "wind_kmh": 5.54,
-  "description": ""
+  "time_utc": "2026-12-02T11:42:00Z",
+  "temp_c": 4.4,
+  "temp_f": 39.9,
+  "precision": "tenths of a degree",
+  "dewpoint_c": 3.9,
+  "humidity_pct": 96.56,
+  "wind_kmh": 7.56,
+  "description": "Mostly Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-02",
-  "readings": 1,
+  "readings": 3,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
   "high_c": 6.1,
   "high_f": 43.0,
   "high_time_utc": "2026-12-02T08:53:00Z",
-  "low_c": 6.1,
-  "low_f": 43.0,
-  "low_time_utc": "2026-12-02T08:53:00Z",
+  "low_c": 4.4,
+  "low_f": 39.9,
+  "low_time_utc": "2026-12-02T10:53:00Z",
   "peak_between_reports": {
    "at_least_f": 43.7,
    "about_f": 44.6,
    "time_utc": "2026-12-02T08:30:00Z"
-  },
-  "dip_between_reports": {
-   "at_most_f": 40.1,
-   "about_f": 39.2,
-   "time_utc": "2026-12-02T10:55:00Z"
   }
  },
  "record": {
@@ -51,41 +46,50 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-11-30",
-   "is_yesterday": false,
-   "high_f": 57,
-   "low_f": 46,
+   "date": "2026-12-01",
+   "is_yesterday": true,
+   "high_f": 53,
+   "low_f": 40,
    "high_rank": {
-    "value_f": 57,
-    "warm_rank": 4,
-    "cool_rank": 83,
-    "years": 87,
-    "first_year": 1940,
-    "tied_years": [
-     1951
-    ],
-    "standing": "warm",
-    "notable": true,
-    "since": 2021,
-    "record": false,
-    "phrase": "4th warmest November 30 high (tied) of 87 since 1940, warmest since 2021"
-   },
-   "low_rank": {
-    "value_f": 46,
-    "warm_rank": 6,
-    "cool_rank": 79,
+    "value_f": 53,
+    "warm_rank": 18,
+    "cool_rank": 63,
     "years": 87,
     "first_year": 1940,
     "tied_years": [
      1943,
-     1951,
-     1999
+     1946,
+     1979,
+     1981,
+     1987,
+     1995,
+     2009
     ],
     "standing": "warm",
-    "notable": true,
+    "notable": false,
     "since": 2021,
     "record": false,
-    "phrase": "6th warmest November 30 low (tied) of 87 since 1940, warmest since 2021"
+    "phrase": "typical for December 1"
+   },
+   "low_rank": {
+    "value_f": 40,
+    "warm_rank": 40,
+    "cool_rank": 42,
+    "years": 87,
+    "first_year": 1940,
+    "tied_years": [
+     1942,
+     1947,
+     1955,
+     1996,
+     2003,
+     2010
+    ],
+    "standing": "warm",
+    "notable": false,
+    "since": 2021,
+    "record": false,
+    "phrase": "typical for December 1"
    }
   },
   "forecast_highs": [
@@ -270,12 +274,12 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-02T09:41:22Z",
+  "issued_utc": "2026-12-02T10:41:17Z",
   "grid": "PQR/116,107",
   "periods": [
    {
     "name": "Overnight",
-    "start": "2026-12-02T02:00:00-08:00",
+    "start": "2026-12-02T03:00:00-08:00",
     "is_daytime": false,
     "temp_f": 40,
     "temp_c": 4.44,
@@ -402,15 +406,8 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-02T10:41:17Z",
+  "issued_utc": "2026-12-02T11:41:15Z",
   "hours": [
-   {
-    "start": "2026-12-02T03:00:00-08:00",
-    "temp_f": 41,
-    "temp_c": 5.0,
-    "precip_chance_pct": 1,
-    "short_forecast": "Patchy Fog"
-   },
    {
     "start": "2026-12-02T04:00:00-08:00",
     "temp_f": 41,
@@ -739,6 +736,13 @@
     "temp_c": 6.11,
     "precip_chance_pct": 10,
     "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2026-12-04T03:00:00-08:00",
+    "temp_f": 42,
+    "temp_c": 5.56,
+    "precip_chance_pct": 10,
+    "short_forecast": "Patchy Fog"
    }
   ]
  },
