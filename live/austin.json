@@ -11,26 +11,26 @@
   "lon": -97.7605,
   "history": "Same site as the official Austin record"
  },
- "as_of_utc": "2026-12-02T22:08:10Z",
+ "as_of_utc": "2026-12-02T23:08:11Z",
  "now": {
-  "time_utc": "2026-12-02T17:51:00Z",
-  "temp_c": 21.1,
-  "temp_f": 70.0,
+  "time_utc": "2026-12-02T21:51:00Z",
+  "temp_c": 24.4,
+  "temp_f": 75.9,
   "precision": "tenths of a degree",
-  "dewpoint_c": 16.7,
-  "humidity_pct": 75.98,
-  "wind_kmh": 18.36,
-  "description": "Cloudy"
+  "dewpoint_c": 15.6,
+  "humidity_pct": 57.99,
+  "wind_kmh": null,
+  "description": "Mostly Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-02",
-  "readings": 14,
+  "readings": 15,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 21.1,
-  "high_f": 70.0,
-  "high_time_utc": "2026-12-02T17:51:00Z",
+  "high_c": 24.4,
+  "high_f": 75.9,
+  "high_time_utc": "2026-12-02T21:51:00Z",
   "low_c": 15,
   "low_f": 59.0,
   "low_time_utc": "2026-12-02T07:51:00Z"
@@ -89,28 +89,44 @@
     "phrase": "typical for December 1"
    }
   },
+  "today_high_so_far": {
+   "value_f": 76,
+   "warm_rank": 24,
+   "cool_rank": 101,
+   "years": 127,
+   "first_year": 1897,
+   "tied_years": [
+    1913,
+    1938,
+    1942
+   ],
+   "standing": "warm",
+   "notable": true,
+   "since": 2021,
+   "record": false,
+   "phrase": "already the 24th warmest December 2 high (tied) of 127 since 1897, warmest since 2021"
+  },
   "forecast_highs": [
    {
     "period": "This Afternoon",
     "date": "2026-12-02",
-    "high_f": 77,
+    "high_f": 78,
     "would_rank": {
-     "value_f": 77,
-     "warm_rank": 20,
-     "cool_rank": 104,
+     "value_f": 78,
+     "warm_rank": 17,
+     "cool_rank": 108,
      "years": 127,
      "first_year": 1897,
      "tied_years": [
-      1947,
-      1953,
-      1956,
-      1993
+      1917,
+      1951,
+      1999
      ],
      "standing": "warm",
      "notable": true,
      "since": 2021,
      "record": false,
-     "phrase": "20th warmest December 2 high (tied) of 127 since 1897, warmest since 2021"
+     "phrase": "17th warmest December 2 high (tied) of 127 since 1897, warmest since 2021"
     }
    },
    {
@@ -253,15 +269,15 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-02T20:42:21Z",
+  "issued_utc": "2026-12-02T21:46:21Z",
   "grid": "EWX/155,93",
   "periods": [
    {
     "name": "This Afternoon",
-    "start": "2026-12-02T15:00:00-06:00",
+    "start": "2026-12-02T16:00:00-06:00",
     "is_daytime": true,
-    "temp_f": 77,
-    "temp_c": 25.0,
+    "temp_f": 78,
+    "temp_c": 25.56,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    },
@@ -385,42 +401,35 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-02T21:46:21Z",
+  "issued_utc": "2026-12-02T22:46:21Z",
   "hours": [
    {
-    "start": "2026-12-02T16:00:00-06:00",
-    "temp_f": 78,
-    "temp_c": 25.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
-   {
     "start": "2026-12-02T17:00:00-06:00",
-    "temp_f": 76,
-    "temp_c": 24.44,
+    "temp_f": 74,
+    "temp_c": 23.33,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    },
    {
     "start": "2026-12-02T18:00:00-06:00",
-    "temp_f": 73,
-    "temp_c": 22.78,
+    "temp_f": 71,
+    "temp_c": 21.67,
     "precip_chance_pct": 0,
     "short_forecast": "Clear"
    },
    {
     "start": "2026-12-02T19:00:00-06:00",
-    "temp_f": 70,
-    "temp_c": 21.11,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy"
-   },
-   {
-    "start": "2026-12-02T20:00:00-06:00",
     "temp_f": 68,
     "temp_c": 20.0,
     "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
+    "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-02T20:00:00-06:00",
+    "temp_f": 67,
+    "temp_c": 19.44,
+    "precip_chance_pct": 0,
+    "short_forecast": "Partly Cloudy"
    },
    {
     "start": "2026-12-02T21:00:00-06:00",
@@ -720,6 +729,13 @@
     "start": "2026-12-04T15:00:00-06:00",
     "temp_f": 81,
     "temp_c": 27.22,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
+   },
+   {
+    "start": "2026-12-04T16:00:00-06:00",
+    "temp_f": 79,
+    "temp_c": 26.11,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    }
