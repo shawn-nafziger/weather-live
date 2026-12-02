@@ -395,7 +395,7 @@ def tabs_html(slug, current, depth, everyday=False):
     an "Every day" page today (everyday.py, Nov 16, 2026)."""
     pages = [("", "Overview", "Yesterday and trends"), ("records/", "Records", "Highs and lows by date")]
     if everyday:
-        pages.append(("every-day/", "Every day", "A square for every day"))
+        pages.append(("every-day/", "Every day", "How warm each day was"))
     links = []
     for path, name, sub in pages:
         href = (depth + path) or "./"

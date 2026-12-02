@@ -1082,9 +1082,10 @@ def everyday_nearby_html(slug, with_everyday, n=6):
     others = sorted((miles_between(here, CITIES[s]), s) for s in with_everyday if s != slug)[:n]
     if not others:
         return ""
-    items = "".join(f'<li><a href="../../{s}/every-day/">Every day in {html.escape(CITIES[s]["name"])}, {CITIES[s]["st"]}</a> · {d:,.0f} miles</li>'
+    items = "".join(f'<li><a href="../../{s}/every-day/">{html.escape(CITIES[s]["name"])}, {html.escape(CITIES[s]["state"])}</a> · {d:,.0f} miles away</li>'
                     for d, s in others)
-    return f'<h2 class="sec">Nearby places</h2>\n  <ul class="nearby">{items}</ul>'
+    return (f'<h2 class="sec">What about places near {html.escape(here["name"])}?</h2>\n'
+            f'  <p class="prose">Each of these has its own page like this one:</p>\n  <ul class="nearby">{items}</ul>')
 
 
 def write_everyday(ed, out_dir, with_everyday):
