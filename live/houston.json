@@ -11,29 +11,23 @@
   "lon": -95.3607,
   "history": "Same site as the official Houston record"
  },
- "as_of_utc": "2026-12-02T05:07:49Z",
+ "as_of_utc": "2026-12-02T06:08:05Z",
  "now": {
-  "time_utc": "2026-12-02T04:55:00Z",
+  "time_utc": "2026-12-02T05:50:00Z",
   "temp_c": 13,
   "temp_f": 55.4,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 13,
   "humidity_pct": 100,
-  "wind_kmh": 5.54,
+  "wind_kmh": 0,
   "description": ""
  },
  "today_so_far": {
-  "date_local": "2026-12-01",
-  "readings": 10,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 23.9,
-  "high_f": 75.0,
-  "high_time_utc": "2026-12-01T19:53:00Z",
-  "low_c": 6.1,
-  "low_f": 43.0,
-  "low_time_utc": "2026-12-01T09:53:00Z"
+  "date_local": "2026-12-02",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Houston area (ThreadEx; Bush Intercontinental airport)",
@@ -42,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-11-30",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 65,
    "low_f": 40,
    "high_rank": {
@@ -89,26 +83,6 @@
     "record": false,
     "phrase": "typical for November 30"
    }
-  },
-  "today_high_so_far": {
-   "value_f": 75,
-   "warm_rank": 22,
-   "cool_rank": 107,
-   "years": 134,
-   "first_year": 1891,
-   "tied_years": [
-    1913,
-    1917,
-    1939,
-    1956,
-    1973,
-    2003
-   ],
-   "standing": "warm",
-   "notable": true,
-   "since": 2021,
-   "record": false,
-   "phrase": "already the 22nd warmest December 1 high (tied) of 134 since 1891, warmest since 2021"
   },
   "forecast_highs": [
    {
@@ -411,13 +385,6 @@
  "hourly": {
   "issued_utc": "2026-12-02T04:56:13Z",
   "hours": [
-   {
-    "start": "2026-12-01T23:00:00-06:00",
-    "temp_f": 59,
-    "temp_c": 15.0,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-02T00:00:00-06:00",
     "temp_f": 59,
@@ -744,6 +711,13 @@
     "start": "2026-12-03T22:00:00-06:00",
     "temp_f": 72,
     "temp_c": 22.22,
+    "precip_chance_pct": 70,
+    "short_forecast": "Showers And Thunderstorms Likely"
+   },
+   {
+    "start": "2026-12-03T23:00:00-06:00",
+    "temp_f": 71,
+    "temp_c": 21.67,
     "precip_chance_pct": 70,
     "short_forecast": "Showers And Thunderstorms Likely"
    }
