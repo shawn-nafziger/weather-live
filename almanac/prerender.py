@@ -171,8 +171,8 @@ def method_items(D):
     "How the Almanac works" page, Nov 24, 2026)."""
     c = D["city"]
     items = [
-        f"<strong>The record:</strong> {esc(c['record_name'])}, {esc(c['record_kind'])}. Daily values from NOAA through "
-        f"RCC-ACIS, {D['first_year']} to {long_date(D['asof'])}, in whole °F as recorded. Updated several times a day as stations "
+        f"<strong>The record:</strong> {esc(c['record_name'])}, {esc(c['record_kind'])}. Daily values from NOAA (the federal weather "
+        f"agency) through RCC-ACIS, its regional climate centers' data service, {D['first_year']} to {long_date(D['asof'])}, in whole °F as recorded. Updated several times a day as stations "
         f"post and correct values.",
         f"<strong>Unadjusted readings.</strong> {esc(c['caveat'])}",
     ]

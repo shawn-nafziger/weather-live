@@ -372,63 +372,63 @@ main > *, section > *, .mlist > *, details.month > * { min-width: 0; }
 
   <nav class="method toc-how" aria-label="On this page">
     <ul>
-      <li><a href="#records">The records</a></li>
-      <li><a href="#ranks">Ranks and "typical"</a></li>
-      <li><a href="#complete-years">Complete years</a></li>
-      <li><a href="#trends">Trends, and signal or noise</a></li>
-      <li><a href="#three-ways">Every change is checked three ways</a></li>
-      <li><a href="#records-vs-chance">Records against chance</a></li>
+      <li><a href="#records">Where do the numbers come from?</a></li>
+      <li><a href="#ranks">What does "3rd warmest" mean?</a></li>
+      <li><a href="#complete-years">Which years count?</a></li>
+      <li><a href="#trends">A real change, or luck?</a></li>
+      <li><a href="#three-ways">How changes are double-checked</a></li>
+      <li><a href="#records-vs-chance">Fewer record lows: luck?</a></li>
       <li><a href="#map">The map's colors</a></li>
-      <li><a href="#normals">Normals</a></li>
+      <li><a href="#normals">What "normal" means</a></li>
       <li><a href="#rain-snow">Rain, snow and dry spells</a></li>
       <li><a href="#forecast">The 7-day forecast</a></li>
-      <li><a href="#unadjusted">Unadjusted readings and station moves</a></li>
+      <li><a href="#unadjusted">Station moves</a></li>
       <li><a href="#which-places">Which places are included</a></li>
     </ul>
   </nav>
 
   <section class="prose" id="records">
-    <h2>The records</h2>
-    <p>Each city page uses one official long-term record: the daily high, low, precipitation and snowfall that NOAA keeps for the city, read through RCC-ACIS (NOAA's Regional Climate Centers' data service). Most are "ThreadEx" city records, which join the city's observing sites over the years into one series, usually ending at the main airport. Temperatures are whole degrees Fahrenheit, exactly as recorded.</p>
+    <h2>Where do the numbers come from?</h2>
+    <p>Every number comes from the official weather record the government keeps for each city. That's the daily high, low, rain and snow kept by NOAA (the National Oceanic and Atmospheric Administration, the federal weather agency). We read it through RCC-ACIS, the data service of NOAA's regional climate centers. Most cities' records join the weather stations the city has used over the years into one long record, usually ending at the main airport. NOAA calls these "ThreadEx" records. Temperatures are whole degrees, exactly as recorded.</p>
     <p>The Almanac covers {{N_PLACES}} official records. Each page is rebuilt every day; the last 21 days are re-read each time, because stations post and correct values for a while after the day ends. A day's values are final the morning after.</p>
   </section>
 
   <section class="prose" id="ranks">
-    <h2>Ranks and "typical"</h2>
-    <p>A day's rank counts the years that were strictly warmer, plus one, so tied years share a rank: if two years were warmer and one tied, the day is "3rd warmest (tied)". Every rank says how many years it's out of, because 3rd of 40 and 3rd of 150 are very different.</p>
+    <h2>What does "3rd warmest" or "typical" mean?</h2>
+    <p>"3rd warmest" means only two years were warmer on that date. Tied years share a rank: if two years were warmer and one tied, the day is "3rd warmest (tied)". Every rank says how many years it's out of, because 3rd of 40 and 3rd of 150 are very different.</p>
     <p>Only days in the warmest or coolest fifth of their date's history get a rank. Everything in between reads "typical for" the date, because a middle rank ("71st warmest") says nothing useful.</p>
   </section>
 
   <section class="prose" id="complete-years">
-    <h2>Complete years</h2>
+    <h2>Which years count?</h2>
     <p>A month counts when no more than 9 of its days are missing. A year counts when all 12 months do. A year's average is the average of its 12 monthly means, so a gap in one season can't tilt the year warmer or cooler. Yearly and decade figures use complete years only.</p>
   </section>
 
   <section class="prose" id="trends">
-    <h2>Trends, and signal or noise</h2>
-    <p>A trend is a straight line through every complete year. "Per decade" is how much it rises or falls every 10 years. Each trend comes with a 95% range: how far the true trend could plausibly be from the line, given how much years bounce around.</p>
+    <h2>How do you tell a real change from luck?</h2>
+    <p>We check whether the change is bigger than the normal ups and downs from one year to the next. A trend is a straight line through every complete year. "Per decade" is how much it rises or falls every 10 years. Each trend comes with a 95% range: how far the true trend could plausibly be from the line, given how much years bounce around.</p>
     <ul>
-      <li><strong>Signal</strong> (orange): the whole 95% range is above zero, or below it. The change is real, not luck.</li>
-      <li><strong>At the edge</strong> (light orange): the range is at least 80% of the way to clearing zero.</li>
-      <li><strong>Noise</strong> (gray): the range doesn't come close to clearing zero, so there's no clear change.</li>
+      <li><strong>Signal</strong> (orange): the change is too big to be luck. (The whole 95% range is above zero, or below it.)</li>
+      <li><strong>At the edge</strong> (light orange): probably a real change, but it could still be luck.</li>
+      <li><strong>Noise</strong> (gray): too small to tell from no change at all.</li>
     </ul>
     <p>Orange always means a real signal on these pages; nothing else is orange.</p>
   </section>
 
   <section class="prose" id="three-ways">
-    <h2>Every change is checked three ways</h2>
-    <p>Before a page says a place has warmed or cooled, the build checks the claim three ways: the trend across the full record, the last 30 complete years against the first 30, and the trend over the last 40 years. When the full record and the last 40 years disagree, the headline names the period instead of picking one ("Chicago's nights have warmed since 1986. Its days warmed over the long run.").</p>
+    <h2>How is every change double-checked?</h2>
+    <p>Before a page says a place has warmed or cooled, it checks the claim three ways. It looks at the trend across the full record, compares the last 30 years with the first 30, and looks at the trend over the last 40 years. When the full record and the last 40 years disagree, the headline names the period instead of picking one ("Chicago's nights have warmed since 1986. Its days warmed over the long run.").</p>
     <p>A page whose claims fail a check isn't published that day; the last page that passed stays up. A place needs at least 60 complete years for the first-versus-last check, so a few short or gappy records have no page yet.</p>
   </section>
 
   <section class="prose" id="records-vs-chance">
-    <h2>Records against chance</h2>
+    <h2>How do you know fewer record lows isn't just luck?</h2>
     <p>If a place's climate weren't changing, every year would have the same chance of holding each date's record. The pages count the daily records set since 2000 that still stand and compare that with what equal chances would give.</p>
-    <p>To tell whether a gap is real, the build picks the same number of years at random from the place's own record, 20,000 times, keeping whole years together so a cold snap that set several records counts as one event. If fewer than 2.5% of those picks do as well as the real years since 2000, the gap is a signal; under 6% is at the edge. "Far fewer" needs half or less of the expected count and a signal.</p>
+    <p>To tell whether a gap is real, we pick the same number of years at random from the place's own record, 20,000 times. Whole years are picked, so a cold snap that set several records counts as one event. If fewer than 2.5% of those picks do as well as the real years since 2000, the gap is a signal; under 6% is at the edge. "Far fewer" needs half or less of the expected count and a signal.</p>
   </section>
 
   <section class="prose" id="map">
-    <h2>The map's colors</h2>
+    <h2>What do the map's colors mean?</h2>
     <ul>
       <li><strong>Orange:</strong> half or fewer of the record lows chance would give, and the gap is real.</li>
       <li><strong>Light orange:</strong> fewer than chance, but not that far.</li>
@@ -438,30 +438,30 @@ main > *, section > *, .mlist > *, details.month > * { min-width: 0; }
   </section>
 
   <section class="prose" id="normals">
-    <h2>Normals</h2>
+    <h2>What does "normal" mean?</h2>
     <p>"Normal" is the 1991–2020 average for the date, from the same record, smoothed over 15 days so one odd year doesn't make a bump in the calendar. The normal range on the year-so-far chart runs from the average low to the average high.</p>
   </section>
 
   <section class="prose" id="rain-snow">
-    <h2>Rain, snow and dry spells</h2>
-    <p>Precipitation is rain plus melted snow, in inches; yearly totals use complete years only. A dry spell is a run of days with less than 0.01 inch: a trace counts as dry, and a missing day ends the spell. Each page shows spells that are long for that place, the shortest of 14, 30, 60 or 90 days that leaves no more than about one and a half spells a year.</p>
+    <h2>How are rain, snow and dry spells counted?</h2>
+    <p>Precipitation is rain plus melted snow, in inches; yearly totals use complete years only. A dry spell is a run of days with less than 0.01 inch: a trace counts as dry, and a missing day ends the spell. Each page shows the spells that are long for that place. In a dry place that might mean 60 days; in a wet one, 14.</p>
     <p>Snowfall is shown without a trend: over a century, snow has been measured less consistently than rain (different boards, times and rules), so a long-run comparison wouldn't be reliable. Places that average under an inch a winter, or have fewer than 30 complete winters, don't show the snowfall chart.</p>
   </section>
 
   <section class="prose" id="forecast">
-    <h2>The 7-day forecast</h2>
-    <p>The top of each city page shows the National Weather Service forecast for the official record's own location: each day's forecast high, the low that night, the chance of precipitation and the Weather Service's words. It's fetched every time the pages are rebuilt, several times a day, and the page says when it was issued; a forecast more than 36 hours old is never shown.</p>
-    <p>When a forecast would stand out in the place's own record, a note says where it would land ("Would be the 2nd warmest Nov 21 high in 134 years"), using the same ranks as everywhere else. A night's low is ranked against the next date, because the official low of a day is usually set near dawn. Days 6 and 7 are marked less certain: forecasts lose accuracy quickly after a few days.</p>
+    <h2>Where does the 7-day forecast come from?</h2>
+    <p>The forecast comes from the National Weather Service, for the spot where the city's official record is kept. Each day shows the forecast high, the low that night, the chance of rain or snow and the Weather Service's own words. It's fetched every time the pages are rebuilt, several times a day, and the page says when it was issued; a forecast more than 36 hours old is never shown.</p>
+    <p>When a forecast would stand out in the place's own record, a note says where it would land: "Would be the 2nd warmest Nov 21 high in 134 years." A night's low is ranked against the next date, because the official low of a day is usually set near dawn. Days 6 and 7 are marked less certain: forecasts lose accuracy quickly after a few days.</p>
   </section>
 
   <section class="prose" id="unadjusted">
-    <h2>Unadjusted readings and station moves</h2>
-    <p>These are the official records as kept, without adjustments. A record that joins several sites can shift when the station moves (most often from a downtown rooftop to a cooler, more open airport), when instruments change, or when the city grows around the station (which mostly warms nights). NOAA's adjusted climate datasets correct for these; the Almanac doesn't, so treat any single number as approximate.</p>
+    <h2>Can moving a weather station change the numbers?</h2>
+    <p>These are the official records as kept, without adjustments. A record that joins several sites can jump when the station moves, most often from a downtown rooftop to a cooler, more open airport. New instruments can shift it too. So can a city growing up around the station, which mostly warms nights. NOAA's adjusted climate datasets correct for these; the Almanac doesn't, so treat any single number as approximate.</p>
     <p>A common fingerprint of a city-to-airport move is a record where nights cooled over the long run but have warmed since 1986. Pages that show it name the period in their headline, and the last 40 years are the clearer guide there.</p>
   </section>
 
   <section class="prose" id="which-places">
-    <h2>Which places are included</h2>
+    <h2>Which places are included?</h2>
     <p>Every official long-term city record that NOAA's data service reports and that is still updated: {{N_PLACES}} records, of which {{N_PAGES}} have pages today. A few places also have a volunteer-station record (Goshen, Indiana, for example) with a switch to the nearest official city. Places whose record is too short or too gappy for the checks above wait for more data rather than publish a claim that can't be checked.</p>
     <p>Data: NOAA official daily records via <a href="https://www.rcc-acis.org/">RCC-ACIS</a> (public domain); forecasts from the <a href="https://www.weather.gov/">National Weather Service</a>. <a href="../">Find your city in the Almanac →</a></p>
   </section>
