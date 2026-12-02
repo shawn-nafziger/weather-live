@@ -17,7 +17,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 /* "Every day since 1900": a showpiece (Nov 16, 2026). Its own look outside the playbook (brand-decisions.md →
-   Showpieces), dark-only like the first one: the shared header, share row, subscribe card and footer use the
+   Showpieces), designed dark with the light/dark button showing (light-frame block below); the shared header, share row, subscribe card and footer use the
    site's dark palette whatever the reader's theme, and the light/dark button is hidden on this page.
    Built by weather-live/almanac/everyday.py; don't hand-edit a built copy. */
 :root{
@@ -34,8 +34,11 @@ a{color:#ffb38a}
 .wrap{max-width:1180px;margin:0 auto;padding:0 22px}
 .crumbs{font:400 13px Inter,sans-serif;color:var(--ink3);margin:22px 0 14px}
 .crumbs a{color:var(--ink2);text-decoration:none}.crumbs a:hover{text-decoration:underline}
-.theme-toggle{display:none!important}
 h1{font:700 clamp(36px,5.6vw,66px)/1.02 Fraunces,Georgia,serif;letter-spacing:-.02em;margin:18px 0 18px;max-width:1100px}
+.subtitle{font:600 clamp(19px,2.4vw,24px)/1.35 Inter,system-ui,sans-serif;color:var(--ink);max-width:820px;margin:-6px 0 14px}
+.chart{margin:0}
+.chart-title{font:600 17px/1.35 Inter,sans-serif;color:var(--ink);margin:4px 0 10px;max-width:900px}
+.ramp-t{font:400 12px Inter,sans-serif;color:var(--ink3);margin:0 0 4px}
 h1 span{display:inline-block;background:linear-gradient(90deg,#59a5ff,#c9c3d6 48%,#ff7a3d 70%,#ffd28a);-webkit-background-clip:text;background-clip:text;color:transparent}
 .answer{font-size:clamp(17px,2vw,19.5px);color:var(--ink);max-width:780px;margin:0 0 12px}
 .newest{display:flex;gap:10px;align-items:baseline;max-width:780px;margin:0 0 14px;color:var(--ink2);font-size:15.5px}
@@ -59,7 +62,10 @@ h1 span{display:inline-block;background:linear-gradient(90deg,#59a5ff,#c9c3d6 48
 .seg button{all:unset;cursor:pointer;padding:0 13px;border-radius:7px;font:500 14px Inter,sans-serif;color:var(--ink2);display:flex;align-items:center}
 .seg button[aria-pressed="true"]{background:#272b36;color:var(--ink)}
 button:focus-visible,select:focus-visible,.stage:focus-visible{outline:2px solid var(--hot);outline-offset:2px}
-.stage{position:relative;border-radius:14px;background:#050609;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.5);padding:0;overflow:hidden;touch-action:pan-y}
+.card{border-radius:14px;background:#050609;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.5);padding:14px 14px 12px;color:var(--ink)}
+.card .chart-title{margin:0 0 10px}
+.notice{color:var(--ink2);font-size:15px;margin:10px 0 0;max-width:780px}
+.stage{position:relative;border-radius:8px;background:#050609;border:0;box-shadow:none;padding:0;overflow:hidden;touch-action:pan-y}
 .stage canvas{display:block}
 .stage svg{position:absolute;inset:0;pointer-events:none;overflow:visible}
 .stage text{font-family:"JetBrains Mono",monospace;font-size:10.5px;fill:var(--ink3)}
@@ -72,9 +78,14 @@ button:focus-visible,select:focus-visible,.stage:focus-visible{outline:2px solid
 #still{display:block;width:100%;height:auto}
 .nojs-note{padding:18px;color:var(--ink2);font-size:14.5px}
 .js .nojs-note{display:none}
-.legend{display:none;align-items:center;gap:12px 18px;flex-wrap:wrap;margin:12px 0 0;font:400 12.5px Inter,sans-serif;color:var(--ink3)}
+.legend{display:none;align-items:flex-end;gap:10px 22px;flex-wrap:wrap;margin:12px 4px 2px;font:400 12.5px Inter,sans-serif;color:var(--ink3)}
 .js .legend{display:flex}
-.ramp{height:10px;width:min(360px,80vw);border-radius:5px}
+.ramp{display:flex;gap:1px;width:min(360px,80vw)}
+.ramp b{flex:1;height:10px}
+.keys i{display:inline-block;width:10px;height:10px;margin-right:7px;vertical-align:-1px}
+.k-w i{background:rgb(235,95,55)}
+.k-c i{background:rgb(70,140,235)}
+.k-y i{box-sizing:border-box;border:2px solid var(--hot);border-radius:3px}
 .ramp-l{display:flex;justify-content:space-between;width:min(360px,80vw);font:400 10.5px "JetBrains Mono",monospace;color:var(--ink3);margin-top:3px}
 .keys{display:grid;gap:2px}
 .keys .key,.keys span{all:unset;display:block;cursor:pointer;padding:2px 0;font:400 12.5px Inter,sans-serif;color:var(--ink3)}
@@ -83,8 +94,6 @@ button:focus-visible,select:focus-visible,.stage:focus-visible{outline:2px solid
 .keys .key[aria-pressed="true"]{color:var(--ink);font-weight:600}
 .keys .key.faded{opacity:.4}
 .keys .key:focus-visible{outline:2px solid var(--hot);outline-offset:2px;border-radius:3px}
-.keys .key::before,.keys span::before{content:"";display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px;vertical-align:0}
-.k-w::before{background:#d2452c}.k-c::before{background:#3a7bd0}.k-n::before{background:#2a2d35}.k-y::before{border:2px solid var(--hot);width:6px!important;height:6px!important}
 h2.sec{font:700 26px/1.2 Fraunces,Georgia,serif;margin:46px 0 10px}
 .prose{max-width:720px;color:var(--ink2)}
 .prose b{color:var(--ink)}
@@ -141,6 +150,20 @@ summary{cursor:pointer;font:600 15px Inter,sans-serif;padding:12px 0;min-height:
 body.city .hub-only{display:none}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media (prefers-reduced-motion:reduce){.js .newest i{animation:none}}
+
+/* light-frame:start (Dec 1, 2026, showpiece build guide): with the light/dark button set to light, the page and the
+   site shell take the site's light palette; the chart card keeps its dark colors, like a framed photo. */
+:root[data-theme="light"]{--ink-2:#4A403A;--ink-3:#6E645D;--rule:#DDDAD3;--surface:#ffffff;--amber:#B36000;--ghost:#CDC9C1;--navy:#0A3746;--funnel:rgba(127,196,214,.3);--logo-2:#0A3746;--logo-3:#366F80;--logo-4:#62A8BB;--logo-ink:#201914;--logo-sub:#4A403A;--bg:#F3F4EF;--bg2:#ffffff;--line:#DDDAD3;--ink:#201914;--ink2:#4A403A;--ink3:#6E645D;--warm:#B36000;--hot:#B36000;color-scheme:light}
+:root[data-theme="dark"]{color-scheme:dark}
+.card{--bg:#07080c;--bg2:#11141b;--line:#232833;--ink:#f2efe9;--ink2:#c3c0ba;--ink3:#8d8f97;--hot:#ffd28a;--warm:#ff7a3d;color:var(--ink)}
+[data-theme="light"] body{background:var(--bg)}
+[data-theme="light"] a{color:#9A4A00}
+[data-theme="light"] h1 span{background:linear-gradient(90deg,#1F5FBF,#5A4E8C 48%,#B36000 70%,#8A3A00);-webkit-background-clip:text;background-clip:text}
+[data-theme="light"] .card{box-shadow:0 18px 50px rgba(32,25,20,.18)}
+[data-theme="light"] .step-nav button,[data-theme="light"] .seg button[aria-pressed="true"],[data-theme="light"] .combo li[aria-selected="true"],[data-theme="light"] .combo li:hover{background:#EFE7DC;color:var(--ink)}
+[data-theme="light"] .combo ul{background:#fff;border-color:var(--line);box-shadow:0 18px 40px rgba(32,25,20,.18)}
+[data-theme="light"] .newest i{background:#B36000}
+/* light-frame:end */
 
 /* Site chrome: shared with the rest of tallorderdigital.com (dark tokens above) */
 .site-bar, .site-foot { max-width: 860px; margin: 0 auto; }
@@ -386,6 +409,7 @@ html { scroll-padding-top: calc(var(--header-h) + 12px); }
   <nav class="crumbs" aria-label="Breadcrumb">{{CRUMBS}}</nav>
   {{TABS}}
   <h1>{{H1}}</h1>
+  <p class="subtitle">{{SUBTITLE}}</p>
   <p class="answer">{{ANSWER}}</p>
   <p class="newest"><i aria-hidden="true"></i><span class="pNew" id="pNew">{{P_NEW}}</span></p>
   <p class="deck">{{DECK}}</p>
@@ -413,6 +437,9 @@ html { scroll-padding-top: calc(var(--header-h) + 12px); }
     <div class="step-nav"><button type="button" id="prev" aria-label="Previous step">← Back</button><span id="stepN" aria-live="polite">1 of 5</span><button type="button" id="next" aria-label="Next step">Next →</button></div>
   </section>
 
+  <figure class="chart" id="every-day-chart">
+  <div class="card">
+  <p class="chart-title">{{CHART_TITLE}}</p>
   <div class="stage" id="stage" tabindex="0" role="application" aria-roledescription="interactive chart"
        aria-label="Every day since {{Y0}} in {{CITY}}, one row per year and one square per day, colored by how far the day's high was from the 1991–2020 normal. Use the arrow keys to move from day to day.">
     {{STILL}}
@@ -421,20 +448,25 @@ html { scroll-padding-top: calc(var(--header-h) + 12px); }
     <svg id="ov" aria-hidden="true"></svg>
     <div class="tip" id="tip" role="tooltip" hidden></div>
   </div>
-  <p class="sr" id="readout" aria-live="polite"></p>
   <div class="legend">
-    <div>
-      <div class="ramp" id="ramp"></div>
-      <div class="ramp-l"><span>−20°</span><span>−10°</span><span>normal</span><span>+10°</span><span>+20°F</span></div>
+    <div class="ramp-box">
+      <div class="ramp-t">How far the day’s high was from normal</div>
+      <div class="ramp" id="ramp" aria-hidden="true"></div>
+      <div class="ramp-l"><span>20°F cooler</span><span>normal</span><span>20°F warmer</span></div>
     </div>
     <div class="keys">
-      <button type="button" class="key k-w" data-f="warm" aria-pressed="false">Red: high above the normal for the date</button>
-      <button type="button" class="key k-c" data-f="cool" aria-pressed="false">Blue: high below normal</button>
-      <span class="k-y">Outlined: the latest day, {{LATEST}}</span>
+      <button type="button" class="key k-w" data-f="warm" aria-pressed="false"><i aria-hidden="true"></i>Red: warmer than normal for the date</button>
+      <button type="button" class="key k-c" data-f="cool" aria-pressed="false"><i aria-hidden="true"></i>Blue: cooler than normal</button>
+      <span class="k-y"><i aria-hidden="true"></i>Outlined: the latest day, {{LATEST}}</span>
     </div>
   </div>
+  </div>
+  <p class="sr" id="readout" aria-live="polite"></p>
+  <p class="notice">{{NOTICE}}</p>
+  </figure>
 
   <h2 class="sec">{{H_FACTS}}</h2>
+  <p class="prose">{{P_FACTS}}</p>
   <div class="tw"><table id="facts">
     <caption>{{FACTS_CAPTION}}</caption>
     <tbody>
@@ -446,32 +478,29 @@ html { scroll-padding-top: calc(var(--header-h) + 12px); }
   <h2 class="sec">{{H_DECADES}}</h2>
   <p class="prose">{{P_DECADES}}</p>
   <div class="tw"><table id="decades">
-    <caption>Days in {{CITY}}, {{ST}}, with a high above the smoothed 1991–2020 normal for the date, by decade{{THROUGH}}</caption>
-    <thead><tr><th>Decade</th><th>Days with a high</th><th>Above normal</th><th>Average vs normal</th></tr></thead>
+    <caption>Days in {{CITY}} warmer than normal, by decade{{THROUGH}}</caption>
+    <thead><tr><th>Decade</th><th>Days on the chart</th><th>Days warmer than normal</th><th>Average high vs normal</th></tr></thead>
     <tbody>
 {{DECADE_ROWS}}
     </tbody></table></div>
 
-  <section class="hub-only">
-    <h2 class="sec">Every day since 1900, in every Almanac place</h2>
-    <p class="prose">Each place below has its own page, built every morning from its official NOAA daily record. Places whose records start after 1900 begin with their first full year.</p>
-    <div class="places">{{PLACES}}</div>
-  </section>
+  {{PLACES_SECTION}}
 
-  <h2 class="sec">How to read the chart</h2>
+  <h2 class="sec">How do I read the chart?</h2>
   <div class="prose">
-    <p>Read down the chart to move through the years and across it to move through the seasons. Each square is one day: red if its high was warmer than the normal high for that date, blue if cooler, and darker the closer it was to normal. Gaps are days with no reading (and February 29 in years that don’t have one). The thin column at the right is each year’s average. Hover over any square or the year column, or tap it on a phone, for the details.</p>
-    <p>“Normal” is fixed for every year: the 1991–2020 average high for each date, smoothed over 15 days. So the early rows aren’t compared with their own era’s normal but with today’s: where the rows turn redder toward the bottom, the typical day has warmed, and where they don’t, it hasn’t.</p>
+    <p>Read down for the years and across for the seasons: each row is one year, from January on the left to December on the right. Each square is one day, red if its high was warmer than the normal high for that date and blue if cooler, darker the closer it came to normal. Gaps are days with no reading, plus February 29 in years that don’t have one. The thin column at the right is each year’s average; tap or hover over it for that year.</p>
+    <p>Every day is measured against the same yardstick: the average high for that date in 1991–2020. So the early rows are compared with today’s normal, not with the normal of their own time.</p>
   </div>
   <details>
-    <summary>Where the numbers come from</summary>
+    <summary>Where do the numbers come from?</summary>
     <div class="prose">
-      <p>Daily highs come from {{RECORD_NAME}}, NOAA’s official record, via the Regional Climate Centers’ ACIS service, in whole degrees Fahrenheit. The normal for each date is the 1991–2020 average of that date’s highs in the same record, smoothed with a 15-day window. A day counts as above normal if its high is warmer than that normal, even by a fraction of a degree.</p>
+      <p>From each place’s official daily weather record, kept by the National Oceanic and Atmospheric Administration (NOAA), the US weather agency. Daily highs come from {{RECORD_NAME}}, through the Regional Climate Centers’ Applied Climate Information System, in whole degrees Fahrenheit. The normal for each date is the 1991–2020 average of that date’s highs in the same record, smoothed with a 15-day window. A day counts as warmer than normal if its high beats that normal, even by a fraction of a degree.</p>
       <p>{{CAVEAT}}</p>
     </div>
   </details>
 
-  <h2 class="sec">Related</h2>
+  <h2 class="sec">What else can I read?</h2>
+  <p class="prose">More about {{POSS}} weather, and the Almanac this chart comes from:</p>
   <div class="related">
     {{CITY_LINKS}}
     <a href="{{ALMANAC_REL}}">Weather Almanac<span>Official daily records, normals and yesterday’s weather for hundreds of US places.</span></a>
@@ -505,7 +534,7 @@ html { scroll-padding-top: calc(var(--header-h) + 12px); }
 </main>
 
 <footer class="site-foot">
-  <p>Data: NOAA official daily records via <a href="https://www.rcc-acis.org/">RCC-ACIS</a> (public domain). Analysis and design: Shawn Nafziger, Tall Order Digital.</p>
+  <p>Data: official daily weather records from NOAA, through the <a href="https://www.rcc-acis.org/">Regional Climate Centers</a> (public domain). Analysis and design: Shawn Nafziger, Tall Order Digital.</p>
   <p class="sub-foot"><a href="{{MAIN}}subscribe/">Get the weekly email</a></p>
   <p>© 2026 Tall Order Digital LLC. Charts and text may be shared with credit and a link.</p>
   <p>No cookies. Visits are counted anonymously (<a href="{{MAIN}}about/#privacy">privacy</a>).</p>
@@ -547,8 +576,8 @@ html { scroll-padding-top: calc(var(--header-h) + 12px); }
   var LUT = [];
   for (var q = -250; q <= 250; q++) LUT.push("rgb(" + mix(q / 10).join(",") + ")");
   function col(a) { return LUT[Math.max(0, Math.min(500, Math.round(a * 10) + 250))]; }
-  document.getElementById("ramp").style.background = "linear-gradient(90deg," +
-    [-20, -15, -10, -5, -2, 0, 2, 5, 10, 15, 20].map(col).join(",") + ")";
+  document.getElementById("ramp").innerHTML = [-20, -16, -12, -8, -5, -2, 0, 2, 5, 8, 12, 16, 20]
+    .map(function (a) { return '<b style="background:' + col(a) + '"></b>'; }).join("");
 
   // ---- data: one character per day (see everyday.py, whose decode() is this function's Python twin) ----
   function whole(v) { return Math.floor(v + 0.5); }
@@ -653,7 +682,7 @@ html { scroll-padding-top: calc(var(--header-h) + 12px); }
       if (y % every === 0 || k === 0)
         ov.appendChild(el("text", { x: L.left - 6, y: rowY(y) + L.rh / 2 + 3.5, "text-anchor": "end", "class": "yl" }, y));
     }
-    if (!L.narrow) ov.appendChild(el("text", { x: L.colX + L.colW / 2, y: 15, "text-anchor": "middle" }, "Year"));
+    if (!L.narrow) ov.appendChild(el("text", { x: L.w - 1, y: 15, "text-anchor": "end" }, "Avg."));
     // step marks: bands, labelled years and runs of days
     var rightX = L.w - L.right - 6;
     (focus.bands || []).forEach(function (b) {
@@ -724,12 +753,12 @@ html { scroll-padding-top: calc(var(--header-h) + 12px); }
   function yearText(k) {
     var ya = yearAvg[k], y = D.y0 + k;
     if (!ya) return "<b>" + y + "</b><br>No readings.";
-    var t = "<b>" + y + "</b>" + (ya.full ? "" : " · " + (k === years - 1 ? "so far" : "incomplete year")) +
+    var t = "<b>" + y + "</b>" + (ya.full ? "" : " · " + (k === years - 1 ? "so far" : "partial year")) +
       '<br>Highs averaged <b>' + f1(ya.a) + "°F " + (ya.a >= 0 ? "above" : "below") + "</b> normal<br>" +
-      Math.round(100 * ya.up / ya.n) + "% of " + ya.n + " days above normal";
+      Math.round(100 * ya.up / ya.n) + "% of " + ya.n + " days warmer than normal";
     if (ya.full) {
       var r = yearRank(ya.a);
-      t += "<br><small>" + (r === 1 ? "The warmest" : ordinal(r) + "-warmest") + " of " + yearRank.of + " complete years</small>";
+      t += "<br><small>" + (r === 1 ? "The warmest" : ordinal(r) + "-warmest") + " of " + yearRank.of + " full years</small>";
     }
     return t;
   }
@@ -864,8 +893,8 @@ html { scroll-padding-top: calc(var(--header-h) + 12px); }
 
   function newestSentence() {
     var o = dateOf(newest[0], newest[1]), v = hi[newest[0] * 366 + newest[1]], n = whole(D.norm[newest[1]]), d = v - n;
-    var gap = d ? Math.abs(d) + "° " + (d > 0 ? "above" : "below") : "right at";
-    return "The latest day on the chart, " + longDate(o) + ", had a high of " + deg(v) + "°F, " + gap + " the normal of " + deg(n) + "°F for the date.";
+    var gap = d ? Math.abs(d) + " degree" + (Math.abs(d) === 1 ? "" : "s") + " " + (d > 0 ? "above" : "below") : "right at";
+    return "The latest day on the chart, " + longDate(o) + ", reached " + deg(v) + " degrees, " + gap + " the normal high of " + deg(n) + " for that date.";
   }
   function start(animate) {
     decode(); layout(); setStep(step);
@@ -879,15 +908,24 @@ html { scroll-padding-top: calc(var(--header-h) + 12px); }
       })(performance.now());
     }
   }
-  start(true);
+  // A page loaded in a hidden pane measures 0 px wide: wait for a real width before drawing (showpiece build guide).
+  if (stage.clientWidth > 0 || !window.ResizeObserver) start(true);
+  else {
+    var ro = new ResizeObserver(function () { if (stage.clientWidth > 0) { ro.disconnect(); start(true); } });
+    ro.observe(stage);
+  }
   var rt;
-  window.addEventListener("resize", function () { clearTimeout(rt); rt = setTimeout(function () { hideTip(); layout(); overlay(); draw(); }, 120); });
+  function relayout() { if (!hi || !stage.clientWidth || (L && stage.clientWidth === L.w)) return; hideTip(); layout(); overlay(); draw(); }
+  // Redraw whenever the chart's frame changes width (window resizes, fonts or the page settling after first draw).
+  if (window.ResizeObserver) new ResizeObserver(function () { clearTimeout(rt); rt = setTimeout(relayout, 80); }).observe(stage);
+  window.addEventListener("resize", function () { clearTimeout(rt); rt = setTimeout(relayout, 120); });
 
   // ---- the showpiece front page loads the featured place's newest data from the Almanac each visit ----
   if (LIVE && window.fetch) {
     fetch(LIVE, { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : null; }).then(function (x) {
       if (!x || !x.asof || x.asof <= D.asof || x.slug !== D.slug) return;
-      D = x; decode(); layout(); setStep(step);
+      D = x; decode();
+      if (stage.clientWidth > 0 && L) { layout(); setStep(step); }
       Array.prototype.forEach.call(document.querySelectorAll(".pNew"), function (s) { s.textContent = newestSentence(); });
       Array.prototype.forEach.call(document.querySelectorAll(".latestT"), function (s) {
         var o2 = dateOf(newest[0], newest[1]); s.setAttribute("datetime", D.asof); s.textContent = (MS[o2.m] + ". " + o2.d + ", " + o2.y).replace("May.", "May");

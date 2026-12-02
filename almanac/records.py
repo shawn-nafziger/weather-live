@@ -397,7 +397,7 @@ def tabs_html(slug, current, depth, everyday=False, frost=False):
     if frost:
         pages.append(("frost-dates/", "Frost dates", "Last and first frost"))
     if everyday:
-        pages.append(("every-day/", "Every day", "A square for every day"))
+        pages.append(("every-day/", "Every day", "How warm each day was"))
     links = []
     for path, name, sub in pages:
         href = (depth + path) or "./"
