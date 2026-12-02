@@ -11,20 +11,20 @@
   "lon": -115.1634,
   "history": "Same site as the official Las Vegas record"
  },
- "as_of_utc": "2026-12-02T02:08:04Z",
+ "as_of_utc": "2026-12-02T03:07:51Z",
  "now": {
-  "time_utc": "2026-12-02T01:35:00Z",
-  "temp_c": 16,
-  "temp_f": 60.8,
+  "time_utc": "2026-12-02T02:50:00Z",
+  "temp_c": 12,
+  "temp_f": 53.6,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 11,
-  "humidity_pct": 72.22,
-  "wind_kmh": 5.54,
+  "dewpoint_c": 10,
+  "humidity_pct": 87.57,
+  "wind_kmh": 20.38,
   "description": "Light Rain"
  },
  "today_so_far": {
   "date_local": "2026-12-01",
-  "readings": 16,
+  "readings": 17,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -78,30 +78,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "Today",
-    "date": "2026-12-01",
-    "high_f": 65,
-    "would_rank": {
-     "value_f": 65,
-     "warm_rank": 23,
-     "cool_rank": 63,
-     "years": 90,
-     "first_year": 1937,
-     "tied_years": [
-      1958,
-      1976,
-      1980,
-      1999,
-      2020
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2021,
-     "record": false,
-     "phrase": "typical for December 1"
-    }
-   },
    {
     "period": "Wednesday",
     "date": "2026-12-02",
@@ -230,6 +206,30 @@
      "record": false,
      "phrase": "typical for December 7"
     }
+   },
+   {
+    "period": "Tuesday",
+    "date": "2026-12-08",
+    "high_f": 56,
+    "would_rank": {
+     "value_f": 56,
+     "warm_rank": 56,
+     "cool_rank": 30,
+     "years": 90,
+     "first_year": 1937,
+     "tied_years": [
+      1954,
+      1963,
+      1983,
+      1992,
+      1997
+     ],
+     "standing": "cool",
+     "notable": false,
+     "since": 2022,
+     "record": false,
+     "phrase": "typical for December 8"
+    }
    }
   ]
  },
@@ -237,15 +237,6 @@
   "issued_utc": "2026-12-01T18:33:29Z",
   "grid": "VEF/121,94",
   "periods": [
-   {
-    "name": "Today",
-    "start": "2026-12-01T11:00:00-08:00",
-    "is_daytime": true,
-    "temp_f": 65,
-    "temp_c": 18.33,
-    "precip_chance_pct": 27,
-    "short_forecast": "Mostly Cloudy then Slight Chance Showers And Thunderstorms"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-01T18:00:00-08:00",
@@ -362,19 +353,21 @@
     "temp_c": 4.44,
     "precip_chance_pct": 2,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "name": "Tuesday",
+    "start": "2026-12-08T06:00:00-08:00",
+    "is_daytime": true,
+    "temp_f": 56,
+    "temp_c": 13.33,
+    "precip_chance_pct": 1,
+    "short_forecast": "Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-01T18:33:29Z",
   "hours": [
-   {
-    "start": "2026-12-01T18:00:00-08:00",
-    "temp_f": 60,
-    "temp_c": 15.56,
-    "precip_chance_pct": 30,
-    "short_forecast": "Chance Showers And Thunderstorms"
-   },
    {
     "start": "2026-12-01T19:00:00-08:00",
     "temp_f": 59,
@@ -701,6 +694,13 @@
     "start": "2026-12-03T17:00:00-08:00",
     "temp_f": 58,
     "temp_c": 14.44,
+    "precip_chance_pct": 11,
+    "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2026-12-03T18:00:00-08:00",
+    "temp_f": 57,
+    "temp_c": 13.89,
     "precip_chance_pct": 11,
     "short_forecast": "Mostly Cloudy"
    }
