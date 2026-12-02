@@ -201,10 +201,9 @@ def build_records(ov, h, cities, today=None):
     #      paragraph, headings are questions answered by the first sentence, NOAA spelled out once) ----
     tm = MONTHS[asof.month - 1]
     T_lo, T_hi = alltime["lo"], alltime["hi"]
-    dek = (f"The coldest it has ever been in {C} is <strong class=\"t-lo\">{f_deg(T_lo['v'])}°F, on {dates_words(T_lo['days'], most=2)}</strong>. "
-           f"The hottest is <strong class=\"t-hi\">{f_deg(T_hi['v'])}°F, on {dates_words(T_hi['days'], most=2)}</strong>.")
-    why = (f"These are official readings, kept since {temp_first}. They come from the National Oceanic and Atmospheric "
-           f"Administration (NOAA), the federal weather agency. They show how hot and how cold {C} can really get. "
+    dek = (f"The coldest it has ever been in {C} is <strong class=\"t-lo\">{f_deg(T_lo['v'])} degrees, on {dates_words(T_lo['days'], most=2)}</strong>. "
+           f"The hottest is <strong class=\"t-hi\">{f_deg(T_hi['v'])} degrees, on {dates_words(T_hi['days'], most=2)}</strong>.")
+    why = (f"These records show how hot and how cold {C} can really get, so you can tell when a day is truly unusual. "
            f"Below, you can look up the record for any day of the year, including today.")
 
     w_v, w_md = widest
@@ -213,15 +212,16 @@ def build_records(ov, h, cities, today=None):
     w_mon, n_mon = MONTHS[w_d.month - 1], MONTHS[n_d.month - 1]
     w_row, n_row = by_md[w_md], by_md[n_md]
     t_year = f"When can {Cs} temperatures vary the most?"
-    p_year = (f"In {w_mon}. On {w_d:%B} {w_d.day}, {Cs} record high is {f_deg(w_row['hi'])}°F and its record low is "
-              f"{f_deg(w_row['lo'])}°F: <strong>{w_v} degrees apart</strong>. On {n_d:%B} {n_d.day}, they're just "
+    p_year = (f"In {w_mon}. On {w_d:%B} {w_d.day}, {Cs} record high is {f_deg(w_row['hi'])} degrees and its record low is "
+              f"{f_deg(w_row['lo'])} degrees: <strong>{w_v} degrees apart</strong>. On {n_d:%B} {n_d.day}, they're just "
               f"<strong>{n_v} degrees</strong> apart.")
     p_year2 = f"So almost anything has happened on a {w_mon} day in {C}. {n_mon} days vary much less."
     chart_title = f"{Cs} records are farthest apart in {w_mon} and closest in {n_mon}"
+    notice = f"Notice how the gray gap between the record high and low is widest in {w_mon} and narrowest in {n_mon}."
     if today_rec and today_rec["n"] >= MIN_YEARS_PER_DATE:
         tday = f"{today:%B} {today.day}"
-        p_today = (f"Today, {tday}, the record high is <strong>{f_deg(today_rec['hi'])}°F</strong> "
-                   f"({years_words(today_rec['hi_y'])}) and the record low is <strong>{f_deg(today_rec['lo'])}°F</strong> "
+        p_today = (f"Today, {tday}, the record high is <strong>{f_deg(today_rec['hi'])} degrees</strong> "
+                   f"({years_words(today_rec['hi_y'])}) and the record low is <strong>{f_deg(today_rec['lo'])} degrees</strong> "
                    f"({years_words(today_rec['lo_y'])}). That's from {today_rec['n']} years of readings for this date, "
                    f"{today_rec['first']} to {today_rec['last']}.")
     else:
@@ -236,10 +236,10 @@ def build_records(ov, h, cities, today=None):
             return f"That happened twice: {long_date(sorted(days)[0])}, and {long_date(sorted(days)[1])}."
         return f"That happened on {len(days)} days, most recently {long_date(max(days))}."
     t_all = f"What's the coldest temperature ever recorded in {C}?"
-    p_all = (f"It's <strong>{f_deg(T_lo['v'])}°F</strong>, on {dates_words(T_lo['days'], most=2)}. "
-             f"The hottest is <strong>{f_deg(T_hi['v'])}°F</strong>, on {dates_words(T_hi['days'], most=2)}.</p>"
-             f"<p>The coldest day never got warmer than <strong>{f_deg(cold['v'])}°F</strong>. {on_words(cold['days'])} "
-             f"The warmest night never got cooler than <strong>{f_deg(warm['v'])}°F</strong>. {on_words(warm['days'])}")
+    p_all = (f"It's <strong>{f_deg(T_lo['v'])} degrees</strong>, on {dates_words(T_lo['days'], most=2)}. "
+             f"The hottest is <strong>{f_deg(T_hi['v'])} degrees</strong>, on {dates_words(T_hi['days'], most=2)}.</p>"
+             f"<p>The coldest day never got warmer than <strong>{f_deg(cold['v'])} degrees</strong>. {on_words(cold['days'])} "
+             f"The warmest night never got cooler than <strong>{f_deg(warm['v'])} degrees</strong>. {on_words(warm['days'])}")
 
     mx = max(months, key=lambda r: r["hi"])
     mn = min(months, key=lambda r: r["lo"])
@@ -249,15 +249,15 @@ def build_records(ov, h, cities, today=None):
         return years_words(sorted({d.year for d in days}))
 
     t_mon = f"What are {Cs} record highs and lows by month?"
-    p_mon = (f"{MONTHS[mx['m'] - 1]} holds the record high, <strong>{f_deg(mx['hi'])}°F</strong> in {month_years(mx['hi_days'])}. "
-             f"{MONTHS[mn['m'] - 1]} holds the record low, <strong>{f_deg(mn['lo'])}°F</strong> in {month_years(mn['lo_days'])}. "
-             f"{possessive(tm)} records are {f_deg(cur['hi'])}°F ({month_years(cur['hi_days'])}) and {f_deg(cur['lo'])}°F "
-             f"({month_years(cur['lo_days'])}). When several days share a record, every date is listed.")
+    p_mon = (f"{MONTHS[mx['m'] - 1]} holds the record high, <strong>{f_deg(mx['hi'])} degrees</strong> in {month_years(mx['hi_days'])}. "
+             f"{MONTHS[mn['m'] - 1]} holds the record low, <strong>{f_deg(mn['lo'])} degrees</strong> in {month_years(mn['lo_days'])}. "
+             f"{possessive(tm)} records are {f_deg(cur['hi'])} degrees ({month_years(cur['hi_days'])}) and "
+             f"{f_deg(cur['lo'])} degrees ({month_years(cur['lo_days'])}). When several days share a record, every date is listed.")
 
     t_day = f"What's {Cs} record high and low for each day?"
     if p_today:
-        first = (f"Every day has its own record high and low. <span id=\"day-today\">Today's are {f_deg(today_rec['hi'])}°F "
-                 f"({years_words(today_rec['hi_y'])}) and {f_deg(today_rec['lo'])}°F ({years_words(today_rec['lo_y'])}).</span> "
+        first = (f"Every day has its own record high and low. <span id=\"day-today\">Today's are {f_deg(today_rec['hi'])} degrees "
+                 f"({years_words(today_rec['hi_y'])}) and {f_deg(today_rec['lo'])} degrees ({years_words(today_rec['lo_y'])}).</span> "
                  f"Pick a month below to see every day.")
     else:
         first = "Every day of the year has its own record high and low. Pick a month below to see them."
@@ -309,7 +309,7 @@ def build_records(ov, h, cities, today=None):
         "slug": slug, "city": city, "asof": ov["asof"], "built": today.isoformat(), "year": yr,
         "first_year": temp_first, "years": temp_years,
         "title": title, "description": description,
-        "text": {"dek": dek, "why": why, "t_year": t_year, "p_year": p_year, "p_year2": p_year2, "chart_title": chart_title,
+        "text": {"dek": dek, "why": why, "t_year": t_year, "p_year": p_year, "p_year2": p_year2, "chart_title": chart_title, "notice": notice,
                  "p_today": p_today, "t_all": t_all, "p_all": p_all,
                  "t_mon": t_mon, "p_mon": p_mon, "t_day": t_day, "p_day": p_day},
         "alltime": {k: {**v, "days": iso(v["days"])} for k, v in alltime.items()},
@@ -472,7 +472,7 @@ def render_records(rd, seo_head, nearby, main_site, today=None):
         "HEAD_SEO": seo_head, "MAIN": main_site,
         "CITY": html.escape(c["name"]), "STATE": html.escape(c["state"]), "ST": c["st"],
         "TABS": tabs_html(rd["slug"], "records/", "../", rd.get("has_everyday", False)).replace("{CITYNAME}", html.escape(c["name"])),
-        "DEK": t["dek"], "WHY": t["why"], "P_YEAR2": t["p_year2"], "CHART_TITLE": html.escape(t["chart_title"]), "PUBLISHED": rd.get("published_html", ""), "ASOF_WORDS": f"{asof:%B} {asof.day}, {asof.year}",
+        "DEK": t["dek"], "WHY": t["why"], "P_YEAR2": t["p_year2"], "CHART_TITLE": html.escape(t["chart_title"]), "NOTICE": html.escape(t["notice"]), "PUBLISHED": rd.get("published_html", ""), "ASOF_WORDS": f"{asof:%B} {asof.day}, {asof.year}",
         "T_YEAR": html.escape(t["t_year"]), "P_YEAR": t["p_year"], "P_TODAY": t["p_today"],
         "TODAY_STRIP": today_strip_html(rd, today),
         "T_ALL": html.escape(t["t_all"]), "P_ALL": t["p_all"], "TILES": tiles_html(rd),

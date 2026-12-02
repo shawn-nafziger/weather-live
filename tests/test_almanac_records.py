@@ -77,19 +77,19 @@ class Test(unittest.TestCase):
         a.HISTORY_DIR = REAL_HISTORY
         d, h, rd = self.build_one("chicago")
         t = rd["text"]
-        self.assertIn("−27°F, on January 20, 1985", t["dek"])
-        self.assertIn("105°F, on July 24, 1934", t["dek"])
+        self.assertIn("−27 degrees, on January 20, 1985", t["dek"])
+        self.assertIn("105 degrees, on July 24, 1934", t["dek"])
         # plain-language standard (Nov 30, 2026): question headings, answered by the first sentence with the number
         self.assertEqual(t["t_year"], "When can Chicago's temperatures vary the most?")
-        self.assertTrue(t["p_year"].startswith("In January. On January 20, Chicago's record high is 63°F and its record low is "
-                                               "−27°F: <strong>90 degrees apart</strong>."), t["p_year"])
+        self.assertTrue(t["p_year"].startswith("In January. On January 20, Chicago's record high is 63 degrees and its record low is "
+                                               "−27 degrees: <strong>90 degrees apart</strong>."), t["p_year"])
         self.assertIn("On July 12, they're just <strong>44 degrees</strong> apart.", t["p_year"])
         self.assertEqual(t["chart_title"], "Chicago's records are farthest apart in January and closest in July")
-        self.assertIn("National Oceanic and Atmospheric Administration (NOAA)", t["why"])
-        self.assertTrue(t["p_all"].startswith("It's <strong>−27°F</strong>, on January 20, 1985."), t["p_all"])
+        self.assertIn("so you can tell when a day is truly unusual", t["why"])
+        self.assertTrue(t["p_all"].startswith("It's <strong>−27 degrees</strong>, on January 20, 1985."), t["p_all"])
         # today = Nov 10: 76°F in 2022, 18°F in 1986 and 2017, out of 154 November 10ths (1872-2025)
-        self.assertEqual("Today, November 10, the record high is <strong>76°F</strong> (2022) and the record low is "
-                         "<strong>18°F</strong> (1986 and 2017). That's from 154 years of readings for this date, 1872 to 2025.",
+        self.assertEqual("Today, November 10, the record high is <strong>76 degrees</strong> (2022) and the record low is "
+                         "<strong>18 degrees</strong> (1986 and 2017). That's from 154 years of readings for this date, 1872 to 2025.",
                          t["p_today"])
         self.assertIn("November 12, 2019", t["p_day"])
         self.assertEqual(rd["title"], "Chicago Record Low and High Temperatures")
@@ -127,6 +127,7 @@ class Test(unittest.TestCase):
             text = visible_text(page)
             # headings, findings and every month's table are in the HTML itself
             self.assertIn("The coldest it has ever been in", text)
+            self.assertIn("National Oceanic and Atmospheric Administration (NOAA)", text)
             self.assertIn("records are farthest apart in", text)
             self.assertNotIn("ThreadEx", text)
             self.assertNotIn("RCC-ACIS", visible_text(page.split("<footer")[0]))
