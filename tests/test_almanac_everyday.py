@@ -64,16 +64,16 @@ class Test(unittest.TestCase):
         h = a.load("seattle")
         ed = ev.build_everyday(a.build("seattle", h=h), h, a.CITIES)
         self.assertGreater(ed["y0"], 1900)
-        self.assertIn(f"Since {ed['y0']}", ed["text"]["lede"])
+        self.assertIn(f"since {ed['y0']}", ev.facts_first(ed).lower())
 
     def test_lede_numbers_recounted(self):
         p = self.ed["payload"]
         days = ev.decode(p["rows"], p["exc"], p["y0"], p["norm"])
         up = sum(1 for (y, i), v in days.items() if v > p["norm"][i])
-        self.assertIn(f"{round(100 * up / len(days))}% of {len(days):,} days", self.ed["text"]["lede"])
+        self.assertIn(f"{round(100 * up / len(days))}% of Chicago’s {len(days):,} days", ev.facts_first(self.ed))
         early = [(y, i) for (y, i) in days if 1900 <= y <= 1909]
         e_up = sum(1 for k in early if days[k] > p["norm"][k[1]])
-        self.assertIn(f"{round(100 * e_up / len(early))}% in the 1900s", self.ed["text"]["lede"])
+        self.assertIn(f"{round(100 * e_up / len(early))}% of days in the 1900s", self.ed["text"]["lede"])
 
     def test_page_is_readable_without_scripts(self):
         a.HISTORY_DIR = REAL_HISTORY
@@ -91,7 +91,7 @@ class Test(unittest.TestCase):
         self.assertEqual(len(steps), 5)
         self.assertTrue(all(st["q"].endswith("?") for st in steps))
         self.assertEqual(steps[2]["focus"]["rows"], [[self.ed["warm"]["y"]] * 2, [self.ed["cool"]["y"]] * 2])
-        for k in ("Key facts", "Which months changed most?", "Longest run below normal"):
+        for k in ("What are the key numbers?", "Which months changed most?", "Longest cool spell"):
             self.assertIn(k, text)
         self.assertEqual(len(re.findall(r"<tr><td>(January|February|March|April|May|June|July|August|September|October|November|December)</td>",
                                         page)), 12)
@@ -176,7 +176,28 @@ class Test(unittest.TestCase):
             ed = ev.build_everyday(a.build(slug, h=h), h, a.CITIES)
             self.assertGreaterEqual(ed["y0"], 1900)
             self.assertEqual(len(ed["months"]), 12)
-            self.assertIn(f"Since {ed['y0']}", ed["text"]["lede"])
+            self.assertIn(f"since {ed['y0']}", ev.facts_first(ed).lower())
+
+    def test_plain_words_and_parts_agree(self):
+        """The Nov 30 writing rule: the subtitle, step 2 and chart title use the same comparison; no analysis words
+        in the story text; every heading is a question; NOAA is spelled out where it first appears."""
+        page = ev.render(self.ed, seo_head=a.everyday_seo(self.ed), nearby="", main_site=a.MAIN_SITE)
+        early = next(d for d in self.ed["decades"] if d["label"] == self.ed["early"])
+        late = self.ed["decades"][-1]
+        sub = re.search(r'<p class="subtitle">(.*?)</p>', page).group(1)
+        step2 = re.search(r'id="step-2">.*?<p>(.*?)</p></article>', page).group(1)
+        for part in (sub, step2):
+            self.assertIn(f"{early['p']}%", part)
+            self.assertIn(f"{late['p']}%", part)
+        self.assertIn("warmer since the 1900s", re.search(r'<p class="chart-title">(.*?)</p>', page).group(1))
+        story = visible_text(page.split('<details>')[0].split("<main")[1])
+        for word in ("percentile", "smoothed", "share of", "complete years", "above-normal", "points)", "ThreadEx", "ACIS"):
+            self.assertNotIn(word, story, word)
+        heads = [html.unescape(h) for h in re.findall(r'<h2[^>]*>(.*?)</h2>', page.split("<main")[1].split("<!-- share:start")[0])]
+        self.assertTrue(all(h.endswith("?") for h in heads), heads)
+        body = visible_text(page[page.index("<body"):])
+        first = body.index("NOAA")
+        self.assertIn("National Oceanic and Atmospheric Administration (NOAA)", body[first - 70:first + 5])
 
 
 if __name__ == "__main__":
