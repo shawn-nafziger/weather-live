@@ -11,16 +11,16 @@
   "lon": -75.2268,
   "history": "Same site as the official Philadelphia record"
  },
- "as_of_utc": "2026-12-02T10:08:03Z",
+ "as_of_utc": "2026-12-02T11:07:56Z",
  "now": {
-  "time_utc": "2026-12-02T09:20:00Z",
+  "time_utc": "2026-12-02T10:50:00Z",
   "temp_c": 2,
   "temp_f": 35.6,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": -2,
   "humidity_pct": 74.82,
   "wind_kmh": 0,
-  "description": "Clear"
+  "description": ""
  },
  "today_so_far": {
   "date_local": "2026-12-02",
@@ -81,7 +81,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Wednesday",
+    "period": "Today",
     "date": "2026-12-02",
     "high_f": 51,
     "would_rank": {
@@ -245,16 +245,7 @@
   "grid": "PHI/48,75",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-02T04:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 31,
-    "temp_c": -0.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
-   },
-   {
-    "name": "Wednesday",
+    "name": "Today",
     "start": "2026-12-02T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 51,
@@ -263,7 +254,7 @@
     "short_forecast": "Patchy Fog then Sunny"
    },
    {
-    "name": "Wednesday Night",
+    "name": "Tonight",
     "start": "2026-12-02T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 32,
@@ -369,19 +360,21 @@
     "temp_c": 10.0,
     "precip_chance_pct": 9,
     "short_forecast": "Sunny"
+   },
+   {
+    "name": "Tuesday Night",
+    "start": "2026-12-08T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 35,
+    "temp_c": 1.67,
+    "precip_chance_pct": 3,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-02T09:07:46Z",
   "hours": [
-   {
-    "start": "2026-12-02T05:00:00-05:00",
-    "temp_f": 34,
-    "temp_c": 1.11,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
-   },
    {
     "start": "2026-12-02T06:00:00-05:00",
     "temp_f": 33,
@@ -708,6 +701,13 @@
     "start": "2026-12-04T04:00:00-05:00",
     "temp_f": 43,
     "temp_c": 6.11,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2026-12-04T05:00:00-05:00",
+    "temp_f": 41,
+    "temp_c": 5.0,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Cloudy"
    }
