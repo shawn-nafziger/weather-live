@@ -11,20 +11,20 @@
   "lon": -81.6937,
   "history": "Same site as the official Jacksonville record"
  },
- "as_of_utc": "2026-12-02T15:08:10Z",
+ "as_of_utc": "2026-12-02T16:08:08Z",
  "now": {
-  "time_utc": "2026-12-02T14:10:00Z",
+  "time_utc": "2026-12-02T15:50:00Z",
   "temp_c": 16,
   "temp_f": 60.8,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 16,
   "humidity_pct": 100,
-  "wind_kmh": 11.12,
-  "description": "Fog"
+  "wind_kmh": 9.25,
+  "description": "Fog/Mist"
  },
  "today_so_far": {
   "date_local": "2026-12-02",
-  "readings": 10,
+  "readings": 11,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -46,41 +46,49 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-11-30",
-   "is_yesterday": false,
-   "high_f": 70,
-   "low_f": 55,
+   "date": "2026-12-01",
+   "is_yesterday": true,
+   "high_f": 67,
+   "low_f": 54,
    "high_rank": {
-    "value_f": 70,
-    "warm_rank": 55,
-    "cool_rank": 99,
+    "value_f": 67,
+    "warm_rank": 80,
+    "cool_rank": 69,
     "years": 156,
     "first_year": 1871,
     "tied_years": [
-     1899,
-     1953,
-     1968
+     1923,
+     1937,
+     1958,
+     1986,
+     1997,
+     2000,
+     2022,
+     2025
+    ],
+    "standing": "cool",
+    "notable": false,
+    "since": 2025,
+    "record": false,
+    "phrase": "typical for December 1"
+   },
+   "low_rank": {
+    "value_f": 54,
+    "warm_rank": 43,
+    "cool_rank": 110,
+    "years": 156,
+    "first_year": 1871,
+    "tied_years": [
+     1875,
+     1886,
+     1948,
+     1950
     ],
     "standing": "warm",
     "notable": false,
     "since": 2025,
     "record": false,
-    "phrase": "typical for November 30"
-   },
-   "low_rank": {
-    "value_f": 55,
-    "warm_rank": 37,
-    "cool_rank": 119,
-    "years": 156,
-    "first_year": 1871,
-    "tied_years": [
-     1996
-    ],
-    "standing": "warm",
-    "notable": false,
-    "since": 2022,
-    "record": false,
-    "phrase": "typical for November 30"
+    "phrase": "typical for December 1"
    }
   },
   "forecast_highs": [
@@ -252,7 +260,7 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-02T14:46:25Z",
+  "issued_utc": "2026-12-02T15:11:16Z",
   "grid": "JAX/64,72",
   "periods": [
    {
@@ -270,7 +278,7 @@
     "is_daytime": false,
     "temp_f": 56,
     "temp_c": 13.33,
-    "precip_chance_pct": 0,
+    "precip_chance_pct": 1,
     "short_forecast": "Mostly Cloudy then Patchy Fog"
    },
    {
@@ -384,15 +392,8 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-02T13:56:28Z",
+  "issued_utc": "2026-12-02T14:46:25Z",
   "hours": [
-   {
-    "start": "2026-12-02T10:00:00-05:00",
-    "temp_f": 62,
-    "temp_c": 16.67,
-    "precip_chance_pct": 0,
-    "short_forecast": "Cloudy"
-   },
    {
     "start": "2026-12-02T11:00:00-05:00",
     "temp_f": 64,
@@ -719,6 +720,13 @@
     "start": "2026-12-04T09:00:00-05:00",
     "temp_f": 71,
     "temp_c": 21.67,
+    "precip_chance_pct": 16,
+    "short_forecast": "Slight Chance Rain Showers"
+   },
+   {
+    "start": "2026-12-04T10:00:00-05:00",
+    "temp_f": 74,
+    "temp_c": 23.33,
     "precip_chance_pct": 16,
     "short_forecast": "Slight Chance Rain Showers"
    }
