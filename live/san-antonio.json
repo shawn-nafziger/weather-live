@@ -11,9 +11,9 @@
   "lon": -98.4636,
   "history": "Same site as the official San Antonio record"
  },
- "as_of_utc": "2026-12-03T12:07:53Z",
+ "as_of_utc": "2026-12-03T13:08:07Z",
  "now": {
-  "time_utc": "2026-12-03T11:55:00Z",
+  "time_utc": "2026-12-03T12:30:00Z",
   "temp_c": 19,
   "temp_f": 66.2,
   "precision": "nearest whole \u00b0C",
@@ -93,7 +93,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Thursday",
+    "period": "Today",
     "date": "2026-12-03",
     "high_f": 80,
     "would_rank": {
@@ -258,20 +258,11 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-03T10:58:21Z",
+  "issued_utc": "2026-12-03T12:20:27Z",
   "grid": "EWX/128,59",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-03T05:00:00-06:00",
-    "is_daytime": false,
-    "temp_f": 66,
-    "temp_c": 18.89,
-    "precip_chance_pct": 20,
-    "short_forecast": "Slight Chance Rain Showers"
-   },
-   {
-    "name": "Thursday",
+    "name": "Today",
     "start": "2026-12-03T06:00:00-06:00",
     "is_daytime": true,
     "temp_f": 80,
@@ -280,7 +271,7 @@
     "short_forecast": "Slight Chance Rain Showers then Partly Sunny"
    },
    {
-    "name": "Thursday Night",
+    "name": "Tonight",
     "start": "2026-12-03T18:00:00-06:00",
     "is_daytime": false,
     "temp_f": 57,
@@ -386,30 +377,32 @@
     "temp_c": 13.33,
     "precip_chance_pct": 21,
     "short_forecast": "Slight Chance Rain Showers"
+   },
+   {
+    "name": "Wednesday Night",
+    "start": "2026-12-09T18:00:00-06:00",
+    "is_daytime": false,
+    "temp_f": 38,
+    "temp_c": 3.33,
+    "precip_chance_pct": 6,
+    "short_forecast": "Mostly Cloudy"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-03T11:46:37Z",
+  "issued_utc": "2026-12-03T12:42:22Z",
   "hours": [
    {
-    "start": "2026-12-03T06:00:00-06:00",
-    "temp_f": 69,
-    "temp_c": 20.56,
-    "precip_chance_pct": 21,
-    "short_forecast": "Slight Chance Rain Showers"
-   },
-   {
     "start": "2026-12-03T07:00:00-06:00",
-    "temp_f": 69,
-    "temp_c": 20.56,
+    "temp_f": 68,
+    "temp_c": 20.0,
     "precip_chance_pct": 21,
     "short_forecast": "Slight Chance Rain Showers"
    },
    {
     "start": "2026-12-03T08:00:00-06:00",
-    "temp_f": 69,
-    "temp_c": 20.56,
+    "temp_f": 68,
+    "temp_c": 20.0,
     "precip_chance_pct": 21,
     "short_forecast": "Slight Chance Rain Showers"
    },
@@ -422,8 +415,8 @@
    },
    {
     "start": "2026-12-03T10:00:00-06:00",
-    "temp_f": 71,
-    "temp_c": 21.67,
+    "temp_f": 72,
+    "temp_c": 22.22,
     "precip_chance_pct": 19,
     "short_forecast": "Slight Chance Rain Showers"
    },
@@ -727,6 +720,13 @@
     "temp_c": 21.11,
     "precip_chance_pct": 11,
     "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2026-12-05T06:00:00-06:00",
+    "temp_f": 71,
+    "temp_c": 21.67,
+    "precip_chance_pct": 28,
+    "short_forecast": "Chance Rain Showers"
    }
   ]
  },
