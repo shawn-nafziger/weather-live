@@ -11,20 +11,20 @@
   "lon": -117.1831,
   "history": "Same site as the official San Diego record"
  },
- "as_of_utc": "2026-12-03T14:08:10Z",
+ "as_of_utc": "2026-12-03T15:07:55Z",
  "now": {
-  "time_utc": "2026-12-03T13:05:00Z",
+  "time_utc": "2026-12-03T14:55:00Z",
   "temp_c": 16,
   "temp_f": 60.8,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 14,
   "humidity_pct": 87.93,
-  "wind_kmh": 9.25,
+  "wind_kmh": 0,
   "description": "Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-03",
-  "readings": 31,
+  "readings": 39,
   "basis": "5-minute readings (whole \u00b0C, approximate)",
   "approximate": true,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -93,7 +93,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Thursday",
+    "period": "Today",
     "date": "2026-12-03",
     "high_f": 67,
     "would_rank": {
@@ -309,16 +309,7 @@
   "grid": "SGX/56,15",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-03T03:00:00-08:00",
-    "is_daytime": false,
-    "temp_f": 57,
-    "temp_c": 13.89,
-    "precip_chance_pct": 29,
-    "short_forecast": "Chance Rain Showers"
-   },
-   {
-    "name": "Thursday",
+    "name": "Today",
     "start": "2026-12-03T06:00:00-08:00",
     "is_daytime": true,
     "temp_f": 67,
@@ -327,7 +318,7 @@
     "short_forecast": "Chance Rain Showers"
    },
    {
-    "name": "Thursday Night",
+    "name": "Tonight",
     "start": "2026-12-03T18:00:00-08:00",
     "is_daytime": false,
     "temp_f": 56,
@@ -433,19 +424,21 @@
     "temp_c": 20.56,
     "precip_chance_pct": 1,
     "short_forecast": "Sunny"
+   },
+   {
+    "name": "Wednesday Night",
+    "start": "2026-12-09T18:00:00-08:00",
+    "is_daytime": false,
+    "temp_f": 47,
+    "temp_c": 8.33,
+    "precip_chance_pct": 1,
+    "short_forecast": "Clear"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-03T11:39:38Z",
   "hours": [
-   {
-    "start": "2026-12-03T06:00:00-08:00",
-    "temp_f": 59,
-    "temp_c": 15.0,
-    "precip_chance_pct": 29,
-    "short_forecast": "Chance Rain Showers"
-   },
    {
     "start": "2026-12-03T07:00:00-08:00",
     "temp_f": 58,
@@ -774,6 +767,13 @@
     "temp_c": 9.44,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-05T06:00:00-08:00",
+    "temp_f": 49,
+    "temp_c": 9.44,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },
