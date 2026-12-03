@@ -11,34 +11,29 @@
   "lon": -97.7605,
   "history": "Same site as the official Austin record"
  },
- "as_of_utc": "2026-12-03T11:08:08Z",
+ "as_of_utc": "2026-12-03T12:07:53Z",
  "now": {
-  "time_utc": "2026-12-03T09:51:00Z",
+  "time_utc": "2026-12-03T11:24:00Z",
   "temp_c": 20.6,
   "temp_f": 69.1,
-  "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 19.4,
-  "humidity_pct": 92.84,
-  "wind_kmh": 7.56,
-  "description": ""
+  "precision": "tenths of a degree",
+  "dewpoint_c": 20,
+  "humidity_pct": 96.36,
+  "wind_kmh": 0,
+  "description": "Light Rain"
  },
  "today_so_far": {
   "date_local": "2026-12-03",
-  "readings": 2,
+  "readings": 3,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 20,
-  "high_f": 68.0,
-  "high_time_utc": "2026-12-03T06:51:00Z",
+  "high_c": 20.6,
+  "high_f": 69.1,
+  "high_time_utc": "2026-12-03T11:24:00Z",
   "low_c": 20,
   "low_f": 68.0,
-  "low_time_utc": "2026-12-03T06:51:00Z",
-  "peak_between_reports": {
-   "at_least_f": 68.2,
-   "about_f": 69.1,
-   "time_utc": "2026-12-03T09:51:00Z"
-  }
+  "low_time_utc": "2026-12-03T06:51:00Z"
  },
  "record": {
   "series": "Austin area (ThreadEx; Camp Mabry)",
@@ -46,52 +41,43 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-01",
-   "is_yesterday": false,
-   "high_f": 75,
-   "low_f": 41,
+   "date": "2026-12-02",
+   "is_yesterday": true,
+   "high_f": 77,
+   "low_f": 57,
    "high_rank": {
-    "value_f": 75,
-    "warm_rank": 19,
-    "cool_rank": 102,
+    "value_f": 77,
+    "warm_rank": 20,
+    "cool_rank": 104,
     "years": 127,
     "first_year": 1897,
     "tied_years": [
-     1900,
-     1914,
-     1920,
-     1921,
-     1926,
-     1995,
-     1998
+     1947,
+     1953,
+     1956,
+     1993
     ],
     "standing": "warm",
     "notable": true,
     "since": 2021,
     "record": false,
-    "phrase": "19th warmest December 1 high (tied) of 127 since 1897, warmest since 2021"
+    "phrase": "20th warmest December 2 high (tied) of 127 since 1897, warmest since 2021"
    },
    "low_rank": {
-    "value_f": 41,
-    "warm_rank": 79,
-    "cool_rank": 40,
+    "value_f": 57,
+    "warm_rank": 20,
+    "cool_rank": 105,
     "years": 126,
     "first_year": 1898,
     "tied_years": [
-     1919,
-     1927,
-     1949,
-     1963,
-     1989,
-     2005,
-     2011,
-     2014
+     1982,
+     2001
     ],
-    "standing": "cool",
-    "notable": false,
-    "since": 2025,
+    "standing": "warm",
+    "notable": true,
+    "since": 2012,
     "record": false,
-    "phrase": "typical for December 1"
+    "phrase": "20th warmest December 2 low (tied) of 126 since 1898, warmest since 2012"
    }
   },
   "forecast_highs": [
@@ -240,12 +226,12 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-03T10:46:20Z",
+  "issued_utc": "2026-12-03T10:58:21Z",
   "grid": "EWX/155,93",
   "periods": [
    {
     "name": "Overnight",
-    "start": "2026-12-03T04:00:00-06:00",
+    "start": "2026-12-03T05:00:00-06:00",
     "is_daytime": false,
     "temp_f": 64,
     "temp_c": 17.78,
@@ -372,15 +358,8 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-03T10:32:25Z",
+  "issued_utc": "2026-12-03T11:46:37Z",
   "hours": [
-   {
-    "start": "2026-12-03T05:00:00-06:00",
-    "temp_f": 69,
-    "temp_c": 20.56,
-    "precip_chance_pct": 37,
-    "short_forecast": "Chance Rain Showers"
-   },
    {
     "start": "2026-12-03T06:00:00-06:00",
     "temp_f": 68,
@@ -397,15 +376,15 @@
    },
    {
     "start": "2026-12-03T08:00:00-06:00",
-    "temp_f": 68,
-    "temp_c": 20.0,
+    "temp_f": 69,
+    "temp_c": 20.56,
     "precip_chance_pct": 36,
     "short_forecast": "Chance Rain Showers"
    },
    {
     "start": "2026-12-03T09:00:00-06:00",
-    "temp_f": 68,
-    "temp_c": 20.0,
+    "temp_f": 70,
+    "temp_c": 21.11,
     "precip_chance_pct": 31,
     "short_forecast": "Chance Rain Showers"
    },
@@ -707,6 +686,13 @@
     "start": "2026-12-05T04:00:00-06:00",
     "temp_f": 68,
     "temp_c": 20.0,
+    "precip_chance_pct": 13,
+    "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2026-12-05T05:00:00-06:00",
+    "temp_f": 69,
+    "temp_c": 20.56,
     "precip_chance_pct": 13,
     "short_forecast": "Mostly Cloudy"
    }

@@ -11,15 +11,15 @@
   "lon": -75.2268,
   "history": "Same site as the official Philadelphia record"
  },
- "as_of_utc": "2026-12-03T11:08:08Z",
+ "as_of_utc": "2026-12-03T12:07:53Z",
  "now": {
-  "time_utc": "2026-12-03T10:55:00Z",
-  "temp_c": 3,
-  "temp_f": 37.4,
+  "time_utc": "2026-12-03T11:40:00Z",
+  "temp_c": 4,
+  "temp_f": 39.2,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 2,
-  "humidity_pct": 93.14,
-  "wind_kmh": 5.54,
+  "humidity_pct": 86.8,
+  "wind_kmh": 7.42,
   "description": ""
  },
  "today_so_far": {
@@ -41,53 +41,61 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-01",
-   "is_yesterday": false,
-   "high_f": 50,
-   "low_f": 38,
+   "date": "2026-12-02",
+   "is_yesterday": true,
+   "high_f": 51,
+   "low_f": 34,
    "high_rank": {
-    "value_f": 50,
-    "warm_rank": 50,
-    "cool_rank": 97,
+    "value_f": 51,
+    "warm_rank": 51,
+    "cool_rank": 95,
     "years": 153,
     "first_year": 1874,
     "tied_years": [
-     1909,
-     1912,
-     1926,
-     1940,
-     1973,
-     1977,
-     1993
+     1900,
+     1923,
+     1928,
+     1965,
+     1972,
+     1984,
+     2013,
+     2016
     ],
     "standing": "warm",
     "notable": false,
-    "since": 2021,
+    "since": 2023,
     "record": false,
-    "phrase": "typical for December 1"
+    "phrase": "typical for December 2"
    },
    "low_rank": {
-    "value_f": 38,
-    "warm_rank": 33,
-    "cool_rank": 117,
+    "value_f": 34,
+    "warm_rank": 53,
+    "cool_rank": 90,
     "years": 153,
     "first_year": 1874,
     "tied_years": [
-     1886,
-     1916,
+     1878,
+     1909,
+     1951,
+     1953,
+     1957,
+     1990,
+     1995,
+     1997,
+     2009,
      2011,
      2020
     ],
     "standing": "warm",
     "notable": false,
-    "since": 2020,
+    "since": 2023,
     "record": false,
-    "phrase": "typical for December 1"
+    "phrase": "typical for December 2"
    }
   },
   "forecast_highs": [
    {
-    "period": "Thursday",
+    "period": "Today",
     "date": "2026-12-03",
     "high_f": 57,
     "would_rank": {
@@ -247,16 +255,7 @@
   "grid": "PHI/48,75",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-03T05:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 34,
-    "temp_c": 1.11,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
-   {
-    "name": "Thursday",
+    "name": "Today",
     "start": "2026-12-03T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 57,
@@ -265,7 +264,7 @@
     "short_forecast": "Partly Sunny"
    },
    {
-    "name": "Thursday Night",
+    "name": "Tonight",
     "start": "2026-12-03T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 40,
@@ -371,19 +370,21 @@
     "temp_c": 10.56,
     "precip_chance_pct": 3,
     "short_forecast": "Sunny"
+   },
+   {
+    "name": "Wednesday Night",
+    "start": "2026-12-09T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 36,
+    "temp_c": 2.22,
+    "precip_chance_pct": 17,
+    "short_forecast": "Partly Cloudy then Slight Chance Light Rain"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-03T09:07:35Z",
   "hours": [
-   {
-    "start": "2026-12-03T06:00:00-05:00",
-    "temp_f": 36,
-    "temp_c": 2.22,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-03T07:00:00-05:00",
     "temp_f": 37,
@@ -708,6 +709,13 @@
    },
    {
     "start": "2026-12-05T05:00:00-05:00",
+    "temp_f": 55,
+    "temp_c": 12.78,
+    "precip_chance_pct": 93,
+    "short_forecast": "Light Rain"
+   },
+   {
+    "start": "2026-12-05T06:00:00-05:00",
     "temp_f": 55,
     "temp_c": 12.78,
     "precip_chance_pct": 93,

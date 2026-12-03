@@ -11,15 +11,15 @@
   "lon": -93.2289,
   "history": "Same site as the official Minneapolis record"
  },
- "as_of_utc": "2026-12-03T11:08:08Z",
+ "as_of_utc": "2026-12-03T12:07:53Z",
  "now": {
-  "time_utc": "2026-12-03T10:55:00Z",
-  "temp_c": 4,
-  "temp_f": 39.2,
+  "time_utc": "2026-12-03T11:55:00Z",
+  "temp_c": 3,
+  "temp_f": 37.4,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 1,
-  "humidity_pct": 80.8,
-  "wind_kmh": 5.54,
+  "humidity_pct": 86.7,
+  "wind_kmh": 7.42,
   "description": "Clear"
  },
  "today_so_far": {
@@ -46,42 +46,43 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-01",
-   "is_yesterday": false,
-   "high_f": 48,
-   "low_f": 38,
+   "date": "2026-12-02",
+   "is_yesterday": true,
+   "high_f": 55,
+   "low_f": 33,
    "high_rank": {
-    "value_f": 48,
-    "warm_rank": 8,
-    "cool_rank": 146,
+    "value_f": 55,
+    "warm_rank": 3,
+    "cool_rank": 152,
     "years": 155,
     "first_year": 1872,
     "tied_years": [
-     1909,
-     2012
+     1962
+    ],
+    "standing": "warm",
+    "notable": true,
+    "since": 1998,
+    "record": false,
+    "phrase": "3rd warmest December 2 high (tied) of 155 since 1872, warmest since 1998"
+   },
+   "low_rank": {
+    "value_f": 33,
+    "warm_rank": 12,
+    "cool_rank": 139,
+    "years": 155,
+    "first_year": 1872,
+    "tied_years": [
+     1892,
+     1925,
+     1956,
+     1968,
+     1997
     ],
     "standing": "warm",
     "notable": true,
     "since": 2021,
     "record": false,
-    "phrase": "8th warmest December 1 high (tied) of 155 since 1872, warmest since 2021"
-   },
-   "low_rank": {
-    "value_f": 38,
-    "warm_rank": 2,
-    "cool_rank": 151,
-    "years": 155,
-    "first_year": 1872,
-    "tied_years": [
-     1909,
-     1932,
-     1982
-    ],
-    "standing": "warm",
-    "notable": true,
-    "since": 1982,
-    "record": false,
-    "phrase": "2nd warmest December 1 low (tied) of 155 since 1872, warmest since 1982"
+    "phrase": "12th warmest December 2 low (tied) of 155 since 1872, warmest since 2021"
    }
   },
   "forecast_highs": [
@@ -245,12 +246,12 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-03T10:01:17Z",
+  "issued_utc": "2026-12-03T10:51:29Z",
   "grid": "MPX/110,68",
   "periods": [
    {
     "name": "Overnight",
-    "start": "2026-12-03T04:00:00-06:00",
+    "start": "2026-12-03T05:00:00-06:00",
     "is_daytime": false,
     "temp_f": 35,
     "temp_c": 1.67,
@@ -379,13 +380,6 @@
  "hourly": {
   "issued_utc": "2026-12-03T10:51:29Z",
   "hours": [
-   {
-    "start": "2026-12-03T05:00:00-06:00",
-    "temp_f": 39,
-    "temp_c": 3.89,
-    "precip_chance_pct": 1,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-03T06:00:00-06:00",
     "temp_f": 39,
@@ -714,6 +708,13 @@
     "temp_c": 3.33,
     "precip_chance_pct": 2,
     "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2026-12-05T05:00:00-06:00",
+    "temp_f": 38,
+    "temp_c": 3.33,
+    "precip_chance_pct": 2,
+    "short_forecast": "Cloudy"
    }
   ]
  },

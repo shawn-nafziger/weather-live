@@ -11,9 +11,9 @@
   "lon": -81.3241,
   "history": "Same site as the official Orlando record"
  },
- "as_of_utc": "2026-12-03T11:08:08Z",
+ "as_of_utc": "2026-12-03T12:07:53Z",
  "now": {
-  "time_utc": "2026-12-03T09:53:00Z",
+  "time_utc": "2026-12-03T10:53:00Z",
   "temp_c": 19,
   "temp_f": 66.2,
   "precision": "nearest whole \u00b0C",
@@ -24,7 +24,7 @@
  },
  "today_so_far": {
   "date_local": "2026-12-03",
-  "readings": 5,
+  "readings": 6,
   "basis": "5-minute readings (whole \u00b0C, approximate)",
   "approximate": true,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -41,47 +41,53 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-01",
-   "is_yesterday": false,
-   "high_f": 70,
-   "low_f": 64,
+   "date": "2026-12-02",
+   "is_yesterday": true,
+   "high_f": 79,
+   "low_f": 65,
    "high_rank": {
-    "value_f": 70,
-    "warm_rank": 90,
-    "cool_rank": 41,
-    "years": 131,
-    "first_year": 1893,
-    "tied_years": [
-     1926
-    ],
-    "standing": "cool",
-    "notable": false,
-    "since": 2024,
-    "record": false,
-    "phrase": "typical for December 1"
-   },
-   "low_rank": {
-    "value_f": 64,
-    "warm_rank": 15,
-    "cool_rank": 114,
+    "value_f": 79,
+    "warm_rank": 38,
+    "cool_rank": 87,
     "years": 132,
     "first_year": 1893,
     "tied_years": [
+     1894,
+     1908,
      1917,
-     1927,
-     1968,
-     2018
+     1918,
+     1961,
+     1980,
+     1994,
+     2014
+    ],
+    "standing": "warm",
+    "notable": false,
+    "since": 2025,
+    "record": false,
+    "phrase": "typical for December 2"
+   },
+   "low_rank": {
+    "value_f": 65,
+    "warm_rank": 12,
+    "cool_rank": 117,
+    "years": 131,
+    "first_year": 1893,
+    "tied_years": [
+     1921,
+     1948,
+     1986
     ],
     "standing": "warm",
     "notable": true,
-    "since": 2018,
+    "since": 2023,
     "record": false,
-    "phrase": "15th warmest December 1 low (tied) of 132 since 1893, warmest since 2018"
+    "phrase": "12th warmest December 2 low (tied) of 131 since 1893, warmest since 2023"
    }
   },
   "forecast_highs": [
    {
-    "period": "Thursday",
+    "period": "Today",
     "date": "2026-12-03",
     "high_f": 83,
     "would_rank": {
@@ -257,16 +263,7 @@
   "grid": "MLB/29,63",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-03T05:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 67,
-    "temp_c": 19.44,
-    "precip_chance_pct": 6,
-    "short_forecast": "Areas Of Fog"
-   },
-   {
-    "name": "Thursday",
+    "name": "Today",
     "start": "2026-12-03T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 83,
@@ -275,7 +272,7 @@
     "short_forecast": "Slight Chance Rain Showers"
    },
    {
-    "name": "Thursday Night",
+    "name": "Tonight",
     "start": "2026-12-03T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 72,
@@ -381,19 +378,21 @@
     "temp_c": 26.11,
     "precip_chance_pct": 11,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "name": "Wednesday Night",
+    "start": "2026-12-09T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 69,
+    "temp_c": 20.56,
+    "precip_chance_pct": 11,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-03T10:14:52Z",
+  "issued_utc": "2026-12-03T11:30:04Z",
   "hours": [
-   {
-    "start": "2026-12-03T06:00:00-05:00",
-    "temp_f": 69,
-    "temp_c": 20.56,
-    "precip_chance_pct": 6,
-    "short_forecast": "Areas Of Fog"
-   },
    {
     "start": "2026-12-03T07:00:00-05:00",
     "temp_f": 69,
@@ -722,6 +721,13 @@
     "temp_c": 21.67,
     "precip_chance_pct": 9,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "start": "2026-12-05T06:00:00-05:00",
+    "temp_f": 71,
+    "temp_c": 21.67,
+    "precip_chance_pct": 9,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },
