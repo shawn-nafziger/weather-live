@@ -374,9 +374,9 @@ html { scroll-padding-top: calc(var(--header-h) + 12px); }
       <p class="fig-sub">Daily record lows set since 2000 that still stand, compared with what chance alone would give. Hover or tap a place; click to open its page.</p>
     </div>
     <div class="keys">
-      <span class="k-sig"><b>Orange</b> half or fewer of what chance would give, and the gap is real</span>
-      <span class="k-edge"><b>Light orange</b> fewer than chance, but not that far</span>
-      <span class="k-noise"><b>Gray</b> about what chance would give</span>
+      <span class="k-sig"><b>Orange</b> half or fewer of what chance would give, too big to be luck</span>
+      <span class="k-edge"><b>Light orange</b> fewer than chance, but not half as many, or only almost too big to be luck</span>
+      <span class="k-noise"><b>Gray</b> about what chance would give: could still be luck</span>
       <span class="k-navy"><b>Teal</b> more record lows than chance</span>
     </div>
     <div class="map" id="map">
@@ -473,7 +473,7 @@ const P = {{DATA}};
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
 const sgn = v => (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toFixed(2);
-const word = { signal: "signal", edge: "at the edge", noise: "noise" };
+const word = { signal: "too big to be luck", edge: "almost too big to be luck", noise: "could still be luck" };
 const kindWord = k => k === "threadex" ? "official city record" : "volunteer station";
 function dotClass(p) {
   if (p.side === "fewer") return p.test === "signal" ? (p.far ? "sig" : "edge") : p.test === "edge" ? "edge" : "noise";

@@ -503,8 +503,8 @@ html { scroll-padding-top: calc(var(--header-h) + 12px); }
     <details class="howto"><summary>How to read these</summary>
       <ul>
         <li><strong>Trend:</strong> a straight line through every complete year. "Per decade" is how much it rises or falls every 10 years.</li>
-        <li><strong>95% range:</strong> how far the trend could plausibly be off, given how much years bounce around. If the whole range is above zero, the warming is real, not luck.</li>
-        <li><strong>Signal, at the edge, noise:</strong> signal means the range clears zero; at the edge means it's at least 80% of the way there; noise means it doesn't come close.</li>
+        <li><strong>95% range:</strong> how far the trend could plausibly be off, given how much years bounce around. If the whole range is above zero (or below it), the change is too big to be luck.</li>
+        <li><strong>Too big to be luck, almost, or could still be luck:</strong> too big means the range clears zero; almost means the trend is at least 80% of the way there; otherwise the change could still be luck.</li>
       </ul>
     </details>
   </section>
@@ -603,7 +603,7 @@ const mdDate = md => { const [m, d] = md.split("-").map(Number); return MON[m - 
 const longDate = iso => { const [y, m, d] = iso.split("-").map(Number); return MONTH[m - 1] + " " + d + ", " + y; };
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
 const C = D.city.name;
-const classWord = { signal: "signal", edge: "at the edge", noise: "noise" };
+const classWord = { signal: "too big to be luck", edge: "almost too big to be luck", noise: "could still be luck" };
 const classVar = c => c === "signal" ? "var(--amber)" : c === "edge" ? "var(--edge)" : "var(--ghost)";
 
 /* ---------- tiny SVG helpers ---------- */
@@ -786,14 +786,15 @@ table("tb-rec", ["Decade", "Years", "Record highs", "Expected", "Record lows", "
 const tH = G.t_hi, tL = G.t_lo;
 $("t-chg").textContent = D.text.t_chg;
 $("p-chg").innerHTML = D.text.p_chg;
-$("s-ann").textContent = `Average of the 12 monthly means, °F. ${G.complete_years} complete years; ${G.missing_years.length} years with a month missing more than 9 days are left out.`;
+$("s-ann").textContent = `Average of the 12 monthly means, °F. ${G.complete_years} complete years; ${G.missing_years.length} ${G.missing_years.length === 1 ? "year" : "years"} with a month missing more than 9 days ${G.missing_years.length === 1 ? "is" : "are"} left out.`;
 keys("k-ann", [
-  ["k-sig line", "var(--amber)", ["Orange line", "a real trend (signal): its 95% range clears zero"]],
-  ["k-noise line", "var(--ink-3)", ["Gray line", "no clear trend (noise)"]],
+  ["k-sig line", "var(--amber)", ["Orange line", "the trend, too big to be luck"]],
+  ["k-edge line", "var(--ink-2)", ["Light orange line", "the trend, almost too big to be luck"]],
+  ["k-noise line", "var(--ink-3)", ["Gray line", "the trend, could still be luck"]],
   ["k-noise dot", "var(--ink-3)", ["Dots", "each complete year"]],
 ]);
 function drawAnn(id, pts, t, title) {
-  const el = $(id), w = width(el), m = { l: 34, r: 8, t: 22, b: 24 }, h = 230;
+  const el = $(id), w = width(el), m = { l: 34, r: 8, t: 40, b: 24 }, h = 248;   // trend label on its own line (Dec 2, 2026)
   const xs = pts.map(p => p[0]), vs = pts.map(p => p[1]);
   const x = scale(Math.min(...xs) - 1, Math.max(...xs) + 1, m.l, w - m.r);
   const pad = 1.5, y = scale(Math.min(...vs) - pad, Math.max(...vs) + pad, h - m.b, m.t);
@@ -803,7 +804,7 @@ function drawAnn(id, pts, t, title) {
   pts.forEach(([yr, v]) => s += `<circle cx="${x(yr)}" cy="${y(v)}" r="3.2" fill="var(--ghost)" data-tip="<b>${yr}</b>: ${v.toFixed(1)}°F"/>`);
   const f = yr => t.intercept + t.slope * yr, col = t.class === "signal" ? "var(--amber)" : t.class === "edge" ? "var(--edge)" : "var(--ink-3)";
   s += `<line x1="${x(t.first)}" x2="${x(t.last)}" y1="${y(f(t.first))}" y2="${y(f(t.last))}" stroke="${col}" stroke-width="${t.class === "noise" ? 2 : 3}" ${t.class === "noise" ? 'stroke-dasharray="5 4"' : ""}/>`;
-  s += `<text x="${w - m.r}" y="12" text-anchor="end" class="lbl-strong" style="fill:${t.class === "signal" ? "var(--amber)" : "var(--ink-2)"}">${fmt2(t.per_decade)}°/decade · ${classWord[t.class]}</text>`;
+  s += `<text x="${m.l}" y="29" class="lbl-strong" style="fill:${t.class === "signal" ? "var(--amber)" : "var(--ink-2)"}">${fmt2(t.per_decade)}°/decade · ${classWord[t.class]}</text>`;
   el.dataset.label = `${title}: trend ${fmt2(t.per_decade)} degrees per decade, ${classWord[t.class]}`;
   mount(el, w, h, s);
 }
@@ -813,9 +814,9 @@ function drawAnn(id, pts, t, title) {
 }
 $("f-mon-title").textContent = D.text.t_mon;
 keys("k-mon", [
-  ["k-sig dot", "var(--amber)", ["Orange", "signal: the 95% range clears zero"]],
-  ["k-edge dot", "var(--ink-2)", ["Light orange", "at the edge: at least 80% of the way there"]],
-  ["k-noise dot", "var(--ink-2)", ["Gray", "noise"]],
+  ["k-sig dot", "var(--amber)", ["Orange", "too big to be luck"]],
+  ["k-edge dot", "var(--ink-2)", ["Light orange", "almost too big to be luck"]],
+  ["k-noise dot", "var(--ink-2)", ["Gray", "could still be luck"]],
 ]);
 function drawMon(id, field, title) {
   const el = $(id), w = width(el), m = { l: 34, r: 10, t: 22, b: 24 }, rowH = 22, h = m.t + 12 * rowH + m.b;
@@ -833,7 +834,7 @@ function drawMon(id, field, title) {
   el.dataset.label = title + ": trend per decade by month";
   mount(el, w, h, s);
 }
-table("tb-mon", ["Month", "Highs °F/decade", "95% range", "Class", "Lows °F/decade", "95% range", "Class"],
+table("tb-mon", ["Month", "Highs °F/decade", "95% range", "Luck?", "Lows °F/decade", "95% range", "Luck?"],
   G.months.map(r => [MONTH[r.m - 1], fmt2(r.hi.per_decade), `${fmt2(r.hi.lo)} to ${fmt2(r.hi.hi)}`, classWord[r.hi.class], fmt2(r.lo.per_decade), `${fmt2(r.lo.lo)} to ${fmt2(r.lo.hi)}`, classWord[r.lo.class]]));
 
 // diverging color for the heatmap: cool side teal -> sky, warm side burnt -> peach, neutral midpoint
@@ -881,8 +882,10 @@ $("t-rain").textContent = D.text.t_rain;
 $("p-rain").innerHTML = D.text.p_rain;
 keys("k-pr", [
   P.t.class === "signal"
-    ? ["k-sig line", "var(--amber)", ["Orange line", `the trend, ${fmt2(P.t.per_decade)} in/decade (signal)`]]
-    : ["k-noise line", "var(--ink-3)", ["Gray line", `the trend, ${fmt2(P.t.per_decade)} in/decade (noise: no clear change)`]],
+    ? ["k-sig line", "var(--amber)", ["Orange line", `the trend, ${fmt2(P.t.per_decade)} in/decade, too big to be luck`]]
+    : P.t.class === "edge"
+    ? ["k-edge line", "var(--ink-2)", ["Light orange line", `the trend, ${fmt2(P.t.per_decade)} in/decade, almost too big to be luck`]]
+    : ["k-noise line", "var(--ink-3)", ["Gray line", `the trend, ${fmt2(P.t.per_decade)} in/decade, could still be luck`]],
   ["k-ink line", "var(--ink-2)", ["Dashed line", `the 1991–2020 normal, ${P.normal.toFixed(1)} in`]],
   ["k-noise dot", "var(--ink-3)", ["Dots", "each complete year"]],
 ]);

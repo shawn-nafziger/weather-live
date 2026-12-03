@@ -399,11 +399,11 @@ main > *, section > *, .mlist > *, details.month > * { min-width: 0; }
     <h2>How do you tell a real change from luck?</h2>
     <p>We check whether the change is bigger than the normal ups and downs from one year to the next. A trend is a straight line through every complete year. "Per decade" is how much it rises or falls every 10 years. Each trend comes with a 95% range: how far the true trend could plausibly be from the line, given how much years bounce around.</p>
     <ul>
-      <li><strong>Signal</strong> (orange): the change is too big to be luck. (The whole 95% range is above zero, or below it.)</li>
-      <li><strong>At the edge</strong> (light orange): probably a real change, but it could still be luck.</li>
-      <li><strong>Noise</strong> (gray): too small to tell from no change at all.</li>
+      <li><strong>Too big to be luck</strong> (orange): the whole 95% range is above zero, or below it.</li>
+      <li><strong>Almost too big to be luck</strong> (light orange): zero is just inside the range; the trend is at least 80% of the way to its edge.</li>
+      <li><strong>Could still be luck</strong> (gray): the trend doesn't come close to the range's edge; it can't be told apart from no change at all.</li>
     </ul>
-    <p>Orange always means a real signal on these pages; nothing else is orange.</p>
+    <p>On the trend charts, orange always means a change too big to be luck; nothing else there is orange.</p>
   </section>
 
   <section class="prose" id="three-ways">
@@ -415,15 +415,15 @@ main > *, section > *, .mlist > *, details.month > * { min-width: 0; }
   <section class="prose" id="records-vs-chance">
     <h2>How do you know fewer record lows isn't just luck?</h2>
     <p>If a place's climate weren't changing, every year would have the same chance of holding each date's record. The pages count the daily records set since 2000 that still stand and compare that with what equal chances would give.</p>
-    <p>To tell whether a gap is real, we pick the same number of years at random from the place's own record, 20,000 times. Whole years are picked, so a cold snap that set several records counts as one event. If fewer than 2.5% of those picks do as well as the real years since 2000, the gap is a signal; under 6% is at the edge. "Far fewer" needs half or less of the expected count and a signal.</p>
+    <p>To tell whether a gap is real, we pick the same number of years at random from the place's own record, 20,000 times. Whole years are picked, so a cold snap that set several records counts as one event. If fewer than 2.5% of those picks do as well as the real years since 2000, the gap is too big to be luck; under 6%, almost too big to be luck; otherwise it could still be luck. "Far fewer" needs half or less of the expected count, and a gap too big to be luck.</p>
   </section>
 
   <section class="prose" id="map">
     <h2>What do the map's colors mean?</h2>
     <ul>
-      <li><strong>Orange:</strong> half or fewer of the record lows chance would give, and the gap is real.</li>
-      <li><strong>Light orange:</strong> fewer than chance, but not that far.</li>
-      <li><strong>Gray:</strong> about what chance would give.</li>
+      <li><strong>Orange:</strong> half or fewer of the record lows chance would give, and the gap is too big to be luck.</li>
+      <li><strong>Light orange:</strong> fewer than chance, but not half as many, or the gap is only almost too big to be luck.</li>
+      <li><strong>Gray:</strong> about what chance would give; the gap could still be luck.</li>
       <li><strong>Teal:</strong> more record lows than chance. Only a handful of places; check a city's station history before reading much into it.</li>
     </ul>
   </section>

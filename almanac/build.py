@@ -630,7 +630,8 @@ def build(slug, path=None, h=None):
             verb = "risen" if d == "up" else "fallen"
             return (f"{Cs} average {what} has {verb} <strong class='sig'>{sgn(t['per_decade'])}°F per decade</strong> "
                     f"(95% range {sgn(t['lo'])} to {sgn(t['hi'])}), about {sgn(t['total'], 1)}°F since {t['first']}.")
-        near = " It's close, but the range still includes zero." if t["class"] == "edge" else ""
+        near = (" The change is almost too big to be luck." if t["class"] == "edge"
+                else " The change could still be luck.")
         return (f"{Cs} average {what} shows no clear change: {sgn(t['per_decade'])}°F per decade, "
                 f"a range ({sgn(t['lo'])} to {sgn(t['hi'])}) that includes zero.{near}")
 
