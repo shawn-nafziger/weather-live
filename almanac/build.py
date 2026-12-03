@@ -962,7 +962,7 @@ def render(data, has_records=False, has_everyday=False, forecast_html="", has_fr
         "RECORD_NAME": c["record_name"], "RECORD_KIND": c["record_kind"],
         "SLUG": data["slug"], "SWITCH": switch_html(data["slug"]), "MAIN": MAIN_SITE,
         # The city's pages as plain links, and a link from the record book to the records page (Nov 12, 2026)
-        "TABS": (records.tabs_html(data["slug"], "", "", has_everyday, has_frost, has_snow).replace("{CITYNAME}", html.escape(c["name"]))
+        "TABS": (records.tabs_html(data["slug"], "", "", has_everyday, has_frost, snow=has_snow).replace("{CITYNAME}", html.escape(c["name"]))
                  if has_records else ""),
         "REC_LINK": (f'<p class="more"><a href="records/">Every date\'s record high and low in {html.escape(c["name"])} →</a></p>'
                      if has_records else ""),
@@ -1109,7 +1109,7 @@ def write_frost(fd, out_dir, with_frost):
     others = sorted((miles_between(here, CITIES[s]), s) for s in with_frost if s != fd["slug"])[:6]
     nearby = "".join(f'<li><a href="../../{s}/frost-dates/">{html.escape(CITIES[s]["name"])}, {CITIES[s]["st"]} frost dates</a> · {d:,.0f} miles</li>'
                      for d, s in others)
-    tabs = records.tabs_html(fd["slug"], "frost-dates/", "../", fd.get("has_everyday", False), True, fd.get("has_snow", False)).replace(
+    tabs = records.tabs_html(fd["slug"], "frost-dates/", "../", fd.get("has_everyday", False), True, snow=fd.get("has_snow", False)).replace(
         "{CITYNAME}", html.escape(fd["city"]["name"]))
     page = frost.render_frost(fd, frost_seo(fd), nearby, tabs, MAIN_SITE,
                               (HERE / "frost_template.html").read_text(encoding="utf-8"))
@@ -1151,7 +1151,7 @@ def write_snow(sd, out_dir, with_snow):
     others = sorted((miles_between(here, CITIES[s]), s) for s in with_snow if s != sd["slug"])[:6]
     nearby = "".join(f'<li><a href="../../{s}/snowfall/">{html.escape(CITIES[s]["name"])}, {CITIES[s]["st"]} snowfall</a> · {d:,.0f} miles</li>'
                      for d, s in others)
-    tabs = records.tabs_html(sd["slug"], "snowfall/", "../", sd.get("has_everyday", False), sd.get("has_frost", False), True).replace(
+    tabs = records.tabs_html(sd["slug"], "snowfall/", "../", sd.get("has_everyday", False), sd.get("has_frost", False), snow=True).replace(
         "{CITYNAME}", html.escape(sd["city"]["name"]))
     page = snow.render_snow(sd, snow_seo(sd), nearby, tabs, MAIN_SITE,
                             (HERE / "snow_template.html").read_text(encoding="utf-8"))

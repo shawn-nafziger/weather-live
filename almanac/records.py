@@ -475,7 +475,7 @@ def render_records(rd, seo_head, nearby, main_site, today=None):
         "TITLE": html.escape(rd["title"]), "DESCRIPTION": html.escape(rd["description"], quote=True),
         "HEAD_SEO": seo_head, "MAIN": main_site,
         "CITY": html.escape(c["name"]), "STATE": html.escape(c["state"]), "ST": c["st"],
-        "TABS": tabs_html(rd["slug"], "records/", "../", rd.get("has_everyday", False), rd.get("has_frost", False), rd.get("has_snow", False)).replace("{CITYNAME}", html.escape(c["name"])),
+        "TABS": tabs_html(rd["slug"], "records/", "../", rd.get("has_everyday", False), rd.get("has_frost", False), snow=rd.get("has_snow", False)).replace("{CITYNAME}", html.escape(c["name"])),
         "DEK": t["dek"], "WHY": t["why"], "P_YEAR2": t["p_year2"], "CHART_TITLE": html.escape(t["chart_title"]), "NOTICE": html.escape(t["notice"]), "PUBLISHED": rd.get("published_html", ""), "ASOF_WORDS": f"{asof:%B} {asof.day}, {asof.year}",
         "T_YEAR": html.escape(t["t_year"]), "P_YEAR": t["p_year"], "P_TODAY": t["p_today"],
         "TODAY_STRIP": today_strip_html(rd, today),
