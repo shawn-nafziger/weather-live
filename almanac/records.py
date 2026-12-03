@@ -121,6 +121,12 @@ def build_records(ov, h, cities, today=None):
         pmax = round(float(P["Pr"].max()), 2)
         alltime["wet"] = {"v": pmax, "days": days_of(P.assign(Pr=P["Pr"].round(2)), "Pr", pmax),
                           "since": int(P["Y"].min())}
+    # an everyday comparison for the wettest day: a typical month's rain (1991-2020, complete years only)
+    pr91 = P[(P["Y"] >= 1991) & (P["Y"] <= 2020)]
+    full = pr91.groupby("Y")["Pr"].count()
+    full_years = full[full >= 330].index
+    if "wet" in alltime and len(full_years) >= 20:
+        alltime["wet"]["month_avg"] = round(float(pr91[pr91["Y"].isin(full_years)].groupby("Y")["Pr"].sum().mean() / 12), 2)
     S = h.dropna(subset=["Sn"])
     if len(S) and S["Sn"].max() >= 1.0:   # a place that never measured an inch of snow in a day gets no snow tile
         smax = round(float(S["Sn"].max()), 1)
@@ -191,37 +197,49 @@ def build_records(ov, h, cities, today=None):
     # ---- the newest standing record low ----
     newest_lo = max((date(y, int(r["md"][:2]), int(r["md"][3:])) for r in daily if r["shown"] for y in r["lo_y"]))
 
-    # ---- words ----
+    # ---- words (plain-language standard, Nov 30, 2026: a curious adult on a phone, grade 8-9, one idea per
+    #      paragraph, headings are questions answered by the first sentence, NOAA spelled out once) ----
     tm = MONTHS[asof.month - 1]
     T_lo, T_hi = alltime["lo"], alltime["hi"]
-    rec_src = "NOAA's official city record" if city["kind"] == "threadex" else "this station's NOAA record"
-    dek = (f"{Cs} record low is <strong class=\"t-lo\">{f_deg(T_lo['v'])}°F, on {dates_words(T_lo['days'])}</strong>, "
-           f"and its record high is <strong class=\"t-hi\">{f_deg(T_hi['v'])}°F, on {dates_words(T_hi['days'])}</strong>, "
-           f"in {temp_years} years of {rec_src} ({temp_first}–{asof.year}). "
-           f"Below: today's records, every month's, and every day's.")
+    dek = (f"The coldest it has ever been in {C} is <strong class=\"t-lo\">{f_deg(T_lo['v'])} degrees, on {dates_words(T_lo['days'], most=2)}</strong>. "
+           f"The hottest is <strong class=\"t-hi\">{f_deg(T_hi['v'])} degrees, on {dates_words(T_hi['days'], most=2)}</strong>.")
+    why = (f"These records show how hot and how cold {C} can really get, so you can tell when a day is truly unusual. "
+           f"Below, you can look up the record for any day of the year, including today.")
 
     w_v, w_md = widest
     n_v, n_md = narrowest
     w_d, n_d = date(2001, int(w_md[:2]), int(w_md[3:])), date(2001, int(n_md[:2]), int(n_md[3:]))
-    t_year = f"{Cs} records are farthest apart in {MONTHS[w_d.month - 1]}"
-    p_year = (f"On {w_d:%B} {w_d.day}, {Cs} record high and record low are <strong>{w_v}°F apart</strong>; "
-              f"on {n_d:%B} {n_d.day}, just <strong>{n_v}°F</strong>.")
+    w_mon, n_mon = MONTHS[w_d.month - 1], MONTHS[n_d.month - 1]
+    w_row, n_row = by_md[w_md], by_md[n_md]
+    t_year = f"When can {Cs} temperatures vary the most?"
+    p_year = (f"In {w_mon}. On {w_d:%B} {w_d.day}, {Cs} record high is {f_deg(w_row['hi'])} degrees and its record low is "
+              f"{f_deg(w_row['lo'])} degrees: <strong>{w_v} degrees apart</strong>. On {n_d:%B} {n_d.day}, they're just "
+              f"<strong>{n_v} degrees</strong> apart.")
+    p_year2 = f"So almost anything has happened on a {w_mon} day in {C}. {n_mon} days vary much less."
+    chart_title = f"{Cs} records are farthest apart in {w_mon} and closest in {n_mon}"
+    notice = f"Notice how the gray gap between the record high and low is widest in {w_mon} and narrowest in {n_mon}."
     if today_rec and today_rec["n"] >= MIN_YEARS_PER_DATE:
         tday = f"{today:%B} {today.day}"
-        ordinal_word = {1: "st", 2: "nd", 3: "rd"}.get(today.day % 10 if not 10 <= today.day % 100 <= 20 else 0, "th")
-        p_today = (f"Today's records, {tday}: a high of <strong>{f_deg(today_rec['hi'])}°F</strong> "
-                   f"({years_words(today_rec['hi_y'])}) and a low of <strong>{f_deg(today_rec['lo'])}°F</strong> "
-                   f"({years_words(today_rec['lo_y'])}), from {today_rec['n']} {today:%B} {today.day}{ordinal_word}s, "
+        p_today = (f"Today, {tday}, the record high is <strong>{f_deg(today_rec['hi'])} degrees</strong> "
+                   f"({years_words(today_rec['hi_y'])}) and the record low is <strong>{f_deg(today_rec['lo'])} degrees</strong> "
+                   f"({years_words(today_rec['lo_y'])}). That's from {today_rec['n']} years of readings for this date, "
                    f"{today_rec['first']} to {today_rec['last']}.")
     else:
         p_today = ""
 
     cold, warm = alltime["cold_day"], alltime["warm_night"]
+
+    def on_words(days):   # "That was December 24, 1983." / "That happened twice: ... and ...." / "That happened on 4 days, most recently ..."
+        if len(days) == 1:
+            return f"That was {long_date(days[0])}."
+        if len(days) == 2:
+            return f"That happened twice: {long_date(sorted(days)[0])}, and {long_date(sorted(days)[1])}."
+        return f"That happened on {len(days)} days, most recently {long_date(max(days))}."
     t_all = f"What's the coldest temperature ever recorded in {C}?"
-    p_all = (f"The coldest temperature ever recorded in {C} is <strong>{f_deg(T_lo['v'])}°F</strong>, on "
-             f"{dates_words(T_lo['days'])}; the hottest is <strong>{f_deg(T_hi['v'])}°F</strong>, on {dates_words(T_hi['days'])}. "
-             f"Its coldest day had a high of <strong>{f_deg(cold['v'])}°F</strong> ({dates_words(cold['days'])}), "
-             f"and its warmest night never dropped below <strong>{f_deg(warm['v'])}°F</strong> ({dates_words(warm['days'])}).")
+    p_all = (f"It's <strong>{f_deg(T_lo['v'])} degrees</strong>, on {dates_words(T_lo['days'], most=2)}. "
+             f"The hottest is <strong>{f_deg(T_hi['v'])} degrees</strong>, on {dates_words(T_hi['days'], most=2)}.</p>"
+             f"<p>The coldest day never got warmer than <strong>{f_deg(cold['v'])} degrees</strong>. {on_words(cold['days'])} "
+             f"The warmest night never got cooler than <strong>{f_deg(warm['v'])} degrees</strong>. {on_words(warm['days'])}")
 
     mx = max(months, key=lambda r: r["hi"])
     mn = min(months, key=lambda r: r["lo"])
@@ -231,32 +249,23 @@ def build_records(ov, h, cities, today=None):
         return years_words(sorted({d.year for d in days}))
 
     t_mon = f"What are {Cs} record highs and lows by month?"
-    p_mon = (f"They run from <strong>{f_deg(mx['hi'])}°F</strong> in {MONTHS[mx['m'] - 1]} ({month_years(mx['hi_days'])}) "
-             f"to <strong>{f_deg(mn['lo'])}°F</strong> in {MONTHS[mn['m'] - 1]} ({month_years(mn['lo_days'])}); "
-             f"{possessive(tm)} are {f_deg(cur['hi'])}°F ({month_years(cur['hi_days'])}) and {f_deg(cur['lo'])}°F "
-             f"({month_years(cur['lo_days'])}). Where a record is shared, every date is listed.")
+    p_mon = (f"{MONTHS[mx['m'] - 1]} holds the record high, <strong>{f_deg(mx['hi'])} degrees</strong> in {month_years(mx['hi_days'])}. "
+             f"{MONTHS[mn['m'] - 1]} holds the record low, <strong>{f_deg(mn['lo'])} degrees</strong> in {month_years(mn['lo_days'])}. "
+             f"{possessive(tm)} records are {f_deg(cur['hi'])} degrees ({month_years(cur['hi_days'])}) and "
+             f"{f_deg(cur['lo'])} degrees ({month_years(cur['lo_days'])}). When several days share a record, every date is listed.")
 
     t_day = f"What's {Cs} record high and low for each day?"
-    parts = ["Every date's records are below, one table per month"]
     if p_today:
-        parts[0] += (f"<span id=\"day-today\">; today, {today:%B} {today.day}, the record high is {f_deg(today_rec['hi'])}°F "
-                     f"({years_words(today_rec['hi_y'])}) and the record low {f_deg(today_rec['lo'])}°F "
-                     f"({years_words(today_rec['lo_y'])})</span>")
-    parts[0] += "."
-    parts.append(f"The newest of {Cs} daily record lows dates from <strong>{long_date(newest_lo)}</strong>.")
-
-    def count_words(n, ties, what):
-        if n == 0:
-            return f"no {what}s"
-        tie = "" if ties == 0 else (" (a tie)" if n == 1 else " (one a tie)" if ties == 1 else
-                                   " (all ties)" if ties == n else f" ({ties} of them ties)")
-        words = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"]
-        return f"<strong>{words[n] if n < 10 else n} daily {what}{'' if n == 1 else 's'}</strong>{tie}"
-
-    hi_w, lo_w = count_words(n_hi, ties_hi, "record high"), count_words(n_lo, ties_lo, "record low")
-    lo_w = lo_w.replace("daily ", "", 1) if n_hi and n_lo else lo_w
-    parts.append(f"So far in {yr}, {C} has set {hi_w} and {lo_w}.")
-    p_day = " ".join(parts)
+        first = (f"Every day has its own record high and low. <span id=\"day-today\">Today's are {f_deg(today_rec['hi'])} degrees "
+                 f"({years_words(today_rec['hi_y'])}) and {f_deg(today_rec['lo'])} degrees ({years_words(today_rec['lo_y'])}).</span> "
+                 f"Pick a month below to see every day.")
+    else:
+        first = "Every day of the year has its own record high and low. Pick a month below to see them."
+    numw = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"]
+    nw = lambda n: numw[n] if n < 10 else str(n)  # noqa: E731
+    p_day = (f"{first}</p><p>So far in {yr}, {C} has set or tied <strong>{nw(n_hi)} daily record "
+             f"high{'' if n_hi == 1 else 's'}</strong> and <strong>{nw(n_lo)} record low{'' if n_lo == 1 else 's'}</strong>. "
+             f"The last time {C} set or tied a daily record low was {long_date(newest_lo)}.")
 
     title = next(t for t in (f"{C} Record Low and High Temperatures", f"{C} Weather Records", f"{C} Records")
                  if len(t + SUFFIX) <= TITLE_MAX or t == f"{C} Records")
@@ -300,7 +309,8 @@ def build_records(ov, h, cities, today=None):
         "slug": slug, "city": city, "asof": ov["asof"], "built": today.isoformat(), "year": yr,
         "first_year": temp_first, "years": temp_years,
         "title": title, "description": description,
-        "text": {"dek": dek, "t_year": t_year, "p_year": p_year, "p_today": p_today, "t_all": t_all, "p_all": p_all,
+        "text": {"dek": dek, "why": why, "t_year": t_year, "p_year": p_year, "p_year2": p_year2, "chart_title": chart_title, "notice": notice,
+                 "p_today": p_today, "t_all": t_all, "p_all": p_all,
                  "t_mon": t_mon, "p_mon": p_mon, "t_day": t_day, "p_day": p_day},
         "alltime": {k: {**v, "days": iso(v["days"])} for k, v in alltime.items()},
         "months": [{**r, "hi_days": iso(r["hi_days"]), "lo_days": iso(r["lo_days"])} for r in months],
@@ -317,6 +327,28 @@ def _tile(label, value, when):
             f'<span class="when">{when}</span></div>')
 
 
+def rain_words(v, month_avg):
+    """'about two months' worth of rain in one day', against the place's typical month (1991-2020)."""
+    if not month_avg:
+        return ""
+    r = v / month_avg
+    if r >= 1.75:
+        n = round(r)
+        return f"about {['', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine'][n] if n < 10 else n} months' worth of rain in one day"
+    if r >= 0.85:
+        return "about a month's worth of rain in one day"
+    return f"about {round(r * 100 / 10) * 10}% of a typical month's rain in one day"
+
+
+def snow_words(v):
+    """How deep a day's snowfall would come on an adult: a rough everyday picture, not a measurement."""
+    for top, words in ((4, "about ankle-deep"), (10, "about halfway to the knee"), (15, "about shin-deep"),
+                       (23, "about knee-deep"), (33, "about thigh-deep")):
+        if v < top:
+            return words
+    return "about waist-deep"
+
+
 def tiles_html(rd):
     A = rd["alltime"]
     D = lambda k: [date.fromisoformat(x) for x in A[k]["days"]]  # noqa: E731
@@ -325,11 +357,36 @@ def tiles_html(rd):
            _tile("Coldest day (lowest high)", f"{f_deg(A['cold_day']['v'])}°F", dates_words(D("cold_day"), short_date)),
            _tile("Warmest night (highest low)", f"{f_deg(A['warm_night']['v'])}°F", dates_words(D("warm_night"), short_date))]
     if "wet" in A:
-        out.append(_tile("Wettest day", f"{A['wet']['v']:.2f} in", dates_words(D("wet"))))
+        extra = rain_words(A["wet"]["v"], A["wet"].get("month_avg"))
+        out.append(_tile("Wettest day", f"{A['wet']['v']:.2f} in", dates_words(D("wet")) + (f"<br>{extra}" if extra else "")))
     if "snow" in A:
         since = f" · measured since {A['snow']['since']}" if A["snow"]["since"] > rd["first_year"] else ""
-        out.append(_tile("Snowiest day", f"{A['snow']['v']:.1f} in", dates_words(D("snow")) + since))
+        out.append(_tile("Snowiest day", f"{A['snow']['v']:.1f} in", dates_words(D("snow")) + since +
+                         f"<br>new snow {snow_words(A['snow']['v'])}"))
     return "\n".join(out)
+
+
+def plain_station(record_name):
+    """'Chicago area (ThreadEx; O'Hare since 1980)' -> "Chicago's official record (O'Hare since 1980)", with the few
+    airport and agency codes spelled out (the plain-language standard allows three acronyms a page)."""
+    spell = {"DFW airport": "Dallas/Fort Worth International Airport", "BWI airport": "Baltimore/Washington International Airport",
+             "USAF Plant 42": "U.S. Air Force Plant 42", "MBS International Airport": "Midland-Bay City-Saginaw International Airport",
+             "Regional TN/VA Airport": "Regional Airport, on the Tennessee-Virginia line", "Eastern WV Regional": "Eastern West Virginia Regional"}
+    coop = re.match(r"(.*?) \(NOAA cooperative station (\d+)\)$", record_name)
+    if coop:   # 'GOSHEN 3SW (NOAA cooperative station 123418)' -> a volunteer station, named in plain words
+        dirs = {"N": "north", "S": "south", "E": "east", "W": "west", "NW": "northwest", "NE": "northeast", "SW": "southwest", "SE": "southeast"}
+        name = re.sub(r"\b(\d+)(NW|NE|SW|SE|N|S|E|W)\b", lambda m: f"{m.group(1)} miles {dirs[m.group(2)]}", coop.group(1))
+        name = " ".join(w if w[0].isdigit() or w.islower() else w.title() for w in name.split())
+        return f"a volunteer weather station for NOAA ({name}, station {coop.group(2)})"
+    m = re.match(r"(.*?) area(?: official record)? \(ThreadEx(?:; (.*))?\)$", record_name)
+    if not m:
+        return record_name.replace("ThreadEx; ", "")
+    area, site = m.groups()
+    if not site:
+        return f"{possessive(area)} official record"
+    for k, v in spell.items():
+        site = site.replace(k, v)
+    return f"{possessive(area)} official record ({site})"
 
 
 def months_table_html(rd):
@@ -390,12 +447,15 @@ def today_strip_html(rd, today):
             f'<a href="#m-{MONTHS[today.month - 1].lower()}">All of {MONTHS[today.month - 1]} ↓</a></p>')
 
 
-def tabs_html(slug, current, depth, everyday=False, rain=False):
-    """The city's pages as plain links. depth: '' on the overview, '../' on a branch page. everyday / rain: the place
-    has an "Every day" page (everyday.py, Nov 16, 2026) or a rainfall page (rainfall.py, Dec 3, 2026) today."""
+def tabs_html(slug, current, depth, everyday=False, frost=False, rain=False):
+    """The city's pages as plain links. depth: '' on the overview, '../' on a branch page. everyday / frost / rain:
+    the place has an "Every day" page (everyday.py, Nov 16, 2026), a frost-dates page (frost.py, Dec 1, 2026) or a
+    rainfall page (rainfall.py, Dec 3, 2026) today."""
     pages = [("", "Overview", "Yesterday and trends"), ("records/", "Records", "Highs and lows by date")]
     if rain:
         pages.append(("rainfall/", "Rainfall", "Totals and averages"))
+    if frost:
+        pages.append(("frost-dates/", "Frost dates", "Last and first frost"))
     if everyday:
         pages.append(("every-day/", "Every day", "How warm each day was"))
     links = []
@@ -416,8 +476,9 @@ def render_records(rd, seo_head, nearby, main_site, today=None):
         "TITLE": html.escape(rd["title"]), "DESCRIPTION": html.escape(rd["description"], quote=True),
         "HEAD_SEO": seo_head, "MAIN": main_site,
         "CITY": html.escape(c["name"]), "STATE": html.escape(c["state"]), "ST": c["st"],
-        "TABS": tabs_html(rd["slug"], "records/", "../", rd.get("has_everyday", False), rd.get("has_rain", False)).replace("{CITYNAME}", html.escape(c["name"])),
-        "DEK": t["dek"], "PUBLISHED": rd.get("published_html", ""), "ASOF_WORDS": f"{asof:%B} {asof.day}, {asof.year}",
+        "TABS": tabs_html(rd["slug"], "records/", "../", rd.get("has_everyday", False), rd.get("has_frost", False),
+                          rd.get("has_rain", False)).replace("{CITYNAME}", html.escape(c["name"])),
+        "DEK": t["dek"], "WHY": t["why"], "P_YEAR2": t["p_year2"], "CHART_TITLE": html.escape(t["chart_title"]), "NOTICE": html.escape(t["notice"]), "PUBLISHED": rd.get("published_html", ""), "ASOF_WORDS": f"{asof:%B} {asof.day}, {asof.year}",
         "T_YEAR": html.escape(t["t_year"]), "P_YEAR": t["p_year"], "P_TODAY": t["p_today"],
         "TODAY_STRIP": today_strip_html(rd, today),
         "T_ALL": html.escape(t["t_all"]), "P_ALL": t["p_all"], "TILES": tiles_html(rd),
@@ -426,7 +487,7 @@ def render_records(rd, seo_head, nearby, main_site, today=None):
         "T_DAY": html.escape(t["t_day"]), "P_DAY": t["p_day"],
         "MONTH_LINKS": month_links_html(today), "DAY_TABLES": day_tables_html(rd, today),
         "NEARBY": nearby, "STORY": f'<a href="{main_site}{story_path}">{story_name}</a>',
-        "RECORD_NAME": html.escape(c["record_name"]), "CAVEAT": html.escape(c["caveat"]),
+        "RECORD_NAME": html.escape(plain_station(c["record_name"])), "CAVEAT": html.escape(c["caveat"]),
         "DATA": json.dumps({k: rd[k] for k in ("slug", "asof", "built", "year", "daily", "today", "chart")}
                            | {"city": {"name": c["name"]}}, separators=(",", ":")).replace("</", "<\\/"),
     }

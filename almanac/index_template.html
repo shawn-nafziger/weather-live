@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<script>try{var t=localStorage.getItem("tod-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>try{var t=localStorage.getItem("tod-theme");document.documentElement.dataset.theme=t==="light"||t==="dark"?t:"dark"}catch(e){document.documentElement.dataset.theme="dark"}</script>
 <script>try{if(!sessionStorage.getItem("tod-intro")&&!matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("tod-intro");setTimeout(function(){if(!window.todIntroStarted)document.documentElement.classList.remove("tod-intro")},2000)}}catch(e){}</script>
 <!-- colors:start --><link rel="stylesheet" href="{{MAIN}}assets/colors.css"><!-- colors:end -->
 <style>
@@ -248,6 +248,16 @@ html { scroll-padding-top: calc(var(--header-h) + 12px); }
 .tod-intro .hero-logo .mark rect, .tod-intro .hero-logo .wm,
 .tod-intro body:not(:has(.hero-logo)) .site-bar .brand .mark rect,
 .tod-intro body:not(:has(.hero-logo)) .site-bar .brand .wm { opacity: 0; }
+/* First-visit light/dark tip (Dec 1, 2026; script in assets/site-header.js). Paper on dark pages, ink on light ones. */
+.theme-tip { position: fixed; z-index: 60; max-width: 260px; background: #f3f4ef; color: #201914; border-radius: 10px;
+  padding: 10px 34px 10px 13px; font: 500 14px/1.35 "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  box-shadow: 0 12px 34px rgba(0, 0, 0, .35); cursor: pointer; animation: tod-tip-in .25s ease-out both; }
+[data-theme="light"] .theme-tip { background: #201914; color: #f3f4ef; }
+.theme-tip::before { content: ""; position: absolute; top: -7px; right: var(--arrow, 14px); width: 14px; height: 14px;
+  background: inherit; transform: rotate(45deg); border-radius: 2px; }
+.theme-tip .x { position: absolute; top: 6px; right: 9px; font-size: 17px; line-height: 1; opacity: .6; }
+@keyframes tod-tip-in { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .theme-tip { animation: none; } }
 /* site-header:end */
 /* Every place as a plain link, grouped by state (Nov 10, 2026): readers can browse it, and search engines and AI
    tools that don't run scripts can reach every city page from here. */
@@ -288,7 +298,7 @@ html { scroll-padding-top: calc(var(--header-h) + 12px); }
 .share-row.share-solo { margin: 0; }
 /* Stories whose sections carry their own side margins (the travel stories: sections with the class wrap and a 760px
    column inside) leave the main element full width, so the tool wraps the share row and card in this matching column. */
-.story-end { box-sizing: border-box; max-width: 792px; margin: 0 auto; padding: 8px max(16px, env(safe-area-inset-right, 0px)) 40px max(16px, env(safe-area-inset-left, 0px)); }
+.story-end { box-sizing: border-box; max-width: 892px; margin: 0 auto; padding: 8px max(16px, env(safe-area-inset-right, 0px)) 40px max(16px, env(safe-area-inset-left, 0px)); }
 .story-end .share-row { margin: 0 0 20px; } /* pages with no subscribe card below (the weird stat of the day) */
 .share-row .share-ask { margin: 0; color: var(--ink-2); }
 .share-btn { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 10px 18px; font: 600 15px/1 var(--font-body);
@@ -374,9 +384,9 @@ html { scroll-padding-top: calc(var(--header-h) + 12px); }
       <p class="fig-sub">Daily record lows set since 2000 that still stand, compared with what chance alone would give. Hover or tap a place; click to open its page.</p>
     </div>
     <div class="keys">
-      <span class="k-sig"><b>Orange</b> half or fewer of what chance would give, and the gap is real</span>
-      <span class="k-edge"><b>Light orange</b> fewer than chance, but not that far</span>
-      <span class="k-noise"><b>Gray</b> about what chance would give</span>
+      <span class="k-sig"><b>Orange</b> half or fewer of what chance would give, too big to be luck</span>
+      <span class="k-edge"><b>Light orange</b> fewer than chance, but not half as many, or only almost too big to be luck</span>
+      <span class="k-noise"><b>Gray</b> about what chance would give: could still be luck</span>
       <span class="k-navy"><b>Teal</b> more record lows than chance</span>
     </div>
     <div class="map" id="map">
@@ -473,7 +483,7 @@ const P = {{DATA}};
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
 const sgn = v => (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toFixed(2);
-const word = { signal: "signal", edge: "at the edge", noise: "noise" };
+const word = { signal: "too big to be luck", edge: "almost too big to be luck", noise: "could still be luck" };
 const kindWord = k => k === "threadex" ? "official city record" : "volunteer station";
 function dotClass(p) {
   if (p.side === "fewer") return p.test === "signal" ? (p.far ? "sig" : "edge") : p.test === "edge" ? "edge" : "noise";
@@ -746,6 +756,41 @@ let rt; addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(dra
     if (t < T) requestAnimationFrame(frame); else finish();
   }
   requestAnimationFrame(frame);
+})();
+
+/* First-visit light/dark tip (Dec 1, 2026). The site opens dark; once per browser, on the first page a reader
+   lands on, a small note under the sun/moon button points it out. Not shown to anyone who has already picked
+   light or dark (localStorage "tod-theme"), never shown again once seen ("tod-theme-tip"), and only on pages
+   where the button is visible. Goes away on a tap, on scroll or after 8 s. GoatCounter: theme-tip/shown and
+   theme-tip/switched (the reader pressed the button while the tip was up). */
+(function () {
+  try { if (localStorage.getItem("tod-theme") || localStorage.getItem("tod-theme-tip")) return; } catch (e) { return; }
+  function count(p) { try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: p, event: true }); } catch (e) {} }
+  function show() {
+    var btn = [].filter.call(document.querySelectorAll(".theme-toggle"), function (b) { return b.offsetParent; })[0];
+    if (!btn) return;
+    try { localStorage.setItem("tod-theme-tip", "1"); } catch (e) {}
+    var light = document.documentElement.dataset.theme === "light";
+    var tip = document.createElement("div");
+    tip.className = "theme-tip"; tip.setAttribute("role", "status");
+    tip.innerHTML = (light ? "Prefer dark mode? Tap the moon." : "Prefer light mode? Tap the sun.") + '<span class="x" aria-hidden="true">×</span>';
+    document.body.appendChild(tip);
+    function place() {
+      var r = btn.getBoundingClientRect(), w = tip.offsetWidth, left = Math.max(8, Math.min(window.innerWidth - w - 8, r.right - w + 6));
+      tip.style.left = left + "px"; tip.style.top = (r.bottom + 10) + "px";
+      tip.style.setProperty("--arrow", Math.max(10, left + w - (r.left + r.width / 2) - 7) + "px");
+    }
+    place(); count("theme-tip/shown");
+    var gone = false;
+    function hide() { if (gone) return; gone = true; tip.remove(); window.removeEventListener("scroll", onScroll); window.removeEventListener("resize", place); }
+    function onScroll() { if (window.scrollY > 40) hide(); }
+    tip.addEventListener("click", hide);
+    btn.addEventListener("click", function () { if (!gone) count("theme-tip/switched"); hide(); }, { once: true });
+    window.addEventListener("scroll", onScroll, { passive: true }); window.addEventListener("resize", place);
+    setTimeout(hide, 8000);
+  }
+  function later() { setTimeout(show, 900); }
+  if (document.readyState === "complete") later(); else window.addEventListener("load", later);
 })();
 /* site-header:end */
 </script>

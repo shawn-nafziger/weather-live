@@ -375,9 +375,10 @@ def view_words(C, Cs, v, asof, first_rank_year):
             t_now = f"{Cs} rain this {unit} is close to a typical {unit}"
         else:
             t_now = f"{Cs} rain this {unit}, compared with a typical {unit}"
-    where = {"more": "above the gray band", "less": "below the gray band"}.get(v["level"], "inside the gray band")
-    n_now = (f"Notice that {Cs} orange line is {where} now. Above the band means wetter than 4 of every 5 {unit}s "
-             f"from 1991 to 2020 by that date; below it, drier.") if v["days_in"] >= MIN_DAYS else (
+    where = {"more": "above the gray band: wetter than 4 in 5 {u}s by now",
+             "less": "below the gray band: drier than 4 in 5 {u}s by now"}.get(
+        v["level"], "inside the gray band, the usual range for {u}s by now").format(u=unit)
+    n_now = f"Notice that {Cs} orange line ends {where}, at {inches(total)}." if v["days_in"] >= MIN_DAYS else (
              f"The orange line has only just started; the dashed line shows how a typical {unit} in {C} builds up.")
 
     w, dr = v["wettest"][0], v["driest"][0]

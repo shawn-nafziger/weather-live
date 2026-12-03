@@ -19,7 +19,7 @@ from decimal import Decimal, ROUND_HALF_UP
 MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 MONTH = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
          "November", "December"]
-CLASS_WORD = {"signal": "signal", "edge": "at the edge", "noise": "noise"}
+CLASS_WORD = {"signal": "too big to be luck", "edge": "almost too big to be luck", "noise": "could still be luck"}  # Shawn, Dec 2, 2026
 
 
 # ------------------------------------------------------------------ JavaScript-identical formatting
@@ -139,12 +139,13 @@ def blocks(D):
 
     # 4. How it has changed
     out["s-ann"] = (f"Average of the 12 monthly means, °F. {G['complete_years']} complete years; "
-                    f"{len(G['missing_years'])} years with a month missing more than 9 days are left out.")
+                    f"{len(G['missing_years'])} {'year' if len(G['missing_years']) == 1 else 'years'} with a month missing more than 9 days "
+                    f"{'is' if len(G['missing_years']) == 1 else 'are'} left out.")
     alo = {y: v for y, v in G["ann_lo"]}
     out["tb-ann"] = table(["Year", "Avg high °F", "Avg low °F"],
                           [[y, fixed(v, 1), fixed(alo[y], 1) if y in alo else "–"] for y, v in reversed(G["ann_hi"])])
     out["f-mon-title"] = esc(D["text"]["t_mon"])
-    out["tb-mon"] = table(["Month", "Highs °F/decade", "95% range", "Class", "Lows °F/decade", "95% range", "Class"],
+    out["tb-mon"] = table(["Month", "Highs °F/decade", "95% range", "Luck?", "Lows °F/decade", "95% range", "Luck?"],
                           [[MONTH[r["m"] - 1], fmt2(r["hi"]["per_decade"]), f"{fmt2(r['hi']['lo'])} to {fmt2(r['hi']['hi'])}",
                             CLASS_WORD[r["hi"]["class"]], fmt2(r["lo"]["per_decade"]), f"{fmt2(r['lo']['lo'])} to {fmt2(r['lo']['hi'])}",
                             CLASS_WORD[r["lo"]["class"]]] for r in G["months"]])

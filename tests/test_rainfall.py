@@ -164,7 +164,10 @@ class Test(unittest.TestCase):
         self.assertFalse((alm / "new-york-jfk" / "rainfall").exists())
 
     def test_neighbors_pages_differ(self):
-        for s in ("chicago", "rockford"):
+        # A rainfall page should be mostly its own place's numbers (seo-standards §6): two neighbors share well under
+        # half of their readable text, in 5-word runs. Built with a few more neighbors, so the "nearby" lists are as
+        # full as in a real run.
+        for s in ("chicago", "rockford", "milwaukee", "madison", "south-bend", "peoria"):
             store.write_rows(self.hist, s, real(s))
         sys.argv = ["build.py", "--all", "--out", str(self.out)]
         self.assertEqual(a.main(), 0)
