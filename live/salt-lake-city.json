@@ -11,29 +11,23 @@
   "lon": -111.965,
   "history": "Same site as the official Salt Lake City record"
  },
- "as_of_utc": "2026-12-04T06:08:00Z",
+ "as_of_utc": "2026-12-04T07:07:53Z",
  "now": {
-  "time_utc": "2026-12-04T05:40:00Z",
+  "time_utc": "2026-12-04T06:15:00Z",
   "temp_c": 9,
   "temp_f": 48.2,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 3,
   "humidity_pct": 66.07,
-  "wind_kmh": 16.67,
+  "wind_kmh": 18.5,
   "description": "Cloudy"
  },
  "today_so_far": {
-  "date_local": "2026-12-03",
-  "readings": 14,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 11.1,
-  "high_f": 52.0,
-  "high_time_utc": "2026-12-03T19:54:00Z",
-  "low_c": 6.1,
-  "low_f": 43.0,
-  "low_time_utc": "2026-12-03T07:54:00Z"
+  "date_local": "2026-12-04",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Salt Lake City area (ThreadEx; airport)",
@@ -42,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-02",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 49,
    "low_f": 39,
    "high_rank": {
@@ -79,51 +73,28 @@
     "phrase": "9th warmest December 2 low (tied) of 153 since 1874, warmest since 2013"
    }
   },
-  "today_high_so_far": {
-   "value_f": 52,
-   "warm_rank": 20,
-   "cool_rank": 125,
-   "years": 152,
-   "first_year": 1874,
-   "tied_years": [
-    1910,
-    1915,
-    1946,
-    1972,
-    1975,
-    1995,
-    2014,
-    2021
-   ],
-   "standing": "warm",
-   "notable": true,
-   "since": 2024,
-   "record": false,
-   "phrase": "already the 20th warmest December 3 high (tied) of 152 since 1874, warmest since 2024"
-  },
   "forecast_highs": [
    {
     "period": "Friday",
     "date": "2026-12-04",
-    "high_f": 47,
+    "high_f": 50,
     "would_rank": {
-     "value_f": 47,
-     "warm_rank": 45,
-     "cool_rank": 104,
+     "value_f": 50,
+     "warm_rank": 29,
+     "cool_rank": 121,
      "years": 153,
      "first_year": 1874,
      "tied_years": [
-      1875,
-      1883,
-      1937,
-      1950,
-      2003
+      1910,
+      1918,
+      1967,
+      1977
      ],
      "standing": "warm",
-     "notable": false,
+     "notable": true,
      "since": 2023,
      "record": false,
-     "phrase": "typical for December 4"
+     "phrase": "29th warmest December 4 high (tied) of 153 since 1874, warmest since 2023"
     }
    },
    {
@@ -151,18 +122,25 @@
    {
     "period": "Sunday",
     "date": "2026-12-06",
-    "high_f": 41,
+    "high_f": 39,
     "would_rank": {
-     "value_f": 41,
-     "warm_rank": 76,
-     "cool_rank": 74,
+     "value_f": 39,
+     "warm_rank": 92,
+     "cool_rank": 51,
      "years": 153,
      "first_year": 1874,
      "tied_years": [
-      1886,
-      1942,
-      1993,
-      1999
+      1890,
+      1908,
+      1914,
+      1921,
+      1947,
+      1957,
+      1971,
+      1989,
+      1990,
+      1996,
+      2006
      ],
      "standing": "cool",
      "notable": false,
@@ -204,20 +182,18 @@
    {
     "period": "Tuesday",
     "date": "2026-12-08",
-    "high_f": 35,
+    "high_f": 36,
     "would_rank": {
-     "value_f": 35,
-     "warm_rank": 113,
-     "cool_rank": 35,
+     "value_f": 36,
+     "warm_rank": 109,
+     "cool_rank": 41,
      "years": 153,
      "first_year": 1874,
      "tied_years": [
-      1880,
-      1890,
-      1925,
-      1955,
-      1982,
-      1998
+      1901,
+      1931,
+      1985,
+      1986
      ],
      "standing": "cool",
      "notable": false,
@@ -282,7 +258,7 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-04T05:51:33Z",
+  "issued_utc": "2026-12-04T06:31:27Z",
   "grid": "SLC/98,176",
   "periods": [
    {
@@ -291,26 +267,26 @@
     "is_daytime": false,
     "temp_f": 41,
     "temp_c": 5.0,
-    "precip_chance_pct": 83,
+    "precip_chance_pct": 84,
     "short_forecast": "Light Rain"
    },
    {
     "name": "Friday",
     "start": "2026-12-04T06:00:00-07:00",
     "is_daytime": true,
-    "temp_f": 47,
-    "temp_c": 8.33,
-    "precip_chance_pct": 98,
-    "short_forecast": "Light Rain"
+    "temp_f": 50,
+    "temp_c": 10.0,
+    "precip_chance_pct": 84,
+    "short_forecast": "Light Rain then Rain And Snow Likely"
    },
    {
     "name": "Friday Night",
     "start": "2026-12-04T18:00:00-07:00",
     "is_daytime": false,
-    "temp_f": 31,
-    "temp_c": -0.56,
-    "precip_chance_pct": 86,
-    "short_forecast": "Rain And Snow"
+    "temp_f": 32,
+    "temp_c": 0.0,
+    "precip_chance_pct": 69,
+    "short_forecast": "Rain And Snow Likely"
    },
    {
     "name": "Saturday",
@@ -318,25 +294,25 @@
     "is_daytime": true,
     "temp_f": 39,
     "temp_c": 3.89,
-    "precip_chance_pct": 98,
-    "short_forecast": "Light Snow"
+    "precip_chance_pct": 88,
+    "short_forecast": "Rain And Snow"
    },
    {
     "name": "Saturday Night",
     "start": "2026-12-05T18:00:00-07:00",
     "is_daytime": false,
-    "temp_f": 27,
-    "temp_c": -2.78,
-    "precip_chance_pct": 70,
+    "temp_f": 28,
+    "temp_c": -2.22,
+    "precip_chance_pct": 68,
     "short_forecast": "Rain And Snow Likely"
    },
    {
     "name": "Sunday",
     "start": "2026-12-06T06:00:00-07:00",
     "is_daytime": true,
-    "temp_f": 41,
-    "temp_c": 5.0,
-    "precip_chance_pct": 9,
+    "temp_f": 39,
+    "temp_c": 3.89,
+    "precip_chance_pct": 7,
     "short_forecast": "Partly Sunny"
    },
    {
@@ -345,8 +321,8 @@
     "is_daytime": false,
     "temp_f": 23,
     "temp_c": -5.0,
-    "precip_chance_pct": 15,
-    "short_forecast": "Mostly Cloudy then Slight Chance Light Snow"
+    "precip_chance_pct": 11,
+    "short_forecast": "Mostly Cloudy"
    },
    {
     "name": "Monday",
@@ -354,25 +330,25 @@
     "is_daytime": true,
     "temp_f": 38,
     "temp_c": 3.33,
-    "precip_chance_pct": 15,
-    "short_forecast": "Slight Chance Light Snow then Partly Sunny"
+    "precip_chance_pct": 16,
+    "short_forecast": "Partly Sunny then Slight Chance Light Snow"
    },
    {
     "name": "Monday Night",
     "start": "2026-12-07T18:00:00-07:00",
     "is_daytime": false,
-    "temp_f": 23,
-    "temp_c": -5.0,
-    "precip_chance_pct": 14,
-    "short_forecast": "Mostly Cloudy"
+    "temp_f": 24,
+    "temp_c": -4.44,
+    "precip_chance_pct": 16,
+    "short_forecast": "Slight Chance Light Snow then Mostly Cloudy"
    },
    {
     "name": "Tuesday",
     "start": "2026-12-08T06:00:00-07:00",
     "is_daytime": true,
-    "temp_f": 35,
-    "temp_c": 1.67,
-    "precip_chance_pct": 3,
+    "temp_f": 36,
+    "temp_c": 2.22,
+    "precip_chance_pct": 9,
     "short_forecast": "Partly Sunny"
    },
    {
@@ -381,7 +357,7 @@
     "is_daytime": false,
     "temp_f": 22,
     "temp_c": -5.56,
-    "precip_chance_pct": 9,
+    "precip_chance_pct": 10,
     "short_forecast": "Mostly Cloudy"
    },
    {
@@ -390,8 +366,8 @@
     "is_daytime": true,
     "temp_f": 39,
     "temp_c": 3.89,
-    "precip_chance_pct": 17,
-    "short_forecast": "Partly Sunny then Slight Chance Light Snow"
+    "precip_chance_pct": 10,
+    "short_forecast": "Partly Sunny"
    },
    {
     "name": "Wednesday Night",
@@ -399,8 +375,8 @@
     "is_daytime": false,
     "temp_f": 24,
     "temp_c": -4.44,
-    "precip_chance_pct": 17,
-    "short_forecast": "Slight Chance Light Snow then Mostly Cloudy"
+    "precip_chance_pct": 10,
+    "short_forecast": "Mostly Cloudy"
    },
    {
     "name": "Thursday",
@@ -408,21 +384,14 @@
     "is_daytime": true,
     "temp_f": 43,
     "temp_c": 6.11,
-    "precip_chance_pct": 36,
-    "short_forecast": "Partly Sunny then Chance Rain And Snow"
+    "precip_chance_pct": 23,
+    "short_forecast": "Partly Sunny then Slight Chance Rain And Snow"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-03T21:01:22Z",
+  "issued_utc": "2026-12-04T05:51:33Z",
   "hours": [
-   {
-    "start": "2026-12-03T23:00:00-07:00",
-    "temp_f": 46,
-    "temp_c": 7.78,
-    "precip_chance_pct": 50,
-    "short_forecast": "Chance Light Rain"
-   },
    {
     "start": "2026-12-04T00:00:00-07:00",
     "temp_f": 45,
@@ -751,6 +720,13 @@
     "temp_c": 0.0,
     "precip_chance_pct": 70,
     "short_forecast": "Light Snow Likely"
+   },
+   {
+    "start": "2026-12-05T23:00:00-07:00",
+    "temp_f": 31,
+    "temp_c": -0.56,
+    "precip_chance_pct": 27,
+    "short_forecast": "Chance Light Snow"
    }
   ]
  },
