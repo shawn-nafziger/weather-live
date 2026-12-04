@@ -11,20 +11,20 @@
   "lon": -95.3607,
   "history": "Same site as the official Houston record"
  },
- "as_of_utc": "2026-12-04T00:07:58Z",
+ "as_of_utc": "2026-12-04T01:08:07Z",
  "now": {
-  "time_utc": "2026-12-03T23:35:00Z",
-  "temp_c": 26,
-  "temp_f": 78.8,
-  "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 22,
-  "humidity_pct": 78.64,
-  "wind_kmh": 18.5,
-  "description": "Mostly Cloudy"
+  "time_utc": "2026-12-04T00:26:00Z",
+  "temp_c": 25,
+  "temp_f": 77.0,
+  "precision": "tenths of a degree",
+  "dewpoint_c": 22.2,
+  "humidity_pct": 84.48,
+  "wind_kmh": 18.36,
+  "description": "Rain"
  },
  "today_so_far": {
   "date_local": "2026-12-03",
-  "readings": 13,
+  "readings": 14,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -116,26 +116,6 @@
    "phrase": "already the 17th warmest December 3 high (tied) of 132 since 1891, warmest since 2021"
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-03",
-    "high_f": 81,
-    "would_rank": {
-     "value_f": 81,
-     "warm_rank": 8,
-     "cool_rank": 124,
-     "years": 132,
-     "first_year": 1891,
-     "tied_years": [
-      1998
-     ],
-     "standing": "warm",
-     "notable": true,
-     "since": 2021,
-     "record": false,
-     "phrase": "8th warmest December 3 high (tied) of 132 since 1891, warmest since 2021"
-    }
-   },
    {
     "period": "Friday",
     "date": "2026-12-04",
@@ -274,22 +254,34 @@
      "record": false,
      "phrase": "27th coolest December 9 high (tied) of 133 since 1892, coolest since 2018"
     }
+   },
+   {
+    "period": "Thursday",
+    "date": "2026-12-10",
+    "high_f": 61,
+    "would_rank": {
+     "value_f": 61,
+     "warm_rank": 77,
+     "cool_rank": 55,
+     "years": 133,
+     "first_year": 1891,
+     "tied_years": [
+      1912,
+      1964
+     ],
+     "standing": "cool",
+     "notable": false,
+     "since": 2023,
+     "record": false,
+     "phrase": "typical for December 10"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-03T20:36:17Z",
+  "issued_utc": "2026-12-04T00:20:27Z",
   "grid": "HGX/63,104",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-03T14:00:00-06:00",
-    "is_daytime": true,
-    "temp_f": 81,
-    "temp_c": 27.22,
-    "precip_chance_pct": 75,
-    "short_forecast": "Showers And Thunderstorms"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-03T18:00:00-06:00",
@@ -406,19 +398,21 @@
     "temp_c": 6.11,
     "precip_chance_pct": 14,
     "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "name": "Thursday",
+    "start": "2026-12-10T06:00:00-06:00",
+    "is_daytime": true,
+    "temp_f": 61,
+    "temp_c": 16.11,
+    "precip_chance_pct": 6,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-03T20:36:17Z",
+  "issued_utc": "2026-12-04T00:20:27Z",
   "hours": [
-   {
-    "start": "2026-12-03T18:00:00-06:00",
-    "temp_f": 76,
-    "temp_c": 24.44,
-    "precip_chance_pct": 65,
-    "short_forecast": "Showers And Thunderstorms Likely"
-   },
    {
     "start": "2026-12-03T19:00:00-06:00",
     "temp_f": 75,
@@ -747,6 +741,13 @@
     "temp_c": 25.56,
     "precip_chance_pct": 96,
     "short_forecast": "Showers And Thunderstorms"
+   },
+   {
+    "start": "2026-12-05T18:00:00-06:00",
+    "temp_f": 76,
+    "temp_c": 24.44,
+    "precip_chance_pct": 78,
+    "short_forecast": "Rain Showers"
    }
   ]
  },
