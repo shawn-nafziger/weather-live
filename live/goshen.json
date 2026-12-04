@@ -11,9 +11,9 @@
   "lon": -85.7867,
   "history": "Provisional: Goshen Municipal Airport. The long record (GOSHEN 3SW) is a once-a-day volunteer station, so today's readings and the record come from different stations (question D2)"
  },
- "as_of_utc": "2026-12-04T04:08:01Z",
+ "as_of_utc": "2026-12-04T05:07:53Z",
  "now": {
-  "time_utc": "2026-12-04T03:35:00Z",
+  "time_utc": "2026-12-04T04:10:00Z",
   "temp_c": 7,
   "temp_f": 44.6,
   "precision": "nearest whole \u00b0C",
@@ -23,17 +23,11 @@
   "description": "Fog/Mist"
  },
  "today_so_far": {
-  "date_local": "2026-12-03",
-  "readings": 15,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 13.9,
-  "high_f": 57.0,
-  "high_time_utc": "2026-12-03T19:53:00Z",
-  "low_c": 6.1,
-  "low_f": 43.0,
-  "low_time_utc": "2026-12-04T01:53:00Z"
+  "date_local": "2026-12-04",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "GOSHEN 3SW (COOP 123418)",
@@ -87,13 +81,13 @@
   "grid": "IWX/45,57",
   "periods": [
    {
-    "name": "Tonight",
-    "start": "2026-12-03T23:00:00-05:00",
+    "name": "Overnight",
+    "start": "2026-12-04T00:00:00-05:00",
     "is_daytime": false,
     "temp_f": 43,
     "temp_c": 6.11,
     "precip_chance_pct": 39,
-    "short_forecast": "Cloudy then Chance Light Rain"
+    "short_forecast": "Chance Light Rain"
    },
    {
     "name": "Friday",
@@ -217,13 +211,6 @@
  "hourly": {
   "issued_utc": "2026-12-04T03:14:49Z",
   "hours": [
-   {
-    "start": "2026-12-03T23:00:00-05:00",
-    "temp_f": 44,
-    "temp_c": 6.67,
-    "precip_chance_pct": 0,
-    "short_forecast": "Cloudy"
-   },
    {
     "start": "2026-12-04T00:00:00-05:00",
     "temp_f": 44,
@@ -550,6 +537,13 @@
     "start": "2026-12-05T22:00:00-05:00",
     "temp_f": 48,
     "temp_c": 8.89,
+    "precip_chance_pct": 2,
+    "short_forecast": "Cloudy"
+   },
+   {
+    "start": "2026-12-05T23:00:00-05:00",
+    "temp_f": 47,
+    "temp_c": 8.33,
     "precip_chance_pct": 2,
     "short_forecast": "Cloudy"
    }
