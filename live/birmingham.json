@@ -11,9 +11,9 @@
   "lon": -86.745,
   "history": "Same site as the official Birmingham record"
  },
- "as_of_utc": "2026-12-04T11:07:58Z",
+ "as_of_utc": "2026-12-04T12:07:55Z",
  "now": {
-  "time_utc": "2026-12-04T10:50:00Z",
+  "time_utc": "2026-12-04T11:50:00Z",
   "temp_c": 19,
   "temp_f": 66.2,
   "precision": "nearest whole \u00b0C",
@@ -24,7 +24,7 @@
  },
  "today_so_far": {
   "date_local": "2026-12-04",
-  "readings": 4,
+  "readings": 5,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -41,47 +41,49 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-02",
-   "is_yesterday": false,
+   "date": "2026-12-03",
+   "is_yesterday": true,
    "high_f": 68,
-   "low_f": 37,
+   "low_f": 41,
    "high_rank": {
     "value_f": 68,
-    "warm_rank": 24,
-    "cool_rank": 106,
+    "warm_rank": 27,
+    "cool_rank": 102,
     "years": 132,
     "first_year": 1895,
     "tied_years": [
-     1902,
-     1933,
-     2001
+     1925,
+     1926,
+     1983,
+     1993
     ],
     "standing": "warm",
-    "notable": true,
-    "since": 2023,
+    "notable": false,
+    "since": 2022,
     "record": false,
-    "phrase": "24th warmest December 2 high (tied) of 132 since 1895, warmest since 2023"
+    "phrase": "typical for December 3"
    },
    "low_rank": {
-    "value_f": 37,
-    "warm_rank": 63,
-    "cool_rank": 67,
+    "value_f": 41,
+    "warm_rank": 53,
+    "cool_rank": 76,
     "years": 131,
     "first_year": 1896,
     "tied_years": [
-     1898,
-     1978
+     1952,
+     1958,
+     2001
     ],
     "standing": "warm",
     "notable": false,
     "since": 2023,
     "record": false,
-    "phrase": "typical for December 2"
+    "phrase": "typical for December 3"
    }
   },
   "forecast_highs": [
    {
-    "period": "Friday",
+    "period": "Today",
     "date": "2026-12-04",
     "high_f": 75,
     "would_rank": {
@@ -237,20 +239,11 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-04T06:26:09Z",
+  "issued_utc": "2026-12-04T11:06:27Z",
   "grid": "BMX/61,87",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-04T05:00:00-06:00",
-    "is_daytime": false,
-    "temp_f": 59,
-    "temp_c": 15.0,
-    "precip_chance_pct": 73,
-    "short_forecast": "Showers And Thunderstorms Likely"
-   },
-   {
-    "name": "Friday",
+    "name": "Today",
     "start": "2026-12-04T06:00:00-06:00",
     "is_daytime": true,
     "temp_f": 75,
@@ -259,7 +252,7 @@
     "short_forecast": "Showers And Thunderstorms"
    },
    {
-    "name": "Friday Night",
+    "name": "Tonight",
     "start": "2026-12-04T18:00:00-06:00",
     "is_daytime": false,
     "temp_f": 65,
@@ -365,19 +358,21 @@
     "temp_c": 13.33,
     "precip_chance_pct": 22,
     "short_forecast": "Slight Chance Light Rain then Partly Sunny"
+   },
+   {
+    "name": "Thursday Night",
+    "start": "2026-12-10T18:00:00-06:00",
+    "is_daytime": false,
+    "temp_f": 37,
+    "temp_c": 2.78,
+    "precip_chance_pct": 8,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-04T06:26:09Z",
+  "issued_utc": "2026-12-04T11:06:27Z",
   "hours": [
-   {
-    "start": "2026-12-04T05:00:00-06:00",
-    "temp_f": 64,
-    "temp_c": 17.78,
-    "precip_chance_pct": 73,
-    "short_forecast": "Showers And Thunderstorms Likely"
-   },
    {
     "start": "2026-12-04T06:00:00-06:00",
     "temp_f": 64,
@@ -702,6 +697,13 @@
    },
    {
     "start": "2026-12-06T04:00:00-06:00",
+    "temp_f": 65,
+    "temp_c": 18.33,
+    "precip_chance_pct": 18,
+    "short_forecast": "Slight Chance Light Rain"
+   },
+   {
+    "start": "2026-12-06T05:00:00-06:00",
     "temp_f": 65,
     "temp_c": 18.33,
     "precip_chance_pct": 18,

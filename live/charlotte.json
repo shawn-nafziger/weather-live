@@ -11,26 +11,26 @@
   "lon": -80.9614,
   "history": "Same site as the official Charlotte record"
  },
- "as_of_utc": "2026-12-04T11:07:58Z",
+ "as_of_utc": "2026-12-04T12:07:55Z",
  "now": {
-  "time_utc": "2026-12-04T10:50:00Z",
+  "time_utc": "2026-12-04T11:50:00Z",
   "temp_c": 11,
   "temp_f": 51.8,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 8,
   "humidity_pct": 81.75,
-  "wind_kmh": 0,
+  "wind_kmh": 5.54,
   "description": "Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-04",
-  "readings": 7,
+  "readings": 11,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 10.6,
-  "high_f": 51.1,
-  "high_time_utc": "2026-12-04T05:52:00Z",
+  "high_c": 11.1,
+  "high_f": 52.0,
+  "high_time_utc": "2026-12-04T11:13:00Z",
   "low_c": 8.9,
   "low_f": 48.0,
   "low_time_utc": "2026-12-04T07:52:00Z"
@@ -41,53 +41,57 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-02",
-   "is_yesterday": false,
-   "high_f": 61,
-   "low_f": 32,
+   "date": "2026-12-03",
+   "is_yesterday": true,
+   "high_f": 66,
+   "low_f": 34,
    "high_rank": {
-    "value_f": 61,
-    "warm_rank": 32,
-    "cool_rank": 114,
+    "value_f": 66,
+    "warm_rank": 22,
+    "cool_rank": 120,
     "years": 149,
     "first_year": 1878,
     "tied_years": [
-     1895,
+     1879,
+     1925,
      1947,
-     1972,
-     2013
+     1955,
+     1964,
+     1973,
+     1988,
+     1995
     ],
     "standing": "warm",
-    "notable": false,
+    "notable": true,
     "since": 2023,
     "record": false,
-    "phrase": "typical for December 2"
+    "phrase": "22nd warmest December 3 high (tied) of 149 since 1878, warmest since 2023"
    },
    "low_rank": {
-    "value_f": 32,
-    "warm_rank": 90,
-    "cool_rank": 53,
+    "value_f": 34,
+    "warm_rank": 83,
+    "cool_rank": 60,
     "years": 149,
     "first_year": 1878,
     "tied_years": [
-     1882,
-     1948,
+     1918,
+     1926,
+     1931,
      1952,
-     1957,
-     1959,
-     1992,
-     2016
+     1965,
+     1977,
+     2003
     ],
     "standing": "cool",
     "notable": false,
-    "since": 2024,
+    "since": 2025,
     "record": false,
-    "phrase": "typical for December 2"
+    "phrase": "typical for December 3"
    }
   },
   "forecast_highs": [
    {
-    "period": "Friday",
+    "period": "Today",
     "date": "2026-12-04",
     "high_f": 68,
     "would_rank": {
@@ -251,16 +255,7 @@
   "grid": "GSP/115,64",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-04T05:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 47,
-    "temp_c": 8.33,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
-   {
-    "name": "Friday",
+    "name": "Today",
     "start": "2026-12-04T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 68,
@@ -269,7 +264,7 @@
     "short_forecast": "Light Rain Likely"
    },
    {
-    "name": "Friday Night",
+    "name": "Tonight",
     "start": "2026-12-04T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 60,
@@ -375,19 +370,21 @@
     "temp_c": 13.33,
     "precip_chance_pct": 74,
     "short_forecast": "Light Rain Likely"
+   },
+   {
+    "name": "Thursday Night",
+    "start": "2026-12-10T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 39,
+    "temp_c": 3.89,
+    "precip_chance_pct": 39,
+    "short_forecast": "Chance Light Rain"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-04T10:09:05Z",
   "hours": [
-   {
-    "start": "2026-12-04T06:00:00-05:00",
-    "temp_f": 49,
-    "temp_c": 9.44,
-    "precip_chance_pct": 0,
-    "short_forecast": "Patchy Fog"
-   },
    {
     "start": "2026-12-04T07:00:00-05:00",
     "temp_f": 50,
@@ -712,6 +709,13 @@
    },
    {
     "start": "2026-12-06T05:00:00-05:00",
+    "temp_f": 56,
+    "temp_c": 13.33,
+    "precip_chance_pct": 1,
+    "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2026-12-06T06:00:00-05:00",
     "temp_f": 56,
     "temp_c": 13.33,
     "precip_chance_pct": 1,

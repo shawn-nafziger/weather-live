@@ -11,9 +11,9 @@
   "lon": -82.5403,
   "history": "Same site as the official Tampa record"
  },
- "as_of_utc": "2026-12-04T11:07:58Z",
+ "as_of_utc": "2026-12-04T12:07:55Z",
  "now": {
-  "time_utc": "2026-12-04T10:50:00Z",
+  "time_utc": "2026-12-04T11:55:00Z",
   "temp_c": 24,
   "temp_f": 75.2,
   "precision": "nearest whole \u00b0C",
@@ -24,7 +24,7 @@
  },
  "today_so_far": {
   "date_local": "2026-12-04",
-  "readings": 7,
+  "readings": 9,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -41,60 +41,47 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-02",
-   "is_yesterday": false,
-   "high_f": 80,
-   "low_f": 67,
+   "date": "2026-12-03",
+   "is_yesterday": true,
+   "high_f": 84,
+   "low_f": 69,
    "high_rank": {
-    "value_f": 80,
-    "warm_rank": 18,
-    "cool_rank": 107,
+    "value_f": 84,
+    "warm_rank": 2,
+    "cool_rank": 133,
     "years": 137,
     "first_year": 1890,
     "tied_years": [
-     1893,
-     1902,
-     1927,
-     1929,
-     1958,
-     1961,
-     1967,
-     1968,
-     1970,
      1978,
-     1994,
-     2017,
-     2018
+     1982,
+     1998
     ],
     "standing": "warm",
     "notable": true,
-    "since": 2025,
+    "since": 1998,
     "record": false,
-    "phrase": "18th warmest December 2 high (tied) of 137 since 1890, warmest since 2025"
+    "phrase": "2nd warmest December 3 high (tied) of 137 since 1890, warmest since 1998"
    },
    "low_rank": {
-    "value_f": 67,
-    "warm_rank": 11,
-    "cool_rank": 122,
+    "value_f": 69,
+    "warm_rank": 6,
+    "cool_rank": 130,
     "years": 137,
     "first_year": 1890,
     "tied_years": [
-     1905,
-     1912,
-     1921,
-     1928,
-     1986
+     1941,
+     1978
     ],
     "standing": "warm",
     "notable": true,
-    "since": 2025,
+    "since": 2023,
     "record": false,
-    "phrase": "11th warmest December 2 low (tied) of 137 since 1890, warmest since 2025"
+    "phrase": "6th warmest December 3 low (tied) of 137 since 1890, warmest since 2023"
    }
   },
   "forecast_highs": [
    {
-    "period": "Friday",
+    "period": "Today",
     "date": "2026-12-04",
     "high_f": 84,
     "would_rank": {
@@ -272,16 +259,7 @@
   "grid": "TBW/68,98",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-04T03:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 72,
-    "temp_c": 22.22,
-    "precip_chance_pct": 2,
-    "short_forecast": "Patchy Fog"
-   },
-   {
-    "name": "Friday",
+    "name": "Today",
     "start": "2026-12-04T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 84,
@@ -290,7 +268,7 @@
     "short_forecast": "Patchy Fog then Slight Chance Showers And Thunderstorms"
    },
    {
-    "name": "Friday Night",
+    "name": "Tonight",
     "start": "2026-12-04T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 72,
@@ -396,19 +374,21 @@
     "temp_c": 25.56,
     "precip_chance_pct": 31,
     "short_forecast": "Scattered Rain Showers"
+   },
+   {
+    "name": "Thursday Night",
+    "start": "2026-12-10T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 65,
+    "temp_c": 18.33,
+    "precip_chance_pct": 31,
+    "short_forecast": "Scattered Rain Showers"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-04T07:28:03Z",
   "hours": [
-   {
-    "start": "2026-12-04T06:00:00-05:00",
-    "temp_f": 72,
-    "temp_c": 22.22,
-    "precip_chance_pct": 2,
-    "short_forecast": "Patchy Fog"
-   },
    {
     "start": "2026-12-04T07:00:00-05:00",
     "temp_f": 72,
@@ -733,6 +713,13 @@
    },
    {
     "start": "2026-12-06T05:00:00-05:00",
+    "temp_f": 72,
+    "temp_c": 22.22,
+    "precip_chance_pct": 1,
+    "short_forecast": "Patchy Fog"
+   },
+   {
+    "start": "2026-12-06T06:00:00-05:00",
     "temp_f": 72,
     "temp_c": 22.22,
     "precip_chance_pct": 1,

@@ -11,20 +11,20 @@
   "lon": -84.6723,
   "history": "Same site as the official Cincinnati record"
  },
- "as_of_utc": "2026-12-04T11:07:58Z",
+ "as_of_utc": "2026-12-04T12:07:55Z",
  "now": {
-  "time_utc": "2026-12-04T10:50:00Z",
+  "time_utc": "2026-12-04T11:55:00Z",
   "temp_c": 11,
   "temp_f": 51.8,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 9,
   "humidity_pct": 87.48,
-  "wind_kmh": 20.38,
-  "description": "Light Rain"
+  "wind_kmh": 22.21,
+  "description": "Rain and Fog/Mist"
  },
  "today_so_far": {
   "date_local": "2026-12-04",
-  "readings": 5,
+  "readings": 7,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -41,56 +41,47 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-02",
-   "is_yesterday": false,
-   "high_f": 59,
-   "low_f": 33,
+   "date": "2026-12-03",
+   "is_yesterday": true,
+   "high_f": 63,
+   "low_f": 43,
    "high_rank": {
-    "value_f": 59,
-    "warm_rank": 21,
-    "cool_rank": 133,
+    "value_f": 63,
+    "warm_rank": 8,
+    "cool_rank": 146,
     "years": 155,
     "first_year": 1872,
     "tied_years": [
-     2012,
-     2022
+     1956,
+     2001
     ],
     "standing": "warm",
     "notable": true,
-    "since": 2022,
+    "since": 2012,
     "record": false,
-    "phrase": "21st warmest December 2 high (tied) of 155 since 1872, warmest since 2022"
+    "phrase": "8th warmest December 3 high (tied) of 155 since 1872, warmest since 2012"
    },
    "low_rank": {
-    "value_f": 33,
-    "warm_rank": 51,
-    "cool_rank": 93,
+    "value_f": 43,
+    "warm_rank": 18,
+    "cool_rank": 135,
     "years": 155,
     "first_year": 1872,
     "tied_years": [
-     1884,
-     1885,
-     1899,
-     1905,
-     1911,
-     1936,
-     1939,
-     1957,
-     1972,
-     1984,
-     1994,
-     2019
+     1874,
+     1881,
+     1914
     ],
     "standing": "warm",
-    "notable": false,
-    "since": 2023,
+    "notable": true,
+    "since": 2012,
     "record": false,
-    "phrase": "typical for December 2"
+    "phrase": "18th warmest December 3 low (tied) of 155 since 1872, warmest since 2012"
    }
   },
   "forecast_highs": [
    {
-    "period": "Friday",
+    "period": "Today",
     "date": "2026-12-04",
     "high_f": 66,
     "would_rank": {
@@ -247,17 +238,8 @@
   "grid": "ILN/30,35",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-04T04:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 47,
-    "temp_c": 8.33,
-    "precip_chance_pct": 95,
-    "short_forecast": "Rain Showers"
-   },
-   {
-    "name": "Friday",
-    "start": "2026-12-04T06:00:00-05:00",
+    "name": "Today",
+    "start": "2026-12-04T07:00:00-05:00",
     "is_daytime": true,
     "temp_f": 66,
     "temp_c": 18.89,
@@ -265,7 +247,7 @@
     "short_forecast": "Showers And Thunderstorms"
    },
    {
-    "name": "Friday Night",
+    "name": "Tonight",
     "start": "2026-12-04T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 54,
@@ -371,19 +353,21 @@
     "temp_c": 7.78,
     "precip_chance_pct": 37,
     "short_forecast": "Chance Light Rain"
+   },
+   {
+    "name": "Thursday Night",
+    "start": "2026-12-10T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 34,
+    "temp_c": 1.11,
+    "precip_chance_pct": 20,
+    "short_forecast": "Slight Chance Light Rain then Mostly Cloudy"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-04T09:00:34Z",
   "hours": [
-   {
-    "start": "2026-12-04T06:00:00-05:00",
-    "temp_f": 49,
-    "temp_c": 9.44,
-    "precip_chance_pct": 95,
-    "short_forecast": "Rain Showers"
-   },
    {
     "start": "2026-12-04T07:00:00-05:00",
     "temp_f": 49,
@@ -710,6 +694,13 @@
     "start": "2026-12-06T05:00:00-05:00",
     "temp_f": 51,
     "temp_c": 10.56,
+    "precip_chance_pct": 5,
+    "short_forecast": "Cloudy"
+   },
+   {
+    "start": "2026-12-06T06:00:00-05:00",
+    "temp_f": 52,
+    "temp_c": 11.11,
     "precip_chance_pct": 5,
     "short_forecast": "Cloudy"
    }

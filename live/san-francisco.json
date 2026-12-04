@@ -11,20 +11,20 @@
   "lon": -122.3656,
   "history": "About 18 km from the official San Francisco record's site, so today and the forecast aren't ranked against it"
  },
- "as_of_utc": "2026-12-04T11:07:58Z",
+ "as_of_utc": "2026-12-04T12:07:55Z",
  "now": {
-  "time_utc": "2026-12-04T10:50:00Z",
+  "time_utc": "2026-12-04T11:25:00Z",
   "temp_c": 11,
   "temp_f": 51.8,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 7,
   "humidity_pct": 76.36,
   "wind_kmh": null,
-  "description": "Mostly Clear"
+  "description": "Haze"
  },
  "today_so_far": {
   "date_local": "2026-12-04",
-  "readings": 1,
+  "readings": 2,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -41,41 +41,52 @@
   "available": true,
   "rank_today": false,
   "latest_final": {
-   "date": "2026-12-02",
-   "is_yesterday": false,
-   "high_f": 65,
-   "low_f": 52,
+   "date": "2026-12-03",
+   "is_yesterday": true,
+   "high_f": 59,
+   "low_f": 51,
    "high_rank": {
-    "value_f": 65,
-    "warm_rank": 6,
-    "cool_rank": 75,
+    "value_f": 59,
+    "warm_rank": 34,
+    "cool_rank": 39,
     "years": 81,
     "first_year": 1945,
     "tied_years": [
-     1975
+     1976,
+     1978,
+     1989,
+     1992,
+     1994,
+     1999,
+     2008,
+     2012,
+     2015
     ],
     "standing": "warm",
-    "notable": true,
-    "since": 2020,
+    "notable": false,
+    "since": 2025,
     "record": false,
-    "phrase": "6th warmest December 2 high (tied) of 81 since 1945, warmest since 2020"
+    "phrase": "typical for December 3"
    },
    "low_rank": {
-    "value_f": 52,
-    "warm_rank": 7,
-    "cool_rank": 72,
+    "value_f": 51,
+    "warm_rank": 8,
+    "cool_rank": 68,
     "years": 81,
     "first_year": 1945,
     "tied_years": [
      1954,
+     1967,
+     1977,
      1983,
-     2003
+     1985,
+     2021
     ],
     "standing": "warm",
     "notable": true,
     "since": 2023,
     "record": false,
-    "phrase": "7th warmest December 2 low (tied) of 81 since 1945, warmest since 2023"
+    "phrase": "8th warmest December 3 low (tied) of 81 since 1945, warmest since 2023"
    }
   },
   "note": "Today's readings come from a different station than this record, so today and the forecast aren't ranked against it."
@@ -215,13 +226,6 @@
  "hourly": {
   "issued_utc": "2026-12-04T09:36:49Z",
   "hours": [
-   {
-    "start": "2026-12-04T03:00:00-08:00",
-    "temp_f": 50,
-    "temp_c": 10.0,
-    "precip_chance_pct": 13,
-    "short_forecast": "Partly Cloudy"
-   },
    {
     "start": "2026-12-04T04:00:00-08:00",
     "temp_f": 50,
@@ -548,6 +552,13 @@
     "start": "2026-12-06T02:00:00-08:00",
     "temp_f": 48,
     "temp_c": 8.89,
+    "precip_chance_pct": 1,
+    "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2026-12-06T03:00:00-08:00",
+    "temp_f": 47,
+    "temp_c": 8.33,
     "precip_chance_pct": 1,
     "short_forecast": "Mostly Cloudy"
    }

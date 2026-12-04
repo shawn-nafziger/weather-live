@@ -11,26 +11,26 @@
   "lon": -86.6892,
   "history": "Same site as the official Nashville record"
  },
- "as_of_utc": "2026-12-04T11:07:58Z",
+ "as_of_utc": "2026-12-04T12:07:55Z",
  "now": {
-  "time_utc": "2026-12-04T10:50:00Z",
-  "temp_c": 15,
-  "temp_f": 59.0,
+  "time_utc": "2026-12-04T11:50:00Z",
+  "temp_c": 17,
+  "temp_f": 62.6,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 14,
-  "humidity_pct": 93.75,
-  "wind_kmh": 11.12,
-  "description": "Rain and Fog/Mist"
+  "humidity_pct": 82.51,
+  "wind_kmh": 20.38,
+  "description": "Rain"
  },
  "today_so_far": {
   "date_local": "2026-12-04",
-  "readings": 7,
+  "readings": 12,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 15,
-  "high_f": 59.0,
-  "high_time_utc": "2026-12-04T09:53:00Z",
+  "high_c": 16.7,
+  "high_f": 62.1,
+  "high_time_utc": "2026-12-04T11:42:00Z",
   "low_c": 13.9,
   "low_f": 57.0,
   "low_time_utc": "2026-12-04T07:53:00Z"
@@ -41,55 +41,50 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-02",
-   "is_yesterday": false,
-   "high_f": 65,
-   "low_f": 36,
+   "date": "2026-12-03",
+   "is_yesterday": true,
+   "high_f": 64,
+   "low_f": 42,
    "high_rank": {
-    "value_f": 65,
-    "warm_rank": 22,
-    "cool_rank": 132,
+    "value_f": 64,
+    "warm_rank": 23,
+    "cool_rank": 127,
     "years": 154,
     "first_year": 1873,
     "tied_years": [
-     1932
+     1922,
+     1926,
+     1932,
+     1950,
+     1990
     ],
     "standing": "warm",
     "notable": true,
     "since": 2021,
     "record": false,
-    "phrase": "22nd warmest December 2 high (tied) of 154 since 1873, warmest since 2021"
+    "phrase": "23rd warmest December 3 high (tied) of 154 since 1873, warmest since 2021"
    },
    "low_rank": {
-    "value_f": 36,
-    "warm_rank": 57,
-    "cool_rank": 86,
+    "value_f": 42,
+    "warm_rank": 49,
+    "cool_rank": 103,
     "years": 154,
     "first_year": 1873,
     "tied_years": [
-     1887,
-     1888,
-     1890,
-     1905,
-     1906,
-     1911,
-     1920,
-     1927,
-     1951,
-     1973,
-     1984,
-     1998
+     1881,
+     1965,
+     1977
     ],
     "standing": "warm",
     "notable": false,
-    "since": 2023,
+    "since": 2021,
     "record": false,
-    "phrase": "typical for December 2"
+    "phrase": "typical for December 3"
    }
   },
   "forecast_highs": [
    {
-    "period": "Friday",
+    "period": "Today",
     "date": "2026-12-04",
     "high_f": 74,
     "would_rank": {
@@ -248,16 +243,7 @@
   "grid": "OHX/54,55",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-04T01:00:00-06:00",
-    "is_daytime": false,
-    "temp_f": 54,
-    "temp_c": 12.22,
-    "precip_chance_pct": 95,
-    "short_forecast": "Showers And Thunderstorms"
-   },
-   {
-    "name": "Friday",
+    "name": "Today",
     "start": "2026-12-04T06:00:00-06:00",
     "is_daytime": true,
     "temp_f": 74,
@@ -266,7 +252,7 @@
     "short_forecast": "Showers And Thunderstorms"
    },
    {
-    "name": "Friday Night",
+    "name": "Tonight",
     "start": "2026-12-04T18:00:00-06:00",
     "is_daytime": false,
     "temp_f": 57,
@@ -372,19 +358,21 @@
     "temp_c": 11.11,
     "precip_chance_pct": 24,
     "short_forecast": "Slight Chance Rain Showers then Mostly Cloudy"
+   },
+   {
+    "name": "Thursday Night",
+    "start": "2026-12-10T18:00:00-06:00",
+    "is_daytime": false,
+    "temp_f": 35,
+    "temp_c": 1.67,
+    "precip_chance_pct": 7,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-04T06:31:18Z",
   "hours": [
-   {
-    "start": "2026-12-04T05:00:00-06:00",
-    "temp_f": 60,
-    "temp_c": 15.56,
-    "precip_chance_pct": 81,
-    "short_forecast": "Showers And Thunderstorms"
-   },
    {
     "start": "2026-12-04T06:00:00-06:00",
     "temp_f": 61,
@@ -709,6 +697,13 @@
    },
    {
     "start": "2026-12-06T04:00:00-06:00",
+    "temp_f": 60,
+    "temp_c": 15.56,
+    "precip_chance_pct": 40,
+    "short_forecast": "Chance Rain Showers"
+   },
+   {
+    "start": "2026-12-06T05:00:00-06:00",
     "temp_f": 60,
     "temp_c": 15.56,
     "precip_chance_pct": 40,

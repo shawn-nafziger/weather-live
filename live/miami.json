@@ -11,20 +11,20 @@
   "lon": -80.3164,
   "history": "Same station as the official Miami record"
  },
- "as_of_utc": "2026-12-04T11:07:58Z",
+ "as_of_utc": "2026-12-04T12:07:55Z",
  "now": {
-  "time_utc": "2026-12-04T10:50:00Z",
+  "time_utc": "2026-12-04T11:55:00Z",
   "temp_c": 26,
   "temp_f": 78.8,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 23,
   "humidity_pct": 83.57,
-  "wind_kmh": 16.67,
+  "wind_kmh": 14.83,
   "description": "Partly Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-04",
-  "readings": 5,
+  "readings": 6,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -46,48 +46,46 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-02",
-   "is_yesterday": false,
-   "high_f": 85,
-   "low_f": 76,
+   "date": "2026-12-03",
+   "is_yesterday": true,
+   "high_f": 86,
+   "low_f": 75,
    "high_rank": {
-    "value_f": 85,
-    "warm_rank": 6,
-    "cool_rank": 124,
+    "value_f": 86,
+    "warm_rank": 5,
+    "cool_rank": 127,
     "years": 132,
     "first_year": 1895,
     "tied_years": [
-     1940,
-     1948,
-     1996
-    ],
-    "standing": "warm",
-    "notable": true,
-    "since": 2025,
-    "record": false,
-    "phrase": "6th warmest December 2 high (tied) of 132 since 1895, warmest since 2025"
-   },
-   "low_rank": {
-    "value_f": 76,
-    "warm_rank": 4,
-    "cool_rank": 126,
-    "years": 132,
-    "first_year": 1895,
-    "tied_years": [
-     1931,
-     1982,
-     1991
+     2007
     ],
     "standing": "warm",
     "notable": true,
     "since": 2023,
     "record": false,
-    "phrase": "4th warmest December 2 low (tied) of 132 since 1895, warmest since 2023"
+    "phrase": "5th warmest December 3 high (tied) of 132 since 1895, warmest since 2023"
+   },
+   "low_rank": {
+    "value_f": 75,
+    "warm_rank": 3,
+    "cool_rank": 127,
+    "years": 132,
+    "first_year": 1895,
+    "tied_years": [
+     1982,
+     2009,
+     2018
+    ],
+    "standing": "warm",
+    "notable": true,
+    "since": 2018,
+    "record": false,
+    "phrase": "3rd warmest December 3 low (tied) of 132 since 1895, warmest since 2018"
    }
   },
   "forecast_highs": [
    {
-    "period": "Friday",
+    "period": "Today",
     "date": "2026-12-04",
     "high_f": 85,
     "would_rank": {
@@ -239,16 +237,7 @@
   "grid": "MFL/105,51",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-04T04:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 77,
-    "temp_c": 25.0,
-    "precip_chance_pct": 6,
-    "short_forecast": "Mostly Clear"
-   },
-   {
-    "name": "Friday",
+    "name": "Today",
     "start": "2026-12-04T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 85,
@@ -257,7 +246,7 @@
     "short_forecast": "Mostly Sunny"
    },
    {
-    "name": "Friday Night",
+    "name": "Tonight",
     "start": "2026-12-04T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 77,
@@ -363,19 +352,21 @@
     "temp_c": 29.44,
     "precip_chance_pct": 16,
     "short_forecast": "Mostly Sunny then Slight Chance Rain Showers"
+   },
+   {
+    "name": "Thursday Night",
+    "start": "2026-12-10T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 72,
+    "temp_c": 22.22,
+    "precip_chance_pct": 16,
+    "short_forecast": "Slight Chance Rain Showers then Partly Cloudy"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-04T08:16:58Z",
   "hours": [
-   {
-    "start": "2026-12-04T06:00:00-05:00",
-    "temp_f": 77,
-    "temp_c": 25.0,
-    "precip_chance_pct": 5,
-    "short_forecast": "Mostly Sunny"
-   },
    {
     "start": "2026-12-04T07:00:00-05:00",
     "temp_f": 78,
@@ -704,6 +695,13 @@
     "temp_c": 25.56,
     "precip_chance_pct": 0,
     "short_forecast": "Clear"
+   },
+   {
+    "start": "2026-12-06T06:00:00-05:00",
+    "temp_f": 78,
+    "temp_c": 25.56,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },

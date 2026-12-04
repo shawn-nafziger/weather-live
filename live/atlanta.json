@@ -11,20 +11,20 @@
   "lon": -84.4269,
   "history": "Same site as the official Atlanta record"
  },
- "as_of_utc": "2026-12-04T11:07:58Z",
+ "as_of_utc": "2026-12-04T12:07:55Z",
  "now": {
-  "time_utc": "2026-12-04T10:50:00Z",
+  "time_utc": "2026-12-04T11:50:00Z",
   "temp_c": 15,
   "temp_f": 59.0,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 14,
-  "humidity_pct": 93.75,
-  "wind_kmh": 12.96,
-  "description": "Fog/Mist"
+  "dewpoint_c": 15,
+  "humidity_pct": 100,
+  "wind_kmh": 11.12,
+  "description": "Fog"
  },
  "today_so_far": {
   "date_local": "2026-12-04",
-  "readings": 6,
+  "readings": 7,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -41,52 +41,53 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-02",
-   "is_yesterday": false,
-   "high_f": 64,
-   "low_f": 42,
+   "date": "2026-12-03",
+   "is_yesterday": true,
+   "high_f": 65,
+   "low_f": 45,
    "high_rank": {
-    "value_f": 64,
+    "value_f": 65,
     "warm_rank": 28,
-    "cool_rank": 118,
+    "cool_rank": 115,
     "years": 149,
     "first_year": 1878,
     "tied_years": [
-     1902,
-     1932,
+     1890,
+     1909,
+     1933,
+     1941,
      1973,
-     2011
+     1977,
+     2022
     ],
     "standing": "warm",
     "notable": true,
     "since": 2023,
     "record": false,
-    "phrase": "28th warmest December 2 high (tied) of 149 since 1878, warmest since 2023"
+    "phrase": "28th warmest December 3 high (tied) of 149 since 1878, warmest since 2023"
    },
    "low_rank": {
-    "value_f": 42,
-    "warm_rank": 44,
-    "cool_rank": 100,
+    "value_f": 45,
+    "warm_rank": 40,
+    "cool_rank": 106,
     "years": 149,
     "first_year": 1878,
     "tied_years": [
-     1906,
-     1928,
-     1939,
-     1973,
-     1984,
-     2000
+     1923,
+     1948,
+     1962,
+     2018
     ],
     "standing": "warm",
     "notable": false,
     "since": 2023,
     "record": false,
-    "phrase": "typical for December 2"
+    "phrase": "typical for December 3"
    }
   },
   "forecast_highs": [
    {
-    "period": "Friday",
+    "period": "Today",
     "date": "2026-12-04",
     "high_f": 71,
     "would_rank": {
@@ -246,16 +247,7 @@
   "grid": "FFC/50,82",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-04T01:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 57,
-    "temp_c": 13.89,
-    "precip_chance_pct": 36,
-    "short_forecast": "Chance Rain Showers"
-   },
-   {
-    "name": "Friday",
+    "name": "Today",
     "start": "2026-12-04T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 71,
@@ -264,7 +256,7 @@
     "short_forecast": "Showers And Thunderstorms Likely"
    },
    {
-    "name": "Friday Night",
+    "name": "Tonight",
     "start": "2026-12-04T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 65,
@@ -370,19 +362,21 @@
     "temp_c": 13.33,
     "precip_chance_pct": 60,
     "short_forecast": "Rain Showers Likely"
+   },
+   {
+    "name": "Thursday Night",
+    "start": "2026-12-10T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 42,
+    "temp_c": 5.56,
+    "precip_chance_pct": 21,
+    "short_forecast": "Slight Chance Rain Showers"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-04T06:26:14Z",
   "hours": [
-   {
-    "start": "2026-12-04T06:00:00-05:00",
-    "temp_f": 59,
-    "temp_c": 15.0,
-    "precip_chance_pct": 34,
-    "short_forecast": "Chance Rain Showers"
-   },
    {
     "start": "2026-12-04T07:00:00-05:00",
     "temp_f": 59,
@@ -707,6 +701,13 @@
    },
    {
     "start": "2026-12-06T05:00:00-05:00",
+    "temp_f": 61,
+    "temp_c": 16.11,
+    "precip_chance_pct": 4,
+    "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2026-12-06T06:00:00-05:00",
     "temp_f": 61,
     "temp_c": 16.11,
     "precip_chance_pct": 4,

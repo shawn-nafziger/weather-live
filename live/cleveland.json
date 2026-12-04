@@ -11,9 +11,9 @@
   "lon": -81.8519,
   "history": "Same site as the official Cleveland record"
  },
- "as_of_utc": "2026-12-04T11:07:58Z",
+ "as_of_utc": "2026-12-04T12:07:55Z",
  "now": {
-  "time_utc": "2026-12-04T10:50:00Z",
+  "time_utc": "2026-12-04T11:50:00Z",
   "temp_c": 9,
   "temp_f": 48.2,
   "precision": "nearest whole \u00b0C",
@@ -24,13 +24,13 @@
  },
  "today_so_far": {
   "date_local": "2026-12-04",
-  "readings": 5,
+  "readings": 6,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 8.9,
-  "high_f": 48.0,
-  "high_time_utc": "2026-12-04T08:51:00Z",
+  "high_c": 9.4,
+  "high_f": 48.9,
+  "high_time_utc": "2026-12-04T10:51:00Z",
   "low_c": 6.7,
   "low_f": 44.1,
   "low_time_utc": "2026-12-04T07:51:00Z"
@@ -41,50 +41,44 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-02",
-   "is_yesterday": false,
-   "high_f": 54,
-   "low_f": 28,
+   "date": "2026-12-03",
+   "is_yesterday": true,
+   "high_f": 60,
+   "low_f": 44,
    "high_rank": {
-    "value_f": 54,
-    "warm_rank": 16,
-    "cool_rank": 139,
+    "value_f": 60,
+    "warm_rank": 9,
+    "cool_rank": 146,
     "years": 155,
     "first_year": 1871,
     "tied_years": [
-     1901
+     1970
     ],
     "standing": "warm",
     "notable": true,
-    "since": 2022,
+    "since": 2012,
     "record": false,
-    "phrase": "16th warmest December 2 high (tied) of 155 since 1871, warmest since 2022"
+    "phrase": "9th warmest December 3 high (tied) of 155 since 1871, warmest since 2012"
    },
    "low_rank": {
-    "value_f": 28,
-    "warm_rank": 79,
-    "cool_rank": 69,
-    "years": 154,
+    "value_f": 44,
+    "warm_rank": 8,
+    "cool_rank": 148,
+    "years": 156,
     "first_year": 1871,
     "tied_years": [
-     1888,
-     1927,
-     1963,
-     1967,
-     1987,
-     1997,
-     2006
+     1933
     ],
-    "standing": "cool",
-    "notable": false,
-    "since": 2025,
+    "standing": "warm",
+    "notable": true,
+    "since": 2012,
     "record": false,
-    "phrase": "typical for December 2"
+    "phrase": "8th warmest December 3 low (tied) of 156 since 1871, warmest since 2012"
    }
   },
   "forecast_highs": [
    {
-    "period": "Friday",
+    "period": "Today",
     "date": "2026-12-04",
     "high_f": 58,
     "would_rank": {
@@ -240,17 +234,8 @@
   "grid": "CLE/78,60",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-04T03:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 42,
-    "temp_c": 5.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Cloudy"
-   },
-   {
-    "name": "Friday",
-    "start": "2026-12-04T06:00:00-05:00",
+    "name": "Today",
+    "start": "2026-12-04T07:00:00-05:00",
     "is_daytime": true,
     "temp_f": 58,
     "temp_c": 14.44,
@@ -258,7 +243,7 @@
     "short_forecast": "Light Rain"
    },
    {
-    "name": "Friday Night",
+    "name": "Tonight",
     "start": "2026-12-04T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 50,
@@ -364,19 +349,21 @@
     "temp_c": 6.67,
     "precip_chance_pct": 35,
     "short_forecast": "Chance Light Rain"
+   },
+   {
+    "name": "Thursday Night",
+    "start": "2026-12-10T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 34,
+    "temp_c": 1.11,
+    "precip_chance_pct": 35,
+    "short_forecast": "Chance Light Rain"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-04T08:31:43Z",
   "hours": [
-   {
-    "start": "2026-12-04T06:00:00-05:00",
-    "temp_f": 44,
-    "temp_c": 6.67,
-    "precip_chance_pct": 0,
-    "short_forecast": "Cloudy"
-   },
    {
     "start": "2026-12-04T07:00:00-05:00",
     "temp_f": 45,
@@ -703,6 +690,13 @@
     "start": "2026-12-06T05:00:00-05:00",
     "temp_f": 44,
     "temp_c": 6.67,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2026-12-06T06:00:00-05:00",
+    "temp_f": 45,
+    "temp_c": 7.22,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Cloudy"
    }
