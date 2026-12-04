@@ -11,20 +11,20 @@
   "lon": -80.2145,
   "history": "Same site as the official Pittsburgh record"
  },
- "as_of_utc": "2026-12-03T23:07:53Z",
+ "as_of_utc": "2026-12-04T00:07:58Z",
  "now": {
-  "time_utc": "2026-12-03T22:05:00Z",
-  "temp_c": 15,
-  "temp_f": 59.0,
+  "time_utc": "2026-12-03T23:35:00Z",
+  "temp_c": 12,
+  "temp_f": 53.6,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 4,
-  "humidity_pct": 47.75,
-  "wind_kmh": 9.25,
+  "humidity_pct": 58.05,
+  "wind_kmh": 0,
   "description": ""
  },
  "today_so_far": {
   "date_local": "2026-12-03",
-  "readings": 11,
+  "readings": 12,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -113,29 +113,6 @@
    "phrase": "already the 5th warmest December 3 high (tied) of 152 since 1875, warmest since 2001"
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-03",
-    "high_f": 58,
-    "would_rank": {
-     "value_f": 58,
-     "warm_rank": 13,
-     "cool_rank": 136,
-     "years": 152,
-     "first_year": 1875,
-     "tied_years": [
-      1947,
-      1955,
-      1970,
-      1991
-     ],
-     "standing": "warm",
-     "notable": true,
-     "since": 2023,
-     "record": false,
-     "phrase": "13th warmest December 3 high (tied) of 152 since 1875, warmest since 2023"
-    }
-   },
    {
     "period": "Friday",
     "date": "2026-12-04",
@@ -264,6 +241,27 @@
      "record": false,
      "phrase": "typical for December 9"
     }
+   },
+   {
+    "period": "Thursday",
+    "date": "2026-12-10",
+    "high_f": 45,
+    "would_rank": {
+     "value_f": 45,
+     "warm_rank": 55,
+     "cool_rank": 96,
+     "years": 152,
+     "first_year": 1875,
+     "tied_years": [
+      1912,
+      1961
+     ],
+     "standing": "warm",
+     "notable": false,
+     "since": 2024,
+     "record": false,
+     "phrase": "typical for December 10"
+    }
    }
   ]
  },
@@ -272,17 +270,8 @@
   "grid": "PBZ/70,67",
   "periods": [
    {
-    "name": "This Afternoon",
-    "start": "2026-12-03T13:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 58,
-    "temp_c": 14.44,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
-   {
     "name": "Tonight",
-    "start": "2026-12-03T18:00:00-05:00",
+    "start": "2026-12-03T19:00:00-05:00",
     "is_daytime": false,
     "temp_f": 40,
     "temp_c": 4.44,
@@ -396,19 +385,21 @@
     "temp_c": 0.56,
     "precip_chance_pct": 33,
     "short_forecast": "Chance Light Rain"
+   },
+   {
+    "name": "Thursday",
+    "start": "2026-12-10T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 45,
+    "temp_c": 7.22,
+    "precip_chance_pct": 37,
+    "short_forecast": "Chance Light Rain"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-03T18:21:02Z",
   "hours": [
-   {
-    "start": "2026-12-03T18:00:00-05:00",
-    "temp_f": 52,
-    "temp_c": 11.11,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-03T19:00:00-05:00",
     "temp_f": 48,
@@ -735,6 +726,13 @@
     "start": "2026-12-05T17:00:00-05:00",
     "temp_f": 56,
     "temp_c": 13.33,
+    "precip_chance_pct": 29,
+    "short_forecast": "Chance Light Rain"
+   },
+   {
+    "start": "2026-12-05T18:00:00-05:00",
+    "temp_f": 55,
+    "temp_c": 12.78,
     "precip_chance_pct": 29,
     "short_forecast": "Chance Light Rain"
    }
