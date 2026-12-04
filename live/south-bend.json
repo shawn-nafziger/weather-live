@@ -11,20 +11,20 @@
   "lon": -86.3186,
   "history": "Same station as the official South Bend record (South Bend airport). Also the nearest official city record to Goshen, about 27 miles; a candidate for Goshen's hourly readings (question D2)"
  },
- "as_of_utc": "2026-12-04T10:13:58Z",
+ "as_of_utc": "2026-12-04T11:07:58Z",
  "now": {
-  "time_utc": "2026-12-04T09:40:00Z",
+  "time_utc": "2026-12-04T10:50:00Z",
   "temp_c": 9,
   "temp_f": 48.2,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 7,
   "humidity_pct": 87.29,
-  "wind_kmh": 12.96,
-  "description": "Cloudy"
+  "wind_kmh": null,
+  "description": "Light Rain and Fog/Mist"
  },
  "today_so_far": {
   "date_local": "2026-12-04",
-  "readings": 4,
+  "readings": 5,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -89,21 +89,24 @@
   },
   "forecast_highs": [
    {
-    "period": "Friday",
+    "period": "Today",
     "date": "2026-12-04",
-    "high_f": 58,
+    "high_f": 57,
     "would_rank": {
-     "value_f": 58,
+     "value_f": 57,
      "warm_rank": 11,
-     "cool_rank": 121,
+     "cool_rank": 119,
      "years": 131,
      "first_year": 1893,
-     "tied_years": [],
+     "tied_years": [
+      1953,
+      1956
+     ],
      "standing": "warm",
      "notable": true,
      "since": 2017,
      "record": false,
-     "phrase": "11th warmest December 4 high of 131 since 1893, warmest since 2017"
+     "phrase": "11th warmest December 4 high (tied) of 131 since 1893, warmest since 2017"
     }
    },
    {
@@ -246,29 +249,20 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-04T08:59:56Z",
+  "issued_utc": "2026-12-04T10:44:54Z",
   "grid": "IWX/27,64",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-04T05:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 44,
-    "temp_c": 6.67,
-    "precip_chance_pct": 31,
-    "short_forecast": "Chance Light Rain"
-   },
-   {
-    "name": "Friday",
+    "name": "Today",
     "start": "2026-12-04T06:00:00-05:00",
     "is_daytime": true,
-    "temp_f": 58,
-    "temp_c": 14.44,
+    "temp_f": 57,
+    "temp_c": 13.89,
     "precip_chance_pct": 96,
     "short_forecast": "Rain"
    },
    {
-    "name": "Friday Night",
+    "name": "Tonight",
     "start": "2026-12-04T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 47,
@@ -374,23 +368,25 @@
     "temp_c": 5.56,
     "precip_chance_pct": 20,
     "short_forecast": "Slight Chance Rain And Snow"
+   },
+   {
+    "name": "Thursday Night",
+    "start": "2026-12-10T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 31,
+    "temp_c": -0.56,
+    "precip_chance_pct": 13,
+    "short_forecast": "Mostly Cloudy"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-04T08:59:56Z",
+  "issued_utc": "2026-12-04T10:44:54Z",
   "hours": [
    {
-    "start": "2026-12-04T05:00:00-05:00",
-    "temp_f": 46,
-    "temp_c": 7.78,
-    "precip_chance_pct": 31,
-    "short_forecast": "Chance Light Rain"
-   },
-   {
     "start": "2026-12-04T06:00:00-05:00",
-    "temp_f": 46,
-    "temp_c": 7.78,
+    "temp_f": 48,
+    "temp_c": 8.89,
     "precip_chance_pct": 66,
     "short_forecast": "Light Rain Likely"
    },
@@ -398,7 +394,7 @@
     "start": "2026-12-04T07:00:00-05:00",
     "temp_f": 47,
     "temp_c": 8.33,
-    "precip_chance_pct": 91,
+    "precip_chance_pct": 96,
     "short_forecast": "Rain"
    },
    {
@@ -711,6 +707,13 @@
    },
    {
     "start": "2026-12-06T04:00:00-05:00",
+    "temp_f": 45,
+    "temp_c": 7.22,
+    "precip_chance_pct": 9,
+    "short_forecast": "Cloudy"
+   },
+   {
+    "start": "2026-12-06T05:00:00-05:00",
     "temp_f": 45,
     "temp_c": 7.22,
     "precip_chance_pct": 9,
