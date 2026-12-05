@@ -11,20 +11,20 @@
   "lon": -86.2816,
   "history": "Same site as the official Indianapolis record"
  },
- "as_of_utc": "2026-12-04T23:07:51Z",
+ "as_of_utc": "2026-12-05T00:08:00Z",
  "now": {
-  "time_utc": "2026-12-04T22:30:00Z",
-  "temp_c": 15,
-  "temp_f": 59.0,
+  "time_utc": "2026-12-04T23:55:00Z",
+  "temp_c": 13,
+  "temp_f": 55.4,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 14,
-  "humidity_pct": 93.75,
-  "wind_kmh": 12.96,
-  "description": "Mostly Clear"
+  "dewpoint_c": 13,
+  "humidity_pct": 100,
+  "wind_kmh": 7.42,
+  "description": "Mostly Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-04",
-  "readings": 26,
+  "readings": 27,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -100,26 +100,6 @@
    "phrase": "already the 9th warmest December 4 high (tied) of 156 since 1871, warmest since 2017"
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-04",
-    "high_f": 62,
-    "would_rank": {
-     "value_f": 62,
-     "warm_rank": 8,
-     "cool_rank": 148,
-     "years": 156,
-     "first_year": 1871,
-     "tied_years": [
-      1962
-     ],
-     "standing": "warm",
-     "notable": true,
-     "since": 2017,
-     "record": false,
-     "phrase": "8th warmest December 4 high (tied) of 156 since 1871, warmest since 2017"
-    }
-   },
    {
     "period": "Saturday",
     "date": "2026-12-05",
@@ -253,22 +233,37 @@
      "record": false,
      "phrase": "typical for December 10"
     }
+   },
+   {
+    "period": "Friday",
+    "date": "2026-12-11",
+    "high_f": 46,
+    "would_rank": {
+     "value_f": 46,
+     "warm_rank": 51,
+     "cool_rank": 101,
+     "years": 156,
+     "first_year": 1871,
+     "tied_years": [
+      1905,
+      1908,
+      1927,
+      1954,
+      2017
+     ],
+     "standing": "warm",
+     "notable": false,
+     "since": 2021,
+     "record": false,
+     "phrase": "typical for December 11"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-04T21:45:21Z",
+  "issued_utc": "2026-12-04T23:45:23Z",
   "grid": "IND/54,67",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-04T17:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 62,
-    "temp_c": 16.67,
-    "precip_chance_pct": 11,
-    "short_forecast": "Patchy Drizzle"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-04T18:00:00-05:00",
@@ -385,19 +380,21 @@
     "temp_c": 0.0,
     "precip_chance_pct": 19,
     "short_forecast": "Slight Chance Light Rain then Partly Cloudy"
+   },
+   {
+    "name": "Friday",
+    "start": "2026-12-11T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 46,
+    "temp_c": 7.78,
+    "precip_chance_pct": 5,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-04T22:31:19Z",
+  "issued_utc": "2026-12-04T23:45:23Z",
   "hours": [
-   {
-    "start": "2026-12-04T18:00:00-05:00",
-    "temp_f": 60,
-    "temp_c": 15.56,
-    "precip_chance_pct": 4,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-04T19:00:00-05:00",
     "temp_f": 56,
@@ -724,6 +721,13 @@
     "start": "2026-12-06T17:00:00-05:00",
     "temp_f": 64,
     "temp_c": 17.78,
+    "precip_chance_pct": 90,
+    "short_forecast": "Light Rain"
+   },
+   {
+    "start": "2026-12-06T18:00:00-05:00",
+    "temp_f": 63,
+    "temp_c": 17.22,
     "precip_chance_pct": 90,
     "short_forecast": "Light Rain"
    }
