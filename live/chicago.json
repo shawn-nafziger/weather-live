@@ -11,29 +11,23 @@
   "lon": -87.9044,
   "history": "Same station as the official Chicago record (ThreadEx, O'Hare since 1980)"
  },
- "as_of_utc": "2026-12-05T05:08:06Z",
+ "as_of_utc": "2026-12-05T06:08:04Z",
  "now": {
-  "time_utc": "2026-12-05T04:09:00Z",
-  "temp_c": 13.3,
-  "temp_f": 55.9,
-  "precision": "tenths of a degree",
-  "dewpoint_c": 11.7,
-  "humidity_pct": 90.04,
-  "wind_kmh": 14.76,
-  "description": ""
+  "time_utc": "2026-12-05T05:10:00Z",
+  "temp_c": 13,
+  "temp_f": 55.4,
+  "precision": "nearest whole \u00b0C",
+  "dewpoint_c": 12,
+  "humidity_pct": 93.65,
+  "wind_kmh": 16.67,
+  "description": "Cloudy"
  },
  "today_so_far": {
-  "date_local": "2026-12-04",
-  "readings": 36,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 13.9,
-  "high_f": 57.0,
-  "high_time_utc": "2026-12-04T19:41:00Z",
-  "low_c": 9.4,
-  "low_f": 48.9,
-  "low_time_utc": "2026-12-04T11:51:00Z"
+  "date_local": "2026-12-05",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Chicago area (ThreadEx, O'Hare since 1980)",
@@ -42,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-03",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 60,
    "low_f": 49,
    "high_rank": {
@@ -78,23 +72,6 @@
     "record": false,
     "phrase": "2nd warmest December 3 low (tied) of 155 since 1872, warmest since 1998"
    }
-  },
-  "today_high_so_far": {
-   "value_f": 57,
-   "warm_rank": 9,
-   "cool_rank": 144,
-   "years": 155,
-   "first_year": 1872,
-   "tied_years": [
-    1913,
-    1941,
-    1956
-   ],
-   "standing": "warm",
-   "notable": true,
-   "since": 2017,
-   "record": false,
-   "phrase": "already the 9th warmest December 4 high (tied) of 155 since 1872, warmest since 2017"
   },
   "forecast_highs": [
    {
@@ -258,17 +235,17 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-05T03:41:05Z",
+  "issued_utc": "2026-12-05T04:21:00Z",
   "grid": "LOT/66,77",
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-04T22:00:00-06:00",
+    "start": "2026-12-04T23:00:00-06:00",
     "is_daytime": false,
     "temp_f": 52,
     "temp_c": 11.11,
-    "precip_chance_pct": 8,
-    "short_forecast": "Mostly Cloudy"
+    "precip_chance_pct": 21,
+    "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
    },
    {
     "name": "Saturday",
@@ -392,13 +369,6 @@
  "hourly": {
   "issued_utc": "2026-12-05T04:21:00Z",
   "hours": [
-   {
-    "start": "2026-12-04T23:00:00-06:00",
-    "temp_f": 54,
-    "temp_c": 12.22,
-    "precip_chance_pct": 11,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-05T00:00:00-06:00",
     "temp_f": 54,
@@ -725,6 +695,13 @@
     "start": "2026-12-06T22:00:00-06:00",
     "temp_f": 45,
     "temp_c": 7.22,
+    "precip_chance_pct": 62,
+    "short_forecast": "Rain Likely"
+   },
+   {
+    "start": "2026-12-06T23:00:00-06:00",
+    "temp_f": 43,
+    "temp_c": 6.11,
     "precip_chance_pct": 62,
     "short_forecast": "Rain Likely"
    }

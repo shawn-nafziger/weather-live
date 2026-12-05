@@ -11,34 +11,23 @@
   "lon": -90.2508,
   "history": "Same site as the official New Orleans record"
  },
- "as_of_utc": "2026-12-05T05:08:06Z",
+ "as_of_utc": "2026-12-05T06:08:04Z",
  "now": {
-  "time_utc": "2026-12-05T03:53:00Z",
-  "temp_c": 22.2,
-  "temp_f": 72.0,
+  "time_utc": "2026-12-05T05:15:00Z",
+  "temp_c": 22,
+  "temp_f": 71.6,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 22.2,
+  "dewpoint_c": 22,
   "humidity_pct": 100,
-  "wind_kmh": 9.36,
-  "description": ""
+  "wind_kmh": 9.25,
+  "description": "Fog"
  },
  "today_so_far": {
-  "date_local": "2026-12-04",
-  "readings": 36,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 28.3,
-  "high_f": 82.9,
-  "high_time_utc": "2026-12-04T20:53:00Z",
-  "low_c": 22.2,
-  "low_f": 72.0,
-  "low_time_utc": "2026-12-04T06:29:00Z",
-  "peak_between_reports": {
-   "at_least_f": 83.3,
-   "about_f": 84.2,
-   "time_utc": "2026-12-04T20:15:00Z"
-  }
+  "date_local": "2026-12-05",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "New Orleans area (ThreadEx; airport)",
@@ -47,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-03",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 81,
    "low_f": 57,
    "high_rank": {
@@ -85,19 +74,6 @@
     "record": false,
     "phrase": "typical for December 3"
    }
-  },
-  "today_high_so_far": {
-   "value_f": 83,
-   "warm_rank": 1,
-   "cool_rank": 81,
-   "years": 81,
-   "first_year": 1946,
-   "tied_years": [],
-   "standing": "warm",
-   "notable": true,
-   "since": null,
-   "record": true,
-   "phrase": "already the warmest December 4 high on record (81 years since 1946)"
   },
   "forecast_highs": [
    {
@@ -257,12 +233,12 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-05T04:25:52Z",
+  "issued_utc": "2026-12-05T05:25:21Z",
   "grid": "LIX/61,90",
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-04T22:00:00-06:00",
+    "start": "2026-12-04T23:00:00-06:00",
     "is_daytime": false,
     "temp_f": 68,
     "temp_c": 20.0,
@@ -389,15 +365,8 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-05T03:51:41Z",
+  "issued_utc": "2026-12-05T05:25:21Z",
   "hours": [
-   {
-    "start": "2026-12-04T23:00:00-06:00",
-    "temp_f": 73,
-    "temp_c": 22.78,
-    "precip_chance_pct": 0,
-    "short_forecast": "Widespread Fog"
-   },
    {
     "start": "2026-12-05T00:00:00-06:00",
     "temp_f": 72,
@@ -407,22 +376,22 @@
    },
    {
     "start": "2026-12-05T01:00:00-06:00",
-    "temp_f": 71,
-    "temp_c": 21.67,
+    "temp_f": 72,
+    "temp_c": 22.22,
     "precip_chance_pct": 1,
     "short_forecast": "Widespread Fog"
    },
    {
     "start": "2026-12-05T02:00:00-06:00",
-    "temp_f": 69,
-    "temp_c": 20.56,
+    "temp_f": 72,
+    "temp_c": 22.22,
     "precip_chance_pct": 1,
     "short_forecast": "Widespread Fog"
    },
    {
     "start": "2026-12-05T03:00:00-06:00",
-    "temp_f": 68,
-    "temp_c": 20.0,
+    "temp_f": 71,
+    "temp_c": 21.67,
     "precip_chance_pct": 1,
     "short_forecast": "Widespread Fog"
    },
@@ -724,6 +693,13 @@
     "start": "2026-12-06T22:00:00-06:00",
     "temp_f": 70,
     "temp_c": 21.11,
+    "precip_chance_pct": 66,
+    "short_forecast": "Rain Showers Likely"
+   },
+   {
+    "start": "2026-12-06T23:00:00-06:00",
+    "temp_f": 69,
+    "temp_c": 20.56,
     "precip_chance_pct": 66,
     "short_forecast": "Rain Showers Likely"
    }

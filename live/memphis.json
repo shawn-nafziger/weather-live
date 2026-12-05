@@ -11,29 +11,23 @@
   "lon": -89.9863,
   "history": "Same site as the official Memphis record"
  },
- "as_of_utc": "2026-12-05T05:08:06Z",
+ "as_of_utc": "2026-12-05T06:08:04Z",
  "now": {
-  "time_utc": "2026-12-05T03:54:00Z",
-  "temp_c": 18.9,
-  "temp_f": 66.0,
-  "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 17.2,
-  "humidity_pct": 89.87,
-  "wind_kmh": 14.76,
-  "description": ""
+  "time_utc": "2026-12-05T05:41:00Z",
+  "temp_c": 19.4,
+  "temp_f": 66.9,
+  "precision": "tenths of a degree",
+  "dewpoint_c": 18.9,
+  "humidity_pct": 96.93,
+  "wind_kmh": 22.32,
+  "description": "Partly Cloudy"
  },
  "today_so_far": {
-  "date_local": "2026-12-04",
-  "readings": 26,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 25.6,
-  "high_f": 78.1,
-  "high_time_utc": "2026-12-04T19:54:00Z",
-  "low_c": 17.2,
-  "low_f": 63.0,
-  "low_time_utc": "2026-12-04T06:09:00Z"
+  "date_local": "2026-12-05",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Memphis area (ThreadEx; airport)",
@@ -42,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-03",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 63,
    "low_f": 47,
    "high_rank": {
@@ -79,21 +73,6 @@
     "record": false,
     "phrase": "typical for December 3"
    }
-  },
-  "today_high_so_far": {
-   "value_f": 78,
-   "warm_rank": 1,
-   "cool_rank": 151,
-   "years": 152,
-   "first_year": 1875,
-   "tied_years": [
-    1998
-   ],
-   "standing": "warm",
-   "notable": true,
-   "since": 1998,
-   "record": true,
-   "phrase": "already ties the record for warmest December 4 high on record (152 years since 1875)"
   },
   "forecast_highs": [
    {
@@ -389,15 +368,8 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-05T02:36:15Z",
+  "issued_utc": "2026-12-05T05:15:44Z",
   "hours": [
-   {
-    "start": "2026-12-04T23:00:00-06:00",
-    "temp_f": 64,
-    "temp_c": 17.78,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy"
-   },
    {
     "start": "2026-12-05T00:00:00-06:00",
     "temp_f": 63,
@@ -724,6 +696,13 @@
     "start": "2026-12-06T22:00:00-06:00",
     "temp_f": 57,
     "temp_c": 13.89,
+    "precip_chance_pct": 2,
+    "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-06T23:00:00-06:00",
+    "temp_f": 55,
+    "temp_c": 12.78,
     "precip_chance_pct": 2,
     "short_forecast": "Mostly Clear"
    }
