@@ -11,20 +11,20 @@
   "lon": -87.9044,
   "history": "Same site as the official Milwaukee record"
  },
- "as_of_utc": "2026-12-05T00:08:00Z",
+ "as_of_utc": "2026-12-05T01:08:04Z",
  "now": {
-  "time_utc": "2026-12-04T23:55:00Z",
+  "time_utc": "2026-12-05T00:50:00Z",
   "temp_c": 12,
   "temp_f": 53.6,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 11,
   "humidity_pct": 93.6,
-  "wind_kmh": 16.67,
-  "description": "Mostly Cloudy"
+  "wind_kmh": 11.12,
+  "description": "Partly Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-04",
-  "readings": 28,
+  "readings": 29,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -91,27 +91,6 @@
    "phrase": "already the 6th warmest December 4 high (tied) of 156 since 1871, warmest since 2017"
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-04",
-    "high_f": 54,
-    "would_rank": {
-     "value_f": 54,
-     "warm_rank": 7,
-     "cool_rank": 148,
-     "years": 156,
-     "first_year": 1871,
-     "tied_years": [
-      1916,
-      1941
-     ],
-     "standing": "warm",
-     "notable": true,
-     "since": 2017,
-     "record": false,
-     "phrase": "7th warmest December 4 high (tied) of 156 since 1871, warmest since 2017"
-    }
-   },
    {
     "period": "Saturday",
     "date": "2026-12-05",
@@ -240,30 +219,42 @@
      "record": false,
      "phrase": "15th warmest December 10 high (tied) of 156 since 1871, warmest since 2020"
     }
+   },
+   {
+    "period": "Friday",
+    "date": "2026-12-11",
+    "high_f": 45,
+    "would_rank": {
+     "value_f": 45,
+     "warm_rank": 24,
+     "cool_rank": 131,
+     "years": 156,
+     "first_year": 1871,
+     "tied_years": [
+      1905,
+      2002
+     ],
+     "standing": "warm",
+     "notable": true,
+     "since": 2021,
+     "record": false,
+     "phrase": "24th warmest December 11 high (tied) of 156 since 1871, warmest since 2021"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-04T21:34:13Z",
+  "issued_utc": "2026-12-04T23:36:48Z",
   "grid": "MKX/89,61",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-04T15:00:00-06:00",
-    "is_daytime": true,
-    "temp_f": 54,
-    "temp_c": 12.22,
-    "precip_chance_pct": 11,
-    "short_forecast": "Patchy Fog"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-04T18:00:00-06:00",
     "is_daytime": false,
-    "temp_f": 46,
-    "temp_c": 7.78,
-    "precip_chance_pct": 39,
-    "short_forecast": "Chance Light Rain then Chance Drizzle"
+    "temp_f": 47,
+    "temp_c": 8.33,
+    "precip_chance_pct": 44,
+    "short_forecast": "Patchy Fog then Chance Light Rain"
    },
    {
     "name": "Saturday",
@@ -272,7 +263,7 @@
     "temp_f": 50,
     "temp_c": 10.0,
     "precip_chance_pct": 39,
-    "short_forecast": "Patchy Fog"
+    "short_forecast": "Areas Of Drizzle"
    },
    {
     "name": "Saturday Night",
@@ -281,7 +272,7 @@
     "temp_f": 46,
     "temp_c": 7.78,
     "precip_chance_pct": 44,
-    "short_forecast": "Chance Light Rain then Patchy Fog"
+    "short_forecast": "Areas Of Drizzle then Patchy Fog"
    },
    {
     "name": "Sunday",
@@ -372,19 +363,21 @@
     "temp_c": 0.56,
     "precip_chance_pct": 4,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "name": "Friday",
+    "start": "2026-12-11T06:00:00-06:00",
+    "is_daytime": true,
+    "temp_f": 45,
+    "temp_c": 7.22,
+    "precip_chance_pct": 2,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-04T23:36:48Z",
   "hours": [
-   {
-    "start": "2026-12-04T18:00:00-06:00",
-    "temp_f": 54,
-    "temp_c": 12.22,
-    "precip_chance_pct": 11,
-    "short_forecast": "Cloudy"
-   },
    {
     "start": "2026-12-04T19:00:00-06:00",
     "temp_f": 53,
@@ -713,6 +706,13 @@
     "temp_c": 8.89,
     "precip_chance_pct": 99,
     "short_forecast": "Light Rain"
+   },
+   {
+    "start": "2026-12-06T18:00:00-06:00",
+    "temp_f": 46,
+    "temp_c": 7.78,
+    "precip_chance_pct": 40,
+    "short_forecast": "Chance Light Rain"
    }
   ]
  },
