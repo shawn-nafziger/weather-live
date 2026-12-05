@@ -11,26 +11,26 @@
   "lon": -80.9614,
   "history": "Same site as the official Charlotte record"
  },
- "as_of_utc": "2026-12-05T11:07:52Z",
+ "as_of_utc": "2026-12-05T12:07:52Z",
  "now": {
-  "time_utc": "2026-12-05T10:45:00Z",
+  "time_utc": "2026-12-05T11:30:00Z",
   "temp_c": 16,
   "temp_f": 60.8,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 16,
   "humidity_pct": 100,
-  "wind_kmh": 7.42,
-  "description": "Fog"
+  "wind_kmh": 0,
+  "description": "Fog/Mist"
  },
  "today_so_far": {
   "date_local": "2026-12-05",
-  "readings": 7,
+  "readings": 8,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 15.6,
-  "high_f": 60.1,
-  "high_time_utc": "2026-12-05T05:52:00Z",
+  "high_c": 16.1,
+  "high_f": 61.0,
+  "high_time_utc": "2026-12-05T10:52:00Z",
   "low_c": 15,
   "low_f": 59.0,
   "low_time_utc": "2026-12-05T08:52:00Z"
@@ -41,52 +41,44 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-03",
-   "is_yesterday": false,
+   "date": "2026-12-04",
+   "is_yesterday": true,
    "high_f": 66,
-   "low_f": 34,
+   "low_f": 48,
    "high_rank": {
     "value_f": 66,
-    "warm_rank": 22,
-    "cool_rank": 120,
+    "warm_rank": 26,
+    "cool_rank": 119,
     "years": 149,
     "first_year": 1878,
     "tied_years": [
      1879,
-     1925,
-     1947,
-     1955,
-     1964,
-     1973,
-     1988,
-     1995
+     1961,
+     1983,
+     1995,
+     2023
     ],
     "standing": "warm",
     "notable": true,
     "since": 2023,
     "record": false,
-    "phrase": "22nd warmest December 3 high (tied) of 149 since 1878, warmest since 2023"
+    "phrase": "26th warmest December 4 high (tied) of 149 since 1878, warmest since 2023"
    },
    "low_rank": {
-    "value_f": 34,
-    "warm_rank": 83,
-    "cool_rank": 60,
+    "value_f": 48,
+    "warm_rank": 20,
+    "cool_rank": 128,
     "years": 149,
     "first_year": 1878,
     "tied_years": [
-     1918,
-     1926,
-     1931,
-     1952,
-     1965,
-     1977,
-     2003
+     1922,
+     1953
     ],
-    "standing": "cool",
-    "notable": false,
-    "since": 2025,
+    "standing": "warm",
+    "notable": true,
+    "since": 2014,
     "record": false,
-    "phrase": "typical for December 3"
+    "phrase": "20th warmest December 4 low (tied) of 149 since 1878, warmest since 2014"
    }
   },
   "forecast_highs": [
@@ -382,13 +374,6 @@
  "hourly": {
   "issued_utc": "2026-12-05T10:09:03Z",
   "hours": [
-   {
-    "start": "2026-12-05T06:00:00-05:00",
-    "temp_f": 62,
-    "temp_c": 16.67,
-    "precip_chance_pct": 4,
-    "short_forecast": "Areas Of Fog"
-   },
    {
     "start": "2026-12-05T07:00:00-05:00",
     "temp_f": 62,
@@ -717,6 +702,13 @@
     "temp_c": 18.33,
     "precip_chance_pct": 78,
     "short_forecast": "Light Rain"
+   },
+   {
+    "start": "2026-12-07T06:00:00-05:00",
+    "temp_f": 64,
+    "temp_c": 17.78,
+    "precip_chance_pct": 68,
+    "short_forecast": "Light Rain Likely"
    }
   ]
  },

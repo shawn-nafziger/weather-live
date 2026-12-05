@@ -11,9 +11,9 @@
   "lon": -82.5403,
   "history": "Same site as the official Tampa record"
  },
- "as_of_utc": "2026-12-05T11:07:52Z",
+ "as_of_utc": "2026-12-05T12:07:52Z",
  "now": {
-  "time_utc": "2026-12-05T10:55:00Z",
+  "time_utc": "2026-12-05T11:30:00Z",
   "temp_c": 24,
   "temp_f": 75.2,
   "precision": "nearest whole \u00b0C",
@@ -24,7 +24,7 @@
  },
  "today_so_far": {
   "date_local": "2026-12-05",
-  "readings": 6,
+  "readings": 9,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -46,47 +46,42 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-03",
-   "is_yesterday": false,
-   "high_f": 84,
-   "low_f": 69,
+   "date": "2026-12-04",
+   "is_yesterday": true,
+   "high_f": 86,
+   "low_f": 75,
    "high_rank": {
-    "value_f": 84,
-    "warm_rank": 2,
-    "cool_rank": 133,
+    "value_f": 86,
+    "warm_rank": 1,
+    "cool_rank": 136,
     "years": 137,
     "first_year": 1890,
     "tied_years": [
-     1978,
-     1982,
-     1998
+     1994
     ],
     "standing": "warm",
     "notable": true,
-    "since": 1998,
-    "record": false,
-    "phrase": "2nd warmest December 3 high (tied) of 137 since 1890, warmest since 1998"
+    "since": 1994,
+    "record": true,
+    "phrase": "ties the record for warmest December 4 high on record (137 years since 1890)"
    },
    "low_rank": {
-    "value_f": 69,
-    "warm_rank": 6,
-    "cool_rank": 130,
+    "value_f": 75,
+    "warm_rank": 1,
+    "cool_rank": 137,
     "years": 137,
     "first_year": 1890,
-    "tied_years": [
-     1941,
-     1978
-    ],
+    "tied_years": [],
     "standing": "warm",
     "notable": true,
-    "since": 2023,
-    "record": false,
-    "phrase": "6th warmest December 3 low (tied) of 137 since 1890, warmest since 2023"
+    "since": null,
+    "record": true,
+    "phrase": "the warmest December 4 low on record (137 years since 1890)"
    }
   },
   "forecast_highs": [
    {
-    "period": "Saturday",
+    "period": "Today",
     "date": "2026-12-05",
     "high_f": 83,
     "would_rank": {
@@ -261,16 +256,7 @@
   "grid": "TBW/68,98",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-05T03:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 71,
-    "temp_c": 21.67,
-    "precip_chance_pct": 12,
-    "short_forecast": "Partly Cloudy"
-   },
-   {
-    "name": "Saturday",
+    "name": "Today",
     "start": "2026-12-05T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 83,
@@ -279,7 +265,7 @@
     "short_forecast": "Mostly Sunny"
    },
    {
-    "name": "Saturday Night",
+    "name": "Tonight",
     "start": "2026-12-05T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 72,
@@ -385,19 +371,21 @@
     "temp_c": 20.0,
     "precip_chance_pct": 16,
     "short_forecast": "Slight Chance Rain Showers then Partly Sunny"
+   },
+   {
+    "name": "Friday Night",
+    "start": "2026-12-11T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 56,
+    "temp_c": 13.33,
+    "precip_chance_pct": 12,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-05T08:16:45Z",
   "hours": [
-   {
-    "start": "2026-12-05T06:00:00-05:00",
-    "temp_f": 72,
-    "temp_c": 22.22,
-    "precip_chance_pct": 11,
-    "short_forecast": "Mostly Sunny"
-   },
    {
     "start": "2026-12-05T07:00:00-05:00",
     "temp_f": 72,
@@ -726,6 +714,13 @@
     "temp_c": 22.22,
     "precip_chance_pct": 3,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "start": "2026-12-07T06:00:00-05:00",
+    "temp_f": 72,
+    "temp_c": 22.22,
+    "precip_chance_pct": 3,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },

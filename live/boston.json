@@ -11,20 +11,20 @@
   "lon": -71.0106,
   "history": "Same site as the official Boston record"
  },
- "as_of_utc": "2026-12-05T11:07:52Z",
+ "as_of_utc": "2026-12-05T12:07:52Z",
  "now": {
-  "time_utc": "2026-12-05T10:45:00Z",
-  "temp_c": 8,
-  "temp_f": 46.4,
+  "time_utc": "2026-12-05T11:30:00Z",
+  "temp_c": 9,
+  "temp_f": 48.2,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 8,
+  "dewpoint_c": 9,
   "humidity_pct": 100,
-  "wind_kmh": 5.54,
-  "description": "Light Rain and Fog/Mist"
+  "wind_kmh": 0,
+  "description": "Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-05",
-  "readings": 8,
+  "readings": 9,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -41,61 +41,48 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-02",
-   "is_yesterday": false,
-   "high_f": 46,
-   "low_f": 33,
+   "date": "2026-12-04",
+   "is_yesterday": true,
+   "high_f": 54,
+   "low_f": 43,
    "high_rank": {
-    "value_f": 46,
-    "warm_rank": 60,
-    "cool_rank": 86,
-    "years": 154,
+    "value_f": 54,
+    "warm_rank": 21,
+    "cool_rank": 131,
+    "years": 155,
     "first_year": 1872,
     "tied_years": [
-     1881,
-     1888,
-     1916,
-     1919,
-     1947,
-     1948,
-     1953,
-     1978,
-     1995
+     1899,
+     1931,
+     1970,
+     2009
     ],
     "standing": "warm",
-    "notable": false,
-    "since": 2023,
+    "notable": true,
+    "since": 2020,
     "record": false,
-    "phrase": "typical for December 2"
+    "phrase": "21st warmest December 4 high (tied) of 155 since 1872, warmest since 2020"
    },
    "low_rank": {
-    "value_f": 33,
-    "warm_rank": 57,
-    "cool_rank": 88,
-    "years": 154,
+    "value_f": 43,
+    "warm_rank": 8,
+    "cool_rank": 146,
+    "years": 155,
     "first_year": 1872,
     "tied_years": [
-     1902,
-     1909,
      1912,
-     1943,
-     1949,
-     1965,
-     1983,
-     1994,
-     2014,
-     2022
+     1968
     ],
     "standing": "warm",
-    "notable": false,
-    "since": 2023,
+    "notable": true,
+    "since": 2009,
     "record": false,
-    "phrase": "typical for December 2"
+    "phrase": "8th warmest December 4 low (tied) of 155 since 1872, warmest since 2009"
    }
   },
   "forecast_highs": [
    {
-    "period": "Saturday",
+    "period": "Today",
     "date": "2026-12-05",
     "high_f": 62,
     "would_rank": {
@@ -259,20 +246,11 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-05T09:13:30Z",
+  "issued_utc": "2026-12-05T11:38:30Z",
   "grid": "BOX/73,101",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-05T04:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 45,
-    "temp_c": 7.22,
-    "precip_chance_pct": 91,
-    "short_forecast": "Rain"
-   },
-   {
-    "name": "Saturday",
+    "name": "Today",
     "start": "2026-12-05T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 62,
@@ -281,7 +259,7 @@
     "short_forecast": "Rain then Mostly Sunny"
    },
    {
-    "name": "Saturday Night",
+    "name": "Tonight",
     "start": "2026-12-05T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 40,
@@ -387,19 +365,21 @@
     "temp_c": 10.0,
     "precip_chance_pct": 42,
     "short_forecast": "Chance Light Rain"
+   },
+   {
+    "name": "Friday Night",
+    "start": "2026-12-11T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 41,
+    "temp_c": 5.0,
+    "precip_chance_pct": 20,
+    "short_forecast": "Slight Chance Light Rain then Partly Cloudy"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-05T09:13:30Z",
+  "issued_utc": "2026-12-05T11:38:30Z",
   "hours": [
-   {
-    "start": "2026-12-05T06:00:00-05:00",
-    "temp_f": 50,
-    "temp_c": 10.0,
-    "precip_chance_pct": 62,
-    "short_forecast": "Chance Rain"
-   },
    {
     "start": "2026-12-05T07:00:00-05:00",
     "temp_f": 51,
@@ -727,6 +707,13 @@
     "temp_f": 53,
     "temp_c": 11.67,
     "precip_chance_pct": 96,
+    "short_forecast": "Light Rain"
+   },
+   {
+    "start": "2026-12-07T06:00:00-05:00",
+    "temp_f": 55,
+    "temp_c": 12.78,
+    "precip_chance_pct": 97,
     "short_forecast": "Light Rain"
    }
   ]

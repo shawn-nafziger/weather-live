@@ -11,20 +11,20 @@
   "lon": -86.745,
   "history": "Same site as the official Birmingham record"
  },
- "as_of_utc": "2026-12-05T11:07:52Z",
+ "as_of_utc": "2026-12-05T12:07:52Z",
  "now": {
-  "time_utc": "2026-12-05T10:45:00Z",
+  "time_utc": "2026-12-05T11:30:00Z",
   "temp_c": 20,
   "temp_f": 68.0,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 19,
   "humidity_pct": 93.97,
-  "wind_kmh": 5.54,
+  "wind_kmh": 7.42,
   "description": "Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-05",
-  "readings": 13,
+  "readings": 15,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -41,44 +41,40 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-03",
-   "is_yesterday": false,
-   "high_f": 68,
-   "low_f": 41,
+   "date": "2026-12-04",
+   "is_yesterday": true,
+   "high_f": 75,
+   "low_f": 64,
    "high_rank": {
-    "value_f": 68,
-    "warm_rank": 27,
-    "cool_rank": 102,
+    "value_f": 75,
+    "warm_rank": 3,
+    "cool_rank": 128,
     "years": 132,
     "first_year": 1895,
     "tied_years": [
-     1925,
-     1926,
-     1983,
-     1993
+     1947,
+     1961
     ],
     "standing": "warm",
-    "notable": false,
-    "since": 2022,
+    "notable": true,
+    "since": 2014,
     "record": false,
-    "phrase": "typical for December 3"
+    "phrase": "3rd warmest December 4 high (tied) of 132 since 1895, warmest since 2014"
    },
    "low_rank": {
-    "value_f": 41,
-    "warm_rank": 53,
-    "cool_rank": 76,
+    "value_f": 64,
+    "warm_rank": 1,
+    "cool_rank": 130,
     "years": 131,
     "first_year": 1896,
     "tied_years": [
-     1952,
-     1958,
-     2001
+     2013
     ],
     "standing": "warm",
-    "notable": false,
-    "since": 2023,
-    "record": false,
-    "phrase": "typical for December 3"
+    "notable": true,
+    "since": 2013,
+    "record": true,
+    "phrase": "ties the record for warmest December 4 low on record (131 years since 1896)"
    }
   },
   "today_high_so_far": {
@@ -99,7 +95,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Saturday",
+    "period": "Today",
     "date": "2026-12-05",
     "high_f": 75,
     "would_rank": {
@@ -259,20 +255,11 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-05T09:56:41Z",
+  "issued_utc": "2026-12-05T11:06:11Z",
   "grid": "BMX/61,87",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-05T04:00:00-06:00",
-    "is_daytime": false,
-    "temp_f": 66,
-    "temp_c": 18.89,
-    "precip_chance_pct": 4,
-    "short_forecast": "Patchy Fog"
-   },
-   {
-    "name": "Saturday",
+    "name": "Today",
     "start": "2026-12-05T06:00:00-06:00",
     "is_daytime": true,
     "temp_f": 75,
@@ -281,7 +268,7 @@
     "short_forecast": "Areas Of Fog then Slight Chance Light Rain"
    },
    {
-    "name": "Saturday Night",
+    "name": "Tonight",
     "start": "2026-12-05T18:00:00-06:00",
     "is_daytime": false,
     "temp_f": 64,
@@ -387,19 +374,21 @@
     "temp_c": 13.33,
     "precip_chance_pct": 1,
     "short_forecast": "Sunny"
+   },
+   {
+    "name": "Friday Night",
+    "start": "2026-12-11T18:00:00-06:00",
+    "is_daytime": false,
+    "temp_f": 35,
+    "temp_c": 1.67,
+    "precip_chance_pct": 2,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-05T09:56:41Z",
+  "issued_utc": "2026-12-05T11:06:11Z",
   "hours": [
-   {
-    "start": "2026-12-05T05:00:00-06:00",
-    "temp_f": 67,
-    "temp_c": 19.44,
-    "precip_chance_pct": 4,
-    "short_forecast": "Patchy Fog"
-   },
    {
     "start": "2026-12-05T06:00:00-06:00",
     "temp_f": 67,
@@ -726,6 +715,13 @@
     "start": "2026-12-07T04:00:00-06:00",
     "temp_f": 57,
     "temp_c": 13.89,
+    "precip_chance_pct": 29,
+    "short_forecast": "Chance Light Rain"
+   },
+   {
+    "start": "2026-12-07T05:00:00-06:00",
+    "temp_f": 56,
+    "temp_c": 13.33,
     "precip_chance_pct": 29,
     "short_forecast": "Chance Light Rain"
    }

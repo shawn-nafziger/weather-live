@@ -11,20 +11,20 @@
   "lon": -82.8769,
   "history": "Same site as the official Columbus record"
  },
- "as_of_utc": "2026-12-05T11:07:52Z",
+ "as_of_utc": "2026-12-05T12:07:52Z",
  "now": {
-  "time_utc": "2026-12-05T10:45:00Z",
-  "temp_c": 13,
-  "temp_f": 55.4,
+  "time_utc": "2026-12-05T11:30:00Z",
+  "temp_c": 14,
+  "temp_f": 57.2,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 13,
-  "humidity_pct": 100,
-  "wind_kmh": 5.54,
-  "description": "Cloudy"
+  "humidity_pct": 93.7,
+  "wind_kmh": 9.25,
+  "description": "Fog/Mist"
  },
  "today_so_far": {
   "date_local": "2026-12-05",
-  "readings": 16,
+  "readings": 17,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -41,43 +41,45 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-03",
-   "is_yesterday": false,
-   "high_f": 61,
-   "low_f": 38,
+   "date": "2026-12-04",
+   "is_yesterday": true,
+   "high_f": 60,
+   "low_f": 41,
    "high_rank": {
-    "value_f": 61,
-    "warm_rank": 9,
-    "cool_rank": 139,
+    "value_f": 60,
+    "warm_rank": 11,
+    "cool_rank": 135,
     "years": 149,
     "first_year": 1878,
     "tied_years": [
-     1933,
-     2001
+     1916,
+     1999,
+     2001,
+     2017
     ],
     "standing": "warm",
     "notable": true,
-    "since": 2012,
+    "since": 2017,
     "record": false,
-    "phrase": "9th warmest December 3 high (tied) of 149 since 1878, warmest since 2012"
+    "phrase": "11th warmest December 4 high (tied) of 149 since 1878, warmest since 2017"
    },
    "low_rank": {
-    "value_f": 38,
-    "warm_rank": 23,
-    "cool_rank": 123,
+    "value_f": 41,
+    "warm_rank": 18,
+    "cool_rank": 128,
     "years": 149,
     "first_year": 1878,
     "tied_years": [
-     1881,
-     1922,
-     1951,
-     1990
+     1887,
+     1909,
+     1920,
+     1925
     ],
     "standing": "warm",
     "notable": true,
-    "since": 2023,
+    "since": 2013,
     "record": false,
-    "phrase": "23rd warmest December 3 low (tied) of 149 since 1878, warmest since 2023"
+    "phrase": "18th warmest December 4 low (tied) of 149 since 1878, warmest since 2013"
    }
   },
   "today_high_so_far": {
@@ -97,7 +99,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Saturday",
+    "period": "Today",
     "date": "2026-12-05",
     "high_f": 63,
     "would_rank": {
@@ -253,16 +255,7 @@
   "grid": "ILN/89,83",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-05T04:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 54,
-    "temp_c": 12.22,
-    "precip_chance_pct": 21,
-    "short_forecast": "Slight Chance Rain Showers"
-   },
-   {
-    "name": "Saturday",
+    "name": "Today",
     "start": "2026-12-05T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 63,
@@ -271,7 +264,7 @@
     "short_forecast": "Slight Chance Rain Showers then Mostly Cloudy"
    },
    {
-    "name": "Saturday Night",
+    "name": "Tonight",
     "start": "2026-12-05T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 50,
@@ -377,19 +370,21 @@
     "temp_c": 7.22,
     "precip_chance_pct": 20,
     "short_forecast": "Slight Chance Light Rain then Mostly Sunny"
+   },
+   {
+    "name": "Friday Night",
+    "start": "2026-12-11T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 32,
+    "temp_c": 0.0,
+    "precip_chance_pct": 2,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-05T09:00:31Z",
   "hours": [
-   {
-    "start": "2026-12-05T06:00:00-05:00",
-    "temp_f": 55,
-    "temp_c": 12.78,
-    "precip_chance_pct": 4,
-    "short_forecast": "Partly Sunny"
-   },
    {
     "start": "2026-12-05T07:00:00-05:00",
     "temp_f": 55,
@@ -716,6 +711,13 @@
     "start": "2026-12-07T05:00:00-05:00",
     "temp_f": 46,
     "temp_c": 7.78,
+    "precip_chance_pct": 55,
+    "short_forecast": "Rain Showers Likely"
+   },
+   {
+    "start": "2026-12-07T06:00:00-05:00",
+    "temp_f": 44,
+    "temp_c": 6.67,
     "precip_chance_pct": 55,
     "short_forecast": "Rain Showers Likely"
    }

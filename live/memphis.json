@@ -11,20 +11,20 @@
   "lon": -89.9863,
   "history": "Same site as the official Memphis record"
  },
- "as_of_utc": "2026-12-05T11:07:52Z",
+ "as_of_utc": "2026-12-05T12:07:52Z",
  "now": {
-  "time_utc": "2026-12-05T10:55:00Z",
-  "temp_c": 17,
-  "temp_f": 62.6,
-  "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 17,
+  "time_utc": "2026-12-05T11:37:00Z",
+  "temp_c": 16.7,
+  "temp_f": 62.1,
+  "precision": "tenths of a degree",
+  "dewpoint_c": 16.7,
   "humidity_pct": 100,
-  "wind_kmh": 5.54,
-  "description": "Fog/Mist"
+  "wind_kmh": 5.4,
+  "description": "Fog"
  },
  "today_so_far": {
   "date_local": "2026-12-05",
-  "readings": 7,
+  "readings": 12,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -41,43 +41,37 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-03",
-   "is_yesterday": false,
-   "high_f": 63,
-   "low_f": 47,
+   "date": "2026-12-04",
+   "is_yesterday": true,
+   "high_f": 79,
+   "low_f": 62,
    "high_rank": {
-    "value_f": 63,
-    "warm_rank": 40,
-    "cool_rank": 109,
+    "value_f": 79,
+    "warm_rank": 1,
+    "cool_rank": 152,
     "years": 152,
     "first_year": 1875,
-    "tied_years": [
-     1878,
-     1953,
-     1983,
-     2023
-    ],
+    "tied_years": [],
     "standing": "warm",
-    "notable": false,
-    "since": 2023,
-    "record": false,
-    "phrase": "typical for December 3"
+    "notable": true,
+    "since": null,
+    "record": true,
+    "phrase": "the warmest December 4 high on record (152 years since 1875)"
    },
    "low_rank": {
-    "value_f": 47,
-    "warm_rank": 36,
-    "cool_rank": 115,
-    "years": 152,
+    "value_f": 62,
+    "warm_rank": 1,
+    "cool_rank": 150,
+    "years": 151,
     "first_year": 1875,
     "tied_years": [
-     1887,
-     1914
+     1916
     ],
     "standing": "warm",
-    "notable": false,
-    "since": 2021,
-    "record": false,
-    "phrase": "typical for December 3"
+    "notable": true,
+    "since": 1916,
+    "record": true,
+    "phrase": "ties the record for warmest December 4 low on record (151 years since 1875)"
    }
   },
   "today_high_so_far": {
@@ -100,7 +94,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Saturday",
+    "period": "Today",
     "date": "2026-12-05",
     "high_f": 73,
     "would_rank": {
@@ -256,20 +250,11 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-05T09:01:17Z",
+  "issued_utc": "2026-12-05T11:15:43Z",
   "grid": "MEG/45,63",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-05T04:00:00-06:00",
-    "is_daytime": false,
-    "temp_f": 60,
-    "temp_c": 15.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Areas Of Fog"
-   },
-   {
-    "name": "Saturday",
+    "name": "Today",
     "start": "2026-12-05T06:00:00-06:00",
     "is_daytime": true,
     "temp_f": 73,
@@ -278,7 +263,7 @@
     "short_forecast": "Patchy Fog then Mostly Cloudy"
    },
    {
-    "name": "Saturday Night",
+    "name": "Tonight",
     "start": "2026-12-05T18:00:00-06:00",
     "is_daytime": false,
     "temp_f": 64,
@@ -384,19 +369,21 @@
     "temp_c": 12.78,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
+   },
+   {
+    "name": "Friday Night",
+    "start": "2026-12-11T18:00:00-06:00",
+    "is_daytime": false,
+    "temp_f": 38,
+    "temp_c": 3.33,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-05T09:01:17Z",
+  "issued_utc": "2026-12-05T11:15:43Z",
   "hours": [
-   {
-    "start": "2026-12-05T05:00:00-06:00",
-    "temp_f": 60,
-    "temp_c": 15.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Areas Of Fog"
-   },
    {
     "start": "2026-12-05T06:00:00-06:00",
     "temp_f": 60,
@@ -723,6 +710,13 @@
     "start": "2026-12-07T04:00:00-06:00",
     "temp_f": 50,
     "temp_c": 10.0,
+    "precip_chance_pct": 2,
+    "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2026-12-07T05:00:00-06:00",
+    "temp_f": 48,
+    "temp_c": 8.89,
     "precip_chance_pct": 2,
     "short_forecast": "Mostly Cloudy"
    }

@@ -11,26 +11,26 @@
   "lon": -97.6003,
   "history": "Same site as the official Oklahoma City record"
  },
- "as_of_utc": "2026-12-05T11:07:52Z",
+ "as_of_utc": "2026-12-05T12:07:52Z",
  "now": {
-  "time_utc": "2026-12-05T10:55:00Z",
+  "time_utc": "2026-12-05T11:30:00Z",
   "temp_c": 11,
   "temp_f": 51.8,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": null,
   "humidity_pct": null,
-  "wind_kmh": 11.12,
-  "description": "Mostly Cloudy"
+  "wind_kmh": 7.42,
+  "description": "Partly Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-05",
-  "readings": 3,
+  "readings": 4,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 10.6,
-  "high_f": 51.1,
-  "high_time_utc": "2026-12-05T08:52:00Z",
+  "high_c": 11.1,
+  "high_f": 52.0,
+  "high_time_utc": "2026-12-05T10:52:00Z",
   "low_c": 9.4,
   "low_f": 48.9,
   "low_time_utc": "2026-12-05T07:52:00Z"
@@ -41,38 +41,46 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-03",
-   "is_yesterday": false,
+   "date": "2026-12-04",
+   "is_yesterday": true,
    "high_f": 64,
-   "low_f": 56,
+   "low_f": 41,
    "high_rank": {
     "value_f": 64,
-    "warm_rank": 33,
-    "cool_rank": 103,
+    "warm_rank": 25,
+    "cool_rank": 110,
     "years": 137,
     "first_year": 1890,
     "tied_years": [
-     1963,
-     1965
+     1961,
+     1979,
+     1995
     ],
     "standing": "warm",
-    "notable": false,
-    "since": 2021,
+    "notable": true,
+    "since": 2017,
     "record": false,
-    "phrase": "typical for December 3"
+    "phrase": "25th warmest December 4 high (tied) of 137 since 1890, warmest since 2017"
    },
    "low_rank": {
-    "value_f": 56,
-    "warm_rank": 2,
-    "cool_rank": 136,
+    "value_f": 41,
+    "warm_rank": 18,
+    "cool_rank": 114,
     "years": 137,
     "first_year": 1890,
-    "tied_years": [],
+    "tied_years": [
+     1916,
+     1920,
+     1938,
+     1975,
+     1980,
+     1982
+    ],
     "standing": "warm",
     "notable": true,
-    "since": 1998,
+    "since": 2021,
     "record": false,
-    "phrase": "2nd warmest December 3 low of 137 since 1890, warmest since 1998"
+    "phrase": "18th warmest December 4 low (tied) of 137 since 1890, warmest since 2021"
    }
   },
   "forecast_highs": [
@@ -373,13 +381,6 @@
  "hourly": {
   "issued_utc": "2026-12-05T06:26:11Z",
   "hours": [
-   {
-    "start": "2026-12-05T05:00:00-06:00",
-    "temp_f": 48,
-    "temp_c": 8.89,
-    "precip_chance_pct": 1,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-05T06:00:00-06:00",
     "temp_f": 47,
@@ -706,6 +707,13 @@
     "start": "2026-12-07T04:00:00-06:00",
     "temp_f": 36,
     "temp_c": 2.22,
+    "precip_chance_pct": 2,
+    "short_forecast": "Partly Cloudy"
+   },
+   {
+    "start": "2026-12-07T05:00:00-06:00",
+    "temp_f": 35,
+    "temp_c": 1.67,
     "precip_chance_pct": 2,
     "short_forecast": "Partly Cloudy"
    }
