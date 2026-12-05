@@ -11,20 +11,20 @@
   "lon": -77.0342,
   "history": "Same site as the official Washington record"
  },
- "as_of_utc": "2026-12-05T12:07:52Z",
+ "as_of_utc": "2026-12-05T13:08:02Z",
  "now": {
-  "time_utc": "2026-12-05T11:33:00Z",
-  "temp_c": 15,
-  "temp_f": 59.0,
-  "precision": "tenths of a degree",
-  "dewpoint_c": 14.4,
-  "humidity_pct": 96.2,
-  "wind_kmh": 11.16,
-  "description": "Cloudy"
+  "time_utc": "2026-12-05T12:45:00Z",
+  "temp_c": 14,
+  "temp_f": 57.2,
+  "precision": "nearest whole \u00b0C",
+  "dewpoint_c": null,
+  "humidity_pct": null,
+  "wind_kmh": 9.25,
+  "description": "Fog/Mist"
  },
  "today_so_far": {
   "date_local": "2026-12-05",
-  "readings": 20,
+  "readings": 22,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -256,16 +256,16 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-05T10:31:32Z",
+  "issued_utc": "2026-12-05T11:53:15Z",
   "grid": "LWX/97,69",
   "periods": [
    {
     "name": "Today",
-    "start": "2026-12-05T06:00:00-05:00",
+    "start": "2026-12-05T07:00:00-05:00",
     "is_daytime": true,
     "temp_f": 70,
     "temp_c": 21.11,
-    "precip_chance_pct": 8,
+    "precip_chance_pct": 2,
     "short_forecast": "Patchy Fog then Partly Sunny"
    },
    {
@@ -388,21 +388,14 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-05T10:31:32Z",
+  "issued_utc": "2026-12-05T11:53:15Z",
   "hours": [
-   {
-    "start": "2026-12-05T07:00:00-05:00",
-    "temp_f": 57,
-    "temp_c": 13.89,
-    "precip_chance_pct": 1,
-    "short_forecast": "Patchy Fog"
-   },
    {
     "start": "2026-12-05T08:00:00-05:00",
     "temp_f": 58,
     "temp_c": 14.44,
     "precip_chance_pct": 1,
-    "short_forecast": "Mostly Sunny"
+    "short_forecast": "Patchy Fog"
    },
    {
     "start": "2026-12-05T09:00:00-05:00",
@@ -725,6 +718,13 @@
     "temp_c": 17.22,
     "precip_chance_pct": 89,
     "short_forecast": "Light Rain"
+   },
+   {
+    "start": "2026-12-07T07:00:00-05:00",
+    "temp_f": 64,
+    "temp_c": 17.78,
+    "precip_chance_pct": 14,
+    "short_forecast": "Partly Sunny"
    }
   ]
  },
