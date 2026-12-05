@@ -11,29 +11,23 @@
   "lon": -78.7819,
   "history": "Same site as the official Raleigh record"
  },
- "as_of_utc": "2026-12-05T04:07:51Z",
+ "as_of_utc": "2026-12-05T05:08:06Z",
  "now": {
-  "time_utc": "2026-12-05T03:20:00Z",
+  "time_utc": "2026-12-05T04:50:00Z",
   "temp_c": 17,
   "temp_f": 62.6,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 16,
-  "humidity_pct": 93.84,
+  "dewpoint_c": 17,
+  "humidity_pct": 100,
   "wind_kmh": 9.25,
-  "description": "Fog/Mist"
+  "description": "Fog"
  },
  "today_so_far": {
-  "date_local": "2026-12-04",
-  "readings": 28,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 20.6,
-  "high_f": 69.1,
-  "high_time_utc": "2026-12-04T19:51:00Z",
-  "low_c": 6.1,
-  "low_f": 43.0,
-  "low_time_utc": "2026-12-04T09:51:00Z"
+  "date_local": "2026-12-05",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Raleigh area (ThreadEx; Raleigh-Durham airport)",
@@ -42,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-03",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 65,
    "low_f": 36,
    "high_rank": {
@@ -83,19 +77,6 @@
     "record": false,
     "phrase": "typical for December 3"
    }
-  },
-  "today_high_so_far": {
-   "value_f": 69,
-   "warm_rank": 12,
-   "cool_rank": 126,
-   "years": 137,
-   "first_year": 1887,
-   "tied_years": [],
-   "standing": "warm",
-   "notable": true,
-   "since": 2021,
-   "record": false,
-   "phrase": "already the 12th warmest December 4 high of 137 since 1887, warmest since 2021"
   },
   "forecast_highs": [
    {
@@ -261,7 +242,7 @@
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-04T22:00:00-05:00",
+    "start": "2026-12-04T21:00:00-05:00",
     "is_daytime": false,
     "temp_f": 61,
     "temp_c": 16.11,
@@ -390,13 +371,6 @@
  "hourly": {
   "issued_utc": "2026-12-05T02:02:53Z",
   "hours": [
-   {
-    "start": "2026-12-04T23:00:00-05:00",
-    "temp_f": 63,
-    "temp_c": 17.22,
-    "precip_chance_pct": 31,
-    "short_forecast": "Areas Of Fog"
-   },
    {
     "start": "2026-12-05T00:00:00-05:00",
     "temp_f": 64,
@@ -721,6 +695,13 @@
    },
    {
     "start": "2026-12-06T22:00:00-05:00",
+    "temp_f": 65,
+    "temp_c": 18.33,
+    "precip_chance_pct": 81,
+    "short_forecast": "Rain Showers"
+   },
+   {
+    "start": "2026-12-06T23:00:00-05:00",
     "temp_f": 65,
     "temp_c": 18.33,
     "precip_chance_pct": 81,
