@@ -11,15 +11,15 @@
   "lon": -122.6092,
   "history": "Same site as the official Portland record"
  },
- "as_of_utc": "2026-12-05T02:08:03Z",
+ "as_of_utc": "2026-12-05T03:08:04Z",
  "now": {
-  "time_utc": "2026-12-05T01:30:00Z",
+  "time_utc": "2026-12-05T02:55:00Z",
   "temp_c": 8,
   "temp_f": 46.4,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 6,
   "humidity_pct": 87.19,
-  "wind_kmh": 7.42,
+  "wind_kmh": 0,
   "description": "Cloudy"
  },
  "today_so_far": {
@@ -89,31 +89,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-04",
-    "high_f": 48,
-    "would_rank": {
-     "value_f": 48,
-     "warm_rank": 41,
-     "cool_rank": 41,
-     "years": 87,
-     "first_year": 1940,
-     "tied_years": [
-      1954,
-      1977,
-      1988,
-      2016,
-      2018,
-      2025
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2025,
-     "record": false,
-     "phrase": "typical for December 4"
-    }
-   },
    {
     "period": "Saturday",
     "date": "2026-12-05",
@@ -255,22 +230,35 @@
      "record": false,
      "phrase": "typical for December 10"
     }
+   },
+   {
+    "period": "Friday",
+    "date": "2026-12-11",
+    "high_f": 45,
+    "would_rank": {
+     "value_f": 45,
+     "warm_rank": 54,
+     "cool_rank": 31,
+     "years": 87,
+     "first_year": 1940,
+     "tied_years": [
+      1966,
+      1967,
+      1992
+     ],
+     "standing": "cool",
+     "notable": false,
+     "since": 2020,
+     "record": false,
+     "phrase": "typical for December 11"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-05T00:41:15Z",
+  "issued_utc": "2026-12-05T01:41:31Z",
   "grid": "PQR/116,107",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-04T16:00:00-08:00",
-    "is_daytime": true,
-    "temp_f": 48,
-    "temp_c": 8.89,
-    "precip_chance_pct": 8,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-04T18:00:00-08:00",
@@ -387,19 +375,21 @@
     "temp_c": 4.44,
     "precip_chance_pct": 90,
     "short_forecast": "Light Rain"
+   },
+   {
+    "name": "Friday",
+    "start": "2026-12-11T06:00:00-08:00",
+    "is_daytime": true,
+    "temp_f": 45,
+    "temp_c": 7.22,
+    "precip_chance_pct": 86,
+    "short_forecast": "Light Rain"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-05T01:41:31Z",
   "hours": [
-   {
-    "start": "2026-12-04T18:00:00-08:00",
-    "temp_f": 46,
-    "temp_c": 7.78,
-    "precip_chance_pct": 9,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-04T19:00:00-08:00",
     "temp_f": 46,
@@ -728,6 +718,13 @@
     "temp_c": 7.22,
     "precip_chance_pct": 9,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "start": "2026-12-06T18:00:00-08:00",
+    "temp_f": 43,
+    "temp_c": 6.11,
+    "precip_chance_pct": 9,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
