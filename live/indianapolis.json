@@ -11,20 +11,20 @@
   "lon": -86.2816,
   "history": "Same site as the official Indianapolis record"
  },
- "as_of_utc": "2026-12-05T17:07:55Z",
+ "as_of_utc": "2026-12-05T18:08:00Z",
  "now": {
-  "time_utc": "2026-12-05T16:35:00Z",
+  "time_utc": "2026-12-05T16:54:00Z",
   "temp_c": 12.8,
   "temp_f": 55.0,
   "precision": "tenths of a degree",
   "dewpoint_c": 12.8,
   "humidity_pct": 100,
-  "wind_kmh": 5.4,
+  "wind_kmh": 0,
   "description": "Fog"
  },
  "today_so_far": {
   "date_local": "2026-12-05",
-  "readings": 23,
+  "readings": 24,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -98,7 +98,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Today",
+    "period": "This Afternoon",
     "date": "2026-12-05",
     "high_f": 61,
     "would_rank": {
@@ -122,19 +122,22 @@
    {
     "period": "Sunday",
     "date": "2026-12-06",
-    "high_f": 64,
+    "high_f": 65,
     "would_rank": {
-     "value_f": 64,
-     "warm_rank": 6,
+     "value_f": 65,
+     "warm_rank": 4,
      "cool_rank": 151,
      "years": 156,
      "first_year": 1871,
-     "tied_years": [],
+     "tied_years": [
+      1980,
+      2001
+     ],
      "standing": "warm",
      "notable": true,
      "since": 2001,
      "record": false,
-     "phrase": "6th warmest December 6 high of 156 since 1871, warmest since 2001"
+     "phrase": "4th warmest December 6 high (tied) of 156 since 1871, warmest since 2001"
     }
    },
    {
@@ -259,17 +262,17 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-05T16:21:38Z",
+  "issued_utc": "2026-12-05T17:45:21Z",
   "grid": "IND/54,67",
   "periods": [
    {
-    "name": "Today",
-    "start": "2026-12-05T11:00:00-05:00",
+    "name": "This Afternoon",
+    "start": "2026-12-05T12:00:00-05:00",
     "is_daytime": true,
     "temp_f": 61,
     "temp_c": 16.11,
     "precip_chance_pct": 1,
-    "short_forecast": "Patchy Fog then Cloudy"
+    "short_forecast": "Patchy Fog"
    },
    {
     "name": "Tonight",
@@ -277,26 +280,26 @@
     "is_daytime": false,
     "temp_f": 49,
     "temp_c": 9.44,
-    "precip_chance_pct": 36,
-    "short_forecast": "Cloudy then Chance Light Rain"
+    "precip_chance_pct": 39,
+    "short_forecast": "Areas Of Fog"
    },
    {
     "name": "Sunday",
     "start": "2026-12-06T06:00:00-05:00",
     "is_daytime": true,
-    "temp_f": 64,
-    "temp_c": 17.78,
+    "temp_f": 65,
+    "temp_c": 18.33,
     "precip_chance_pct": 100,
-    "short_forecast": "Rain"
+    "short_forecast": "Patchy Fog"
    },
    {
     "name": "Sunday Night",
     "start": "2026-12-06T18:00:00-05:00",
     "is_daytime": false,
-    "temp_f": 38,
-    "temp_c": 3.33,
-    "precip_chance_pct": 81,
-    "short_forecast": "Light Rain then Scattered Rain Showers"
+    "temp_f": 36,
+    "temp_c": 2.22,
+    "precip_chance_pct": 76,
+    "short_forecast": "Chance Showers And Thunderstorms"
    },
    {
     "name": "Monday",
@@ -391,15 +394,8 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-05T16:51:28Z",
+  "issued_utc": "2026-12-05T17:45:21Z",
   "hours": [
-   {
-    "start": "2026-12-05T12:00:00-05:00",
-    "temp_f": 56,
-    "temp_c": 13.33,
-    "precip_chance_pct": 0,
-    "short_forecast": "Patchy Fog"
-   },
    {
     "start": "2026-12-05T13:00:00-05:00",
     "temp_f": 58,
@@ -726,6 +722,13 @@
     "start": "2026-12-07T11:00:00-05:00",
     "temp_f": 40,
     "temp_c": 4.44,
+    "precip_chance_pct": 1,
+    "short_forecast": "Mostly Sunny"
+   },
+   {
+    "start": "2026-12-07T12:00:00-05:00",
+    "temp_f": 41,
+    "temp_c": 5.0,
     "precip_chance_pct": 1,
     "short_forecast": "Mostly Sunny"
    }
