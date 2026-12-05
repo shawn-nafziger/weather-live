@@ -11,9 +11,9 @@
   "lon": -76.684,
   "history": "Same site as the official Baltimore record"
  },
- "as_of_utc": "2026-12-05T10:32:43Z",
+ "as_of_utc": "2026-12-05T11:07:52Z",
  "now": {
-  "time_utc": "2026-12-05T10:15:00Z",
+  "time_utc": "2026-12-05T10:45:00Z",
   "temp_c": 14,
   "temp_f": 57.2,
   "precision": "nearest whole \u00b0C",
@@ -24,7 +24,7 @@
  },
  "today_so_far": {
   "date_local": "2026-12-05",
-  "readings": 8,
+  "readings": 9,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -102,7 +102,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Saturday",
+    "period": "Today",
     "date": "2026-12-05",
     "high_f": 70,
     "would_rank": {
@@ -265,20 +265,11 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-05T09:37:12Z",
+  "issued_utc": "2026-12-05T10:31:32Z",
   "grid": "LWX/107,85",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-05T05:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 51,
-    "temp_c": 10.56,
-    "precip_chance_pct": 15,
-    "short_forecast": "Patchy Fog"
-   },
-   {
-    "name": "Saturday",
+    "name": "Today",
     "start": "2026-12-05T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 70,
@@ -287,7 +278,7 @@
     "short_forecast": "Patchy Fog then Partly Sunny"
    },
    {
-    "name": "Saturday Night",
+    "name": "Tonight",
     "start": "2026-12-05T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 47,
@@ -393,19 +384,21 @@
     "temp_c": 11.67,
     "precip_chance_pct": 18,
     "short_forecast": "Slight Chance Light Rain then Mostly Sunny"
+   },
+   {
+    "name": "Friday Night",
+    "start": "2026-12-11T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 32,
+    "temp_c": 0.0,
+    "precip_chance_pct": 7,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-05T08:52:51Z",
+  "issued_utc": "2026-12-05T10:31:32Z",
   "hours": [
-   {
-    "start": "2026-12-05T05:00:00-05:00",
-    "temp_f": 55,
-    "temp_c": 12.78,
-    "precip_chance_pct": 15,
-    "short_forecast": "Patchy Fog"
-   },
    {
     "start": "2026-12-05T06:00:00-05:00",
     "temp_f": 56,
@@ -432,14 +425,14 @@
     "temp_f": 59,
     "temp_c": 15.0,
     "precip_chance_pct": 1,
-    "short_forecast": "Mostly Sunny"
+    "short_forecast": "Partly Sunny"
    },
    {
     "start": "2026-12-05T10:00:00-05:00",
     "temp_f": 62,
     "temp_c": 16.67,
     "precip_chance_pct": 2,
-    "short_forecast": "Mostly Cloudy"
+    "short_forecast": "Partly Sunny"
    },
    {
     "start": "2026-12-05T11:00:00-05:00",
@@ -641,7 +634,7 @@
     "start": "2026-12-06T15:00:00-05:00",
     "temp_f": 55,
     "temp_c": 12.78,
-    "precip_chance_pct": 11,
+    "precip_chance_pct": 2,
     "short_forecast": "Cloudy"
    },
    {
@@ -663,7 +656,7 @@
     "temp_f": 54,
     "temp_c": 12.22,
     "precip_chance_pct": 17,
-    "short_forecast": "Slight Chance Light Rain"
+    "short_forecast": "Slight Chance Rain Showers"
    },
    {
     "start": "2026-12-06T19:00:00-05:00",
@@ -732,6 +725,13 @@
     "start": "2026-12-07T04:00:00-05:00",
     "temp_f": 59,
     "temp_c": 15.0,
+    "precip_chance_pct": 92,
+    "short_forecast": "Light Rain"
+   },
+   {
+    "start": "2026-12-07T05:00:00-05:00",
+    "temp_f": 60,
+    "temp_c": 15.56,
     "precip_chance_pct": 92,
     "short_forecast": "Light Rain"
    }
