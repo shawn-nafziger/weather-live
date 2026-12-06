@@ -11,20 +11,20 @@
   "lon": -122.3136,
   "history": "Same station as the official Seattle record (Sea-Tac)"
  },
- "as_of_utc": "2026-12-06T13:08:04Z",
+ "as_of_utc": "2026-12-06T14:08:01Z",
  "now": {
-  "time_utc": "2026-12-06T12:55:00Z",
-  "temp_c": 4,
-  "temp_f": 39.2,
-  "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 4,
-  "humidity_pct": 100,
+  "time_utc": "2026-12-06T13:39:00Z",
+  "temp_c": 4.4,
+  "temp_f": 39.9,
+  "precision": "tenths of a degree",
+  "dewpoint_c": 3.9,
+  "humidity_pct": 96.56,
   "wind_kmh": 0,
   "description": "Fog"
  },
  "today_so_far": {
   "date_local": "2026-12-06",
-  "readings": 9,
+  "readings": 11,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -86,7 +86,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Sunday",
+    "period": "Today",
     "date": "2026-12-06",
     "high_f": 49,
     "would_rank": {
@@ -256,16 +256,7 @@
   "grid": "SEW/124,60",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-06T03:00:00-08:00",
-    "is_daytime": false,
-    "temp_f": 38,
-    "temp_c": 3.33,
-    "precip_chance_pct": 1,
-    "short_forecast": "Cloudy"
-   },
-   {
-    "name": "Sunday",
+    "name": "Today",
     "start": "2026-12-06T06:00:00-08:00",
     "is_daytime": true,
     "temp_f": 49,
@@ -274,7 +265,7 @@
     "short_forecast": "Mostly Cloudy"
    },
    {
-    "name": "Sunday Night",
+    "name": "Tonight",
     "start": "2026-12-06T18:00:00-08:00",
     "is_daytime": false,
     "temp_f": 42,
@@ -380,19 +371,21 @@
     "temp_c": 7.78,
     "precip_chance_pct": 53,
     "short_forecast": "Chance Light Rain"
+   },
+   {
+    "name": "Saturday Night",
+    "start": "2026-12-12T18:00:00-08:00",
+    "is_daytime": false,
+    "temp_f": 41,
+    "temp_c": 5.0,
+    "precip_chance_pct": 67,
+    "short_forecast": "Light Rain Likely"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-06T11:20:23Z",
   "hours": [
-   {
-    "start": "2026-12-06T05:00:00-08:00",
-    "temp_f": 39,
-    "temp_c": 3.89,
-    "precip_chance_pct": 1,
-    "short_forecast": "Cloudy"
-   },
    {
     "start": "2026-12-06T06:00:00-08:00",
     "temp_f": 38,
@@ -717,6 +710,13 @@
    },
    {
     "start": "2026-12-08T04:00:00-08:00",
+    "temp_f": 49,
+    "temp_c": 9.44,
+    "precip_chance_pct": 94,
+    "short_forecast": "Light Rain"
+   },
+   {
+    "start": "2026-12-08T05:00:00-08:00",
     "temp_f": 49,
     "temp_c": 9.44,
     "precip_chance_pct": 94,
