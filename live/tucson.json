@@ -11,20 +11,20 @@
   "lon": -110.9564,
   "history": "Same site as the official Tucson record"
  },
- "as_of_utc": "2026-12-06T01:07:52Z",
+ "as_of_utc": "2026-12-06T02:07:52Z",
  "now": {
-  "time_utc": "2026-12-06T00:50:00Z",
-  "temp_c": 12,
-  "temp_f": 53.6,
+  "time_utc": "2026-12-06T01:50:00Z",
+  "temp_c": 11,
+  "temp_f": 51.8,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 4,
-  "humidity_pct": 58.05,
-  "wind_kmh": 14.83,
+  "humidity_pct": 62.02,
+  "wind_kmh": 9.25,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-05",
-  "readings": 20,
+  "readings": 21,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -83,30 +83,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-05",
-    "high_f": 60,
-    "would_rank": {
-     "value_f": 60,
-     "warm_rank": 107,
-     "cool_rank": 21,
-     "years": 132,
-     "first_year": 1894,
-     "tied_years": [
-      1925,
-      1926,
-      1942,
-      1944,
-      1957
-     ],
-     "standing": "cool",
-     "notable": true,
-     "since": 2013,
-     "record": false,
-     "phrase": "21st coolest December 5 high (tied) of 132 since 1894, coolest since 2013"
-    }
-   },
    {
     "period": "Sunday",
     "date": "2026-12-06",
@@ -244,6 +220,32 @@
      "record": false,
      "phrase": "typical for December 11"
     }
+   },
+   {
+    "period": "Saturday",
+    "date": "2026-12-12",
+    "high_f": 68,
+    "would_rank": {
+     "value_f": 68,
+     "warm_rank": 52,
+     "cool_rank": 74,
+     "years": 132,
+     "first_year": 1894,
+     "tied_years": [
+      1900,
+      1951,
+      1967,
+      1976,
+      2005,
+      2018,
+      2019
+     ],
+     "standing": "warm",
+     "notable": false,
+     "since": 2025,
+     "record": false,
+     "phrase": "typical for December 12"
+    }
    }
   ]
  },
@@ -251,15 +253,6 @@
   "issued_utc": "2026-12-05T20:18:25Z",
   "grid": "TWC/91,45",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-05T15:00:00-07:00",
-    "is_daytime": true,
-    "temp_f": 60,
-    "temp_c": 15.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-05T18:00:00-07:00",
@@ -376,19 +369,21 @@
     "temp_c": 4.44,
     "precip_chance_pct": 0,
     "short_forecast": "Clear"
+   },
+   {
+    "name": "Saturday",
+    "start": "2026-12-12T06:00:00-07:00",
+    "is_daytime": true,
+    "temp_f": 68,
+    "temp_c": 20.0,
+    "precip_chance_pct": 1,
+    "short_forecast": "Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-05T20:18:25Z",
   "hours": [
-   {
-    "start": "2026-12-05T18:00:00-07:00",
-    "temp_f": 51,
-    "temp_c": 10.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
    {
     "start": "2026-12-05T19:00:00-07:00",
     "temp_f": 48,
@@ -717,6 +712,13 @@
     "temp_c": 15.56,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
+   },
+   {
+    "start": "2026-12-07T18:00:00-07:00",
+    "temp_f": 56,
+    "temp_c": 13.33,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },
