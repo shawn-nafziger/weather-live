@@ -11,20 +11,20 @@
   "lon": -71.4277,
   "history": "Same site as the official Providence record"
  },
- "as_of_utc": "2026-12-06T15:07:57Z",
+ "as_of_utc": "2026-12-06T16:07:57Z",
  "now": {
-  "time_utc": "2026-12-06T13:55:00Z",
-  "temp_c": 4,
-  "temp_f": 39.2,
+  "time_utc": "2026-12-06T15:50:00Z",
+  "temp_c": 6,
+  "temp_f": 42.8,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -2,
-  "humidity_pct": 64.95,
+  "dewpoint_c": -1,
+  "humidity_pct": 60.81,
   "wind_kmh": 14.83,
-  "description": "Mostly Cloudy"
+  "description": "Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-06",
-  "readings": 10,
+  "readings": 11,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -78,14 +78,19 @@
    {
     "period": "Today",
     "date": "2026-12-06",
-    "high_f": 50,
+    "high_f": 48,
     "would_rank": {
-     "value_f": 50,
-     "warm_rank": 39,
-     "cool_rank": 85,
+     "value_f": 48,
+     "warm_rank": 41,
+     "cool_rank": 79,
      "years": 123,
      "first_year": 1904,
-     "tied_years": [],
+     "tied_years": [
+      1911,
+      1957,
+      1965,
+      1995
+     ],
      "standing": "warm",
      "notable": false,
      "since": 2022,
@@ -226,15 +231,15 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-06T10:24:04Z",
+  "issued_utc": "2026-12-06T15:16:34Z",
   "grid": "BOX/64,70",
   "periods": [
    {
     "name": "Today",
-    "start": "2026-12-06T06:00:00-05:00",
+    "start": "2026-12-06T10:00:00-05:00",
     "is_daytime": true,
-    "temp_f": 50,
-    "temp_c": 10.0,
+    "temp_f": 48,
+    "temp_c": 8.89,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Cloudy"
    },
@@ -245,7 +250,7 @@
     "temp_f": 43,
     "temp_c": 6.11,
     "precip_chance_pct": 99,
-    "short_forecast": "Cloudy then Rain"
+    "short_forecast": "Light Rain"
    },
    {
     "name": "Monday",
@@ -254,7 +259,7 @@
     "temp_f": 66,
     "temp_c": 18.89,
     "precip_chance_pct": 96,
-    "short_forecast": "Rain"
+    "short_forecast": "Light Rain"
    },
    {
     "name": "Monday Night",
@@ -263,7 +268,7 @@
     "temp_f": 32,
     "temp_c": 0.0,
     "precip_chance_pct": 2,
-    "short_forecast": "Clear"
+    "short_forecast": "Slight Chance Light Rain then Clear"
    },
    {
     "name": "Tuesday",
@@ -360,13 +365,6 @@
  "hourly": {
   "issued_utc": "2026-12-06T10:24:04Z",
   "hours": [
-   {
-    "start": "2026-12-06T10:00:00-05:00",
-    "temp_f": 44,
-    "temp_c": 6.67,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-06T11:00:00-05:00",
     "temp_f": 46,
@@ -693,6 +691,13 @@
     "start": "2026-12-08T09:00:00-05:00",
     "temp_f": 38,
     "temp_c": 3.33,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
+   },
+   {
+    "start": "2026-12-08T10:00:00-05:00",
+    "temp_f": 41,
+    "temp_c": 5.0,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    }
