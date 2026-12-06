@@ -11,20 +11,20 @@
   "lon": -72.6825,
   "history": "Same site as the official Hartford record"
  },
- "as_of_utc": "2026-12-06T22:07:59Z",
+ "as_of_utc": "2026-12-06T23:07:58Z",
  "now": {
-  "time_utc": "2026-12-06T21:50:00Z",
-  "temp_c": 6,
-  "temp_f": 42.8,
-  "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -1,
-  "humidity_pct": 60.81,
-  "wind_kmh": 9.25,
+  "time_utc": "2026-12-06T21:51:00Z",
+  "temp_c": 5.6,
+  "temp_f": 42.1,
+  "precision": "tenths of a degree",
+  "dewpoint_c": -1.1,
+  "humidity_pct": 62.06,
+  "wind_kmh": 9.36,
   "description": "Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-06",
-  "readings": 17,
+  "readings": 18,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -75,28 +75,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-06",
-    "high_f": 47,
-    "would_rank": {
-     "value_f": 47,
-     "warm_rank": 37,
-     "cool_rank": 83,
-     "years": 122,
-     "first_year": 1905,
-     "tied_years": [
-      1911,
-      1929,
-      1965
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2022,
-     "record": false,
-     "phrase": "typical for December 6"
-    }
-   },
    {
     "period": "Monday",
     "date": "2026-12-07",
@@ -227,6 +205,24 @@
      "record": false,
      "phrase": "17th warmest December 12 high (tied) of 122 since 1905, warmest since 2021"
     }
+   },
+   {
+    "period": "Sunday",
+    "date": "2026-12-13",
+    "high_f": 55,
+    "would_rank": {
+     "value_f": 55,
+     "warm_rank": 13,
+     "cool_rank": 110,
+     "years": 122,
+     "first_year": 1905,
+     "tied_years": [],
+     "standing": "warm",
+     "notable": true,
+     "since": 2020,
+     "record": false,
+     "phrase": "13th warmest December 13 high of 122 since 1905, warmest since 2020"
+    }
    }
   ]
  },
@@ -234,15 +230,6 @@
   "issued_utc": "2026-12-06T21:32:04Z",
   "grid": "BOX/20,72",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-06T17:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 47,
-    "temp_c": 8.33,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-06T18:00:00-05:00",
@@ -359,19 +346,21 @@
     "temp_c": -1.67,
     "precip_chance_pct": 1,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "name": "Sunday",
+    "start": "2026-12-13T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 55,
+    "temp_c": 12.78,
+    "precip_chance_pct": 3,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-06T21:32:04Z",
   "hours": [
-   {
-    "start": "2026-12-06T17:00:00-05:00",
-    "temp_f": 45,
-    "temp_c": 7.22,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-06T18:00:00-05:00",
     "temp_f": 43,
@@ -698,6 +687,13 @@
     "start": "2026-12-08T16:00:00-05:00",
     "temp_f": 43,
     "temp_c": 6.11,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
+   },
+   {
+    "start": "2026-12-08T17:00:00-05:00",
+    "temp_f": 41,
+    "temp_c": 5.0,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    }
