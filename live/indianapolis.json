@@ -11,20 +11,20 @@
   "lon": -86.2816,
   "history": "Same site as the official Indianapolis record"
  },
- "as_of_utc": "2026-12-06T11:07:51Z",
+ "as_of_utc": "2026-12-06T12:08:06Z",
  "now": {
-  "time_utc": "2026-12-06T10:40:00Z",
-  "temp_c": 10.6,
-  "temp_f": 51.1,
+  "time_utc": "2026-12-06T11:40:00Z",
+  "temp_c": 11.1,
+  "temp_f": 52.0,
   "precision": "tenths of a degree",
   "dewpoint_c": 10.6,
-  "humidity_pct": 100,
-  "wind_kmh": 12.96,
-  "description": ""
+  "humidity_pct": 96.73,
+  "wind_kmh": 14.76,
+  "description": "Light Rain and Fog/Mist"
  },
  "today_so_far": {
   "date_local": "2026-12-06",
-  "readings": 10,
+  "readings": 13,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -41,39 +41,42 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-04",
-   "is_yesterday": false,
-   "high_f": 62,
-   "low_f": 51,
+   "date": "2026-12-05",
+   "is_yesterday": true,
+   "high_f": 60,
+   "low_f": 49,
    "high_rank": {
-    "value_f": 62,
-    "warm_rank": 8,
-    "cool_rank": 148,
+    "value_f": 60,
+    "warm_rank": 11,
+    "cool_rank": 144,
     "years": 156,
     "first_year": 1871,
     "tied_years": [
-     1962
+     1972,
+     1975
     ],
     "standing": "warm",
     "notable": true,
-    "since": 2017,
+    "since": 2021,
     "record": false,
-    "phrase": "8th warmest December 4 high (tied) of 156 since 1871, warmest since 2017"
+    "phrase": "11th warmest December 5 high (tied) of 156 since 1871, warmest since 2021"
    },
    "low_rank": {
-    "value_f": 51,
-    "warm_rank": 6,
-    "cool_rank": 149,
+    "value_f": 49,
+    "warm_rank": 5,
+    "cool_rank": 148,
     "years": 155,
     "first_year": 1872,
     "tied_years": [
-     1994
+     1884,
+     1912,
+     1982
     ],
     "standing": "warm",
     "notable": true,
     "since": 2001,
     "record": false,
-    "phrase": "6th warmest December 4 low (tied) of 155 since 1872, warmest since 2001"
+    "phrase": "5th warmest December 5 low (tied) of 155 since 1872, warmest since 2001"
    }
   },
   "today_high_so_far": {
@@ -95,7 +98,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Sunday",
+    "period": "Today",
     "date": "2026-12-06",
     "high_f": 64,
     "would_rank": {
@@ -252,20 +255,11 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-06T10:26:32Z",
+  "issued_utc": "2026-12-06T11:21:02Z",
   "grid": "IND/54,67",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-06T05:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 49,
-    "temp_c": 9.44,
-    "precip_chance_pct": 73,
-    "short_forecast": "Light Rain Likely"
-   },
-   {
-    "name": "Sunday",
+    "name": "Today",
     "start": "2026-12-06T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 64,
@@ -274,7 +268,7 @@
     "short_forecast": "Rain"
    },
    {
-    "name": "Sunday Night",
+    "name": "Tonight",
     "start": "2026-12-06T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 35,
@@ -380,19 +374,21 @@
     "temp_c": 11.67,
     "precip_chance_pct": 3,
     "short_forecast": "Sunny"
+   },
+   {
+    "name": "Saturday Night",
+    "start": "2026-12-12T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 34,
+    "temp_c": 1.11,
+    "precip_chance_pct": 27,
+    "short_forecast": "Chance Light Rain"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-06T10:45:23Z",
+  "issued_utc": "2026-12-06T11:45:24Z",
   "hours": [
-   {
-    "start": "2026-12-06T06:00:00-05:00",
-    "temp_f": 52,
-    "temp_c": 11.11,
-    "precip_chance_pct": 83,
-    "short_forecast": "Light Rain"
-   },
    {
     "start": "2026-12-06T07:00:00-05:00",
     "temp_f": 52,
@@ -721,6 +717,13 @@
     "temp_c": -2.22,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-08T06:00:00-05:00",
+    "temp_f": 28,
+    "temp_c": -2.22,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },
