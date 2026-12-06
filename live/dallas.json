@@ -11,34 +11,23 @@
   "lon": -97.022,
   "history": "Same site as the official Dallas record"
  },
- "as_of_utc": "2026-12-06T05:07:51Z",
+ "as_of_utc": "2026-12-06T06:08:04Z",
  "now": {
-  "time_utc": "2026-12-06T04:55:00Z",
+  "time_utc": "2026-12-06T05:50:00Z",
   "temp_c": 23,
   "temp_f": 73.4,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 20,
   "humidity_pct": 83.22,
-  "wind_kmh": null,
-  "description": "Partly Cloudy"
+  "wind_kmh": 29.63,
+  "description": "Mostly Clear"
  },
  "today_so_far": {
-  "date_local": "2026-12-05",
-  "readings": 29,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 28.3,
-  "high_f": 82.9,
-  "high_time_utc": "2026-12-05T19:53:00Z",
-  "low_c": 16.7,
-  "low_f": 62.1,
-  "low_time_utc": "2026-12-05T07:53:00Z",
-  "dip_between_reports": {
-   "at_most_f": 61.7,
-   "about_f": 60.8,
-   "time_utc": "2026-12-05T06:00:00Z"
-  }
+  "date_local": "2026-12-06",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Dallas area (ThreadEx; DFW airport)",
@@ -47,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-04",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 75,
    "low_f": 51,
    "high_rank": {
@@ -82,19 +71,6 @@
     "record": false,
     "phrase": "16th warmest December 4 low (tied) of 129 since 1898, warmest since 2021"
    }
-  },
-  "today_high_so_far": {
-   "value_f": 83,
-   "warm_rank": 1,
-   "cool_rank": 129,
-   "years": 129,
-   "first_year": 1898,
-   "tied_years": [],
-   "standing": "warm",
-   "notable": true,
-   "since": null,
-   "record": true,
-   "phrase": "already the warmest December 5 high on record (129 years since 1898)"
   },
   "forecast_highs": [
    {
@@ -267,7 +243,7 @@
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-05T22:00:00-06:00",
+    "start": "2026-12-05T23:00:00-06:00",
     "is_daytime": false,
     "temp_f": 57,
     "temp_c": 13.89,
@@ -394,56 +370,49 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-06T03:26:31Z",
+  "issued_utc": "2026-12-06T04:41:26Z",
   "hours": [
-   {
-    "start": "2026-12-05T23:00:00-06:00",
-    "temp_f": 71,
-    "temp_c": 21.67,
-    "precip_chance_pct": 89,
-    "short_forecast": "Showers And Thunderstorms"
-   },
    {
     "start": "2026-12-06T00:00:00-06:00",
     "temp_f": 70,
     "temp_c": 21.11,
-    "precip_chance_pct": 85,
-    "short_forecast": "Showers And Thunderstorms"
+    "precip_chance_pct": 65,
+    "short_forecast": "Showers And Thunderstorms Likely"
    },
    {
     "start": "2026-12-06T01:00:00-06:00",
     "temp_f": 70,
     "temp_c": 21.11,
-    "precip_chance_pct": 85,
-    "short_forecast": "Showers And Thunderstorms"
+    "precip_chance_pct": 65,
+    "short_forecast": "Showers And Thunderstorms Likely"
    },
    {
     "start": "2026-12-06T02:00:00-06:00",
     "temp_f": 68,
     "temp_c": 20.0,
-    "precip_chance_pct": 85,
-    "short_forecast": "Showers And Thunderstorms"
+    "precip_chance_pct": 65,
+    "short_forecast": "Showers And Thunderstorms Likely"
    },
    {
     "start": "2026-12-06T03:00:00-06:00",
     "temp_f": 68,
     "temp_c": 20.0,
-    "precip_chance_pct": 7,
-    "short_forecast": "Partly Cloudy"
+    "precip_chance_pct": 21,
+    "short_forecast": "Slight Chance Rain Showers"
    },
    {
     "start": "2026-12-06T04:00:00-06:00",
     "temp_f": 66,
     "temp_c": 18.89,
-    "precip_chance_pct": 7,
-    "short_forecast": "Partly Cloudy"
+    "precip_chance_pct": 21,
+    "short_forecast": "Slight Chance Rain Showers"
    },
    {
     "start": "2026-12-06T05:00:00-06:00",
     "temp_f": 63,
     "temp_c": 17.22,
-    "precip_chance_pct": 7,
-    "short_forecast": "Mostly Clear"
+    "precip_chance_pct": 21,
+    "short_forecast": "Slight Chance Rain Showers"
    },
    {
     "start": "2026-12-06T06:00:00-06:00",
@@ -667,7 +636,7 @@
     "temp_f": 50,
     "temp_c": 10.0,
     "precip_chance_pct": 0,
-    "short_forecast": "Mostly Sunny"
+    "short_forecast": "Sunny"
    },
    {
     "start": "2026-12-07T14:00:00-06:00",
@@ -729,6 +698,13 @@
     "start": "2026-12-07T22:00:00-06:00",
     "temp_f": 42,
     "temp_c": 5.56,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-07T23:00:00-06:00",
+    "temp_f": 41,
+    "temp_c": 5.0,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
    }
