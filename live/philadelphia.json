@@ -11,20 +11,20 @@
   "lon": -75.2268,
   "history": "Same site as the official Philadelphia record"
  },
- "as_of_utc": "2026-12-05T23:08:07Z",
+ "as_of_utc": "2026-12-06T00:07:52Z",
  "now": {
-  "time_utc": "2026-12-05T22:50:00Z",
-  "temp_c": 17,
-  "temp_f": 62.6,
+  "time_utc": "2026-12-05T23:15:00Z",
+  "temp_c": 15,
+  "temp_f": 59.0,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 11,
-  "humidity_pct": 67.77,
-  "wind_kmh": 12.96,
+  "humidity_pct": 77.0,
+  "wind_kmh": 9.25,
   "description": "Partly Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-05",
-  "readings": 27,
+  "readings": 28,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -91,24 +91,6 @@
    "phrase": "already the 4th warmest December 5 high of 153 since 1874, warmest since 2001"
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-05",
-    "high_f": 67,
-    "would_rank": {
-     "value_f": 67,
-     "warm_rank": 4,
-     "cool_rank": 150,
-     "years": 153,
-     "first_year": 1874,
-     "tied_years": [],
-     "standing": "warm",
-     "notable": true,
-     "since": 2001,
-     "record": false,
-     "phrase": "4th warmest December 5 high of 153 since 1874, warmest since 2001"
-    }
-   },
    {
     "period": "Sunday",
     "date": "2026-12-06",
@@ -249,6 +231,30 @@
      "record": false,
      "phrase": "typical for December 11"
     }
+   },
+   {
+    "period": "Saturday",
+    "date": "2026-12-12",
+    "high_f": 54,
+    "would_rank": {
+     "value_f": 54,
+     "warm_rank": 22,
+     "cool_rank": 127,
+     "years": 153,
+     "first_year": 1874,
+     "tied_years": [
+      1887,
+      1894,
+      1948,
+      1956,
+      1964
+     ],
+     "standing": "warm",
+     "notable": true,
+     "since": 2020,
+     "record": false,
+     "phrase": "22nd warmest December 12 high (tied) of 153 since 1874, warmest since 2020"
+    }
    }
   ]
  },
@@ -256,15 +262,6 @@
   "issued_utc": "2026-12-05T21:07:34Z",
   "grid": "PHI/48,75",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-05T16:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 67,
-    "temp_c": 19.44,
-    "precip_chance_pct": 1,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-05T18:00:00-05:00",
@@ -381,19 +378,21 @@
     "temp_c": 1.67,
     "precip_chance_pct": 15,
     "short_forecast": "Slight Chance Light Rain"
+   },
+   {
+    "name": "Saturday",
+    "start": "2026-12-12T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 54,
+    "temp_c": 12.22,
+    "precip_chance_pct": 6,
+    "short_forecast": "Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-05T21:07:34Z",
   "hours": [
-   {
-    "start": "2026-12-05T18:00:00-05:00",
-    "temp_f": 62,
-    "temp_c": 16.67,
-    "precip_chance_pct": 1,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-05T19:00:00-05:00",
     "temp_f": 59,
@@ -722,6 +721,13 @@
     "temp_c": 11.67,
     "precip_chance_pct": 13,
     "short_forecast": "Sunny"
+   },
+   {
+    "start": "2026-12-07T18:00:00-05:00",
+    "temp_f": 50,
+    "temp_c": 10.0,
+    "precip_chance_pct": 13,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },

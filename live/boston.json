@@ -11,20 +11,20 @@
   "lon": -71.0106,
   "history": "Same site as the official Boston record"
  },
- "as_of_utc": "2026-12-05T23:08:07Z",
+ "as_of_utc": "2026-12-06T00:07:52Z",
  "now": {
-  "time_utc": "2026-12-05T22:50:00Z",
-  "temp_c": 14,
-  "temp_f": 57.2,
+  "time_utc": "2026-12-05T23:55:00Z",
+  "temp_c": 12,
+  "temp_f": 53.6,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 8,
-  "humidity_pct": 67.15,
-  "wind_kmh": null,
-  "description": "Mostly Cloudy"
+  "dewpoint_c": 6,
+  "humidity_pct": 66.72,
+  "wind_kmh": 18.5,
+  "description": "Mostly Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-05",
-  "readings": 20,
+  "readings": 22,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -97,24 +97,6 @@
    "phrase": "already the 2nd warmest December 5 high (tied) of 155 since 1872, warmest since 2011"
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-05",
-    "high_f": 61,
-    "would_rank": {
-     "value_f": 61,
-     "warm_rank": 4,
-     "cool_rank": 152,
-     "years": 155,
-     "first_year": 1872,
-     "tied_years": [],
-     "standing": "warm",
-     "notable": true,
-     "since": 2011,
-     "record": false,
-     "phrase": "4th warmest December 5 high of 155 since 1872, warmest since 2011"
-    }
-   },
    {
     "period": "Sunday",
     "date": "2026-12-06",
@@ -243,22 +225,37 @@
      "record": false,
      "phrase": "typical for December 11"
     }
+   },
+   {
+    "period": "Saturday",
+    "date": "2026-12-12",
+    "high_f": 50,
+    "would_rank": {
+     "value_f": 50,
+     "warm_rank": 21,
+     "cool_rank": 130,
+     "years": 155,
+     "first_year": 1872,
+     "tied_years": [
+      1896,
+      1919,
+      1923,
+      1953,
+      1969
+     ],
+     "standing": "warm",
+     "notable": true,
+     "since": 2024,
+     "record": false,
+     "phrase": "21st warmest December 12 high (tied) of 155 since 1872, warmest since 2024"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-05T21:14:27Z",
+  "issued_utc": "2026-12-05T22:54:44Z",
   "grid": "BOX/73,101",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-05T17:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 61,
-    "temp_c": 16.11,
-    "precip_chance_pct": 2,
-    "short_forecast": "Mostly Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-05T18:00:00-05:00",
@@ -375,19 +372,21 @@
     "temp_c": 4.44,
     "precip_chance_pct": 22,
     "short_forecast": "Slight Chance Light Rain then Partly Cloudy"
+   },
+   {
+    "name": "Saturday",
+    "start": "2026-12-12T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 50,
+    "temp_c": 10.0,
+    "precip_chance_pct": 9,
+    "short_forecast": "Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-05T22:54:44Z",
   "hours": [
-   {
-    "start": "2026-12-05T18:00:00-05:00",
-    "temp_f": 58,
-    "temp_c": 14.44,
-    "precip_chance_pct": 1,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-05T19:00:00-05:00",
     "temp_f": 56,
@@ -716,6 +715,13 @@
     "temp_c": 12.78,
     "precip_chance_pct": 29,
     "short_forecast": "Chance Light Rain"
+   },
+   {
+    "start": "2026-12-07T18:00:00-05:00",
+    "temp_f": 52,
+    "temp_c": 11.11,
+    "precip_chance_pct": 24,
+    "short_forecast": "Slight Chance Light Rain"
    }
   ]
  },

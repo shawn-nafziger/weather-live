@@ -11,20 +11,20 @@
   "lon": -97.7605,
   "history": "Same site as the official Austin record"
  },
- "as_of_utc": "2026-12-05T23:08:07Z",
+ "as_of_utc": "2026-12-06T00:07:52Z",
  "now": {
-  "time_utc": "2026-12-05T21:51:00Z",
-  "temp_c": 27.2,
-  "temp_f": 81.0,
+  "time_utc": "2026-12-05T22:51:00Z",
+  "temp_c": 26.7,
+  "temp_f": 80.1,
   "precision": "tenths of a degree",
   "dewpoint_c": 19.4,
-  "humidity_pct": 62.43,
+  "humidity_pct": 64.29,
   "wind_kmh": 14.76,
-  "description": ""
+  "description": "Mostly Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-05",
-  "readings": 26,
+  "readings": 27,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -89,26 +89,6 @@
    "phrase": "already the 3rd warmest December 5 high of 126 since 1897, warmest since 1995"
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-05",
-    "high_f": 84,
-    "would_rank": {
-     "value_f": 84,
-     "warm_rank": 1,
-     "cool_rank": 125,
-     "years": 126,
-     "first_year": 1897,
-     "tied_years": [
-      1995
-     ],
-     "standing": "warm",
-     "notable": true,
-     "since": 1995,
-     "record": true,
-     "phrase": "ties the record for warmest December 5 high on record (126 years since 1897)"
-    }
-   },
    {
     "period": "Sunday",
     "date": "2026-12-06",
@@ -246,22 +226,37 @@
      "record": false,
      "phrase": "typical for December 11"
     }
+   },
+   {
+    "period": "Saturday",
+    "date": "2026-12-12",
+    "high_f": 68,
+    "would_rank": {
+     "value_f": 68,
+     "warm_rank": 49,
+     "cool_rank": 76,
+     "years": 129,
+     "first_year": 1897,
+     "tied_years": [
+      1897,
+      1919,
+      1933,
+      1999,
+      2023
+     ],
+     "standing": "warm",
+     "notable": false,
+     "since": 2025,
+     "record": false,
+     "phrase": "typical for December 12"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-05T22:32:22Z",
+  "issued_utc": "2026-12-05T23:44:22Z",
   "grid": "EWX/155,93",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-05T16:00:00-06:00",
-    "is_daytime": true,
-    "temp_f": 84,
-    "temp_c": 28.89,
-    "precip_chance_pct": 19,
-    "short_forecast": "Slight Chance Rain Showers"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-05T18:00:00-06:00",
@@ -378,19 +373,21 @@
     "temp_c": 6.11,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "name": "Saturday",
+    "start": "2026-12-12T06:00:00-06:00",
+    "is_daytime": true,
+    "temp_f": 68,
+    "temp_c": 20.0,
+    "precip_chance_pct": 1,
+    "short_forecast": "Sunny"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-05T22:18:24Z",
+  "issued_utc": "2026-12-05T22:44:23Z",
   "hours": [
-   {
-    "start": "2026-12-05T17:00:00-06:00",
-    "temp_f": 80,
-    "temp_c": 26.67,
-    "precip_chance_pct": 19,
-    "short_forecast": "Slight Chance Rain Showers"
-   },
    {
     "start": "2026-12-05T18:00:00-06:00",
     "temp_f": 77,
@@ -717,6 +714,13 @@
     "start": "2026-12-07T16:00:00-06:00",
     "temp_f": 58,
     "temp_c": 14.44,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
+   },
+   {
+    "start": "2026-12-07T17:00:00-06:00",
+    "temp_f": 56,
+    "temp_c": 13.33,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    }

@@ -11,20 +11,20 @@
   "lon": -80.9614,
   "history": "Same site as the official Charlotte record"
  },
- "as_of_utc": "2026-12-05T23:08:07Z",
+ "as_of_utc": "2026-12-06T00:07:52Z",
  "now": {
-  "time_utc": "2026-12-05T22:50:00Z",
+  "time_utc": "2026-12-05T23:15:00Z",
   "temp_c": 18,
   "temp_f": 64.4,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 17,
   "humidity_pct": 93.88,
   "wind_kmh": 5.54,
-  "description": "Mostly Clear"
+  "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-05",
-  "readings": 24,
+  "readings": 25,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -102,24 +102,6 @@
    "phrase": "already the 13th warmest December 5 high (tied) of 149 since 1878, warmest since 2017"
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-05",
-    "high_f": 76,
-    "would_rank": {
-     "value_f": 76,
-     "warm_rank": 1,
-     "cool_rank": 149,
-     "years": 149,
-     "first_year": 1878,
-     "tied_years": [],
-     "standing": "warm",
-     "notable": true,
-     "since": null,
-     "record": true,
-     "phrase": "the warmest December 5 high on record (149 years since 1878)"
-    }
-   },
    {
     "period": "Sunday",
     "date": "2026-12-06",
@@ -257,22 +239,36 @@
      "record": false,
      "phrase": "typical for December 11"
     }
+   },
+   {
+    "period": "Saturday",
+    "date": "2026-12-12",
+    "high_f": 58,
+    "would_rank": {
+     "value_f": 58,
+     "warm_rank": 43,
+     "cool_rank": 103,
+     "years": 149,
+     "first_year": 1878,
+     "tied_years": [
+      1891,
+      1896,
+      1902,
+      2022
+     ],
+     "standing": "warm",
+     "notable": false,
+     "since": 2022,
+     "record": false,
+     "phrase": "typical for December 12"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-05T18:28:50Z",
+  "issued_utc": "2026-12-05T23:24:42Z",
   "grid": "GSP/115,64",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-05T13:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 76,
-    "temp_c": 24.44,
-    "precip_chance_pct": 1,
-    "short_forecast": "Mostly Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-05T18:00:00-05:00",
@@ -280,7 +276,7 @@
     "temp_f": 56,
     "temp_c": 13.33,
     "precip_chance_pct": 3,
-    "short_forecast": "Areas Of Fog"
+    "short_forecast": "Widespread Fog"
    },
    {
     "name": "Sunday",
@@ -289,7 +285,7 @@
     "temp_f": 72,
     "temp_c": 22.22,
     "precip_chance_pct": 51,
-    "short_forecast": "Areas Of Fog then Chance Showers And Thunderstorms"
+    "short_forecast": "Widespread Fog then Chance Rain Showers"
    },
    {
     "name": "Sunday Night",
@@ -389,19 +385,21 @@
     "temp_c": -0.56,
     "precip_chance_pct": 3,
     "short_forecast": "Clear"
+   },
+   {
+    "name": "Saturday",
+    "start": "2026-12-12T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 58,
+    "temp_c": 14.44,
+    "precip_chance_pct": 6,
+    "short_forecast": "Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-05T18:28:50Z",
   "hours": [
-   {
-    "start": "2026-12-05T18:00:00-05:00",
-    "temp_f": 67,
-    "temp_c": 19.44,
-    "precip_chance_pct": 2,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-05T19:00:00-05:00",
     "temp_f": 64,
@@ -730,6 +728,13 @@
     "temp_c": 18.89,
     "precip_chance_pct": 3,
     "short_forecast": "Sunny"
+   },
+   {
+    "start": "2026-12-07T18:00:00-05:00",
+    "temp_f": 62,
+    "temp_c": 16.67,
+    "precip_chance_pct": 2,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },
