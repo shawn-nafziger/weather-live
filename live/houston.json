@@ -11,20 +11,20 @@
   "lon": -95.3607,
   "history": "Same site as the official Houston record"
  },
- "as_of_utc": "2026-12-06T18:08:06Z",
+ "as_of_utc": "2026-12-06T19:08:03Z",
  "now": {
-  "time_utc": "2026-12-06T16:53:00Z",
-  "temp_c": 17.8,
-  "temp_f": 64.0,
-  "precision": "tenths of a degree",
-  "dewpoint_c": 16.1,
-  "humidity_pct": 89.79,
-  "wind_kmh": 5.4,
-  "description": ""
+  "time_utc": "2026-12-06T18:20:00Z",
+  "temp_c": 20,
+  "temp_f": 68.0,
+  "precision": "nearest whole \u00b0C",
+  "dewpoint_c": 13,
+  "humidity_pct": 64.07,
+  "wind_kmh": 11.12,
+  "description": "Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-06",
-  "readings": 16,
+  "readings": 17,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -101,22 +101,24 @@
    {
     "period": "This Afternoon",
     "date": "2026-12-06",
-    "high_f": 76,
+    "high_f": 77,
     "would_rank": {
-     "value_f": 76,
-     "warm_rank": 24,
-     "cool_rank": 109,
+     "value_f": 77,
+     "warm_rank": 20,
+     "cool_rank": 111,
      "years": 134,
      "first_year": 1891,
      "tied_years": [
-      1965,
-      1972
+      1922,
+      1974,
+      1978,
+      1989
      ],
      "standing": "warm",
      "notable": true,
      "since": 2022,
      "record": false,
-     "phrase": "24th warmest December 6 high (tied) of 134 since 1891, warmest since 2022"
+     "phrase": "20th warmest December 6 high (tied) of 134 since 1891, warmest since 2022"
     }
    },
    {
@@ -260,16 +262,16 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-06T17:51:31Z",
+  "issued_utc": "2026-12-06T18:21:00Z",
   "grid": "HGX/63,104",
   "periods": [
    {
     "name": "This Afternoon",
-    "start": "2026-12-06T12:00:00-06:00",
+    "start": "2026-12-06T13:00:00-06:00",
     "is_daytime": true,
-    "temp_f": 76,
-    "temp_c": 24.44,
-    "precip_chance_pct": 9,
+    "temp_f": 77,
+    "temp_c": 25.0,
+    "precip_chance_pct": 5,
     "short_forecast": "Mostly Sunny"
    },
    {
@@ -330,8 +332,8 @@
     "name": "Wednesday Night",
     "start": "2026-12-09T18:00:00-06:00",
     "is_daytime": false,
-    "temp_f": 40,
-    "temp_c": 4.44,
+    "temp_f": 43,
+    "temp_c": 6.11,
     "precip_chance_pct": 8,
     "short_forecast": "Partly Cloudy"
    },
@@ -341,7 +343,7 @@
     "is_daytime": true,
     "temp_f": 64,
     "temp_c": 17.78,
-    "precip_chance_pct": 5,
+    "precip_chance_pct": 4,
     "short_forecast": "Sunny"
    },
    {
@@ -351,7 +353,7 @@
     "temp_f": 37,
     "temp_c": 2.78,
     "precip_chance_pct": 1,
-    "short_forecast": "Mostly Clear"
+    "short_forecast": "Clear"
    },
    {
     "name": "Friday",
@@ -368,8 +370,8 @@
     "is_daytime": false,
     "temp_f": 47,
     "temp_c": 8.33,
-    "precip_chance_pct": 9,
-    "short_forecast": "Partly Cloudy"
+    "precip_chance_pct": 16,
+    "short_forecast": "Mostly Clear then Slight Chance Rain Showers"
    },
    {
     "name": "Saturday",
@@ -377,7 +379,7 @@
     "is_daytime": true,
     "temp_f": 72,
     "temp_c": 22.22,
-    "precip_chance_pct": 27,
+    "precip_chance_pct": 35,
     "short_forecast": "Chance Rain Showers"
    },
    {
@@ -386,21 +388,14 @@
     "is_daytime": false,
     "temp_f": 54,
     "temp_c": 12.22,
-    "precip_chance_pct": 24,
+    "precip_chance_pct": 23,
     "short_forecast": "Slight Chance Rain Showers"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-06T16:46:23Z",
+  "issued_utc": "2026-12-06T18:21:00Z",
   "hours": [
-   {
-    "start": "2026-12-06T12:00:00-06:00",
-    "temp_f": 72,
-    "temp_c": 22.22,
-    "precip_chance_pct": 9,
-    "short_forecast": "Partly Sunny"
-   },
    {
     "start": "2026-12-06T13:00:00-06:00",
     "temp_f": 72,
@@ -729,6 +724,13 @@
     "temp_c": 12.78,
     "precip_chance_pct": 3,
     "short_forecast": "Partly Sunny"
+   },
+   {
+    "start": "2026-12-08T12:00:00-06:00",
+    "temp_f": 56,
+    "temp_c": 13.33,
+    "precip_chance_pct": 4,
+    "short_forecast": "Mostly Cloudy"
    }
   ]
  },
