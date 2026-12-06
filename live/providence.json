@@ -11,15 +11,15 @@
   "lon": -71.4277,
   "history": "Same site as the official Providence record"
  },
- "as_of_utc": "2026-12-06T23:07:58Z",
+ "as_of_utc": "2026-12-06T23:37:08Z",
  "now": {
-  "time_utc": "2026-12-06T21:51:00Z",
-  "temp_c": 6.1,
-  "temp_f": 43.0,
-  "precision": "tenths of a degree",
-  "dewpoint_c": 0.6,
-  "humidity_pct": 67.83,
-  "wind_kmh": 16.56,
+  "time_utc": "2026-12-06T23:15:00Z",
+  "temp_c": 6,
+  "temp_f": 42.8,
+  "precision": "nearest whole \u00b0C",
+  "dewpoint_c": 1,
+  "humidity_pct": 70.3,
+  "wind_kmh": 14.83,
   "description": "Cloudy"
  },
  "today_so_far": {
@@ -75,29 +75,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-06",
-    "high_f": 48,
-    "would_rank": {
-     "value_f": 48,
-     "warm_rank": 41,
-     "cool_rank": 79,
-     "years": 123,
-     "first_year": 1904,
-     "tied_years": [
-      1911,
-      1957,
-      1965,
-      1995
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2022,
-     "record": false,
-     "phrase": "typical for December 6"
-    }
-   },
    {
     "period": "Monday",
     "date": "2026-12-07",
@@ -225,6 +202,27 @@
      "record": false,
      "phrase": "typical for December 12"
     }
+   },
+   {
+    "period": "Sunday",
+    "date": "2026-12-13",
+    "high_f": 57,
+    "would_rank": {
+     "value_f": 57,
+     "warm_rank": 13,
+     "cool_rank": 109,
+     "years": 123,
+     "first_year": 1904,
+     "tied_years": [
+      1919,
+      2015
+     ],
+     "standing": "warm",
+     "notable": true,
+     "since": 2020,
+     "record": false,
+     "phrase": "13th warmest December 13 high (tied) of 123 since 1904, warmest since 2020"
+    }
    }
   ]
  },
@@ -232,15 +230,6 @@
   "issued_utc": "2026-12-06T21:32:04Z",
   "grid": "BOX/64,70",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-06T16:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 48,
-    "temp_c": 8.89,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-06T18:00:00-05:00",
@@ -357,6 +346,15 @@
     "temp_c": 1.11,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "name": "Sunday",
+    "start": "2026-12-13T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 57,
+    "temp_c": 13.89,
+    "precip_chance_pct": 2,
+    "short_forecast": "Sunny"
    }
   ]
  },
