@@ -11,9 +11,9 @@
   "lon": -122.3136,
   "history": "Same station as the official Seattle record (Sea-Tac)"
  },
- "as_of_utc": "2026-12-06T07:08:05Z",
+ "as_of_utc": "2026-12-06T08:08:05Z",
  "now": {
-  "time_utc": "2026-12-06T06:55:00Z",
+  "time_utc": "2026-12-06T07:30:00Z",
   "temp_c": 6,
   "temp_f": 42.8,
   "precision": "nearest whole \u00b0C",
@@ -23,27 +23,11 @@
   "description": "Clear"
  },
  "today_so_far": {
-  "date_local": "2026-12-05",
-  "readings": 23,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 9.4,
-  "high_f": 48.9,
-  "high_time_utc": "2026-12-05T18:53:00Z",
-  "low_c": 6.7,
-  "low_f": 44.1,
-  "low_time_utc": "2026-12-06T02:53:00Z",
-  "peak_between_reports": {
-   "at_least_f": 49.1,
-   "about_f": 50.0,
-   "time_utc": "2026-12-05T21:30:00Z"
-  },
-  "dip_between_reports": {
-   "at_most_f": 43.7,
-   "about_f": 42.8,
-   "time_utc": "2026-12-06T05:30:00Z"
-  }
+  "date_local": "2026-12-06",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Seattle area (ThreadEx, Sea-Tac)",
@@ -52,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-04",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 47,
    "low_f": 44,
    "high_rank": {
@@ -397,15 +381,8 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-05T18:26:46Z",
+  "issued_utc": "2026-12-06T06:26:06Z",
   "hours": [
-   {
-    "start": "2026-12-05T23:00:00-08:00",
-    "temp_f": 41,
-    "temp_c": 5.0,
-    "precip_chance_pct": 2,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-06T00:00:00-08:00",
     "temp_f": 41,
@@ -730,6 +707,13 @@
    },
    {
     "start": "2026-12-07T22:00:00-08:00",
+    "temp_f": 48,
+    "temp_c": 8.89,
+    "precip_chance_pct": 76,
+    "short_forecast": "Light Rain"
+   },
+   {
+    "start": "2026-12-07T23:00:00-08:00",
     "temp_f": 48,
     "temp_c": 8.89,
     "precip_chance_pct": 76,
