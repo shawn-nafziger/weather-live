@@ -11,20 +11,20 @@
   "lon": -87.9044,
   "history": "Same station as the official Chicago record (ThreadEx, O'Hare since 1980)"
  },
- "as_of_utc": "2026-12-06T12:08:06Z",
+ "as_of_utc": "2026-12-06T13:08:04Z",
  "now": {
-  "time_utc": "2026-12-06T11:34:00Z",
-  "temp_c": 10,
-  "temp_f": 50.0,
-  "precision": "tenths of a degree",
-  "dewpoint_c": 8.3,
-  "humidity_pct": 89.18,
-  "wind_kmh": 7.56,
-  "description": "Cloudy"
+  "time_utc": "2026-12-06T12:55:00Z",
+  "temp_c": 9,
+  "temp_f": 48.2,
+  "precision": "nearest whole \u00b0C",
+  "dewpoint_c": 9,
+  "humidity_pct": 100,
+  "wind_kmh": 12.96,
+  "description": "Light Rain and Fog/Mist"
  },
  "today_so_far": {
   "date_local": "2026-12-06",
-  "readings": 8,
+  "readings": 10,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -91,7 +91,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Sunday",
+    "period": "Today",
     "date": "2026-12-06",
     "high_f": 51,
     "would_rank": {
@@ -250,20 +250,11 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-06T09:46:06Z",
+  "issued_utc": "2026-12-06T11:31:01Z",
   "grid": "LOT/66,77",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-06T04:00:00-06:00",
-    "is_daytime": false,
-    "temp_f": 46,
-    "temp_c": 7.78,
-    "precip_chance_pct": 29,
-    "short_forecast": "Chance Rain"
-   },
-   {
-    "name": "Sunday",
+    "name": "Today",
     "start": "2026-12-06T06:00:00-06:00",
     "is_daytime": true,
     "temp_f": 51,
@@ -272,7 +263,7 @@
     "short_forecast": "Rain"
    },
    {
-    "name": "Sunday Night",
+    "name": "Tonight",
     "start": "2026-12-06T18:00:00-06:00",
     "is_daytime": false,
     "temp_f": 30,
@@ -378,19 +369,21 @@
     "temp_c": 11.11,
     "precip_chance_pct": 5,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "name": "Saturday Night",
+    "start": "2026-12-12T18:00:00-06:00",
+    "is_daytime": false,
+    "temp_f": 32,
+    "temp_c": 0.0,
+    "precip_chance_pct": 12,
+    "short_forecast": "Mostly Cloudy"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-06T11:31:01Z",
   "hours": [
-   {
-    "start": "2026-12-06T06:00:00-06:00",
-    "temp_f": 48,
-    "temp_c": 8.89,
-    "precip_chance_pct": 46,
-    "short_forecast": "Chance Rain"
-   },
    {
     "start": "2026-12-06T07:00:00-06:00",
     "temp_f": 46,
@@ -719,6 +712,13 @@
     "temp_c": -1.67,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-08T06:00:00-06:00",
+    "temp_f": 30,
+    "temp_c": -1.11,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },
