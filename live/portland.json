@@ -11,20 +11,20 @@
   "lon": -122.6092,
   "history": "Same site as the official Portland record"
  },
- "as_of_utc": "2026-12-07T02:07:51Z",
+ "as_of_utc": "2026-12-07T03:07:50Z",
  "now": {
-  "time_utc": "2026-12-07T00:55:00Z",
-  "temp_c": 7,
-  "temp_f": 44.6,
-  "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 2,
-  "humidity_pct": 70.5,
-  "wind_kmh": 9.25,
-  "description": "Clear"
+  "time_utc": "2026-12-07T01:53:00Z",
+  "temp_c": 6.1,
+  "temp_f": 43.0,
+  "precision": "tenths of a degree",
+  "dewpoint_c": 1.1,
+  "humidity_pct": 70.32,
+  "wind_kmh": 5.4,
+  "description": ""
  },
  "today_so_far": {
   "date_local": "2026-12-06",
-  "readings": 15,
+  "readings": 16,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -87,31 +87,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-06",
-    "high_f": 48,
-    "would_rank": {
-     "value_f": 48,
-     "warm_rank": 36,
-     "cool_rank": 46,
-     "years": 87,
-     "first_year": 1940,
-     "tied_years": [
-      1952,
-      1955,
-      1971,
-      1979,
-      2007,
-      2021
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2025,
-     "record": false,
-     "phrase": "typical for December 6"
-    }
-   },
    {
     "period": "Monday",
     "date": "2026-12-07",
@@ -259,25 +234,43 @@
      "record": false,
      "phrase": "typical for December 12"
     }
+   },
+   {
+    "period": "Sunday",
+    "date": "2026-12-13",
+    "high_f": 48,
+    "would_rank": {
+     "value_f": 48,
+     "warm_rank": 30,
+     "cool_rank": 50,
+     "years": 87,
+     "first_year": 1940,
+     "tied_years": [
+      1968,
+      1973,
+      1976,
+      1984,
+      1989,
+      2003,
+      2012,
+      2014
+     ],
+     "standing": "warm",
+     "notable": false,
+     "since": 2025,
+     "record": false,
+     "phrase": "typical for December 13"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-07T00:41:21Z",
+  "issued_utc": "2026-12-07T02:41:25Z",
   "grid": "PQR/116,107",
   "periods": [
    {
-    "name": "This Afternoon",
-    "start": "2026-12-06T17:00:00-08:00",
-    "is_daytime": true,
-    "temp_f": 48,
-    "temp_c": 8.89,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Sunny"
-   },
-   {
     "name": "Tonight",
-    "start": "2026-12-06T18:00:00-08:00",
+    "start": "2026-12-06T19:00:00-08:00",
     "is_daytime": false,
     "temp_f": 38,
     "temp_c": 3.33,
@@ -391,19 +384,21 @@
     "temp_c": 3.89,
     "precip_chance_pct": 64,
     "short_forecast": "Light Rain Likely"
+   },
+   {
+    "name": "Sunday",
+    "start": "2026-12-13T06:00:00-08:00",
+    "is_daytime": true,
+    "temp_f": 48,
+    "temp_c": 8.89,
+    "precip_chance_pct": 74,
+    "short_forecast": "Light Rain Likely"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-07T01:41:31Z",
+  "issued_utc": "2026-12-07T02:41:25Z",
   "hours": [
-   {
-    "start": "2026-12-06T18:00:00-08:00",
-    "temp_f": 42,
-    "temp_c": 5.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-06T19:00:00-08:00",
     "temp_f": 40,
@@ -728,6 +723,13 @@
    },
    {
     "start": "2026-12-08T17:00:00-08:00",
+    "temp_f": 50,
+    "temp_c": 10.0,
+    "precip_chance_pct": 73,
+    "short_forecast": "Light Rain Likely"
+   },
+   {
+    "start": "2026-12-08T18:00:00-08:00",
     "temp_f": 50,
     "temp_c": 10.0,
     "precip_chance_pct": 73,

@@ -11,20 +11,20 @@
   "lon": -122.3136,
   "history": "Same station as the official Seattle record (Sea-Tac)"
  },
- "as_of_utc": "2026-12-07T02:07:51Z",
+ "as_of_utc": "2026-12-07T03:07:50Z",
  "now": {
-  "time_utc": "2026-12-07T00:55:00Z",
-  "temp_c": 6,
-  "temp_f": 42.8,
-  "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 3,
-  "humidity_pct": 81.08,
-  "wind_kmh": 0,
-  "description": "Clear"
+  "time_utc": "2026-12-07T01:53:00Z",
+  "temp_c": 6.1,
+  "temp_f": 43.0,
+  "precision": "tenths of a degree",
+  "dewpoint_c": 4.4,
+  "humidity_pct": 88.86,
+  "wind_kmh": 7.56,
+  "description": ""
  },
  "today_so_far": {
   "date_local": "2026-12-06",
-  "readings": 31,
+  "readings": 32,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -90,29 +90,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "Today",
-    "date": "2026-12-06",
-    "high_f": 49,
-    "would_rank": {
-     "value_f": 49,
-     "warm_rank": 28,
-     "cool_rank": 51,
-     "years": 82,
-     "first_year": 1945,
-     "tied_years": [
-      1969,
-      1991,
-      2010,
-      2024
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2025,
-     "record": false,
-     "phrase": "typical for December 6"
-    }
-   },
    {
     "period": "Monday",
     "date": "2026-12-07",
@@ -255,6 +232,30 @@
      "record": false,
      "phrase": "typical for December 12"
     }
+   },
+   {
+    "period": "Sunday",
+    "date": "2026-12-13",
+    "high_f": 48,
+    "would_rank": {
+     "value_f": 48,
+     "warm_rank": 29,
+     "cool_rank": 49,
+     "years": 82,
+     "first_year": 1945,
+     "tied_years": [
+      1980,
+      1982,
+      1992,
+      2003,
+      2017
+     ],
+     "standing": "warm",
+     "notable": false,
+     "since": 2025,
+     "record": false,
+     "phrase": "typical for December 13"
+    }
    }
   ]
  },
@@ -262,15 +263,6 @@
   "issued_utc": "2026-12-06T18:26:51Z",
   "grid": "SEW/124,60",
   "periods": [
-   {
-    "name": "Today",
-    "start": "2026-12-06T11:00:00-08:00",
-    "is_daytime": true,
-    "temp_f": 49,
-    "temp_c": 9.44,
-    "precip_chance_pct": 2,
-    "short_forecast": "Partly Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-06T18:00:00-08:00",
@@ -387,19 +379,21 @@
     "temp_c": 4.44,
     "precip_chance_pct": 69,
     "short_forecast": "Light Rain Likely"
+   },
+   {
+    "name": "Sunday",
+    "start": "2026-12-13T06:00:00-08:00",
+    "is_daytime": true,
+    "temp_f": 48,
+    "temp_c": 8.89,
+    "precip_chance_pct": 71,
+    "short_forecast": "Light Rain Likely"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-06T18:26:51Z",
   "hours": [
-   {
-    "start": "2026-12-06T18:00:00-08:00",
-    "temp_f": 44,
-    "temp_c": 6.67,
-    "precip_chance_pct": 2,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-06T19:00:00-08:00",
     "temp_f": 43,
@@ -726,6 +720,13 @@
     "start": "2026-12-08T17:00:00-08:00",
     "temp_f": 51,
     "temp_c": 10.56,
+    "precip_chance_pct": 60,
+    "short_forecast": "Light Rain Likely"
+   },
+   {
+    "start": "2026-12-08T18:00:00-08:00",
+    "temp_f": 50,
+    "temp_c": 10.0,
     "precip_chance_pct": 60,
     "short_forecast": "Light Rain Likely"
    }
