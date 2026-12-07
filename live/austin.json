@@ -11,16 +11,16 @@
   "lon": -97.7605,
   "history": "Same site as the official Austin record"
  },
- "as_of_utc": "2026-12-07T00:07:59Z",
+ "as_of_utc": "2026-12-07T01:08:02Z",
  "now": {
-  "time_utc": "2026-12-06T22:51:00Z",
-  "temp_c": 20.6,
-  "temp_f": 69.1,
-  "precision": "tenths of a degree",
+  "time_utc": "2026-12-06T23:51:00Z",
+  "temp_c": 18.3,
+  "temp_f": 64.9,
+  "precision": "nearest whole \u00b0C",
   "dewpoint_c": 3.9,
-  "humidity_pct": 33.33,
-  "wind_kmh": 11.16,
-  "description": "Clear"
+  "humidity_pct": 38.45,
+  "wind_kmh": 9.36,
+  "description": ""
  },
  "today_so_far": {
   "date_local": "2026-12-06",
@@ -75,28 +75,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-06",
-    "high_f": 72,
-    "would_rank": {
-     "value_f": 72,
-     "warm_rank": 34,
-     "cool_rank": 90,
-     "years": 126,
-     "first_year": 1897,
-     "tied_years": [
-      1915,
-      1932,
-      2004
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2025,
-     "record": false,
-     "phrase": "typical for December 6"
-    }
-   },
    {
     "period": "Monday",
     "date": "2026-12-07",
@@ -235,22 +213,36 @@
      "record": false,
      "phrase": "25th warmest December 12 high (tied) of 129 since 1897, warmest since 2025"
     }
+   },
+   {
+    "period": "Sunday",
+    "date": "2026-12-13",
+    "high_f": 63,
+    "would_rank": {
+     "value_f": 63,
+     "warm_rank": 61,
+     "cool_rank": 64,
+     "years": 128,
+     "first_year": 1897,
+     "tied_years": [
+      1900,
+      1903,
+      1926,
+      1983
+     ],
+     "standing": "warm",
+     "notable": false,
+     "since": 2025,
+     "record": false,
+     "phrase": "typical for December 13"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-06T23:18:22Z",
+  "issued_utc": "2026-12-07T00:18:22Z",
   "grid": "EWX/155,93",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-06T17:00:00-06:00",
-    "is_daytime": true,
-    "temp_f": 72,
-    "temp_c": 22.22,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-06T18:00:00-06:00",
@@ -367,19 +359,21 @@
     "temp_c": 8.89,
     "precip_chance_pct": 1,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "name": "Sunday",
+    "start": "2026-12-13T06:00:00-06:00",
+    "is_daytime": true,
+    "temp_f": 63,
+    "temp_c": 17.22,
+    "precip_chance_pct": 10,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-06T23:18:22Z",
+  "issued_utc": "2026-12-07T00:18:22Z",
   "hours": [
-   {
-    "start": "2026-12-06T18:00:00-06:00",
-    "temp_f": 65,
-    "temp_c": 18.33,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
    {
     "start": "2026-12-06T19:00:00-06:00",
     "temp_f": 62,
@@ -403,8 +397,8 @@
    },
    {
     "start": "2026-12-06T22:00:00-06:00",
-    "temp_f": 55,
-    "temp_c": 12.78,
+    "temp_f": 56,
+    "temp_c": 13.33,
     "precip_chance_pct": 0,
     "short_forecast": "Clear"
    },
@@ -706,6 +700,13 @@
     "start": "2026-12-08T17:00:00-06:00",
     "temp_f": 54,
     "temp_c": 12.22,
+    "precip_chance_pct": 2,
+    "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2026-12-08T18:00:00-06:00",
+    "temp_f": 53,
+    "temp_c": 11.67,
     "precip_chance_pct": 2,
     "short_forecast": "Mostly Cloudy"
    }
