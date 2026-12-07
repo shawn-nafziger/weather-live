@@ -11,34 +11,29 @@
   "lon": -77.0342,
   "history": "Same site as the official Washington record"
  },
- "as_of_utc": "2026-12-07T11:08:00Z",
+ "as_of_utc": "2026-12-07T12:07:59Z",
  "now": {
-  "time_utc": "2026-12-07T10:55:00Z",
+  "time_utc": "2026-12-07T11:55:00Z",
   "temp_c": 18,
   "temp_f": 64.4,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": null,
   "humidity_pct": null,
-  "wind_kmh": null,
+  "wind_kmh": 27.79,
   "description": "Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-07",
-  "readings": 7,
+  "readings": 9,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 17.2,
-  "high_f": 63.0,
-  "high_time_utc": "2026-12-07T08:52:00Z",
+  "high_c": 18.3,
+  "high_f": 64.9,
+  "high_time_utc": "2026-12-07T11:17:00Z",
   "low_c": 15,
   "low_f": 59.0,
   "low_time_utc": "2026-12-07T05:52:00Z",
-  "peak_between_reports": {
-   "at_least_f": 63.5,
-   "about_f": 64.4,
-   "time_utc": "2026-12-07T09:40:00Z"
-  },
   "dip_between_reports": {
    "at_most_f": 58.1,
    "about_f": 57.2,
@@ -51,59 +46,60 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-05",
-   "is_yesterday": false,
-   "high_f": 73,
-   "low_f": 54,
+   "date": "2026-12-06",
+   "is_yesterday": true,
+   "high_f": 60,
+   "low_f": 52,
    "high_rank": {
-    "value_f": 73,
-    "warm_rank": 2,
-    "cool_rank": 153,
+    "value_f": 60,
+    "warm_rank": 20,
+    "cool_rank": 130,
     "years": 155,
     "first_year": 1872,
     "tied_years": [
-     1998
+     1911,
+     1923,
+     1929,
+     1980,
+     1999,
+     2011
     ],
     "standing": "warm",
     "notable": true,
-    "since": 2001,
+    "since": 2021,
     "record": false,
-    "phrase": "2nd warmest December 5 high (tied) of 155 since 1872, warmest since 2001"
+    "phrase": "20th warmest December 6 high (tied) of 155 since 1872, warmest since 2021"
    },
    "low_rank": {
-    "value_f": 54,
-    "warm_rank": 5,
-    "cool_rank": 150,
+    "value_f": 52,
+    "warm_rank": 4,
+    "cool_rank": 152,
     "years": 155,
     "first_year": 1872,
-    "tied_years": [
-     1951
-    ],
+    "tied_years": [],
     "standing": "warm",
     "notable": true,
-    "since": 1998,
+    "since": 2011,
     "record": false,
-    "phrase": "5th warmest December 5 low (tied) of 155 since 1872, warmest since 1998"
+    "phrase": "4th warmest December 6 low of 155 since 1872, warmest since 2011"
    }
   },
   "today_high_so_far": {
-   "value_f": 63,
-   "warm_rank": 12,
-   "cool_rank": 143,
+   "value_f": 65,
+   "warm_rank": 9,
+   "cool_rank": 147,
    "years": 155,
    "first_year": 1872,
-   "tied_years": [
-    1892
-   ],
+   "tied_years": [],
    "standing": "warm",
    "notable": true,
-   "since": 2004,
+   "since": 2001,
    "record": false,
-   "phrase": "already the 12th warmest December 7 high (tied) of 155 since 1872, warmest since 2004"
+   "phrase": "already the 9th warmest December 7 high of 155 since 1872, warmest since 2001"
   },
   "forecast_highs": [
    {
-    "period": "Monday",
+    "period": "Today",
     "date": "2026-12-07",
     "high_f": 66,
     "would_rank": {
@@ -282,16 +278,7 @@
   "grid": "LWX/97,69",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-07T04:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 54,
-    "temp_c": 12.22,
-    "precip_chance_pct": 4,
-    "short_forecast": "Cloudy"
-   },
-   {
-    "name": "Monday",
+    "name": "Today",
     "start": "2026-12-07T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 66,
@@ -300,7 +287,7 @@
     "short_forecast": "Scattered Rain Showers then Mostly Sunny"
    },
    {
-    "name": "Monday Night",
+    "name": "Tonight",
     "start": "2026-12-07T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 34,
@@ -406,19 +393,21 @@
     "temp_c": 16.11,
     "precip_chance_pct": 5,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "name": "Sunday Night",
+    "start": "2026-12-13T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 46,
+    "temp_c": 7.78,
+    "precip_chance_pct": 47,
+    "short_forecast": "Chance Light Rain"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-07T09:19:02Z",
   "hours": [
-   {
-    "start": "2026-12-07T06:00:00-05:00",
-    "temp_f": 61,
-    "temp_c": 16.11,
-    "precip_chance_pct": 29,
-    "short_forecast": "Scattered Rain Showers"
-   },
    {
     "start": "2026-12-07T07:00:00-05:00",
     "temp_f": 64,
@@ -747,6 +736,13 @@
     "temp_c": 1.11,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-09T06:00:00-05:00",
+    "temp_f": 33,
+    "temp_c": 0.56,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },

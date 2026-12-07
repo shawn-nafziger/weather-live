@@ -11,20 +11,20 @@
   "lon": -72.6825,
   "history": "Same site as the official Hartford record"
  },
- "as_of_utc": "2026-12-07T11:08:00Z",
+ "as_of_utc": "2026-12-07T12:07:59Z",
  "now": {
-  "time_utc": "2026-12-07T10:55:00Z",
+  "time_utc": "2026-12-07T11:55:00Z",
   "temp_c": 7,
   "temp_f": 44.6,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 6,
-  "humidity_pct": 93.35,
-  "wind_kmh": 7.42,
+  "dewpoint_c": 7,
+  "humidity_pct": 100,
+  "wind_kmh": 9.25,
   "description": "Light Rain and Fog/Mist"
  },
  "today_so_far": {
   "date_local": "2026-12-07",
-  "readings": 10,
+  "readings": 11,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -41,37 +41,48 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-05",
-   "is_yesterday": false,
-   "high_f": 67,
-   "low_f": 41,
+   "date": "2026-12-06",
+   "is_yesterday": true,
+   "high_f": 44,
+   "low_f": 33,
    "high_rank": {
-    "value_f": 67,
-    "warm_rank": 2,
-    "cool_rank": 121,
-    "years": 122,
-    "first_year": 1905,
-    "tied_years": [],
-    "standing": "warm",
-    "notable": true,
-    "since": 2001,
-    "record": false,
-    "phrase": "2nd warmest December 5 high of 122 since 1905, warmest since 2001"
-   },
-   "low_rank": {
-    "value_f": 41,
-    "warm_rank": 8,
-    "cool_rank": 114,
+    "value_f": 44,
+    "warm_rank": 48,
+    "cool_rank": 72,
     "years": 122,
     "first_year": 1905,
     "tied_years": [
-     1925
+     1961,
+     1990,
+     2019
+    ],
+    "standing": "warm",
+    "notable": false,
+    "since": 2022,
+    "record": false,
+    "phrase": "typical for December 6"
+   },
+   "low_rank": {
+    "value_f": 33,
+    "warm_rank": 24,
+    "cool_rank": 91,
+    "years": 122,
+    "first_year": 1905,
+    "tied_years": [
+     1920,
+     1924,
+     1930,
+     1939,
+     1973,
+     1996,
+     2013,
+     2017
     ],
     "standing": "warm",
     "notable": true,
-    "since": 2001,
+    "since": 2021,
     "record": false,
-    "phrase": "8th warmest December 5 low (tied) of 122 since 1905, warmest since 2001"
+    "phrase": "24th warmest December 6 low (tied) of 122 since 1905, warmest since 2021"
    }
   },
   "forecast_highs": [
@@ -237,11 +248,11 @@
   "periods": [
    {
     "name": "Today",
-    "start": "2026-12-07T06:00:00-05:00",
+    "start": "2026-12-07T07:00:00-05:00",
     "is_daytime": true,
     "temp_f": 66,
     "temp_c": 18.89,
-    "precip_chance_pct": 77,
+    "precip_chance_pct": 53,
     "short_forecast": "Rain"
    },
    {
@@ -366,13 +377,6 @@
  "hourly": {
   "issued_utc": "2026-12-07T09:15:25Z",
   "hours": [
-   {
-    "start": "2026-12-07T06:00:00-05:00",
-    "temp_f": 56,
-    "temp_c": 13.33,
-    "precip_chance_pct": 77,
-    "short_forecast": "Rain"
-   },
    {
     "start": "2026-12-07T07:00:00-05:00",
     "temp_f": 57,
@@ -701,6 +705,13 @@
     "temp_c": -1.67,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-09T06:00:00-05:00",
+    "temp_f": 29,
+    "temp_c": -1.67,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },
