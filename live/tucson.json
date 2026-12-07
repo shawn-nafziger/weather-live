@@ -11,29 +11,23 @@
   "lon": -110.9564,
   "history": "Same site as the official Tucson record"
  },
- "as_of_utc": "2026-12-07T06:07:55Z",
+ "as_of_utc": "2026-12-07T07:07:48Z",
  "now": {
-  "time_utc": "2026-12-07T05:50:00Z",
+  "time_utc": "2026-12-07T06:45:00Z",
   "temp_c": 8,
   "temp_f": 46.4,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 3,
-  "humidity_pct": 70.7,
+  "dewpoint_c": 4,
+  "humidity_pct": 75.86,
   "wind_kmh": 9.25,
   "description": "Clear"
  },
  "today_so_far": {
-  "date_local": "2026-12-06",
-  "readings": 20,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 16.1,
-  "high_f": 61.0,
-  "high_time_utc": "2026-12-06T21:53:00Z",
-  "low_c": 3.3,
-  "low_f": 37.9,
-  "low_time_utc": "2026-12-06T13:53:00Z"
+  "date_local": "2026-12-07",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Tucson area (ThreadEx; airport)",
@@ -42,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-05",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 60,
    "low_f": 43,
    "high_rank": {
@@ -93,22 +87,19 @@
    {
     "period": "Monday",
     "date": "2026-12-07",
-    "high_f": 64,
+    "high_f": 65,
     "would_rank": {
-     "value_f": 64,
-     "warm_rank": 89,
-     "cool_rank": 36,
+     "value_f": 65,
+     "warm_rank": 84,
+     "cool_rank": 44,
      "years": 132,
      "first_year": 1894,
      "tied_years": [
-      1896,
-      1908,
-      1911,
-      1913,
-      1928,
-      1946,
-      1956,
-      2005
+      1916,
+      1931,
+      1935,
+      1936,
+      2016
      ],
      "standing": "cool",
      "notable": false,
@@ -165,15 +156,22 @@
    {
     "period": "Thursday",
     "date": "2026-12-10",
-    "high_f": 69,
+    "high_f": 70,
     "would_rank": {
-     "value_f": 69,
-     "warm_rank": 57,
-     "cool_rank": 76,
+     "value_f": 70,
+     "warm_rank": 49,
+     "cool_rank": 77,
      "years": 133,
      "first_year": 1894,
      "tied_years": [
-      1954
+      1903,
+      1913,
+      1922,
+      1927,
+      2011,
+      2018,
+      2022,
+      2023
      ],
      "standing": "warm",
      "notable": false,
@@ -207,21 +205,20 @@
    {
     "period": "Saturday",
     "date": "2026-12-12",
-    "high_f": 68,
+    "high_f": 69,
     "would_rank": {
-     "value_f": 68,
-     "warm_rank": 52,
-     "cool_rank": 74,
+     "value_f": 69,
+     "warm_rank": 46,
+     "cool_rank": 81,
      "years": 132,
      "first_year": 1894,
      "tied_years": [
-      1900,
-      1951,
-      1967,
-      1976,
-      2005,
-      2018,
-      2019
+      1919,
+      1942,
+      1962,
+      1966,
+      1970,
+      1981
      ],
      "standing": "warm",
      "notable": false,
@@ -233,21 +230,20 @@
    {
     "period": "Sunday",
     "date": "2026-12-13",
-    "high_f": 63,
+    "high_f": 62,
     "would_rank": {
-     "value_f": 63,
-     "warm_rank": 77,
-     "cool_rank": 50,
+     "value_f": 62,
+     "warm_rank": 84,
+     "cool_rank": 44,
      "years": 133,
      "first_year": 1894,
      "tied_years": [
-      1905,
-      1906,
-      1940,
-      1991,
-      2005,
-      2018,
-      2020
+      1919,
+      1979,
+      1993,
+      1997,
+      2007,
+      2014
      ],
      "standing": "cool",
      "notable": false,
@@ -259,12 +255,12 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-06T21:12:44Z",
+  "issued_utc": "2026-12-07T06:32:42Z",
   "grid": "TWC/91,45",
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-06T19:00:00-07:00",
+    "start": "2026-12-06T23:00:00-07:00",
     "is_daytime": false,
     "temp_f": 38,
     "temp_c": 3.33,
@@ -275,9 +271,9 @@
     "name": "Monday",
     "start": "2026-12-07T06:00:00-07:00",
     "is_daytime": true,
-    "temp_f": 64,
-    "temp_c": 17.78,
-    "precip_chance_pct": 0,
+    "temp_f": 65,
+    "temp_c": 18.33,
+    "precip_chance_pct": 3,
     "short_forecast": "Sunny"
    },
    {
@@ -286,7 +282,7 @@
     "is_daytime": false,
     "temp_f": 38,
     "temp_c": 3.33,
-    "precip_chance_pct": 0,
+    "precip_chance_pct": 4,
     "short_forecast": "Clear"
    },
    {
@@ -302,8 +298,8 @@
     "name": "Tuesday Night",
     "start": "2026-12-08T18:00:00-07:00",
     "is_daytime": false,
-    "temp_f": 38,
-    "temp_c": 3.33,
+    "temp_f": 37,
+    "temp_c": 2.78,
     "precip_chance_pct": 0,
     "short_forecast": "Clear"
    },
@@ -329,8 +325,8 @@
     "name": "Thursday",
     "start": "2026-12-10T06:00:00-07:00",
     "is_daytime": true,
-    "temp_f": 69,
-    "temp_c": 20.56,
+    "temp_f": 70,
+    "temp_c": 21.11,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    },
@@ -365,9 +361,9 @@
     "name": "Saturday",
     "start": "2026-12-12T06:00:00-07:00",
     "is_daytime": true,
-    "temp_f": 68,
-    "temp_c": 20.0,
-    "precip_chance_pct": 6,
+    "temp_f": 69,
+    "temp_c": 20.56,
+    "precip_chance_pct": 3,
     "short_forecast": "Sunny"
    },
    {
@@ -376,34 +372,27 @@
     "is_daytime": false,
     "temp_f": 40,
     "temp_c": 4.44,
-    "precip_chance_pct": 8,
+    "precip_chance_pct": 13,
     "short_forecast": "Mostly Clear"
    },
    {
     "name": "Sunday",
     "start": "2026-12-13T06:00:00-07:00",
     "is_daytime": true,
-    "temp_f": 63,
-    "temp_c": 17.22,
-    "precip_chance_pct": 8,
-    "short_forecast": "Sunny"
+    "temp_f": 62,
+    "temp_c": 16.67,
+    "precip_chance_pct": 15,
+    "short_forecast": "Slight Chance Rain Showers"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-06T21:12:44Z",
+  "issued_utc": "2026-12-07T06:32:42Z",
   "hours": [
    {
-    "start": "2026-12-06T23:00:00-07:00",
+    "start": "2026-12-07T00:00:00-07:00",
     "temp_f": 42,
     "temp_c": 5.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
-   {
-    "start": "2026-12-07T00:00:00-07:00",
-    "temp_f": 41,
-    "temp_c": 5.0,
     "precip_chance_pct": 0,
     "short_forecast": "Clear"
    },
@@ -437,8 +426,8 @@
    },
    {
     "start": "2026-12-07T05:00:00-07:00",
-    "temp_f": 39,
-    "temp_c": 3.89,
+    "temp_f": 38,
+    "temp_c": 3.33,
     "precip_chance_pct": 0,
     "short_forecast": "Clear"
    },
@@ -458,8 +447,8 @@
    },
    {
     "start": "2026-12-07T08:00:00-07:00",
-    "temp_f": 42,
-    "temp_c": 5.56,
+    "temp_f": 41,
+    "temp_c": 5.0,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    },
@@ -493,22 +482,22 @@
    },
    {
     "start": "2026-12-07T13:00:00-07:00",
-    "temp_f": 63,
-    "temp_c": 17.22,
+    "temp_f": 64,
+    "temp_c": 17.78,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    },
    {
     "start": "2026-12-07T14:00:00-07:00",
-    "temp_f": 64,
-    "temp_c": 17.78,
+    "temp_f": 65,
+    "temp_c": 18.33,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    },
    {
     "start": "2026-12-07T15:00:00-07:00",
-    "temp_f": 64,
-    "temp_c": 17.78,
+    "temp_f": 65,
+    "temp_c": 18.33,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    },
@@ -521,86 +510,86 @@
    },
    {
     "start": "2026-12-07T17:00:00-07:00",
-    "temp_f": 61,
-    "temp_c": 16.11,
-    "precip_chance_pct": 0,
+    "temp_f": 62,
+    "temp_c": 16.67,
+    "precip_chance_pct": 3,
     "short_forecast": "Sunny"
    },
    {
     "start": "2026-12-07T18:00:00-07:00",
-    "temp_f": 55,
-    "temp_c": 12.78,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
+    "temp_f": 56,
+    "temp_c": 13.33,
+    "precip_chance_pct": 3,
+    "short_forecast": "Mostly Clear"
    },
    {
     "start": "2026-12-07T19:00:00-07:00",
     "temp_f": 52,
     "temp_c": 11.11,
-    "precip_chance_pct": 0,
+    "precip_chance_pct": 3,
     "short_forecast": "Clear"
    },
    {
     "start": "2026-12-07T20:00:00-07:00",
     "temp_f": 50,
     "temp_c": 10.0,
-    "precip_chance_pct": 0,
+    "precip_chance_pct": 4,
     "short_forecast": "Clear"
    },
    {
     "start": "2026-12-07T21:00:00-07:00",
     "temp_f": 47,
     "temp_c": 8.33,
-    "precip_chance_pct": 0,
+    "precip_chance_pct": 4,
     "short_forecast": "Clear"
    },
    {
     "start": "2026-12-07T22:00:00-07:00",
     "temp_f": 46,
     "temp_c": 7.78,
-    "precip_chance_pct": 0,
+    "precip_chance_pct": 4,
     "short_forecast": "Clear"
    },
    {
     "start": "2026-12-07T23:00:00-07:00",
     "temp_f": 44,
     "temp_c": 6.67,
-    "precip_chance_pct": 0,
+    "precip_chance_pct": 2,
     "short_forecast": "Clear"
    },
    {
     "start": "2026-12-08T00:00:00-07:00",
     "temp_f": 43,
     "temp_c": 6.11,
-    "precip_chance_pct": 0,
+    "precip_chance_pct": 2,
     "short_forecast": "Clear"
    },
    {
     "start": "2026-12-08T01:00:00-07:00",
     "temp_f": 42,
     "temp_c": 5.56,
-    "precip_chance_pct": 0,
+    "precip_chance_pct": 2,
     "short_forecast": "Clear"
    },
    {
     "start": "2026-12-08T02:00:00-07:00",
     "temp_f": 41,
     "temp_c": 5.0,
-    "precip_chance_pct": 0,
+    "precip_chance_pct": 1,
     "short_forecast": "Clear"
    },
    {
     "start": "2026-12-08T03:00:00-07:00",
-    "temp_f": 39,
-    "temp_c": 3.89,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
+    "temp_f": 40,
+    "temp_c": 4.44,
+    "precip_chance_pct": 1,
+    "short_forecast": "Clear"
    },
    {
     "start": "2026-12-08T04:00:00-07:00",
     "temp_f": 39,
     "temp_c": 3.89,
-    "precip_chance_pct": 0,
+    "precip_chance_pct": 1,
     "short_forecast": "Clear"
    },
    {
@@ -608,19 +597,19 @@
     "temp_f": 39,
     "temp_c": 3.89,
     "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
+    "short_forecast": "Clear"
    },
    {
     "start": "2026-12-08T06:00:00-07:00",
-    "temp_f": 39,
-    "temp_c": 3.89,
+    "temp_f": 38,
+    "temp_c": 3.33,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    },
    {
     "start": "2026-12-08T07:00:00-07:00",
-    "temp_f": 39,
-    "temp_c": 3.89,
+    "temp_f": 38,
+    "temp_c": 3.33,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    },
@@ -633,15 +622,15 @@
    },
    {
     "start": "2026-12-08T09:00:00-07:00",
-    "temp_f": 45,
-    "temp_c": 7.22,
+    "temp_f": 47,
+    "temp_c": 8.33,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    },
    {
     "start": "2026-12-08T10:00:00-07:00",
-    "temp_f": 51,
-    "temp_c": 10.56,
+    "temp_f": 52,
+    "temp_c": 11.11,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    },
@@ -661,8 +650,8 @@
    },
    {
     "start": "2026-12-08T13:00:00-07:00",
-    "temp_f": 61,
-    "temp_c": 16.11,
+    "temp_f": 60,
+    "temp_c": 15.56,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    },
@@ -696,15 +685,15 @@
    },
    {
     "start": "2026-12-08T18:00:00-07:00",
-    "temp_f": 55,
-    "temp_c": 12.78,
+    "temp_f": 53,
+    "temp_c": 11.67,
     "precip_chance_pct": 0,
     "short_forecast": "Clear"
    },
    {
     "start": "2026-12-08T19:00:00-07:00",
-    "temp_f": 51,
-    "temp_c": 10.56,
+    "temp_f": 50,
+    "temp_c": 10.0,
     "precip_chance_pct": 0,
     "short_forecast": "Clear"
    },
@@ -726,6 +715,13 @@
     "start": "2026-12-08T22:00:00-07:00",
     "temp_f": 44,
     "temp_c": 6.67,
+    "precip_chance_pct": 0,
+    "short_forecast": "Clear"
+   },
+   {
+    "start": "2026-12-08T23:00:00-07:00",
+    "temp_f": 43,
+    "temp_c": 6.11,
     "precip_chance_pct": 0,
     "short_forecast": "Clear"
    }
