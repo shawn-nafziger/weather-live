@@ -11,29 +11,23 @@
   "lon": -82.5403,
   "history": "Same site as the official Tampa record"
  },
- "as_of_utc": "2026-12-07T04:36:26Z",
+ "as_of_utc": "2026-12-07T05:07:51Z",
  "now": {
-  "time_utc": "2026-12-07T03:53:00Z",
-  "temp_c": 22.8,
-  "temp_f": 73.0,
-  "precision": "tenths of a degree",
-  "dewpoint_c": 21.7,
-  "humidity_pct": 93.52,
-  "wind_kmh": 0,
-  "description": ""
+  "time_utc": "2026-12-07T04:45:00Z",
+  "temp_c": 23,
+  "temp_f": 73.4,
+  "precision": "nearest whole \u00b0C",
+  "dewpoint_c": 22,
+  "humidity_pct": 94.11,
+  "wind_kmh": 9.25,
+  "description": "Clear"
  },
  "today_so_far": {
-  "date_local": "2026-12-06",
-  "readings": 24,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 27.8,
-  "high_f": 82.0,
-  "high_time_utc": "2026-12-06T17:53:00Z",
-  "low_c": 22.8,
-  "low_f": 73.0,
-  "low_time_utc": "2026-12-06T10:53:00Z"
+  "date_local": "2026-12-07",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Tampa area (ThreadEx; airport)",
@@ -42,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-05",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 84,
    "low_f": 74,
    "high_rank": {
@@ -74,23 +68,6 @@
     "record": true,
     "phrase": "the warmest December 5 low on record (137 years since 1890)"
    }
-  },
-  "today_high_so_far": {
-   "value_f": 82,
-   "warm_rank": 6,
-   "cool_rank": 129,
-   "years": 137,
-   "first_year": 1890,
-   "tied_years": [
-    1931,
-    1936,
-    1971
-   ],
-   "standing": "warm",
-   "notable": true,
-   "since": 2013,
-   "record": false,
-   "phrase": "already the 6th warmest December 6 high (tied) of 137 since 1890, warmest since 2013"
   },
   "forecast_highs": [
    {
@@ -270,17 +247,17 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-06T18:57:12Z",
+  "issued_utc": "2026-12-07T04:46:58Z",
   "grid": "TBW/68,98",
   "periods": [
    {
-    "name": "Tonight",
-    "start": "2026-12-06T18:00:00-05:00",
+    "name": "Overnight",
+    "start": "2026-12-07T00:00:00-05:00",
     "is_daytime": false,
     "temp_f": 71,
     "temp_c": 21.67,
     "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy then Patchy Fog"
+    "short_forecast": "Patchy Fog"
    },
    {
     "name": "Monday",
@@ -404,13 +381,6 @@
  "hourly": {
   "issued_utc": "2026-12-06T18:57:12Z",
   "hours": [
-   {
-    "start": "2026-12-06T23:00:00-05:00",
-    "temp_f": 73,
-    "temp_c": 22.78,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy"
-   },
    {
     "start": "2026-12-07T00:00:00-05:00",
     "temp_f": 73,
@@ -739,6 +709,13 @@
     "temp_c": 21.67,
     "precip_chance_pct": 3,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "start": "2026-12-08T23:00:00-05:00",
+    "temp_f": 70,
+    "temp_c": 21.11,
+    "precip_chance_pct": 3,
+    "short_forecast": "Mostly Cloudy"
    }
   ]
  },

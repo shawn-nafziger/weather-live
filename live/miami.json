@@ -11,29 +11,23 @@
   "lon": -80.3164,
   "history": "Same station as the official Miami record"
  },
- "as_of_utc": "2026-12-07T04:36:26Z",
+ "as_of_utc": "2026-12-07T05:07:51Z",
  "now": {
-  "time_utc": "2026-12-07T03:53:00Z",
-  "temp_c": 25.6,
-  "temp_f": 78.1,
-  "precision": "tenths of a degree",
-  "dewpoint_c": 22.2,
-  "humidity_pct": 81.51,
-  "wind_kmh": 7.56,
-  "description": ""
+  "time_utc": "2026-12-07T04:45:00Z",
+  "temp_c": 26,
+  "temp_f": 78.8,
+  "precision": "nearest whole \u00b0C",
+  "dewpoint_c": 23,
+  "humidity_pct": 83.57,
+  "wind_kmh": 7.42,
+  "description": "Partly Cloudy"
  },
  "today_so_far": {
-  "date_local": "2026-12-06",
-  "readings": 21,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 28.9,
-  "high_f": 84.0,
-  "high_time_utc": "2026-12-06T17:53:00Z",
-  "low_c": 23.9,
-  "low_f": 75.0,
-  "low_time_utc": "2026-12-06T08:53:00Z"
+  "date_local": "2026-12-07",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Miami area (ThreadEx)",
@@ -42,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-05",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 86,
    "low_f": 77,
    "high_rank": {
@@ -73,26 +67,6 @@
     "record": true,
     "phrase": "the warmest December 5 low on record (132 years since 1895)"
    }
-  },
-  "today_high_so_far": {
-   "value_f": 84,
-   "warm_rank": 5,
-   "cool_rank": 122,
-   "years": 132,
-   "first_year": 1895,
-   "tied_years": [
-    1948,
-    1978,
-    1984,
-    1994,
-    2020,
-    2025
-   ],
-   "standing": "warm",
-   "notable": true,
-   "since": 2025,
-   "record": false,
-   "phrase": "already the 5th warmest December 6 high (tied) of 132 since 1895, warmest since 2025"
   },
   "forecast_highs": [
    {
@@ -404,13 +378,6 @@
  "hourly": {
   "issued_utc": "2026-12-06T20:11:41Z",
   "hours": [
-   {
-    "start": "2026-12-06T23:00:00-05:00",
-    "temp_f": 77,
-    "temp_c": 25.0,
-    "precip_chance_pct": 1,
-    "short_forecast": "Mostly Clear"
-   },
    {
     "start": "2026-12-07T00:00:00-05:00",
     "temp_f": 77,
@@ -737,6 +704,13 @@
     "start": "2026-12-08T22:00:00-05:00",
     "temp_f": 77,
     "temp_c": 25.0,
+    "precip_chance_pct": 1,
+    "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-08T23:00:00-05:00",
+    "temp_f": 76,
+    "temp_c": 24.44,
     "precip_chance_pct": 1,
     "short_forecast": "Mostly Clear"
    }

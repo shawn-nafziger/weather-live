@@ -11,34 +11,23 @@
   "lon": -78.7819,
   "history": "Same site as the official Raleigh record"
  },
- "as_of_utc": "2026-12-07T04:36:26Z",
+ "as_of_utc": "2026-12-07T05:07:51Z",
  "now": {
-  "time_utc": "2026-12-07T03:55:00Z",
+  "time_utc": "2026-12-07T04:45:00Z",
   "temp_c": 20,
   "temp_f": 68.0,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 19,
   "humidity_pct": 93.97,
   "wind_kmh": null,
-  "description": "Light Rain"
+  "description": "Heavy Rain and Fog/Mist"
  },
  "today_so_far": {
-  "date_local": "2026-12-06",
-  "readings": 29,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 21.1,
-  "high_f": 70.0,
-  "high_time_utc": "2026-12-06T18:51:00Z",
-  "low_c": 11.1,
-  "low_f": 52.0,
-  "low_time_utc": "2026-12-06T10:51:00Z",
-  "peak_between_reports": {
-   "at_least_f": 70.7,
-   "about_f": 71.6,
-   "time_utc": "2026-12-06T18:05:00Z"
-  }
+  "date_local": "2026-12-07",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Raleigh area (ThreadEx; Raleigh-Durham airport)",
@@ -47,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-05",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 74,
    "low_f": 59,
    "high_rank": {
@@ -78,24 +67,6 @@
     "record": false,
     "phrase": "2nd warmest December 5 low (tied) of 139 since 1887, warmest since 1982"
    }
-  },
-  "today_high_so_far": {
-   "value_f": 70,
-   "warm_rank": 12,
-   "cool_rank": 123,
-   "years": 138,
-   "first_year": 1887,
-   "tied_years": [
-    1906,
-    1924,
-    1972,
-    1982
-   ],
-   "standing": "warm",
-   "notable": true,
-   "since": 2021,
-   "record": false,
-   "phrase": "already the 12th warmest December 6 high (tied) of 138 since 1887, warmest since 2021"
   },
   "forecast_highs": [
    {
@@ -269,8 +240,8 @@
   "grid": "RAH/69,62",
   "periods": [
    {
-    "name": "Tonight",
-    "start": "2026-12-06T23:00:00-05:00",
+    "name": "Overnight",
+    "start": "2026-12-07T00:00:00-05:00",
     "is_daytime": false,
     "temp_f": 62,
     "temp_c": 16.67,
@@ -399,13 +370,6 @@
  "hourly": {
   "issued_utc": "2026-12-07T03:12:58Z",
   "hours": [
-   {
-    "start": "2026-12-06T23:00:00-05:00",
-    "temp_f": 65,
-    "temp_c": 18.33,
-    "precip_chance_pct": 88,
-    "short_forecast": "Showers And Thunderstorms"
-   },
    {
     "start": "2026-12-07T00:00:00-05:00",
     "temp_f": 65,
@@ -734,6 +698,13 @@
     "temp_c": 4.44,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-08T23:00:00-05:00",
+    "temp_f": 38,
+    "temp_c": 3.33,
+    "precip_chance_pct": 0,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
