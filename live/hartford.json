@@ -11,20 +11,20 @@
   "lon": -72.6825,
   "history": "Same site as the official Hartford record"
  },
- "as_of_utc": "2026-12-07T10:08:01Z",
+ "as_of_utc": "2026-12-07T11:08:00Z",
  "now": {
-  "time_utc": "2026-12-07T09:50:00Z",
+  "time_utc": "2026-12-07T10:55:00Z",
   "temp_c": 7,
   "temp_f": 44.6,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 6,
   "humidity_pct": 93.35,
   "wind_kmh": 7.42,
-  "description": "Rain and Fog/Mist"
+  "description": "Light Rain and Fog/Mist"
  },
  "today_so_far": {
   "date_local": "2026-12-07",
-  "readings": 7,
+  "readings": 10,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -76,7 +76,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Monday",
+    "period": "Today",
     "date": "2026-12-07",
     "high_f": 66,
     "would_rank": {
@@ -236,16 +236,7 @@
   "grid": "BOX/20,72",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-07T04:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 42,
-    "temp_c": 5.56,
-    "precip_chance_pct": 97,
-    "short_forecast": "Rain"
-   },
-   {
-    "name": "Monday",
+    "name": "Today",
     "start": "2026-12-07T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 66,
@@ -254,7 +245,7 @@
     "short_forecast": "Rain"
    },
    {
-    "name": "Monday Night",
+    "name": "Tonight",
     "start": "2026-12-07T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 32,
@@ -360,19 +351,21 @@
     "temp_c": 13.33,
     "precip_chance_pct": 2,
     "short_forecast": "Sunny"
+   },
+   {
+    "name": "Sunday Night",
+    "start": "2026-12-13T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 37,
+    "temp_c": 2.78,
+    "precip_chance_pct": 27,
+    "short_forecast": "Partly Cloudy then Chance Light Rain"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-07T09:15:25Z",
   "hours": [
-   {
-    "start": "2026-12-07T05:00:00-05:00",
-    "temp_f": 55,
-    "temp_c": 12.78,
-    "precip_chance_pct": 96,
-    "short_forecast": "Rain Likely"
-   },
    {
     "start": "2026-12-07T06:00:00-05:00",
     "temp_f": 56,
@@ -699,6 +692,13 @@
     "start": "2026-12-09T04:00:00-05:00",
     "temp_f": 30,
     "temp_c": -1.11,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-09T05:00:00-05:00",
+    "temp_f": 29,
+    "temp_c": -1.67,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
    }
