@@ -11,34 +11,23 @@
   "lon": -81.6937,
   "history": "Same site as the official Jacksonville record"
  },
- "as_of_utc": "2026-12-08T04:07:51Z",
+ "as_of_utc": "2026-12-08T05:08:00Z",
  "now": {
-  "time_utc": "2026-12-08T02:56:00Z",
-  "temp_c": 20,
-  "temp_f": 68.0,
-  "precision": "tenths of a degree",
-  "dewpoint_c": 18.9,
-  "humidity_pct": 93.39,
-  "wind_kmh": 12.96,
-  "description": "Light Rain"
+  "time_utc": "2026-12-08T04:30:00Z",
+  "temp_c": 19,
+  "temp_f": 66.2,
+  "precision": "nearest whole \u00b0C",
+  "dewpoint_c": 18,
+  "humidity_pct": 93.93,
+  "wind_kmh": 7.42,
+  "description": "Cloudy"
  },
  "today_so_far": {
-  "date_local": "2026-12-07",
-  "readings": 27,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 27.8,
-  "high_f": 82.0,
-  "high_time_utc": "2026-12-07T17:56:00Z",
-  "low_c": 20,
-  "low_f": 68.0,
-  "low_time_utc": "2026-12-08T02:32:00Z",
-  "peak_between_reports": {
-   "at_least_f": 83.3,
-   "about_f": 84.2,
-   "time_utc": "2026-12-07T17:45:00Z"
-  }
+  "date_local": "2026-12-08",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Jacksonville area (ThreadEx; airport)",
@@ -47,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-06",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 82,
    "low_f": 69,
    "high_rank": {
@@ -80,21 +69,6 @@
     "record": true,
     "phrase": "the warmest December 6 low on record (156 years since 1871)"
    }
-  },
-  "today_high_so_far": {
-   "value_f": 82,
-   "warm_rank": 3,
-   "cool_rank": 153,
-   "years": 156,
-   "first_year": 1871,
-   "tied_years": [
-    1978
-   ],
-   "standing": "warm",
-   "notable": true,
-   "since": 2022,
-   "record": false,
-   "phrase": "already the 3rd warmest December 7 high (tied) of 156 since 1871, warmest since 2022"
   },
   "forecast_highs": [
    {
@@ -284,12 +258,12 @@
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-07T21:00:00-05:00",
+    "start": "2026-12-07T22:00:00-05:00",
     "is_daytime": false,
     "temp_f": 59,
     "temp_c": 15.0,
-    "precip_chance_pct": 30,
-    "short_forecast": "Chance Rain Showers then Mostly Cloudy"
+    "precip_chance_pct": 17,
+    "short_forecast": "Slight Chance Rain Showers then Mostly Cloudy"
    },
    {
     "name": "Tuesday",
@@ -413,13 +387,6 @@
  "hourly": {
   "issued_utc": "2026-12-08T01:36:43Z",
   "hours": [
-   {
-    "start": "2026-12-07T23:00:00-05:00",
-    "temp_f": 69,
-    "temp_c": 20.56,
-    "precip_chance_pct": 14,
-    "short_forecast": "Cloudy"
-   },
    {
     "start": "2026-12-08T00:00:00-05:00",
     "temp_f": 68,
@@ -744,6 +711,13 @@
    },
    {
     "start": "2026-12-09T22:00:00-05:00",
+    "temp_f": 61,
+    "temp_c": 16.11,
+    "precip_chance_pct": 65,
+    "short_forecast": "Showers And Thunderstorms Likely"
+   },
+   {
+    "start": "2026-12-09T23:00:00-05:00",
     "temp_f": 61,
     "temp_c": 16.11,
     "precip_chance_pct": 65,
