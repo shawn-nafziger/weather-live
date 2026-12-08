@@ -11,16 +11,16 @@
   "lon": -80.9614,
   "history": "Same site as the official Charlotte record"
  },
- "as_of_utc": "2026-12-08T11:07:59Z",
+ "as_of_utc": "2026-12-08T12:07:59Z",
  "now": {
-  "time_utc": "2026-12-08T10:15:00Z",
+  "time_utc": "2026-12-08T11:35:00Z",
   "temp_c": 6,
   "temp_f": 42.8,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 0,
-  "humidity_pct": 65.4,
+  "dewpoint_c": -1,
+  "humidity_pct": 60.81,
   "wind_kmh": 11.12,
-  "description": "Haze"
+  "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-08",
@@ -46,45 +46,44 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-06",
-   "is_yesterday": false,
-   "high_f": 70,
-   "low_f": 52,
+   "date": "2026-12-07",
+   "is_yesterday": true,
+   "high_f": 73,
+   "low_f": 48,
    "high_rank": {
-    "value_f": 70,
-    "warm_rank": 8,
-    "cool_rank": 140,
+    "value_f": 73,
+    "warm_rank": 5,
+    "cool_rank": 144,
     "years": 149,
     "first_year": 1878,
     "tied_years": [
-     1975,
-     1989
+     1980
     ],
     "standing": "warm",
     "notable": true,
-    "since": 2013,
+    "since": 2001,
     "record": false,
-    "phrase": "8th warmest December 6 high (tied) of 149 since 1878, warmest since 2013"
+    "phrase": "5th warmest December 7 high (tied) of 149 since 1878, warmest since 2001"
    },
    "low_rank": {
-    "value_f": 52,
-    "warm_rank": 10,
-    "cool_rank": 139,
+    "value_f": 48,
+    "warm_rank": 12,
+    "cool_rank": 137,
     "years": 149,
     "first_year": 1878,
     "tied_years": [
-     1906
+     1919
     ],
     "standing": "warm",
     "notable": true,
-    "since": 2013,
+    "since": 2022,
     "record": false,
-    "phrase": "10th warmest December 6 low (tied) of 149 since 1878, warmest since 2013"
+    "phrase": "12th warmest December 7 low (tied) of 149 since 1878, warmest since 2022"
    }
   },
   "forecast_highs": [
    {
-    "period": "Tuesday",
+    "period": "Today",
     "date": "2026-12-08",
     "high_f": 55,
     "would_rank": {
@@ -252,20 +251,11 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-08T06:23:44Z",
+  "issued_utc": "2026-12-08T10:29:00Z",
   "grid": "GSP/115,64",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-08T01:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 35,
-    "temp_c": 1.67,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
-   {
-    "name": "Tuesday",
+    "name": "Today",
     "start": "2026-12-08T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 55,
@@ -274,7 +264,7 @@
     "short_forecast": "Sunny"
    },
    {
-    "name": "Tuesday Night",
+    "name": "Tonight",
     "start": "2026-12-08T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 35,
@@ -380,19 +370,21 @@
     "temp_c": 16.67,
     "precip_chance_pct": 88,
     "short_forecast": "Light Rain"
+   },
+   {
+    "name": "Monday Night",
+    "start": "2026-12-14T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 46,
+    "temp_c": 7.78,
+    "precip_chance_pct": 37,
+    "short_forecast": "Chance Light Rain"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-08T06:23:44Z",
+  "issued_utc": "2026-12-08T10:29:00Z",
   "hours": [
-   {
-    "start": "2026-12-08T06:00:00-05:00",
-    "temp_f": 37,
-    "temp_c": 2.78,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "start": "2026-12-08T07:00:00-05:00",
     "temp_f": 36,
@@ -720,6 +712,13 @@
     "temp_f": 45,
     "temp_c": 7.22,
     "precip_chance_pct": 65,
+    "short_forecast": "Rain Showers Likely"
+   },
+   {
+    "start": "2026-12-10T06:00:00-05:00",
+    "temp_f": 45,
+    "temp_c": 7.22,
+    "precip_chance_pct": 60,
     "short_forecast": "Rain Showers Likely"
    }
   ]

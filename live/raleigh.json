@@ -11,16 +11,16 @@
   "lon": -78.7819,
   "history": "Same site as the official Raleigh record"
  },
- "as_of_utc": "2026-12-08T11:07:59Z",
+ "as_of_utc": "2026-12-08T12:07:59Z",
  "now": {
-  "time_utc": "2026-12-08T10:15:00Z",
-  "temp_c": 4,
-  "temp_f": 39.2,
+  "time_utc": "2026-12-08T11:35:00Z",
+  "temp_c": 2,
+  "temp_f": 35.6,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 0,
-  "humidity_pct": 75.17,
+  "humidity_pct": 86.6,
   "wind_kmh": 9.25,
-  "description": "Clear"
+  "description": ""
  },
  "today_so_far": {
   "date_local": "2026-12-08",
@@ -40,9 +40,9 @@
    "time_utc": "2026-12-08T05:00:00Z"
   },
   "dip_between_reports": {
-   "at_most_f": 40.1,
-   "about_f": 39.2,
-   "time_utc": "2026-12-08T09:45:00Z"
+   "at_most_f": 36.5,
+   "about_f": 35.6,
+   "time_utc": "2026-12-08T11:35:00Z"
   }
  },
  "record": {
@@ -51,35 +51,39 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-06",
-   "is_yesterday": false,
-   "high_f": 71,
-   "low_f": 51,
+   "date": "2026-12-07",
+   "is_yesterday": true,
+   "high_f": 74,
+   "low_f": 49,
    "high_rank": {
-    "value_f": 71,
-    "warm_rank": 12,
-    "cool_rank": 127,
-    "years": 138,
+    "value_f": 74,
+    "warm_rank": 7,
+    "cool_rank": 133,
+    "years": 140,
     "first_year": 1887,
-    "tied_years": [],
+    "tied_years": [
+     1980
+    ],
     "standing": "warm",
     "notable": true,
-    "since": 2021,
+    "since": 2001,
     "record": false,
-    "phrase": "12th warmest December 6 high of 138 since 1887, warmest since 2021"
+    "phrase": "7th warmest December 7 high (tied) of 140 since 1887, warmest since 2001"
    },
    "low_rank": {
-    "value_f": 51,
-    "warm_rank": 8,
-    "cool_rank": 131,
-    "years": 138,
+    "value_f": 49,
+    "warm_rank": 12,
+    "cool_rank": 127,
+    "years": 139,
     "first_year": 1887,
-    "tied_years": [],
+    "tied_years": [
+     1951
+    ],
     "standing": "warm",
     "notable": true,
-    "since": 2013,
+    "since": 2022,
     "record": false,
-    "phrase": "8th warmest December 6 low of 138 since 1887, warmest since 2013"
+    "phrase": "12th warmest December 7 low (tied) of 139 since 1887, warmest since 2022"
    }
   },
   "forecast_highs": [
@@ -246,7 +250,7 @@
   "periods": [
    {
     "name": "Today",
-    "start": "2026-12-08T06:00:00-05:00",
+    "start": "2026-12-08T07:00:00-05:00",
     "is_daytime": true,
     "temp_f": 55,
     "temp_c": 12.78,
@@ -375,13 +379,6 @@
  "hourly": {
   "issued_utc": "2026-12-08T11:00:41Z",
   "hours": [
-   {
-    "start": "2026-12-08T06:00:00-05:00",
-    "temp_f": 40,
-    "temp_c": 4.44,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "start": "2026-12-08T07:00:00-05:00",
     "temp_f": 39,
@@ -708,6 +705,13 @@
     "start": "2026-12-10T05:00:00-05:00",
     "temp_f": 46,
     "temp_c": 7.78,
+    "precip_chance_pct": 60,
+    "short_forecast": "Light Rain Likely"
+   },
+   {
+    "start": "2026-12-10T06:00:00-05:00",
+    "temp_f": 45,
+    "temp_c": 7.22,
     "precip_chance_pct": 60,
     "short_forecast": "Light Rain Likely"
    }

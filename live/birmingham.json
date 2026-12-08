@@ -11,14 +11,14 @@
   "lon": -86.745,
   "history": "Same site as the official Birmingham record"
  },
- "as_of_utc": "2026-12-08T11:07:59Z",
+ "as_of_utc": "2026-12-08T12:07:59Z",
  "now": {
-  "time_utc": "2026-12-08T10:15:00Z",
+  "time_utc": "2026-12-08T11:05:00Z",
   "temp_c": 1,
   "temp_f": 33.8,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 1,
-  "humidity_pct": 100,
+  "dewpoint_c": 0,
+  "humidity_pct": 93.03,
   "wind_kmh": 0,
   "description": "Clear"
  },
@@ -46,42 +46,49 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-06",
-   "is_yesterday": false,
-   "high_f": 78,
-   "low_f": 63,
+   "date": "2026-12-07",
+   "is_yesterday": true,
+   "high_f": 63,
+   "low_f": 38,
    "high_rank": {
-    "value_f": 78,
-    "warm_rank": 1,
-    "cool_rank": 131,
+    "value_f": 63,
+    "warm_rank": 37,
+    "cool_rank": 91,
     "years": 132,
     "first_year": 1895,
     "tied_years": [
-     1998
+     1921,
+     1952,
+     1957,
+     1987,
+     1988
     ],
     "standing": "warm",
-    "notable": true,
-    "since": 1998,
-    "record": true,
-    "phrase": "ties the record for warmest December 6 high on record (132 years since 1895)"
-   },
-   "low_rank": {
-    "value_f": 63,
-    "warm_rank": 3,
-    "cool_rank": 129,
-    "years": 131,
-    "first_year": 1896,
-    "tied_years": [],
-    "standing": "warm",
-    "notable": true,
+    "notable": false,
     "since": 2022,
     "record": false,
-    "phrase": "3rd warmest December 6 low of 131 since 1896, warmest since 2022"
+    "phrase": "typical for December 7"
+   },
+   "low_rank": {
+    "value_f": 38,
+    "warm_rank": 58,
+    "cool_rank": 72,
+    "years": 131,
+    "first_year": 1896,
+    "tied_years": [
+     1942,
+     1946
+    ],
+    "standing": "warm",
+    "notable": false,
+    "since": 2025,
+    "record": false,
+    "phrase": "typical for December 7"
    }
   },
   "forecast_highs": [
    {
-    "period": "Tuesday",
+    "period": "Today",
     "date": "2026-12-08",
     "high_f": 62,
     "would_rank": {
@@ -242,20 +249,11 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-08T06:26:05Z",
+  "issued_utc": "2026-12-08T11:06:23Z",
   "grid": "BMX/61,87",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-08T05:00:00-06:00",
-    "is_daytime": false,
-    "temp_f": 32,
-    "temp_c": 0.0,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
-   {
-    "name": "Tuesday",
+    "name": "Today",
     "start": "2026-12-08T06:00:00-06:00",
     "is_daytime": true,
     "temp_f": 62,
@@ -264,7 +262,7 @@
     "short_forecast": "Mostly Sunny"
    },
    {
-    "name": "Tuesday Night",
+    "name": "Tonight",
     "start": "2026-12-08T18:00:00-06:00",
     "is_daytime": false,
     "temp_f": 44,
@@ -370,19 +368,21 @@
     "temp_c": 15.56,
     "precip_chance_pct": 35,
     "short_forecast": "Chance Light Rain"
+   },
+   {
+    "name": "Monday Night",
+    "start": "2026-12-14T18:00:00-06:00",
+    "is_daytime": false,
+    "temp_f": 40,
+    "temp_c": 4.44,
+    "precip_chance_pct": 14,
+    "short_forecast": "Mostly Cloudy"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-08T06:26:05Z",
+  "issued_utc": "2026-12-08T11:06:23Z",
   "hours": [
-   {
-    "start": "2026-12-08T05:00:00-06:00",
-    "temp_f": 33,
-    "temp_c": 0.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-08T06:00:00-06:00",
     "temp_f": 32,
@@ -709,6 +709,13 @@
     "start": "2026-12-10T04:00:00-06:00",
     "temp_f": 39,
     "temp_c": 3.89,
+    "precip_chance_pct": 6,
+    "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2026-12-10T05:00:00-06:00",
+    "temp_f": 38,
+    "temp_c": 3.33,
     "precip_chance_pct": 6,
     "short_forecast": "Mostly Cloudy"
    }

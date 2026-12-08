@@ -11,15 +11,15 @@
   "lon": -86.2816,
   "history": "Same site as the official Indianapolis record"
  },
- "as_of_utc": "2026-12-08T11:07:59Z",
+ "as_of_utc": "2026-12-08T12:07:59Z",
  "now": {
-  "time_utc": "2026-12-08T10:15:00Z",
-  "temp_c": -2,
-  "temp_f": 28.4,
+  "time_utc": "2026-12-08T11:05:00Z",
+  "temp_c": -1,
+  "temp_f": 30.2,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": -3,
-  "humidity_pct": 92.86,
-  "wind_kmh": 11.12,
+  "humidity_pct": 86.29,
+  "wind_kmh": 12.96,
   "description": "Clear"
  },
  "today_so_far": {
@@ -46,43 +46,48 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-06",
-   "is_yesterday": false,
-   "high_f": 66,
-   "low_f": 46,
+   "date": "2026-12-07",
+   "is_yesterday": true,
+   "high_f": 46,
+   "low_f": 30,
    "high_rank": {
-    "value_f": 66,
-    "warm_rank": 4,
-    "cool_rank": 153,
+    "value_f": 46,
+    "warm_rank": 61,
+    "cool_rank": 92,
     "years": 156,
     "first_year": 1871,
-    "tied_years": [],
+    "tied_years": [
+     1877,
+     1895,
+     1913,
+     1988
+    ],
     "standing": "warm",
-    "notable": true,
-    "since": 1998,
+    "notable": false,
+    "since": 2024,
     "record": false,
-    "phrase": "4th warmest December 6 high of 156 since 1871, warmest since 1998"
+    "phrase": "typical for December 7"
    },
    "low_rank": {
-    "value_f": 46,
-    "warm_rank": 8,
-    "cool_rank": 146,
+    "value_f": 30,
+    "warm_rank": 61,
+    "cool_rank": 93,
     "years": 155,
     "first_year": 1872,
     "tied_years": [
-     1913,
-     1994
+     1981,
+     1988
     ],
     "standing": "warm",
-    "notable": true,
-    "since": 1998,
+    "notable": false,
+    "since": 2023,
     "record": false,
-    "phrase": "8th warmest December 6 low (tied) of 155 since 1872, warmest since 1998"
+    "phrase": "typical for December 7"
    }
   },
   "forecast_highs": [
    {
-    "period": "Tuesday",
+    "period": "Today",
     "date": "2026-12-08",
     "high_f": 48,
     "would_rank": {
@@ -236,20 +241,11 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-08T09:45:24Z",
+  "issued_utc": "2026-12-08T10:45:24Z",
   "grid": "IND/54,67",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-08T05:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 26,
-    "temp_c": -3.33,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
-   {
-    "name": "Tuesday",
+    "name": "Today",
     "start": "2026-12-08T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 48,
@@ -258,7 +254,7 @@
     "short_forecast": "Sunny"
    },
    {
-    "name": "Tuesday Night",
+    "name": "Tonight",
     "start": "2026-12-08T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 26,
@@ -364,19 +360,21 @@
     "temp_c": 7.22,
     "precip_chance_pct": 24,
     "short_forecast": "Slight Chance Rain And Snow"
+   },
+   {
+    "name": "Monday Night",
+    "start": "2026-12-14T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 28,
+    "temp_c": -2.22,
+    "precip_chance_pct": 15,
+    "short_forecast": "Slight Chance Rain And Snow then Partly Cloudy"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-08T10:45:24Z",
+  "issued_utc": "2026-12-08T11:15:23Z",
   "hours": [
-   {
-    "start": "2026-12-08T06:00:00-05:00",
-    "temp_f": 27,
-    "temp_c": -2.78,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "start": "2026-12-08T07:00:00-05:00",
     "temp_f": 27,
@@ -705,6 +703,13 @@
     "temp_c": -0.56,
     "precip_chance_pct": 0,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "start": "2026-12-10T06:00:00-05:00",
+    "temp_f": 31,
+    "temp_c": -0.56,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },
