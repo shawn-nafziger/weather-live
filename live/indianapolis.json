@@ -11,9 +11,9 @@
   "lon": -86.2816,
   "history": "Same site as the official Indianapolis record"
  },
- "as_of_utc": "2026-12-07T23:07:59Z",
+ "as_of_utc": "2026-12-08T00:07:59Z",
  "now": {
-  "time_utc": "2026-12-07T22:55:00Z",
+  "time_utc": "2026-12-07T23:30:00Z",
   "temp_c": 2,
   "temp_f": 35.6,
   "precision": "nearest whole \u00b0C",
@@ -24,7 +24,7 @@
  },
  "today_so_far": {
   "date_local": "2026-12-07",
-  "readings": 18,
+  "readings": 19,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -76,30 +76,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-07",
-    "high_f": 42,
-    "would_rank": {
-     "value_f": 42,
-     "warm_rank": 72,
-     "cool_rank": 80,
-     "years": 156,
-     "first_year": 1871,
-     "tied_years": [
-      1887,
-      1900,
-      1915,
-      1993,
-      2019
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2024,
-     "record": false,
-     "phrase": "typical for December 7"
-    }
-   },
    {
     "period": "Tuesday",
     "date": "2026-12-08",
@@ -227,22 +203,36 @@
      "record": false,
      "phrase": "typical for December 13"
     }
+   },
+   {
+    "period": "Monday",
+    "date": "2026-12-14",
+    "high_f": 44,
+    "would_rank": {
+     "value_f": 44,
+     "warm_rank": 52,
+     "cool_rank": 101,
+     "years": 156,
+     "first_year": 1871,
+     "tied_years": [
+      1886,
+      1897,
+      1933,
+      2001
+     ],
+     "standing": "warm",
+     "notable": false,
+     "since": 2024,
+     "record": false,
+     "phrase": "typical for December 14"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-07T21:45:24Z",
+  "issued_utc": "2026-12-07T23:45:24Z",
   "grid": "IND/54,67",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-07T17:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 42,
-    "temp_c": 5.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-07T18:00:00-05:00",
@@ -250,7 +240,7 @@
     "temp_f": 26,
     "temp_c": -3.33,
     "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
+    "short_forecast": "Clear"
    },
    {
     "name": "Tuesday",
@@ -359,19 +349,21 @@
     "temp_c": -1.11,
     "precip_chance_pct": 37,
     "short_forecast": "Slight Chance Rain And Snow"
+   },
+   {
+    "name": "Monday",
+    "start": "2026-12-14T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 44,
+    "temp_c": 6.67,
+    "precip_chance_pct": 19,
+    "short_forecast": "Slight Chance Rain And Snow"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-07T22:46:43Z",
+  "issued_utc": "2026-12-07T23:45:24Z",
   "hours": [
-   {
-    "start": "2026-12-07T18:00:00-05:00",
-    "temp_f": 38,
-    "temp_c": 3.33,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
    {
     "start": "2026-12-07T19:00:00-05:00",
     "temp_f": 37,
@@ -700,6 +692,13 @@
     "temp_c": 6.67,
     "precip_chance_pct": 1,
     "short_forecast": "Partly Sunny"
+   },
+   {
+    "start": "2026-12-09T18:00:00-05:00",
+    "temp_f": 42,
+    "temp_c": 5.56,
+    "precip_chance_pct": 1,
+    "short_forecast": "Mostly Cloudy"
    }
   ]
  },

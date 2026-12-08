@@ -11,38 +11,38 @@
   "lon": -80.9614,
   "history": "Same site as the official Charlotte record"
  },
- "as_of_utc": "2026-12-07T23:07:59Z",
+ "as_of_utc": "2026-12-08T00:07:59Z",
  "now": {
-  "time_utc": "2026-12-07T22:50:00Z",
-  "temp_c": 17,
-  "temp_f": 62.6,
+  "time_utc": "2026-12-07T23:50:00Z",
+  "temp_c": 16,
+  "temp_f": 60.8,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 5,
-  "humidity_pct": 45.07,
+  "humidity_pct": 48.03,
   "wind_kmh": 9.25,
-  "description": "Clear"
+  "description": "Mostly Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-07",
-  "readings": 20,
+  "readings": 21,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
   "high_c": 22.2,
   "high_f": 72.0,
   "high_time_utc": "2026-12-07T17:52:00Z",
-  "low_c": 18.3,
-  "low_f": 64.9,
-  "low_time_utc": "2026-12-07T21:52:00Z",
+  "low_c": 16.7,
+  "low_f": 62.1,
+  "low_time_utc": "2026-12-07T22:52:00Z",
   "peak_between_reports": {
    "at_least_f": 72.5,
    "about_f": 73.4,
    "time_utc": "2026-12-07T18:45:00Z"
   },
   "dip_between_reports": {
-   "at_most_f": 63.5,
-   "about_f": 62.6,
-   "time_utc": "2026-12-07T22:45:00Z"
+   "at_most_f": 61.7,
+   "about_f": 60.8,
+   "time_utc": "2026-12-07T23:10:00Z"
   }
  },
  "record": {
@@ -103,26 +103,6 @@
    "phrase": "already the 6th warmest December 7 high (tied) of 149 since 1878, warmest since 2001"
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-07",
-    "high_f": 71,
-    "would_rank": {
-     "value_f": 71,
-     "warm_rank": 7,
-     "cool_rank": 142,
-     "years": 149,
-     "first_year": 1878,
-     "tied_years": [
-      1960
-     ],
-     "standing": "warm",
-     "notable": true,
-     "since": 2001,
-     "record": false,
-     "phrase": "7th warmest December 7 high (tied) of 149 since 1878, warmest since 2001"
-    }
-   },
    {
     "period": "Tuesday",
     "date": "2026-12-08",
@@ -264,22 +244,40 @@
      "record": false,
      "phrase": "typical for December 13"
     }
+   },
+   {
+    "period": "Monday",
+    "date": "2026-12-14",
+    "high_f": 62,
+    "would_rank": {
+     "value_f": 62,
+     "warm_rank": 27,
+     "cool_rank": 115,
+     "years": 149,
+     "first_year": 1878,
+     "tied_years": [
+      1899,
+      1919,
+      1969,
+      1977,
+      1995,
+      1999,
+      2006,
+      2020
+     ],
+     "standing": "warm",
+     "notable": true,
+     "since": 2021,
+     "record": false,
+     "phrase": "27th warmest December 14 high (tied) of 149 since 1878, warmest since 2021"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-07T18:24:11Z",
+  "issued_utc": "2026-12-07T22:58:56Z",
   "grid": "GSP/115,64",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-07T15:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 71,
-    "temp_c": 21.67,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-07T18:00:00-05:00",
@@ -396,19 +394,21 @@
     "temp_c": 8.33,
     "precip_chance_pct": 69,
     "short_forecast": "Light Rain Likely"
+   },
+   {
+    "name": "Monday",
+    "start": "2026-12-14T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 62,
+    "temp_c": 16.67,
+    "precip_chance_pct": 69,
+    "short_forecast": "Light Rain Likely"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-07T18:24:11Z",
+  "issued_utc": "2026-12-07T22:58:56Z",
   "hours": [
-   {
-    "start": "2026-12-07T18:00:00-05:00",
-    "temp_f": 56,
-    "temp_c": 13.33,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy"
-   },
    {
     "start": "2026-12-07T19:00:00-05:00",
     "temp_f": 53,
@@ -736,6 +736,13 @@
     "temp_f": 51,
     "temp_c": 10.56,
     "precip_chance_pct": 11,
+    "short_forecast": "Cloudy"
+   },
+   {
+    "start": "2026-12-09T18:00:00-05:00",
+    "temp_f": 49,
+    "temp_c": 9.44,
+    "precip_chance_pct": 14,
     "short_forecast": "Cloudy"
    }
   ]
