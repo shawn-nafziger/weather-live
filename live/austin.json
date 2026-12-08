@@ -11,16 +11,16 @@
   "lon": -97.7605,
   "history": "Same site as the official Austin record"
  },
- "as_of_utc": "2026-12-08T00:07:59Z",
+ "as_of_utc": "2026-12-08T01:08:09Z",
  "now": {
-  "time_utc": "2026-12-07T22:51:00Z",
-  "temp_c": 12.8,
-  "temp_f": 55.0,
-  "precision": "tenths of a degree",
+  "time_utc": "2026-12-07T23:51:00Z",
+  "temp_c": 11.1,
+  "temp_f": 52.0,
+  "precision": "nearest whole \u00b0C",
   "dewpoint_c": 3.9,
-  "humidity_pct": 54.69,
-  "wind_kmh": null,
-  "description": "Clear"
+  "humidity_pct": 61.17,
+  "wind_kmh": 7.56,
+  "description": ""
  },
  "today_so_far": {
   "date_local": "2026-12-07",
@@ -82,29 +82,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-07",
-    "high_f": 59,
-    "would_rank": {
-     "value_f": 59,
-     "warm_rank": 87,
-     "cool_rank": 39,
-     "years": 129,
-     "first_year": 1897,
-     "tied_years": [
-      1932,
-      1937,
-      1941,
-      2010
-     ],
-     "standing": "cool",
-     "notable": false,
-     "since": 2024,
-     "record": false,
-     "phrase": "typical for December 7"
-    }
-   },
    {
     "period": "Tuesday",
     "date": "2026-12-08",
@@ -246,22 +223,33 @@
      "record": false,
      "phrase": "typical for December 13"
     }
+   },
+   {
+    "period": "Monday",
+    "date": "2026-12-14",
+    "high_f": 57,
+    "would_rank": {
+     "value_f": 57,
+     "warm_rank": 85,
+     "cool_rank": 43,
+     "years": 128,
+     "first_year": 1897,
+     "tied_years": [
+      2016
+     ],
+     "standing": "cool",
+     "notable": false,
+     "since": 2020,
+     "record": false,
+     "phrase": "typical for December 14"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-07T22:42:20Z",
+  "issued_utc": "2026-12-07T23:44:25Z",
   "grid": "EWX/155,93",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-07T17:00:00-06:00",
-    "is_daytime": true,
-    "temp_f": 59,
-    "temp_c": 15.0,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-07T18:00:00-06:00",
@@ -378,25 +366,27 @@
     "temp_c": 3.33,
     "precip_chance_pct": 13,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "name": "Monday",
+    "start": "2026-12-14T06:00:00-06:00",
+    "is_daytime": true,
+    "temp_f": 57,
+    "temp_c": 13.89,
+    "precip_chance_pct": 5,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-07T23:18:41Z",
+  "issued_utc": "2026-12-08T00:22:19Z",
   "hours": [
-   {
-    "start": "2026-12-07T18:00:00-06:00",
-    "temp_f": 52,
-    "temp_c": 11.11,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
-   },
    {
     "start": "2026-12-07T19:00:00-06:00",
     "temp_f": 50,
     "temp_c": 10.0,
     "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
+    "short_forecast": "Partly Cloudy"
    },
    {
     "start": "2026-12-07T20:00:00-06:00",
@@ -414,8 +404,8 @@
    },
    {
     "start": "2026-12-07T22:00:00-06:00",
-    "temp_f": 47,
-    "temp_c": 8.33,
+    "temp_f": 46,
+    "temp_c": 7.78,
     "precip_chance_pct": 0,
     "short_forecast": "Partly Cloudy"
    },
@@ -719,6 +709,13 @@
     "temp_c": 15.0,
     "precip_chance_pct": 3,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "start": "2026-12-09T18:00:00-06:00",
+    "temp_f": 57,
+    "temp_c": 13.89,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },
