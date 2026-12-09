@@ -11,20 +11,20 @@
   "lon": -104.6562,
   "history": "Same site as the official Denver record"
  },
- "as_of_utc": "2026-12-09T01:08:03Z",
+ "as_of_utc": "2026-12-09T02:07:59Z",
  "now": {
-  "time_utc": "2026-12-09T00:30:00Z",
-  "temp_c": -3,
-  "temp_f": 26.6,
+  "time_utc": "2026-12-09T01:10:00Z",
+  "temp_c": -2,
+  "temp_f": 28.4,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": -11,
-  "humidity_pct": 54.05,
-  "wind_kmh": 14.83,
+  "humidity_pct": 50.19,
+  "wind_kmh": 12.96,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-08",
-  "readings": 10,
+  "readings": 11,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -89,29 +89,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-08",
-    "high_f": 41,
-    "would_rank": {
-     "value_f": 41,
-     "warm_rank": 100,
-     "cool_rank": 52,
-     "years": 155,
-     "first_year": 1872,
-     "tied_years": [
-      1959,
-      1980,
-      2002,
-      2023
-     ],
-     "standing": "cool",
-     "notable": false,
-     "since": 2023,
-     "record": false,
-     "phrase": "typical for December 8"
-    }
-   },
    {
     "period": "Wednesday",
     "date": "2026-12-09",
@@ -244,6 +221,27 @@
      "record": false,
      "phrase": "typical for December 14"
     }
+   },
+   {
+    "period": "Tuesday",
+    "date": "2026-12-15",
+    "high_f": 44,
+    "would_rank": {
+     "value_f": 44,
+     "warm_rank": 89,
+     "cool_rank": 65,
+     "years": 155,
+     "first_year": 1872,
+     "tied_years": [
+      1896,
+      1973
+     ],
+     "standing": "cool",
+     "notable": false,
+     "since": 2022,
+     "record": false,
+     "phrase": "typical for December 15"
+    }
    }
   ]
  },
@@ -251,15 +249,6 @@
   "issued_utc": "2026-12-08T18:45:56Z",
   "grid": "BOU/75,66",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-08T12:00:00-07:00",
-    "is_daytime": true,
-    "temp_f": 41,
-    "temp_c": 5.0,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-08T18:00:00-07:00",
@@ -376,19 +365,21 @@
     "temp_c": -6.67,
     "precip_chance_pct": 3,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "name": "Tuesday",
+    "start": "2026-12-15T06:00:00-07:00",
+    "is_daytime": true,
+    "temp_f": 44,
+    "temp_c": 6.67,
+    "precip_chance_pct": 8,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-08T18:45:56Z",
   "hours": [
-   {
-    "start": "2026-12-08T18:00:00-07:00",
-    "temp_f": 28,
-    "temp_c": -2.22,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
    {
     "start": "2026-12-08T19:00:00-07:00",
     "temp_f": 27,
@@ -717,6 +708,13 @@
     "temp_c": 5.56,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
+   },
+   {
+    "start": "2026-12-10T18:00:00-07:00",
+    "temp_f": 40,
+    "temp_c": 4.44,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },

@@ -11,20 +11,20 @@
   "lon": -111.965,
   "history": "Same site as the official Salt Lake City record"
  },
- "as_of_utc": "2026-12-09T01:08:03Z",
+ "as_of_utc": "2026-12-09T02:07:59Z",
  "now": {
-  "time_utc": "2026-12-09T00:35:00Z",
+  "time_utc": "2026-12-09T01:10:00Z",
   "temp_c": 1,
   "temp_f": 33.8,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -4,
-  "humidity_pct": 69.27,
-  "wind_kmh": 9.25,
+  "dewpoint_c": -5,
+  "humidity_pct": 64.25,
+  "wind_kmh": 5.54,
   "description": "Mostly Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-08",
-  "readings": 10,
+  "readings": 11,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -88,29 +88,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-08",
-    "high_f": 36,
-    "would_rank": {
-     "value_f": 36,
-     "warm_rank": 109,
-     "cool_rank": 41,
-     "years": 153,
-     "first_year": 1874,
-     "tied_years": [
-      1901,
-      1931,
-      1985,
-      1986
-     ],
-     "standing": "cool",
-     "notable": false,
-     "since": 2016,
-     "record": false,
-     "phrase": "typical for December 8"
-    }
-   },
    {
     "period": "Wednesday",
     "date": "2026-12-09",
@@ -255,6 +232,35 @@
      "record": false,
      "phrase": "typical for December 14"
     }
+   },
+   {
+    "period": "Tuesday",
+    "date": "2026-12-15",
+    "high_f": 39,
+    "would_rank": {
+     "value_f": 39,
+     "warm_rank": 61,
+     "cool_rank": 83,
+     "years": 153,
+     "first_year": 1874,
+     "tied_years": [
+      1888,
+      1913,
+      1918,
+      1933,
+      1934,
+      1942,
+      1959,
+      1970,
+      1998,
+      2009
+     ],
+     "standing": "warm",
+     "notable": false,
+     "since": 2025,
+     "record": false,
+     "phrase": "typical for December 15"
+    }
    }
   ]
  },
@@ -262,15 +268,6 @@
   "issued_utc": "2026-12-08T18:31:26Z",
   "grid": "SLC/98,176",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-08T12:00:00-07:00",
-    "is_daytime": true,
-    "temp_f": 36,
-    "temp_c": 2.22,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-08T18:00:00-07:00",
@@ -387,19 +384,21 @@
     "temp_c": -3.89,
     "precip_chance_pct": 27,
     "short_forecast": "Chance Light Snow"
+   },
+   {
+    "name": "Tuesday",
+    "start": "2026-12-15T06:00:00-07:00",
+    "is_daytime": true,
+    "temp_f": 39,
+    "temp_c": 3.89,
+    "precip_chance_pct": 27,
+    "short_forecast": "Chance Light Snow"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-08T18:31:26Z",
   "hours": [
-   {
-    "start": "2026-12-08T18:00:00-07:00",
-    "temp_f": 31,
-    "temp_c": -0.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy"
-   },
    {
     "start": "2026-12-08T19:00:00-07:00",
     "temp_f": 30,
@@ -728,6 +727,13 @@
     "temp_c": 5.0,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
+   },
+   {
+    "start": "2026-12-10T18:00:00-07:00",
+    "temp_f": 39,
+    "temp_c": 3.89,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },
