@@ -11,26 +11,26 @@
   "lon": -76.1919,
   "history": "Same site as the official Norfolk record"
  },
- "as_of_utc": "2026-12-09T11:07:55Z",
+ "as_of_utc": "2026-12-09T12:07:47Z",
  "now": {
-  "time_utc": "2026-12-09T10:55:00Z",
+  "time_utc": "2026-12-09T11:10:00Z",
   "temp_c": 4,
   "temp_f": 39.2,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 3,
   "humidity_pct": 93.2,
-  "wind_kmh": 9.25,
+  "wind_kmh": 5.54,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-09",
-  "readings": 3,
+  "readings": 4,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 3.9,
-  "high_f": 39.0,
-  "high_time_utc": "2026-12-09T09:51:00Z",
+  "high_c": 4.4,
+  "high_f": 39.9,
+  "high_time_utc": "2026-12-09T10:51:00Z",
   "low_c": 2.8,
   "low_f": 37.0,
   "low_time_utc": "2026-12-09T06:51:00Z",
@@ -51,38 +51,50 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-07",
-   "is_yesterday": false,
-   "high_f": 75,
-   "low_f": 51,
+   "date": "2026-12-08",
+   "is_yesterday": true,
+   "high_f": 51,
+   "low_f": 38,
    "high_rank": {
-    "value_f": 75,
-    "warm_rank": 7,
-    "cool_rank": 147,
-    "years": 153,
-    "first_year": 1874,
-    "tied_years": [],
-    "standing": "warm",
-    "notable": true,
-    "since": 2011,
-    "record": false,
-    "phrase": "7th warmest December 7 high of 153 since 1874, warmest since 2011"
-   },
-   "low_rank": {
     "value_f": 51,
-    "warm_rank": 12,
-    "cool_rank": 140,
+    "warm_rank": 90,
+    "cool_rank": 59,
     "years": 153,
     "first_year": 1874,
     "tied_years": [
-     1879,
-     1957
+     1876,
+     1899,
+     1921,
+     1975,
+     1996
+    ],
+    "standing": "cool",
+    "notable": false,
+    "since": 2025,
+    "record": false,
+    "phrase": "typical for December 8"
+   },
+   "low_rank": {
+    "value_f": 38,
+    "warm_rank": 64,
+    "cool_rank": 82,
+    "years": 153,
+    "first_year": 1874,
+    "tied_years": [
+     1888,
+     1897,
+     1905,
+     1930,
+     1945,
+     1992,
+     2015,
+     2017
     ],
     "standing": "warm",
-    "notable": true,
+    "notable": false,
     "since": 2022,
     "record": false,
-    "phrase": "12th warmest December 7 low (tied) of 153 since 1874, warmest since 2022"
+    "phrase": "typical for December 8"
    }
   },
   "forecast_highs": [
@@ -379,15 +391,8 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-09T08:50:45Z",
+  "issued_utc": "2026-12-09T11:41:06Z",
   "hours": [
-   {
-    "start": "2026-12-09T06:00:00-05:00",
-    "temp_f": 38,
-    "temp_c": 3.33,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-09T07:00:00-05:00",
     "temp_f": 38,
@@ -714,6 +719,13 @@
     "start": "2026-12-11T05:00:00-05:00",
     "temp_f": 42,
     "temp_c": 5.56,
+    "precip_chance_pct": 68,
+    "short_forecast": "Rain Showers Likely"
+   },
+   {
+    "start": "2026-12-11T06:00:00-05:00",
+    "temp_f": 41,
+    "temp_c": 5.0,
     "precip_chance_pct": 68,
     "short_forecast": "Rain Showers Likely"
    }

@@ -11,20 +11,20 @@
   "lon": -77.0342,
   "history": "Same site as the official Washington record"
  },
- "as_of_utc": "2026-12-09T11:07:55Z",
+ "as_of_utc": "2026-12-09T12:07:47Z",
  "now": {
-  "time_utc": "2026-12-09T10:55:00Z",
-  "temp_c": 3,
-  "temp_f": 37.4,
+  "time_utc": "2026-12-09T11:50:00Z",
+  "temp_c": 4,
+  "temp_f": 39.2,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 1,
-  "humidity_pct": 86.7,
-  "wind_kmh": 5.54,
-  "description": "Clear"
+  "dewpoint_c": 0,
+  "humidity_pct": 75.17,
+  "wind_kmh": 0,
+  "description": "Fog"
  },
  "today_so_far": {
   "date_local": "2026-12-09",
-  "readings": 3,
+  "readings": 4,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -46,46 +46,52 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-07",
-   "is_yesterday": false,
-   "high_f": 68,
-   "low_f": 41,
+   "date": "2026-12-08",
+   "is_yesterday": true,
+   "high_f": 53,
+   "low_f": 38,
    "high_rank": {
-    "value_f": 68,
-    "warm_rank": 5,
-    "cool_rank": 150,
+    "value_f": 53,
+    "warm_rank": 46,
+    "cool_rank": 105,
     "years": 155,
     "first_year": 1872,
     "tied_years": [
-     1994
+     1957,
+     1963,
+     1979,
+     1996,
+     2001
     ],
     "standing": "warm",
-    "notable": true,
-    "since": 1998,
+    "notable": false,
+    "since": 2024,
     "record": false,
-    "phrase": "5th warmest December 7 high (tied) of 155 since 1872, warmest since 1998"
+    "phrase": "typical for December 8"
    },
    "low_rank": {
-    "value_f": 41,
-    "warm_rank": 19,
-    "cool_rank": 134,
+    "value_f": 38,
+    "warm_rank": 37,
+    "cool_rank": 114,
     "years": 155,
     "first_year": 1872,
     "tied_years": [
-     1943,
-     1976,
-     1982
+     1875,
+     1887,
+     1935,
+     1991,
+     2015
     ],
     "standing": "warm",
-    "notable": true,
-    "since": 2022,
+    "notable": false,
+    "since": 2024,
     "record": false,
-    "phrase": "19th warmest December 7 low (tied) of 155 since 1872, warmest since 2022"
+    "phrase": "typical for December 8"
    }
   },
   "forecast_highs": [
    {
-    "period": "Wednesday",
+    "period": "Today",
     "date": "2026-12-09",
     "high_f": 55,
     "would_rank": {
@@ -241,16 +247,7 @@
   "grid": "LWX/97,69",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-09T03:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 39,
-    "temp_c": 3.89,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
-   },
-   {
-    "name": "Wednesday",
+    "name": "Today",
     "start": "2026-12-09T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 55,
@@ -259,7 +256,7 @@
     "short_forecast": "Mostly Sunny"
    },
    {
-    "name": "Wednesday Night",
+    "name": "Tonight",
     "start": "2026-12-09T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 40,
@@ -365,19 +362,21 @@
     "temp_c": 15.56,
     "precip_chance_pct": 30,
     "short_forecast": "Chance Light Rain"
+   },
+   {
+    "name": "Tuesday Night",
+    "start": "2026-12-15T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 40,
+    "temp_c": 4.44,
+    "precip_chance_pct": 26,
+    "short_forecast": "Chance Light Rain then Chance Rain And Snow"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-09T08:53:20Z",
   "hours": [
-   {
-    "start": "2026-12-09T06:00:00-05:00",
-    "temp_f": 39,
-    "temp_c": 3.89,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "start": "2026-12-09T07:00:00-05:00",
     "temp_f": 39,
@@ -702,6 +701,13 @@
    },
    {
     "start": "2026-12-11T05:00:00-05:00",
+    "temp_f": 41,
+    "temp_c": 5.0,
+    "precip_chance_pct": 32,
+    "short_forecast": "Chance Rain Showers"
+   },
+   {
+    "start": "2026-12-11T06:00:00-05:00",
     "temp_f": 41,
     "temp_c": 5.0,
     "precip_chance_pct": 32,

@@ -11,20 +11,20 @@
   "lon": -98.4636,
   "history": "Same site as the official San Antonio record"
  },
- "as_of_utc": "2026-12-09T11:07:55Z",
+ "as_of_utc": "2026-12-09T12:07:47Z",
  "now": {
-  "time_utc": "2026-12-09T10:20:00Z",
+  "time_utc": "2026-12-09T11:50:00Z",
   "temp_c": 11,
   "temp_f": 51.8,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 7,
-  "humidity_pct": 76.36,
-  "wind_kmh": 7.42,
+  "dewpoint_c": 6,
+  "humidity_pct": 71.28,
+  "wind_kmh": 0,
   "description": "Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-09",
-  "readings": 2,
+  "readings": 3,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -41,49 +41,42 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-07",
-   "is_yesterday": false,
-   "high_f": 62,
-   "low_f": 45,
+   "date": "2026-12-08",
+   "is_yesterday": true,
+   "high_f": 55,
+   "low_f": 39,
    "high_rank": {
-    "value_f": 62,
-    "warm_rank": 91,
-    "cool_rank": 45,
+    "value_f": 55,
+    "warm_rank": 118,
+    "cool_rank": 22,
     "years": 142,
     "first_year": 1885,
     "tied_years": [
-     1888,
-     1892,
-     1899,
-     1904,
-     1927,
-     1936,
-     1937
+     1932,
+     1974,
+     2017
+    ],
+    "standing": "cool",
+    "notable": true,
+    "since": 2018,
+    "record": false,
+    "phrase": "22nd coolest December 8 high (tied) of 142 since 1885, coolest since 2018"
+   },
+   "low_rank": {
+    "value_f": 39,
+    "warm_rank": 94,
+    "cool_rank": 47,
+    "years": 142,
+    "first_year": 1885,
+    "tied_years": [
+     1945,
+     1957
     ],
     "standing": "cool",
     "notable": false,
-    "since": 2024,
+    "since": 2020,
     "record": false,
-    "phrase": "typical for December 7"
-   },
-   "low_rank": {
-    "value_f": 45,
-    "warm_rank": 61,
-    "cool_rank": 77,
-    "years": 142,
-    "first_year": 1885,
-    "tied_years": [
-     1925,
-     1996,
-     1997,
-     2006,
-     2021
-    ],
-    "standing": "warm",
-    "notable": false,
-    "since": 2025,
-    "record": false,
-    "phrase": "typical for December 7"
+    "phrase": "typical for December 8"
    }
   },
   "forecast_highs": [
@@ -258,12 +251,12 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-09T10:32:20Z",
+  "issued_utc": "2026-12-09T11:44:24Z",
   "grid": "EWX/128,59",
   "periods": [
    {
     "name": "Overnight",
-    "start": "2026-12-09T04:00:00-06:00",
+    "start": "2026-12-09T05:00:00-06:00",
     "is_daytime": false,
     "temp_f": 46,
     "temp_c": 7.78,
@@ -390,26 +383,19 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-09T10:42:20Z",
+  "issued_utc": "2026-12-09T11:44:24Z",
   "hours": [
    {
-    "start": "2026-12-09T05:00:00-06:00",
-    "temp_f": 50,
-    "temp_c": 10.0,
-    "precip_chance_pct": 17,
-    "short_forecast": "Slight Chance Rain Showers"
-   },
-   {
     "start": "2026-12-09T06:00:00-06:00",
-    "temp_f": 51,
-    "temp_c": 10.56,
+    "temp_f": 52,
+    "temp_c": 11.11,
     "precip_chance_pct": 18,
     "short_forecast": "Slight Chance Rain Showers"
    },
    {
     "start": "2026-12-09T07:00:00-06:00",
-    "temp_f": 51,
-    "temp_c": 10.56,
+    "temp_f": 52,
+    "temp_c": 11.11,
     "precip_chance_pct": 18,
     "short_forecast": "Slight Chance Rain Showers"
    },
@@ -425,7 +411,7 @@
     "temp_f": 54,
     "temp_c": 12.22,
     "precip_chance_pct": 11,
-    "short_forecast": "Cloudy"
+    "short_forecast": "Mostly Cloudy"
    },
    {
     "start": "2026-12-09T10:00:00-06:00",
@@ -725,6 +711,13 @@
     "start": "2026-12-11T04:00:00-06:00",
     "temp_f": 40,
     "temp_c": 4.44,
+    "precip_chance_pct": 0,
+    "short_forecast": "Clear"
+   },
+   {
+    "start": "2026-12-11T05:00:00-06:00",
+    "temp_f": 39,
+    "temp_c": 3.89,
     "precip_chance_pct": 0,
     "short_forecast": "Clear"
    }

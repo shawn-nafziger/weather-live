@@ -11,20 +11,20 @@
   "lon": -71.4277,
   "history": "Same site as the official Providence record"
  },
- "as_of_utc": "2026-12-09T11:07:55Z",
+ "as_of_utc": "2026-12-09T12:07:47Z",
  "now": {
-  "time_utc": "2026-12-09T10:50:00Z",
-  "temp_c": 2,
-  "temp_f": 35.6,
+  "time_utc": "2026-12-09T11:50:00Z",
+  "temp_c": 1,
+  "temp_f": 33.8,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": -3,
-  "humidity_pct": 69.48,
+  "humidity_pct": 74.64,
   "wind_kmh": 12.96,
-  "description": "Clear"
+  "description": ""
  },
  "today_so_far": {
   "date_local": "2026-12-09",
-  "readings": 3,
+  "readings": 4,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -46,43 +46,53 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-07",
-   "is_yesterday": false,
-   "high_f": 70,
-   "low_f": 42,
+   "date": "2026-12-08",
+   "is_yesterday": true,
+   "high_f": 49,
+   "low_f": 36,
    "high_rank": {
-    "value_f": 70,
-    "warm_rank": 2,
-    "cool_rank": 122,
-    "years": 123,
-    "first_year": 1904,
-    "tied_years": [],
-    "standing": "warm",
-    "notable": true,
-    "since": 1998,
-    "record": false,
-    "phrase": "2nd warmest December 7 high of 123 since 1904, warmest since 1998"
-   },
-   "low_rank": {
-    "value_f": 42,
-    "warm_rank": 7,
-    "cool_rank": 115,
+    "value_f": 49,
+    "warm_rank": 31,
+    "cool_rank": 87,
     "years": 123,
     "first_year": 1904,
     "tied_years": [
+     1907,
+     1939,
+     1987,
+     1998,
+     2012,
+     2024
+    ],
+    "standing": "warm",
+    "notable": false,
+    "since": 2024,
+    "record": false,
+    "phrase": "typical for December 8"
+   },
+   "low_rank": {
+    "value_f": 36,
+    "warm_rank": 22,
+    "cool_rank": 97,
+    "years": 123,
+    "first_year": 1904,
+    "tied_years": [
+     1919,
      1938,
-     1956
+     1967,
+     2015,
+     2022
     ],
     "standing": "warm",
     "notable": true,
     "since": 2022,
     "record": false,
-    "phrase": "7th warmest December 7 low (tied) of 123 since 1904, warmest since 2022"
+    "phrase": "22nd warmest December 8 low (tied) of 123 since 1904, warmest since 2022"
    }
   },
   "forecast_highs": [
    {
-    "period": "Wednesday",
+    "period": "Today",
     "date": "2026-12-09",
     "high_f": 50,
     "would_rank": {
@@ -233,20 +243,11 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-09T09:13:48Z",
+  "issued_utc": "2026-12-09T11:15:19Z",
   "grid": "BOX/64,70",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-09T04:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 31,
-    "temp_c": -0.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy"
-   },
-   {
-    "name": "Wednesday",
+    "name": "Today",
     "start": "2026-12-09T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 50,
@@ -255,7 +256,7 @@
     "short_forecast": "Sunny"
    },
    {
-    "name": "Wednesday Night",
+    "name": "Tonight",
     "start": "2026-12-09T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 29,
@@ -361,19 +362,21 @@
     "temp_c": 16.67,
     "precip_chance_pct": 60,
     "short_forecast": "Rain Likely"
+   },
+   {
+    "name": "Tuesday Night",
+    "start": "2026-12-15T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 39,
+    "temp_c": 3.89,
+    "precip_chance_pct": 25,
+    "short_forecast": "Chance Light Rain"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-09T09:13:48Z",
+  "issued_utc": "2026-12-09T11:15:19Z",
   "hours": [
-   {
-    "start": "2026-12-09T06:00:00-05:00",
-    "temp_f": 33,
-    "temp_c": 0.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "start": "2026-12-09T07:00:00-05:00",
     "temp_f": 33,
@@ -701,6 +704,13 @@
     "temp_f": 35,
     "temp_c": 1.67,
     "precip_chance_pct": 11,
+    "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2026-12-11T06:00:00-05:00",
+    "temp_f": 34,
+    "temp_c": 1.11,
+    "precip_chance_pct": 13,
     "short_forecast": "Mostly Cloudy"
    }
   ]

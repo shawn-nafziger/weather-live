@@ -11,33 +11,33 @@
   "lon": -104.6562,
   "history": "Same site as the official Denver record"
  },
- "as_of_utc": "2026-12-09T11:07:55Z",
+ "as_of_utc": "2026-12-09T12:07:47Z",
  "now": {
-  "time_utc": "2026-12-09T10:55:00Z",
-  "temp_c": 2,
-  "temp_f": 35.6,
+  "time_utc": "2026-12-09T11:50:00Z",
+  "temp_c": 3,
+  "temp_f": 37.4,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": -8,
-  "humidity_pct": 47.53,
-  "wind_kmh": 24.08,
+  "humidity_pct": 44.27,
+  "wind_kmh": null,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-09",
-  "readings": 2,
+  "readings": 3,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": -0.6,
-  "high_f": 30.9,
-  "high_time_utc": "2026-12-09T09:53:00Z",
+  "high_c": 2.2,
+  "high_f": 36.0,
+  "high_time_utc": "2026-12-09T10:53:00Z",
   "low_c": -1.7,
   "low_f": 28.9,
   "low_time_utc": "2026-12-09T08:53:00Z",
   "peak_between_reports": {
-   "at_least_f": 34.7,
-   "about_f": 35.6,
-   "time_utc": "2026-12-09T10:55:00Z"
+   "at_least_f": 38.3,
+   "about_f": 39.2,
+   "time_utc": "2026-12-09T11:40:00Z"
   },
   "dip_between_reports": {
    "at_most_f": 27.5,
@@ -51,46 +51,40 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-07",
-   "is_yesterday": false,
-   "high_f": 43,
-   "low_f": 21,
+   "date": "2026-12-08",
+   "is_yesterday": true,
+   "high_f": 38,
+   "low_f": 13,
    "high_rank": {
-    "value_f": 43,
-    "warm_rank": 91,
-    "cool_rank": 62,
+    "value_f": 38,
+    "warm_rank": 113,
+    "cool_rank": 39,
     "years": 155,
     "first_year": 1872,
     "tied_years": [
-     1894,
-     1942,
-     2018
+     1879,
+     1913,
+     1954,
+     2003
     ],
     "standing": "cool",
     "notable": false,
-    "since": 2018,
+    "since": 2016,
     "record": false,
-    "phrase": "typical for December 7"
+    "phrase": "typical for December 8"
    },
    "low_rank": {
-    "value_f": 21,
-    "warm_rank": 85,
-    "cool_rank": 65,
+    "value_f": 13,
+    "warm_rank": 121,
+    "cool_rank": 35,
     "years": 155,
     "first_year": 1872,
-    "tied_years": [
-     1872,
-     1903,
-     1955,
-     1989,
-     1994,
-     1999
-    ],
+    "tied_years": [],
     "standing": "cool",
     "notable": false,
-    "since": 2022,
+    "since": 2016,
     "record": false,
-    "phrase": "typical for December 7"
+    "phrase": "typical for December 8"
    }
   },
   "forecast_highs": [
@@ -256,12 +250,12 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-09T09:46:38Z",
+  "issued_utc": "2026-12-09T11:22:32Z",
   "grid": "BOU/75,66",
   "periods": [
    {
     "name": "Overnight",
-    "start": "2026-12-09T03:00:00-07:00",
+    "start": "2026-12-09T04:00:00-07:00",
     "is_daytime": false,
     "temp_f": 21,
     "temp_c": -6.11,
@@ -388,15 +382,8 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-09T09:46:38Z",
+  "issued_utc": "2026-12-09T11:22:32Z",
   "hours": [
-   {
-    "start": "2026-12-09T04:00:00-07:00",
-    "temp_f": 30,
-    "temp_c": -1.11,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
    {
     "start": "2026-12-09T05:00:00-07:00",
     "temp_f": 33,
@@ -723,6 +710,13 @@
     "start": "2026-12-11T03:00:00-07:00",
     "temp_f": 33,
     "temp_c": 0.56,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-11T04:00:00-07:00",
+    "temp_f": 32,
+    "temp_c": 0.0,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
    }
