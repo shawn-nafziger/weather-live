@@ -11,20 +11,20 @@
   "lon": -86.2816,
   "history": "Same site as the official Indianapolis record"
  },
- "as_of_utc": "2026-12-09T10:07:52Z",
+ "as_of_utc": "2026-12-09T11:07:55Z",
  "now": {
-  "time_utc": "2026-12-09T09:37:00Z",
-  "temp_c": -1.1,
-  "temp_f": 30.0,
-  "precision": "tenths of a degree",
-  "dewpoint_c": -1.7,
-  "humidity_pct": 95.69,
-  "wind_kmh": 0,
-  "description": "Clear"
+  "time_utc": "2026-12-09T10:55:00Z",
+  "temp_c": 0,
+  "temp_f": 32.0,
+  "precision": "nearest whole \u00b0C",
+  "dewpoint_c": -1,
+  "humidity_pct": 92.98,
+  "wind_kmh": 5.54,
+  "description": "Patchy Fog"
  },
  "today_so_far": {
   "date_local": "2026-12-09",
-  "readings": 3,
+  "readings": 4,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -87,7 +87,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Wednesday",
+    "period": "Today",
     "date": "2026-12-09",
     "high_f": 48,
     "would_rank": {
@@ -244,20 +244,11 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-09T09:15:22Z",
+  "issued_utc": "2026-12-09T10:45:21Z",
   "grid": "IND/54,67",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-09T04:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 26,
-    "temp_c": -3.33,
-    "precip_chance_pct": 0,
-    "short_forecast": "Patchy Fog"
-   },
-   {
-    "name": "Wednesday",
+    "name": "Today",
     "start": "2026-12-09T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 48,
@@ -266,7 +257,7 @@
     "short_forecast": "Patchy Fog then Partly Sunny"
    },
    {
-    "name": "Wednesday Night",
+    "name": "Tonight",
     "start": "2026-12-09T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 31,
@@ -372,19 +363,21 @@
     "temp_c": 5.0,
     "precip_chance_pct": 15,
     "short_forecast": "Slight Chance Light Snow then Mostly Sunny"
+   },
+   {
+    "name": "Tuesday Night",
+    "start": "2026-12-15T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 25,
+    "temp_c": -3.89,
+    "precip_chance_pct": 5,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-09T09:15:22Z",
+  "issued_utc": "2026-12-09T10:45:21Z",
   "hours": [
-   {
-    "start": "2026-12-09T05:00:00-05:00",
-    "temp_f": 30,
-    "temp_c": -1.11,
-    "precip_chance_pct": 0,
-    "short_forecast": "Patchy Fog"
-   },
    {
     "start": "2026-12-09T06:00:00-05:00",
     "temp_f": 29,
@@ -713,6 +706,13 @@
     "temp_c": 0.56,
     "precip_chance_pct": 1,
     "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2026-12-11T05:00:00-05:00",
+    "temp_f": 32,
+    "temp_c": 0.0,
+    "precip_chance_pct": 1,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
