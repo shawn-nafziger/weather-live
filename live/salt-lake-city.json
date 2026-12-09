@@ -11,20 +11,20 @@
   "lon": -111.965,
   "history": "Same site as the official Salt Lake City record"
  },
- "as_of_utc": "2026-12-09T12:07:47Z",
+ "as_of_utc": "2026-12-09T13:07:55Z",
  "now": {
-  "time_utc": "2026-12-09T11:50:00Z",
-  "temp_c": 1,
-  "temp_f": 33.8,
+  "time_utc": "2026-12-09T12:55:00Z",
+  "temp_c": 2,
+  "temp_f": 35.6,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": -4,
-  "humidity_pct": 69.27,
-  "wind_kmh": 14.83,
+  "humidity_pct": 64.48,
+  "wind_kmh": 16.67,
   "description": "Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-09",
-  "readings": 3,
+  "readings": 4,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -34,6 +34,11 @@
   "low_c": 0,
   "low_f": 32.0,
   "low_time_utc": "2026-12-09T08:54:00Z",
+  "peak_between_reports": {
+   "at_least_f": 34.7,
+   "about_f": 35.6,
+   "time_utc": "2026-12-09T12:45:00Z"
+  },
   "dip_between_reports": {
    "at_most_f": 31.1,
    "about_f": 30.2,
@@ -99,7 +104,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Wednesday",
+    "period": "Today",
     "date": "2026-12-09",
     "high_f": 41,
     "would_rank": {
@@ -275,16 +280,7 @@
   "grid": "SLC/98,176",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-09T00:00:00-07:00",
-    "is_daytime": false,
-    "temp_f": 28,
-    "temp_c": -2.22,
-    "precip_chance_pct": 4,
-    "short_forecast": "Partly Cloudy"
-   },
-   {
-    "name": "Wednesday",
+    "name": "Today",
     "start": "2026-12-09T06:00:00-07:00",
     "is_daytime": true,
     "temp_f": 41,
@@ -293,7 +289,7 @@
     "short_forecast": "Partly Sunny"
    },
    {
-    "name": "Wednesday Night",
+    "name": "Tonight",
     "start": "2026-12-09T18:00:00-07:00",
     "is_daytime": false,
     "temp_f": 30,
@@ -399,19 +395,21 @@
     "temp_c": 3.33,
     "precip_chance_pct": 23,
     "short_forecast": "Slight Chance Light Snow"
+   },
+   {
+    "name": "Tuesday Night",
+    "start": "2026-12-15T18:00:00-07:00",
+    "is_daytime": false,
+    "temp_f": 24,
+    "temp_c": -4.44,
+    "precip_chance_pct": 9,
+    "short_forecast": "Mostly Cloudy"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-09T06:31:26Z",
   "hours": [
-   {
-    "start": "2026-12-09T05:00:00-07:00",
-    "temp_f": 30,
-    "temp_c": -1.11,
-    "precip_chance_pct": 4,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-09T06:00:00-07:00",
     "temp_f": 30,
@@ -740,6 +738,13 @@
     "temp_c": 1.11,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-11T05:00:00-07:00",
+    "temp_f": 33,
+    "temp_c": 0.56,
+    "precip_chance_pct": 5,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
