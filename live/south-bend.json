@@ -11,26 +11,26 @@
   "lon": -86.3186,
   "history": "Same station as the official South Bend record (South Bend airport). Also the nearest official city record to Goshen, about 27 miles; a candidate for Goshen's hourly readings (question D2)"
  },
- "as_of_utc": "2026-12-09T18:08:12Z",
+ "as_of_utc": "2026-12-09T19:08:11Z",
  "now": {
-  "time_utc": "2026-12-09T17:30:00Z",
-  "temp_c": 7,
-  "temp_f": 44.6,
+  "time_utc": "2026-12-09T18:05:00Z",
+  "temp_c": 8,
+  "temp_f": 46.4,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -1,
-  "humidity_pct": 56.77,
-  "wind_kmh": 16.67,
+  "dewpoint_c": -2,
+  "humidity_pct": 49.27,
+  "wind_kmh": null,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-09",
-  "readings": 8,
+  "readings": 9,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 6.7,
-  "high_f": 44.1,
-  "high_time_utc": "2026-12-09T16:54:00Z",
+  "high_c": 7.8,
+  "high_f": 46.0,
+  "high_time_utc": "2026-12-09T17:54:00Z",
   "low_c": -2.8,
   "low_f": 27.0,
   "low_time_utc": "2026-12-09T10:54:00Z"
@@ -87,14 +87,17 @@
    {
     "period": "This Afternoon",
     "date": "2026-12-09",
-    "high_f": 45,
+    "high_f": 46,
     "would_rank": {
-     "value_f": 45,
-     "warm_rank": 31,
+     "value_f": 46,
+     "warm_rank": 29,
      "cool_rank": 102,
      "years": 132,
      "first_year": 1893,
-     "tied_years": [],
+     "tied_years": [
+      1979,
+      1991
+     ],
      "standing": "warm",
      "notable": false,
      "since": 2024,
@@ -231,15 +234,15 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-09T17:29:38Z",
+  "issued_utc": "2026-12-09T18:44:27Z",
   "grid": "IWX/27,64",
   "periods": [
    {
     "name": "This Afternoon",
-    "start": "2026-12-09T12:00:00-05:00",
+    "start": "2026-12-09T14:00:00-05:00",
     "is_daytime": true,
-    "temp_f": 45,
-    "temp_c": 7.22,
+    "temp_f": 46,
+    "temp_c": 7.78,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Sunny"
    },
@@ -258,8 +261,8 @@
     "is_daytime": true,
     "temp_f": 45,
     "temp_c": 7.22,
-    "precip_chance_pct": 17,
-    "short_forecast": "Partly Sunny then Slight Chance Light Rain"
+    "precip_chance_pct": 23,
+    "short_forecast": "Partly Sunny then Slight Chance Rain Showers"
    },
    {
     "name": "Thursday Night",
@@ -268,7 +271,7 @@
     "temp_f": 33,
     "temp_c": 0.56,
     "precip_chance_pct": 35,
-    "short_forecast": "Chance Light Rain then Slight Chance Light Snow"
+    "short_forecast": "Chance Rain Showers"
    },
    {
     "name": "Friday",
@@ -294,7 +297,7 @@
     "is_daytime": true,
     "temp_f": 55,
     "temp_c": 12.78,
-    "precip_chance_pct": 4,
+    "precip_chance_pct": 3,
     "short_forecast": "Mostly Sunny"
    },
    {
@@ -303,7 +306,7 @@
     "is_daytime": false,
     "temp_f": 37,
     "temp_c": 2.78,
-    "precip_chance_pct": 42,
+    "precip_chance_pct": 44,
     "short_forecast": "Chance Light Rain"
    },
    {
@@ -312,7 +315,7 @@
     "is_daytime": true,
     "temp_f": 45,
     "temp_c": 7.22,
-    "precip_chance_pct": 42,
+    "precip_chance_pct": 44,
     "short_forecast": "Chance Light Rain"
    },
    {
@@ -321,8 +324,8 @@
     "is_daytime": false,
     "temp_f": 27,
     "temp_c": -2.78,
-    "precip_chance_pct": 38,
-    "short_forecast": "Chance Light Rain"
+    "precip_chance_pct": 26,
+    "short_forecast": "Chance Rain And Snow"
    },
    {
     "name": "Monday",
@@ -330,8 +333,8 @@
     "is_daytime": true,
     "temp_f": 43,
     "temp_c": 6.11,
-    "precip_chance_pct": 38,
-    "short_forecast": "Slight Chance Rain And Snow"
+    "precip_chance_pct": 26,
+    "short_forecast": "Chance Rain And Snow"
    },
    {
     "name": "Monday Night",
@@ -340,7 +343,7 @@
     "temp_f": 27,
     "temp_c": -2.78,
     "precip_chance_pct": 23,
-    "short_forecast": "Slight Chance Light Snow then Partly Cloudy"
+    "short_forecast": "Slight Chance Light Snow then Mostly Cloudy"
    },
    {
     "name": "Tuesday",
@@ -348,7 +351,7 @@
     "is_daytime": true,
     "temp_f": 39,
     "temp_c": 3.89,
-    "precip_chance_pct": 9,
+    "precip_chance_pct": 8,
     "short_forecast": "Mostly Sunny"
    },
    {
@@ -357,7 +360,7 @@
     "is_daytime": false,
     "temp_f": 24,
     "temp_c": -4.44,
-    "precip_chance_pct": 8,
+    "precip_chance_pct": 7,
     "short_forecast": "Partly Cloudy"
    }
   ]
@@ -365,13 +368,6 @@
  "hourly": {
   "issued_utc": "2026-12-09T17:29:38Z",
   "hours": [
-   {
-    "start": "2026-12-09T13:00:00-05:00",
-    "temp_f": 42,
-    "temp_c": 5.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "start": "2026-12-09T14:00:00-05:00",
     "temp_f": 43,
@@ -699,6 +695,13 @@
     "temp_f": 38,
     "temp_c": 3.33,
     "precip_chance_pct": 1,
+    "short_forecast": "Mostly Sunny"
+   },
+   {
+    "start": "2026-12-11T13:00:00-05:00",
+    "temp_f": 40,
+    "temp_c": 4.44,
+    "precip_chance_pct": 0,
     "short_forecast": "Mostly Sunny"
    }
   ]
