@@ -11,20 +11,20 @@
   "lon": -97.6003,
   "history": "Same site as the official Oklahoma City record"
  },
- "as_of_utc": "2026-12-09T00:08:02Z",
+ "as_of_utc": "2026-12-09T01:08:03Z",
  "now": {
-  "time_utc": "2026-12-08T23:00:00Z",
-  "temp_c": 9,
-  "temp_f": 48.2,
+  "time_utc": "2026-12-09T00:45:00Z",
+  "temp_c": 8,
+  "temp_f": 46.4,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": null,
   "humidity_pct": null,
-  "wind_kmh": 7.42,
-  "description": "Clear"
+  "wind_kmh": 12.96,
+  "description": "Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-08",
-  "readings": 9,
+  "readings": 10,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -84,29 +84,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-08",
-    "high_f": 53,
-    "would_rank": {
-     "value_f": 53,
-     "warm_rank": 60,
-     "cool_rank": 74,
-     "years": 137,
-     "first_year": 1890,
-     "tied_years": [
-      1943,
-      1977,
-      2000,
-      2010
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2023,
-     "record": false,
-     "phrase": "typical for December 8"
-    }
-   },
    {
     "period": "Wednesday",
     "date": "2026-12-09",
@@ -238,6 +215,31 @@
      "record": false,
      "phrase": "typical for December 14"
     }
+   },
+   {
+    "period": "Tuesday",
+    "date": "2026-12-15",
+    "high_f": 48,
+    "would_rank": {
+     "value_f": 48,
+     "warm_rank": 65,
+     "cool_rank": 67,
+     "years": 137,
+     "first_year": 1890,
+     "tied_years": [
+      1923,
+      1946,
+      1981,
+      1986,
+      2005,
+      2025
+     ],
+     "standing": "warm",
+     "notable": false,
+     "since": 2025,
+     "record": false,
+     "phrase": "typical for December 15"
+    }
    }
   ]
  },
@@ -245,15 +247,6 @@
   "issued_utc": "2026-12-08T18:26:54Z",
   "grid": "OUN/94,90",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-08T13:00:00-06:00",
-    "is_daytime": true,
-    "temp_f": 53,
-    "temp_c": 11.67,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-08T18:00:00-06:00",
@@ -370,19 +363,21 @@
     "temp_c": -2.78,
     "precip_chance_pct": 5,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "name": "Tuesday",
+    "start": "2026-12-15T06:00:00-06:00",
+    "is_daytime": true,
+    "temp_f": 48,
+    "temp_c": 8.89,
+    "precip_chance_pct": 3,
+    "short_forecast": "Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-08T18:26:54Z",
   "hours": [
-   {
-    "start": "2026-12-08T18:00:00-06:00",
-    "temp_f": 48,
-    "temp_c": 8.89,
-    "precip_chance_pct": 1,
-    "short_forecast": "Clear"
-   },
    {
     "start": "2026-12-08T19:00:00-06:00",
     "temp_f": 46,
@@ -711,6 +706,13 @@
     "temp_c": 10.56,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
+   },
+   {
+    "start": "2026-12-10T18:00:00-06:00",
+    "temp_f": 49,
+    "temp_c": 9.44,
+    "precip_chance_pct": 0,
+    "short_forecast": "Clear"
    }
   ]
  },

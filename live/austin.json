@@ -11,20 +11,20 @@
   "lon": -97.7605,
   "history": "Same site as the official Austin record"
  },
- "as_of_utc": "2026-12-09T00:08:02Z",
+ "as_of_utc": "2026-12-09T01:08:03Z",
  "now": {
-  "time_utc": "2026-12-08T22:51:00Z",
-  "temp_c": 11.7,
-  "temp_f": 53.1,
+  "time_utc": "2026-12-08T23:51:00Z",
+  "temp_c": 11.1,
+  "temp_f": 52.0,
   "precision": "tenths of a degree",
-  "dewpoint_c": 5,
-  "humidity_pct": 63.49,
-  "wind_kmh": 5.4,
+  "dewpoint_c": 4.4,
+  "humidity_pct": 63.36,
+  "wind_kmh": 7.56,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-08",
-  "readings": 10,
+  "readings": 11,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -87,24 +87,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-08",
-    "high_f": 59,
-    "would_rank": {
-     "value_f": 59,
-     "warm_rank": 87,
-     "cool_rank": 41,
-     "years": 127,
-     "first_year": 1897,
-     "tied_years": [],
-     "standing": "cool",
-     "notable": false,
-     "since": 2018,
-     "record": false,
-     "phrase": "typical for December 8"
-    }
-   },
    {
     "period": "Wednesday",
     "date": "2026-12-09",
@@ -231,22 +213,38 @@
      "record": false,
      "phrase": "typical for December 14"
     }
+   },
+   {
+    "period": "Tuesday",
+    "date": "2026-12-15",
+    "high_f": 57,
+    "would_rank": {
+     "value_f": 57,
+     "warm_rank": 79,
+     "cool_rank": 44,
+     "years": 128,
+     "first_year": 1897,
+     "tied_years": [
+      1905,
+      1920,
+      1947,
+      1973,
+      1988,
+      1999
+     ],
+     "standing": "cool",
+     "notable": false,
+     "since": 2025,
+     "record": false,
+     "phrase": "typical for December 15"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-08T23:14:43Z",
+  "issued_utc": "2026-12-08T23:44:40Z",
   "grid": "EWX/155,93",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-08T17:00:00-06:00",
-    "is_daytime": true,
-    "temp_f": 59,
-    "temp_c": 15.0,
-    "precip_chance_pct": 12,
-    "short_forecast": "Slight Chance Rain Showers"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-08T18:00:00-06:00",
@@ -363,53 +361,55 @@
     "temp_c": 2.22,
     "precip_chance_pct": 10,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "name": "Tuesday",
+    "start": "2026-12-15T06:00:00-06:00",
+    "is_daytime": true,
+    "temp_f": 57,
+    "temp_c": 13.89,
+    "precip_chance_pct": 8,
+    "short_forecast": "Sunny"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-08T22:46:41Z",
+  "issued_utc": "2026-12-08T23:44:40Z",
   "hours": [
    {
-    "start": "2026-12-08T18:00:00-06:00",
-    "temp_f": 50,
-    "temp_c": 10.0,
-    "precip_chance_pct": 10,
-    "short_forecast": "Cloudy"
-   },
-   {
     "start": "2026-12-08T19:00:00-06:00",
-    "temp_f": 48,
-    "temp_c": 8.89,
-    "precip_chance_pct": 10,
-    "short_forecast": "Cloudy"
+    "temp_f": 47,
+    "temp_c": 8.33,
+    "precip_chance_pct": 12,
+    "short_forecast": "Slight Chance Rain Showers"
    },
    {
     "start": "2026-12-08T20:00:00-06:00",
-    "temp_f": 49,
-    "temp_c": 9.44,
-    "precip_chance_pct": 10,
-    "short_forecast": "Cloudy"
+    "temp_f": 46,
+    "temp_c": 7.78,
+    "precip_chance_pct": 12,
+    "short_forecast": "Slight Chance Rain Showers"
    },
    {
     "start": "2026-12-08T21:00:00-06:00",
-    "temp_f": 51,
-    "temp_c": 10.56,
-    "precip_chance_pct": 10,
-    "short_forecast": "Mostly Cloudy"
+    "temp_f": 48,
+    "temp_c": 8.89,
+    "precip_chance_pct": 13,
+    "short_forecast": "Slight Chance Rain Showers"
    },
    {
     "start": "2026-12-08T22:00:00-06:00",
     "temp_f": 51,
     "temp_c": 10.56,
-    "precip_chance_pct": 10,
-    "short_forecast": "Mostly Cloudy"
+    "precip_chance_pct": 13,
+    "short_forecast": "Slight Chance Rain Showers"
    },
    {
     "start": "2026-12-08T23:00:00-06:00",
     "temp_f": 50,
     "temp_c": 10.0,
-    "precip_chance_pct": 10,
-    "short_forecast": "Mostly Cloudy"
+    "precip_chance_pct": 13,
+    "short_forecast": "Slight Chance Rain Showers"
    },
    {
     "start": "2026-12-09T00:00:00-06:00",
@@ -704,6 +704,13 @@
     "temp_c": 16.11,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
+   },
+   {
+    "start": "2026-12-10T18:00:00-06:00",
+    "temp_f": 58,
+    "temp_c": 14.44,
+    "precip_chance_pct": 0,
+    "short_forecast": "Clear"
    }
   ]
  },
