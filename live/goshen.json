@@ -11,29 +11,34 @@
   "lon": -85.7867,
   "history": "Provisional: Goshen Municipal Airport. The long record (GOSHEN 3SW) is a once-a-day volunteer station, so today's readings and the record come from different stations (question D2)"
  },
- "as_of_utc": "2026-12-09T17:07:55Z",
+ "as_of_utc": "2026-12-09T18:08:12Z",
  "now": {
-  "time_utc": "2026-12-09T15:53:00Z",
-  "temp_c": 3.9,
-  "temp_f": 39.0,
-  "precision": "tenths of a degree",
-  "dewpoint_c": -0.6,
-  "humidity_pct": 72.47,
-  "wind_kmh": 11.16,
+  "time_utc": "2026-12-09T17:30:00Z",
+  "temp_c": 7,
+  "temp_f": 44.6,
+  "precision": "nearest whole \u00b0C",
+  "dewpoint_c": -1,
+  "humidity_pct": 56.77,
+  "wind_kmh": 16.67,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-09",
-  "readings": 7,
+  "readings": 8,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 3.9,
-  "high_f": 39.0,
-  "high_time_utc": "2026-12-09T15:53:00Z",
+  "high_c": 6.1,
+  "high_f": 43.0,
+  "high_time_utc": "2026-12-09T16:53:00Z",
   "low_c": -3.9,
   "low_f": 25.0,
-  "low_time_utc": "2026-12-09T10:53:00Z"
+  "low_time_utc": "2026-12-09T10:53:00Z",
+  "peak_between_reports": {
+   "at_least_f": 43.7,
+   "about_f": 44.6,
+   "time_utc": "2026-12-09T17:05:00Z"
+  }
  },
  "record": {
   "series": "GOSHEN 3SW (COOP 123418)",
@@ -83,12 +88,12 @@
   "note": "Today's readings come from a different station than this record, so today and the forecast aren't ranked against it."
  },
  "forecast": {
-  "issued_utc": "2026-12-09T17:00:08Z",
+  "issued_utc": "2026-12-09T17:29:38Z",
   "grid": "IWX/45,57",
   "periods": [
    {
     "name": "This Afternoon",
-    "start": "2026-12-09T12:00:00-05:00",
+    "start": "2026-12-09T13:00:00-05:00",
     "is_daytime": true,
     "temp_f": 45,
     "temp_c": 7.22,
@@ -215,15 +220,8 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-09T17:00:08Z",
+  "issued_utc": "2026-12-09T17:29:38Z",
   "hours": [
-   {
-    "start": "2026-12-09T12:00:00-05:00",
-    "temp_f": 40,
-    "temp_c": 4.44,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "start": "2026-12-09T13:00:00-05:00",
     "temp_f": 43,
@@ -550,6 +548,13 @@
     "start": "2026-12-11T11:00:00-05:00",
     "temp_f": 37,
     "temp_c": 2.78,
+    "precip_chance_pct": 2,
+    "short_forecast": "Mostly Sunny"
+   },
+   {
+    "start": "2026-12-11T12:00:00-05:00",
+    "temp_f": 38,
+    "temp_c": 3.33,
     "precip_chance_pct": 2,
     "short_forecast": "Mostly Sunny"
    }
