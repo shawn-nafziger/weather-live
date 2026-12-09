@@ -11,20 +11,20 @@
   "lon": -121.9242,
   "history": "Same site as the official San Jose record"
  },
- "as_of_utc": "2026-12-09T14:07:58Z",
+ "as_of_utc": "2026-12-09T15:07:57Z",
  "now": {
-  "time_utc": "2026-12-09T12:55:00Z",
-  "temp_c": 5,
-  "temp_f": 41.0,
+  "time_utc": "2026-12-09T14:50:00Z",
+  "temp_c": 6,
+  "temp_f": 42.8,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 2,
-  "humidity_pct": 80.94,
-  "wind_kmh": 5.54,
+  "humidity_pct": 75.52,
+  "wind_kmh": 0,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-09",
-  "readings": 5,
+  "readings": 6,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -94,7 +94,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Wednesday",
+    "period": "Today",
     "date": "2026-12-09",
     "high_f": 66,
     "would_rank": {
@@ -300,16 +300,7 @@
   "grid": "MTR/98,83",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-09T05:00:00-08:00",
-    "is_daytime": false,
-    "temp_f": 40,
-    "temp_c": 4.44,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
-   {
-    "name": "Wednesday",
+    "name": "Today",
     "start": "2026-12-09T06:00:00-08:00",
     "is_daytime": true,
     "temp_f": 66,
@@ -318,7 +309,7 @@
     "short_forecast": "Sunny"
    },
    {
-    "name": "Wednesday Night",
+    "name": "Tonight",
     "start": "2026-12-09T18:00:00-08:00",
     "is_daytime": false,
     "temp_f": 43,
@@ -424,19 +415,21 @@
     "temp_c": 16.67,
     "precip_chance_pct": 0,
     "short_forecast": "Areas Of Fog then Sunny"
+   },
+   {
+    "name": "Tuesday Night",
+    "start": "2026-12-15T18:00:00-08:00",
+    "is_daytime": false,
+    "temp_f": 39,
+    "temp_c": 3.89,
+    "precip_chance_pct": 0,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-09T12:52:01Z",
   "hours": [
-   {
-    "start": "2026-12-09T06:00:00-08:00",
-    "temp_f": 40,
-    "temp_c": 4.44,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "start": "2026-12-09T07:00:00-08:00",
     "temp_f": 40,
@@ -765,6 +758,13 @@
     "temp_c": 5.56,
     "precip_chance_pct": 0,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "start": "2026-12-11T06:00:00-08:00",
+    "temp_f": 41,
+    "temp_c": 5.0,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },
