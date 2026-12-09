@@ -11,20 +11,20 @@
   "lon": -80.9614,
   "history": "Same site as the official Charlotte record"
  },
- "as_of_utc": "2026-12-08T23:08:07Z",
+ "as_of_utc": "2026-12-09T00:08:02Z",
  "now": {
-  "time_utc": "2026-12-08T22:35:00Z",
-  "temp_c": 12,
-  "temp_f": 53.6,
+  "time_utc": "2026-12-08T23:00:00Z",
+  "temp_c": 11,
+  "temp_f": 51.8,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -1,
-  "humidity_pct": 40.57,
-  "wind_kmh": 5.54,
+  "dewpoint_c": 1,
+  "humidity_pct": 50.11,
+  "wind_kmh": 9.25,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-08",
-  "readings": 10,
+  "readings": 11,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -82,31 +82,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-08",
-    "high_f": 56,
-    "would_rank": {
-     "value_f": 56,
-     "warm_rank": 61,
-     "cool_rank": 83,
-     "years": 149,
-     "first_year": 1878,
-     "tied_years": [
-      1897,
-      1917,
-      1921,
-      1948,
-      1959,
-      1982
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2024,
-     "record": false,
-     "phrase": "typical for December 8"
-    }
-   },
    {
     "period": "Wednesday",
     "date": "2026-12-09",
@@ -245,22 +220,41 @@
      "record": false,
      "phrase": "19th warmest December 14 high (tied) of 149 since 1878, warmest since 2021"
     }
+   },
+   {
+    "period": "Tuesday",
+    "date": "2026-12-15",
+    "high_f": 61,
+    "would_rank": {
+     "value_f": 61,
+     "warm_rank": 24,
+     "cool_rank": 117,
+     "years": 149,
+     "first_year": 1878,
+     "tied_years": [
+      1878,
+      1892,
+      1918,
+      1922,
+      1942,
+      1982,
+      2009,
+      2019,
+      2021
+     ],
+     "standing": "warm",
+     "notable": true,
+     "since": 2021,
+     "record": false,
+     "phrase": "24th warmest December 15 high (tied) of 149 since 1878, warmest since 2021"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-08T18:23:38Z",
+  "issued_utc": "2026-12-08T22:38:31Z",
   "grid": "GSP/115,64",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-08T13:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 56,
-    "temp_c": 13.33,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-08T18:00:00-05:00",
@@ -377,19 +371,21 @@
     "temp_c": 8.33,
     "precip_chance_pct": 49,
     "short_forecast": "Chance Light Rain"
+   },
+   {
+    "name": "Tuesday",
+    "start": "2026-12-15T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 61,
+    "temp_c": 16.11,
+    "precip_chance_pct": 19,
+    "short_forecast": "Partly Sunny then Slight Chance Light Rain"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-08T22:38:31Z",
   "hours": [
-   {
-    "start": "2026-12-08T18:00:00-05:00",
-    "temp_f": 53,
-    "temp_c": 11.67,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy"
-   },
    {
     "start": "2026-12-08T19:00:00-05:00",
     "temp_f": 48,
@@ -717,6 +713,13 @@
     "temp_f": 56,
     "temp_c": 13.33,
     "precip_chance_pct": 32,
+    "short_forecast": "Chance Rain Showers"
+   },
+   {
+    "start": "2026-12-10T18:00:00-05:00",
+    "temp_f": 53,
+    "temp_c": 11.67,
+    "precip_chance_pct": 28,
     "short_forecast": "Chance Rain Showers"
    }
   ]

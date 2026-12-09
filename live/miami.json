@@ -11,20 +11,20 @@
   "lon": -80.3164,
   "history": "Same station as the official Miami record"
  },
- "as_of_utc": "2026-12-08T23:08:07Z",
+ "as_of_utc": "2026-12-09T00:08:02Z",
  "now": {
-  "time_utc": "2026-12-08T22:35:00Z",
+  "time_utc": "2026-12-08T23:00:00Z",
   "temp_c": 26,
   "temp_f": 78.8,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 22,
   "humidity_pct": 78.64,
-  "wind_kmh": 14.83,
+  "wind_kmh": 7.42,
   "description": "Mostly Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-08",
-  "readings": 10,
+  "readings": 11,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -97,26 +97,6 @@
    "phrase": "already ties the record for warmest December 8 high on record (132 years since 1895)"
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-08",
-    "high_f": 86,
-    "would_rank": {
-     "value_f": 86,
-     "warm_rank": 3,
-     "cool_rank": 129,
-     "years": 132,
-     "first_year": 1895,
-     "tied_years": [
-      1942
-     ],
-     "standing": "warm",
-     "notable": true,
-     "since": 2025,
-     "record": false,
-     "phrase": "3rd warmest December 8 high (tied) of 132 since 1895, warmest since 2025"
-    }
-   },
    {
     "period": "Wednesday",
     "date": "2026-12-09",
@@ -259,6 +239,40 @@
      "record": false,
      "phrase": "7th warmest December 14 high (tied) of 132 since 1895, warmest since 2020"
     }
+   },
+   {
+    "period": "Tuesday",
+    "date": "2026-12-15",
+    "high_f": 82,
+    "would_rank": {
+     "value_f": 82,
+     "warm_rank": 13,
+     "cool_rank": 105,
+     "years": 132,
+     "first_year": 1895,
+     "tied_years": [
+      1945,
+      1947,
+      1948,
+      1965,
+      1976,
+      1979,
+      1987,
+      1999,
+      2000,
+      2001,
+      2008,
+      2018,
+      2019,
+      2020,
+      2021
+     ],
+     "standing": "warm",
+     "notable": true,
+     "since": 2022,
+     "record": false,
+     "phrase": "13th warmest December 15 high (tied) of 132 since 1895, warmest since 2022"
+    }
    }
   ]
  },
@@ -266,15 +280,6 @@
   "issued_utc": "2026-12-08T20:01:35Z",
   "grid": "MFL/105,51",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-08T15:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 86,
-    "temp_c": 30.0,
-    "precip_chance_pct": 7,
-    "short_forecast": "Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-08T18:00:00-05:00",
@@ -391,19 +396,21 @@
     "temp_c": 23.89,
     "precip_chance_pct": 60,
     "short_forecast": "Showers And Thunderstorms Likely"
+   },
+   {
+    "name": "Tuesday",
+    "start": "2026-12-15T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 82,
+    "temp_c": 27.78,
+    "precip_chance_pct": 67,
+    "short_forecast": "Showers And Thunderstorms Likely"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-08T20:01:35Z",
   "hours": [
-   {
-    "start": "2026-12-08T18:00:00-05:00",
-    "temp_f": 81,
-    "temp_c": 27.22,
-    "precip_chance_pct": 5,
-    "short_forecast": "Mostly Clear"
-   },
    {
     "start": "2026-12-08T19:00:00-05:00",
     "temp_f": 79,
@@ -732,6 +739,13 @@
     "temp_c": 27.78,
     "precip_chance_pct": 5,
     "short_forecast": "Sunny"
+   },
+   {
+    "start": "2026-12-10T18:00:00-05:00",
+    "temp_f": 80,
+    "temp_c": 26.67,
+    "precip_chance_pct": 5,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },
