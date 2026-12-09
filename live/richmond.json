@@ -11,29 +11,23 @@
   "lon": -77.3233,
   "history": "Same site as the official Richmond record"
  },
- "as_of_utc": "2026-12-09T04:08:03Z",
+ "as_of_utc": "2026-12-09T05:07:52Z",
  "now": {
-  "time_utc": "2026-12-09T03:55:00Z",
+  "time_utc": "2026-12-09T04:40:00Z",
   "temp_c": 4,
   "temp_f": 39.2,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 1,
-  "humidity_pct": 80.8,
-  "wind_kmh": 7.42,
+  "dewpoint_c": 0,
+  "humidity_pct": 75.17,
+  "wind_kmh": 9.25,
   "description": "Clear"
  },
  "today_so_far": {
-  "date_local": "2026-12-08",
-  "readings": 14,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 11.7,
-  "high_f": 53.1,
-  "high_time_utc": "2026-12-08T19:54:00Z",
-  "low_c": 2.2,
-  "low_f": 36.0,
-  "low_time_utc": "2026-12-08T12:54:00Z"
+  "date_local": "2026-12-09",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Richmond area (ThreadEx; airport)",
@@ -42,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-07",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 73,
    "low_f": 44,
    "high_rank": {
@@ -232,8 +226,8 @@
   "grid": "AKQ/50,76",
   "periods": [
    {
-    "name": "Tonight",
-    "start": "2026-12-08T23:00:00-05:00",
+    "name": "Overnight",
+    "start": "2026-12-09T00:00:00-05:00",
     "is_daytime": false,
     "temp_f": 32,
     "temp_c": 0.0,
@@ -362,13 +356,6 @@
  "hourly": {
   "issued_utc": "2026-12-08T23:12:18Z",
   "hours": [
-   {
-    "start": "2026-12-08T23:00:00-05:00",
-    "temp_f": 38,
-    "temp_c": 3.33,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy"
-   },
    {
     "start": "2026-12-09T00:00:00-05:00",
     "temp_f": 37,
@@ -695,6 +682,13 @@
     "start": "2026-12-10T22:00:00-05:00",
     "temp_f": 45,
     "temp_c": 7.22,
+    "precip_chance_pct": 78,
+    "short_forecast": "Rain Showers"
+   },
+   {
+    "start": "2026-12-10T23:00:00-05:00",
+    "temp_f": 44,
+    "temp_c": 6.67,
     "precip_chance_pct": 78,
     "short_forecast": "Rain Showers"
    }

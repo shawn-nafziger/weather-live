@@ -11,39 +11,23 @@
   "lon": -72.6825,
   "history": "Same site as the official Hartford record"
  },
- "as_of_utc": "2026-12-09T04:08:03Z",
+ "as_of_utc": "2026-12-09T05:07:52Z",
  "now": {
-  "time_utc": "2026-12-09T03:55:00Z",
+  "time_utc": "2026-12-09T04:40:00Z",
   "temp_c": 3,
   "temp_f": 37.4,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": -4,
   "humidity_pct": 60.06,
-  "wind_kmh": 12.96,
+  "wind_kmh": 14.83,
   "description": "Clear"
  },
  "today_so_far": {
-  "date_local": "2026-12-08",
-  "readings": 14,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 9.4,
-  "high_f": 48.9,
-  "high_time_utc": "2026-12-08T17:51:00Z",
-  "low_c": 1.7,
-  "low_f": 35.1,
-  "low_time_utc": "2026-12-09T02:51:00Z",
-  "peak_between_reports": {
-   "at_least_f": 49.1,
-   "about_f": 50.0,
-   "time_utc": "2026-12-08T18:20:00Z"
-  },
-  "dip_between_reports": {
-   "at_most_f": 34.9,
-   "about_f": 34.0,
-   "time_utc": "2026-12-09T01:51:00Z"
-  }
+  "date_local": "2026-12-09",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Hartford area (ThreadEx; Bradley airport)",
@@ -52,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-07",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 69,
    "low_f": 40,
    "high_rank": {
@@ -228,17 +212,17 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-08T21:13:12Z",
+  "issued_utc": "2026-12-09T03:10:34Z",
   "grid": "BOX/20,72",
   "periods": [
    {
-    "name": "Tonight",
-    "start": "2026-12-08T20:00:00-05:00",
+    "name": "Overnight",
+    "start": "2026-12-09T00:00:00-05:00",
     "is_daytime": false,
     "temp_f": 28,
     "temp_c": -2.22,
     "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
+    "short_forecast": "Partly Cloudy"
    },
    {
     "name": "Wednesday",
@@ -360,15 +344,8 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-08T21:13:12Z",
+  "issued_utc": "2026-12-09T03:10:34Z",
   "hours": [
-   {
-    "start": "2026-12-08T23:00:00-05:00",
-    "temp_f": 34,
-    "temp_c": 1.11,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-09T00:00:00-05:00",
     "temp_f": 33,
@@ -696,6 +673,13 @@
     "temp_f": 36,
     "temp_c": 2.22,
     "precip_chance_pct": 8,
+    "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2026-12-10T23:00:00-05:00",
+    "temp_f": 35,
+    "temp_c": 1.67,
+    "precip_chance_pct": 10,
     "short_forecast": "Mostly Cloudy"
    }
   ]
