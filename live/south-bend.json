@@ -11,26 +11,26 @@
   "lon": -86.3186,
   "history": "Same station as the official South Bend record (South Bend airport). Also the nearest official city record to Goshen, about 27 miles; a candidate for Goshen's hourly readings (question D2)"
  },
- "as_of_utc": "2026-12-10T11:08:00Z",
+ "as_of_utc": "2026-12-10T12:08:02Z",
  "now": {
-  "time_utc": "2026-12-10T10:45:00Z",
+  "time_utc": "2026-12-10T11:00:00Z",
   "temp_c": -1,
   "temp_f": 30.2,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": -2,
   "humidity_pct": 92.92,
-  "wind_kmh": 5.54,
+  "wind_kmh": 0,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-10",
-  "readings": 2,
+  "readings": 3,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": -1.7,
-  "high_f": 28.9,
-  "high_time_utc": "2026-12-10T07:54:00Z",
+  "high_c": -1.1,
+  "high_f": 30.0,
+  "high_time_utc": "2026-12-10T10:54:00Z",
   "low_c": -1.7,
   "low_f": 28.9,
   "low_time_utc": "2026-12-10T07:54:00Z",
@@ -51,46 +51,44 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-08",
-   "is_yesterday": false,
-   "high_f": 46,
-   "low_f": 26,
+   "date": "2026-12-09",
+   "is_yesterday": true,
+   "high_f": 47,
+   "low_f": 27,
    "high_rank": {
-    "value_f": 46,
-    "warm_rank": 23,
-    "cool_rank": 106,
+    "value_f": 47,
+    "warm_rank": 27,
+    "cool_rank": 104,
     "years": 132,
     "first_year": 1893,
     "tied_years": [
-     1911,
-     1935,
-     1963,
-     2015
-    ],
-    "standing": "warm",
-    "notable": true,
-    "since": 2024,
-    "record": false,
-    "phrase": "23rd warmest December 8 high (tied) of 132 since 1893, warmest since 2024"
-   },
-   "low_rank": {
-    "value_f": 26,
-    "warm_rank": 64,
-    "cool_rank": 64,
-    "years": 132,
-    "first_year": 1893,
-    "tied_years": [
-     1904,
-     1920,
-     1926,
-     1974,
-     1997
+     1894,
+     1971
     ],
     "standing": "warm",
     "notable": false,
     "since": 2024,
     "record": false,
-    "phrase": "typical for December 8"
+    "phrase": "typical for December 9"
+   },
+   "low_rank": {
+    "value_f": 27,
+    "warm_rank": 52,
+    "cool_rank": 76,
+    "years": 132,
+    "first_year": 1893,
+    "tied_years": [
+     1896,
+     1920,
+     1973,
+     1992,
+     1998
+    ],
+    "standing": "warm",
+    "notable": false,
+    "since": 2024,
+    "record": false,
+    "phrase": "typical for December 9"
    }
   },
   "forecast_highs": [
@@ -243,12 +241,12 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-10T09:29:31Z",
+  "issued_utc": "2026-12-10T12:00:00Z",
   "grid": "IWX/27,64",
   "periods": [
    {
     "name": "Today",
-    "start": "2026-12-10T06:00:00-05:00",
+    "start": "2026-12-10T07:00:00-05:00",
     "is_daytime": true,
     "temp_f": 45,
     "temp_c": 7.22,
@@ -375,15 +373,8 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-10T09:29:31Z",
+  "issued_utc": "2026-12-10T12:00:00Z",
   "hours": [
-   {
-    "start": "2026-12-10T06:00:00-05:00",
-    "temp_f": 29,
-    "temp_c": -1.67,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Sunny"
-   },
    {
     "start": "2026-12-10T07:00:00-05:00",
     "temp_f": 29,
@@ -712,6 +703,13 @@
     "temp_c": 0.56,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-12T06:00:00-05:00",
+    "temp_f": 33,
+    "temp_c": 0.56,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },

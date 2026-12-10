@@ -11,20 +11,20 @@
   "lon": -82.8769,
   "history": "Same site as the official Columbus record"
  },
- "as_of_utc": "2026-12-10T11:08:00Z",
+ "as_of_utc": "2026-12-10T12:08:02Z",
  "now": {
-  "time_utc": "2026-12-10T10:45:00Z",
+  "time_utc": "2026-12-10T11:00:00Z",
   "temp_c": -2,
   "temp_f": 28.4,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -2,
-  "humidity_pct": 100,
-  "wind_kmh": 5.54,
+  "dewpoint_c": -3,
+  "humidity_pct": 92.86,
+  "wind_kmh": 0,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-10",
-  "readings": 2,
+  "readings": 3,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -46,59 +46,56 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-08",
-   "is_yesterday": false,
+   "date": "2026-12-09",
+   "is_yesterday": true,
    "high_f": 47,
-   "low_f": 28,
+   "low_f": 25,
    "high_rank": {
     "value_f": 47,
-    "warm_rank": 39,
-    "cool_rank": 103,
+    "warm_rank": 46,
+    "cool_rank": 98,
     "years": 149,
     "first_year": 1878,
     "tied_years": [
-     1884,
-     1885,
-     1887,
-     1888,
-     1939,
-     1981,
-     1986,
-     2022
+     1878,
+     1891,
+     1905,
+     1967,
+     1985,
+     1994
     ],
     "standing": "warm",
     "notable": false,
     "since": 2024,
     "record": false,
-    "phrase": "typical for December 8"
+    "phrase": "typical for December 9"
    },
    "low_rank": {
-    "value_f": 28,
-    "warm_rank": 70,
-    "cool_rank": 71,
+    "value_f": 25,
+    "warm_rank": 83,
+    "cool_rank": 59,
     "years": 149,
     "first_year": 1878,
     "tied_years": [
-     1899,
-     1920,
-     1940,
+     1895,
+     1903,
+     1922,
+     1924,
      1945,
-     1959,
-     1983,
-     1992,
-     1994,
-     1999
+     1963,
+     1964,
+     2009
     ],
-    "standing": "warm",
+    "standing": "cool",
     "notable": false,
-    "since": 2024,
+    "since": 2025,
     "record": false,
-    "phrase": "typical for December 8"
+    "phrase": "typical for December 9"
    }
   },
   "forecast_highs": [
    {
-    "period": "Thursday",
+    "period": "Today",
     "date": "2026-12-10",
     "high_f": 48,
     "would_rank": {
@@ -259,16 +256,7 @@
   "grid": "ILN/89,83",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-10T04:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 32,
-    "temp_c": 0.0,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
-   },
-   {
-    "name": "Thursday",
+    "name": "Today",
     "start": "2026-12-10T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 48,
@@ -277,7 +265,7 @@
     "short_forecast": "Sunny"
    },
    {
-    "name": "Thursday Night",
+    "name": "Tonight",
     "start": "2026-12-10T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 35,
@@ -383,19 +371,21 @@
     "temp_c": 3.33,
     "precip_chance_pct": 9,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "name": "Wednesday Night",
+    "start": "2026-12-16T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 27,
+    "temp_c": -2.78,
+    "precip_chance_pct": 26,
+    "short_forecast": "Partly Cloudy then Chance Light Snow"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-10T09:00:31Z",
   "hours": [
-   {
-    "start": "2026-12-10T06:00:00-05:00",
-    "temp_f": 32,
-    "temp_c": 0.0,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "start": "2026-12-10T07:00:00-05:00",
     "temp_f": 32,
@@ -724,6 +714,13 @@
     "temp_c": -2.22,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-12T06:00:00-05:00",
+    "temp_f": 28,
+    "temp_c": -2.22,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },

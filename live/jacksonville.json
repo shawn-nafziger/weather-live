@@ -11,20 +11,20 @@
   "lon": -81.6937,
   "history": "Same site as the official Jacksonville record"
  },
- "as_of_utc": "2026-12-10T11:08:00Z",
+ "as_of_utc": "2026-12-10T12:08:02Z",
  "now": {
-  "time_utc": "2026-12-10T10:45:00Z",
-  "temp_c": 14,
-  "temp_f": 57.2,
+  "time_utc": "2026-12-10T11:00:00Z",
+  "temp_c": 15,
+  "temp_f": 59.0,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 14,
-  "humidity_pct": 100,
-  "wind_kmh": 0,
+  "humidity_pct": 93.75,
+  "wind_kmh": 5.54,
   "description": "Light Rain"
  },
  "today_so_far": {
   "date_local": "2026-12-10",
-  "readings": 5,
+  "readings": 6,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -41,43 +41,53 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-08",
-   "is_yesterday": false,
-   "high_f": 72,
-   "low_f": 55,
+   "date": "2026-12-09",
+   "is_yesterday": true,
+   "high_f": 69,
+   "low_f": 59,
    "high_rank": {
-    "value_f": 72,
-    "warm_rank": 45,
-    "cool_rank": 110,
+    "value_f": 69,
+    "warm_rank": 69,
+    "cool_rank": 79,
     "years": 156,
     "first_year": 1871,
     "tied_years": [
-     1892,
-     1975
+     1871,
+     1881,
+     1904,
+     1907,
+     1958,
+     1965,
+     1984,
+     1985,
+     2000
     ],
     "standing": "warm",
     "notable": false,
-    "since": 2023,
+    "since": 2024,
     "record": false,
-    "phrase": "typical for December 8"
+    "phrase": "typical for December 9"
    },
    "low_rank": {
-    "value_f": 55,
-    "warm_rank": 33,
-    "cool_rank": 124,
+    "value_f": 59,
+    "warm_rank": 24,
+    "cool_rank": 131,
     "years": 156,
     "first_year": 1871,
-    "tied_years": [],
+    "tied_years": [
+     1881,
+     1929
+    ],
     "standing": "warm",
-    "notable": false,
-    "since": 2022,
+    "notable": true,
+    "since": 2013,
     "record": false,
-    "phrase": "typical for December 8"
+    "phrase": "24th warmest December 9 low (tied) of 156 since 1871, warmest since 2013"
    }
   },
   "forecast_highs": [
    {
-    "period": "Thursday",
+    "period": "Today",
     "date": "2026-12-10",
     "high_f": 64,
     "would_rank": {
@@ -252,16 +262,7 @@
   "grid": "JAX/64,72",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-10T05:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 56,
-    "temp_c": 13.33,
-    "precip_chance_pct": 90,
-    "short_forecast": "Rain Showers"
-   },
-   {
-    "name": "Thursday",
+    "name": "Today",
     "start": "2026-12-10T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 64,
@@ -270,7 +271,7 @@
     "short_forecast": "Rain Showers Likely then Mostly Cloudy"
    },
    {
-    "name": "Thursday Night",
+    "name": "Tonight",
     "start": "2026-12-10T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 44,
@@ -376,19 +377,21 @@
     "temp_c": 13.33,
     "precip_chance_pct": 7,
     "short_forecast": "Sunny"
+   },
+   {
+    "name": "Wednesday Night",
+    "start": "2026-12-16T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 40,
+    "temp_c": 4.44,
+    "precip_chance_pct": 1,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-10T06:31:23Z",
   "hours": [
-   {
-    "start": "2026-12-10T06:00:00-05:00",
-    "temp_f": 60,
-    "temp_c": 15.56,
-    "precip_chance_pct": 70,
-    "short_forecast": "Rain Showers Likely"
-   },
    {
     "start": "2026-12-10T07:00:00-05:00",
     "temp_f": 60,
@@ -717,6 +720,13 @@
     "temp_c": 3.33,
     "precip_chance_pct": 0,
     "short_forecast": "Clear"
+   },
+   {
+    "start": "2026-12-12T06:00:00-05:00",
+    "temp_f": 38,
+    "temp_c": 3.33,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },

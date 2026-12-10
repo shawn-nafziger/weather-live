@@ -11,20 +11,20 @@
   "lon": -94.7306,
   "history": "Same site as the official Kansas City record"
  },
- "as_of_utc": "2026-12-10T11:08:00Z",
+ "as_of_utc": "2026-12-10T12:08:02Z",
  "now": {
-  "time_utc": "2026-12-10T10:28:00Z",
+  "time_utc": "2026-12-10T10:53:00Z",
   "temp_c": 5,
   "temp_f": 41.0,
   "precision": "tenths of a degree",
   "dewpoint_c": 3.3,
   "humidity_pct": 88.76,
   "wind_kmh": 24.12,
-  "description": "Cloudy"
+  "description": ""
  },
  "today_so_far": {
   "date_local": "2026-12-10",
-  "readings": 6,
+  "readings": 7,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -41,45 +41,49 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-08",
-   "is_yesterday": false,
-   "high_f": 50,
-   "low_f": 24,
+   "date": "2026-12-09",
+   "is_yesterday": true,
+   "high_f": 54,
+   "low_f": 27,
    "high_rank": {
-    "value_f": 50,
-    "warm_rank": 45,
-    "cool_rank": 95,
-    "years": 139,
-    "first_year": 1888,
-    "tied_years": [],
-    "standing": "warm",
-    "notable": false,
-    "since": 2024,
-    "record": false,
-    "phrase": "typical for December 8"
-   },
-   "low_rank": {
-    "value_f": 24,
-    "warm_rank": 86,
-    "cool_rank": 50,
+    "value_f": 54,
+    "warm_rank": 27,
+    "cool_rank": 111,
     "years": 139,
     "first_year": 1888,
     "tied_years": [
-     1916,
-     1962,
-     1979,
-     2021
+     1959,
+     1976
     ],
-    "standing": "cool",
+    "standing": "warm",
+    "notable": true,
+    "since": 2025,
+    "record": false,
+    "phrase": "27th warmest December 9 high (tied) of 139 since 1888, warmest since 2025"
+   },
+   "low_rank": {
+    "value_f": 27,
+    "warm_rank": 59,
+    "cool_rank": 76,
+    "years": 139,
+    "first_year": 1888,
+    "tied_years": [
+     1904,
+     1926,
+     1973,
+     1996,
+     2006
+    ],
+    "standing": "warm",
     "notable": false,
     "since": 2025,
     "record": false,
-    "phrase": "typical for December 8"
+    "phrase": "typical for December 9"
    }
   },
   "forecast_highs": [
    {
-    "period": "Thursday",
+    "period": "Today",
     "date": "2026-12-10",
     "high_f": 48,
     "would_rank": {
@@ -245,16 +249,7 @@
   "grid": "EAX/38,60",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-10T05:00:00-06:00",
-    "is_daytime": false,
-    "temp_f": 35,
-    "temp_c": 1.67,
-    "precip_chance_pct": 1,
-    "short_forecast": "Mostly Cloudy"
-   },
-   {
-    "name": "Thursday",
+    "name": "Today",
     "start": "2026-12-10T06:00:00-06:00",
     "is_daytime": true,
     "temp_f": 48,
@@ -263,7 +258,7 @@
     "short_forecast": "Sunny"
    },
    {
-    "name": "Thursday Night",
+    "name": "Tonight",
     "start": "2026-12-10T18:00:00-06:00",
     "is_daytime": false,
     "temp_f": 31,
@@ -369,19 +364,21 @@
     "temp_c": 7.22,
     "precip_chance_pct": 4,
     "short_forecast": "Sunny"
+   },
+   {
+    "name": "Wednesday Night",
+    "start": "2026-12-16T18:00:00-06:00",
+    "is_daytime": false,
+    "temp_f": 23,
+    "temp_c": -5.0,
+    "precip_chance_pct": 7,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-10T10:26:40Z",
   "hours": [
-   {
-    "start": "2026-12-10T05:00:00-06:00",
-    "temp_f": 38,
-    "temp_c": 3.33,
-    "precip_chance_pct": 1,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-10T06:00:00-06:00",
     "temp_f": 37,
@@ -706,6 +703,13 @@
    },
    {
     "start": "2026-12-12T04:00:00-06:00",
+    "temp_f": 48,
+    "temp_c": 8.89,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-12T05:00:00-06:00",
     "temp_f": 48,
     "temp_c": 8.89,
     "precip_chance_pct": 0,
