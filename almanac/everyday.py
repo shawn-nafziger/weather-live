@@ -445,11 +445,13 @@ def decade_rows_html(ed):
     return "\n".join(out)
 
 
-def tabs_html(slug, name, frost=False):
+def tabs_html(slug, name, frost=False, snow=False):
     """The city's Almanac pages as plain links, this one current (same markup as records.tabs_html)."""
     pages = [("../", "Overview", "Yesterday and trends"), ("../records/", "Records", "Highs and lows by date")]
     if frost:
         pages.append(("../frost-dates/", "Frost dates", "Last and first frost"))
+    if snow:
+        pages.append(("../snowfall/", "Snowfall", "Average and first snow"))
     pages.append(("./", "Every day", "How warm each day was"))
     links = "".join(f'<a href="{href}"{" aria-current=\"page\"" if href == "./" else ""}><b>{n}</b><span>{s}</span></a>'
                     for href, n, s in pages)
@@ -629,7 +631,7 @@ def render(ed, *, seo_head, nearby, main_site, hub=None):
         "CRUMBS": (f'<a href="{main_site}">Home</a> › <a href="../">Weather</a> › Every day since 1900' if is_hub else
                    f'<a href="{main_site}">Home</a> › <a href="{main_site}weather/">Weather</a> › '
                    f'<a href="../../">Almanac</a> › <a href="../">{html.escape(name)}</a> › Every day'),
-        "TABS": "" if is_hub else tabs_html(ed["slug"], name, ed.get("has_frost", False)),
+        "TABS": "" if is_hub else tabs_html(ed["slug"], name, ed.get("has_frost", False), snow=ed.get("has_snow", False)),
         "H1": ("How warm was every day since 1900 <span>in your city?</span>" if is_hub else
                f"How warm was every day since {ed['y0']} <span>in {html.escape(name)}?</span>"),
         "SUBTITLE": html.escape(hub["subtitle"] if is_hub else ed["subtitle"]),
