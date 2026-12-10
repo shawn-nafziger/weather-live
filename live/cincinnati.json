@@ -11,16 +11,16 @@
   "lon": -84.6723,
   "history": "Same site as the official Cincinnati record"
  },
- "as_of_utc": "2026-12-10T10:07:57Z",
+ "as_of_utc": "2026-12-10T11:08:00Z",
  "now": {
-  "time_utc": "2026-12-10T09:30:00Z",
+  "time_utc": "2026-12-10T10:45:00Z",
   "temp_c": -1,
   "temp_f": 30.2,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": -1,
   "humidity_pct": 100,
-  "wind_kmh": 0,
-  "description": "Clear"
+  "wind_kmh": 7.42,
+  "description": "Fog/Mist"
  },
  "today_so_far": {
   "date_local": "2026-12-10",
@@ -93,7 +93,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Thursday",
+    "period": "Today",
     "date": "2026-12-10",
     "high_f": 50,
     "would_rank": {
@@ -257,16 +257,7 @@
   "grid": "ILN/30,35",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-10T04:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 32,
-    "temp_c": 0.0,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
-   {
-    "name": "Thursday",
+    "name": "Today",
     "start": "2026-12-10T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 50,
@@ -275,7 +266,7 @@
     "short_forecast": "Mostly Sunny then Slight Chance Light Rain"
    },
    {
-    "name": "Thursday Night",
+    "name": "Tonight",
     "start": "2026-12-10T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 34,
@@ -381,19 +372,21 @@
     "temp_c": 5.56,
     "precip_chance_pct": 6,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "name": "Wednesday Night",
+    "start": "2026-12-16T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 29,
+    "temp_c": -1.67,
+    "precip_chance_pct": 26,
+    "short_forecast": "Chance Rain And Snow"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-10T09:00:31Z",
   "hours": [
-   {
-    "start": "2026-12-10T05:00:00-05:00",
-    "temp_f": 32,
-    "temp_c": 0.0,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
    {
     "start": "2026-12-10T06:00:00-05:00",
     "temp_f": 32,
@@ -720,6 +713,13 @@
     "start": "2026-12-12T04:00:00-05:00",
     "temp_f": 33,
     "temp_c": 0.56,
+    "precip_chance_pct": 0,
+    "short_forecast": "Clear"
+   },
+   {
+    "start": "2026-12-12T05:00:00-05:00",
+    "temp_f": 32,
+    "temp_c": 0.0,
     "precip_chance_pct": 0,
     "short_forecast": "Clear"
    }
