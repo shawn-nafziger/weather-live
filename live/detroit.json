@@ -11,29 +11,23 @@
   "lon": -83.3308,
   "history": "Same site as the official Detroit record"
  },
- "as_of_utc": "2026-12-10T04:07:59Z",
+ "as_of_utc": "2026-12-10T05:07:52Z",
  "now": {
-  "time_utc": "2026-12-10T02:53:00Z",
-  "temp_c": 2.8,
-  "temp_f": 37.0,
+  "time_utc": "2026-12-10T03:53:00Z",
+  "temp_c": 3.9,
+  "temp_f": 39.0,
   "precision": "tenths of a degree",
-  "dewpoint_c": 1.1,
-  "humidity_pct": 88.57,
-  "wind_kmh": 9.36,
-  "description": ""
+  "dewpoint_c": 0.6,
+  "humidity_pct": 79.06,
+  "wind_kmh": 12.96,
+  "description": "Cloudy"
  },
  "today_so_far": {
-  "date_local": "2026-12-09",
-  "readings": 10,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 8.3,
-  "high_f": 46.9,
-  "high_time_utc": "2026-12-09T19:53:00Z",
-  "low_c": -2.2,
-  "low_f": 28.0,
-  "low_time_utc": "2026-12-09T12:53:00Z"
+  "date_local": "2026-12-10",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Detroit area (ThreadEx; Metro airport)",
@@ -42,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-08",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 46,
    "low_f": 27,
    "high_rank": {
@@ -78,21 +72,6 @@
     "record": false,
     "phrase": "typical for December 8"
    }
-  },
-  "today_high_so_far": {
-   "value_f": 47,
-   "warm_rank": 28,
-   "cool_rank": 125,
-   "years": 153,
-   "first_year": 1874,
-   "tied_years": [
-    1965
-   ],
-   "standing": "warm",
-   "notable": true,
-   "since": 2024,
-   "record": false,
-   "phrase": "already the 28th warmest December 9 high (tied) of 153 since 1874, warmest since 2024"
   },
   "forecast_highs": [
    {
@@ -386,13 +365,6 @@
  "hourly": {
   "issued_utc": "2026-12-10T02:49:19Z",
   "hours": [
-   {
-    "start": "2026-12-09T23:00:00-05:00",
-    "temp_f": 37,
-    "temp_c": 2.78,
-    "precip_chance_pct": 1,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-10T00:00:00-05:00",
     "temp_f": 36,
@@ -719,6 +691,13 @@
     "start": "2026-12-11T22:00:00-05:00",
     "temp_f": 34,
     "temp_c": 1.11,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-11T23:00:00-05:00",
+    "temp_f": 33,
+    "temp_c": 0.56,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
    }
