@@ -11,26 +11,26 @@
   "lon": -93.2289,
   "history": "Same site as the official Minneapolis record"
  },
- "as_of_utc": "2026-12-10T19:07:59Z",
+ "as_of_utc": "2026-12-10T20:07:54Z",
  "now": {
-  "time_utc": "2026-12-10T17:53:00Z",
-  "temp_c": 3.9,
-  "temp_f": 39.0,
-  "precision": "tenths of a degree",
-  "dewpoint_c": -3.3,
-  "humidity_pct": 59.39,
-  "wind_kmh": 24.12,
+  "time_utc": "2026-12-10T19:35:00Z",
+  "temp_c": 4,
+  "temp_f": 39.2,
+  "precision": "nearest whole \u00b0C",
+  "dewpoint_c": -4,
+  "humidity_pct": 55.97,
+  "wind_kmh": 22.21,
   "description": "Mostly Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-10",
-  "readings": 7,
+  "readings": 8,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 3.9,
-  "high_f": 39.0,
-  "high_time_utc": "2026-12-10T17:53:00Z",
+  "high_c": 5,
+  "high_f": 41.0,
+  "high_time_utc": "2026-12-10T18:53:00Z",
   "low_c": -1.7,
   "low_f": 28.9,
   "low_time_utc": "2026-12-10T13:53:00Z"
@@ -82,17 +82,24 @@
    }
   },
   "today_high_so_far": {
-   "value_f": 39,
-   "warm_rank": 27,
-   "cool_rank": 129,
+   "value_f": 41,
+   "warm_rank": 18,
+   "cool_rank": 132,
    "years": 155,
    "first_year": 1872,
-   "tied_years": [],
+   "tied_years": [
+    1877,
+    1883,
+    1899,
+    1930,
+    1991,
+    2001
+   ],
    "standing": "warm",
    "notable": true,
    "since": 2020,
    "record": false,
-   "phrase": "already the 27th warmest December 10 high of 155 since 1872, warmest since 2020"
+   "phrase": "already the 18th warmest December 10 high (tied) of 155 since 1872, warmest since 2020"
   },
   "forecast_highs": [
    {
@@ -395,13 +402,6 @@
  "hourly": {
   "issued_utc": "2026-12-10T18:26:34Z",
   "hours": [
-   {
-    "start": "2026-12-10T13:00:00-06:00",
-    "temp_f": 40,
-    "temp_c": 4.44,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "start": "2026-12-10T14:00:00-06:00",
     "temp_f": 41,
@@ -726,6 +726,13 @@
    },
    {
     "start": "2026-12-12T12:00:00-06:00",
+    "temp_f": 39,
+    "temp_c": 3.89,
+    "precip_chance_pct": 35,
+    "short_forecast": "Chance Light Rain"
+   },
+   {
+    "start": "2026-12-12T13:00:00-06:00",
     "temp_f": 39,
     "temp_c": 3.89,
     "precip_chance_pct": 35,
