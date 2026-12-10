@@ -11,20 +11,20 @@
   "lon": -122.6092,
   "history": "Same site as the official Portland record"
  },
- "as_of_utc": "2026-12-10T02:07:54Z",
+ "as_of_utc": "2026-12-10T03:08:09Z",
  "now": {
-  "time_utc": "2026-12-10T01:50:00Z",
+  "time_utc": "2026-12-10T02:05:00Z",
   "temp_c": 14,
   "temp_f": 57.2,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 12,
   "humidity_pct": 87.75,
-  "wind_kmh": 11.12,
+  "wind_kmh": 16.67,
   "description": "Mostly Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-09",
-  "readings": 23,
+  "readings": 24,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -98,24 +98,6 @@
    "phrase": "already the 5th warmest December 9 high of 87 since 1940, warmest since 2025"
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-09",
-    "high_f": 55,
-    "would_rank": {
-     "value_f": 55,
-     "warm_rank": 5,
-     "cool_rank": 83,
-     "years": 87,
-     "first_year": 1940,
-     "tied_years": [],
-     "standing": "warm",
-     "notable": true,
-     "since": 2025,
-     "record": false,
-     "phrase": "5th warmest December 9 high of 87 since 1940, warmest since 2025"
-    }
-   },
    {
     "period": "Thursday",
     "date": "2026-12-10",
@@ -259,25 +241,38 @@
      "record": false,
      "phrase": "typical for December 15"
     }
+   },
+   {
+    "period": "Wednesday",
+    "date": "2026-12-16",
+    "high_f": 49,
+    "would_rank": {
+     "value_f": 49,
+     "warm_rank": 31,
+     "cool_rank": 54,
+     "years": 87,
+     "first_year": 1940,
+     "tied_years": [
+      1969,
+      1996,
+      2003
+     ],
+     "standing": "warm",
+     "notable": false,
+     "since": 2025,
+     "record": false,
+     "phrase": "typical for December 16"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-10T01:41:07Z",
+  "issued_utc": "2026-12-10T02:40:52Z",
   "grid": "PQR/116,107",
   "periods": [
    {
-    "name": "This Afternoon",
-    "start": "2026-12-09T17:00:00-08:00",
-    "is_daytime": true,
-    "temp_f": 55,
-    "temp_c": 12.78,
-    "precip_chance_pct": 18,
-    "short_forecast": "Slight Chance Rain Showers"
-   },
-   {
     "name": "Tonight",
-    "start": "2026-12-09T18:00:00-08:00",
+    "start": "2026-12-09T19:00:00-08:00",
     "is_daytime": false,
     "temp_f": 52,
     "temp_c": 11.11,
@@ -391,19 +386,21 @@
     "temp_c": 4.44,
     "precip_chance_pct": 18,
     "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+   },
+   {
+    "name": "Wednesday",
+    "start": "2026-12-16T06:00:00-08:00",
+    "is_daytime": true,
+    "temp_f": 49,
+    "temp_c": 9.44,
+    "precip_chance_pct": 42,
+    "short_forecast": "Chance Light Rain"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-10T00:40:56Z",
+  "issued_utc": "2026-12-10T01:41:07Z",
   "hours": [
-   {
-    "start": "2026-12-09T18:00:00-08:00",
-    "temp_f": 55,
-    "temp_c": 12.78,
-    "precip_chance_pct": 16,
-    "short_forecast": "Slight Chance Rain Showers"
-   },
    {
     "start": "2026-12-09T19:00:00-08:00",
     "temp_f": 55,
@@ -730,6 +727,13 @@
     "start": "2026-12-11T17:00:00-08:00",
     "temp_f": 43,
     "temp_c": 6.11,
+    "precip_chance_pct": 54,
+    "short_forecast": "Chance Rain Showers"
+   },
+   {
+    "start": "2026-12-11T18:00:00-08:00",
+    "temp_f": 42,
+    "temp_c": 5.56,
     "precip_chance_pct": 54,
     "short_forecast": "Chance Rain Showers"
    }
