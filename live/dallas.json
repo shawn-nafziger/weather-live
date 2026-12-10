@@ -11,34 +11,23 @@
   "lon": -97.022,
   "history": "Same site as the official Dallas record"
  },
- "as_of_utc": "2026-12-10T05:56:11Z",
+ "as_of_utc": "2026-12-10T06:08:07Z",
  "now": {
-  "time_utc": "2026-12-10T05:20:00Z",
+  "time_utc": "2026-12-10T05:50:00Z",
   "temp_c": 11,
   "temp_f": 51.8,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": -3,
   "humidity_pct": 37.4,
-  "wind_kmh": 16.67,
+  "wind_kmh": 18.5,
   "description": "Clear"
  },
  "today_so_far": {
-  "date_local": "2026-12-09",
-  "readings": 17,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 17.2,
-  "high_f": 63.0,
-  "high_time_utc": "2026-12-09T19:53:00Z",
-  "low_c": 5,
-  "low_f": 41.0,
-  "low_time_utc": "2026-12-09T10:53:00Z",
-  "peak_between_reports": {
-   "at_least_f": 63.5,
-   "about_f": 64.4,
-   "time_utc": "2026-12-09T20:00:00Z"
-  }
+  "date_local": "2026-12-10",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Dallas area (ThreadEx; DFW airport)",
@@ -47,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-08",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 60,
    "low_f": 34,
    "high_rank": {
@@ -380,13 +369,6 @@
   "issued_utc": "2026-12-10T04:51:15Z",
   "hours": [
    {
-    "start": "2026-12-09T23:00:00-06:00",
-    "temp_f": 49,
-    "temp_c": 9.44,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
-   {
     "start": "2026-12-10T00:00:00-06:00",
     "temp_f": 47,
     "temp_c": 8.33,
@@ -712,6 +694,13 @@
     "start": "2026-12-11T22:00:00-06:00",
     "temp_f": 56,
     "temp_c": 13.33,
+    "precip_chance_pct": 5,
+    "short_forecast": "Partly Cloudy"
+   },
+   {
+    "start": "2026-12-11T23:00:00-06:00",
+    "temp_f": 55,
+    "temp_c": 12.78,
     "precip_chance_pct": 5,
     "short_forecast": "Partly Cloudy"
    }

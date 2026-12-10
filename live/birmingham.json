@@ -11,29 +11,23 @@
   "lon": -86.745,
   "history": "Same site as the official Birmingham record"
  },
- "as_of_utc": "2026-12-10T05:56:11Z",
+ "as_of_utc": "2026-12-10T06:08:07Z",
  "now": {
-  "time_utc": "2026-12-10T05:20:00Z",
+  "time_utc": "2026-12-10T05:50:00Z",
   "temp_c": 8,
   "temp_f": 46.4,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 7,
   "humidity_pct": 93.4,
-  "wind_kmh": 7.42,
-  "description": "Mostly Cloudy"
+  "wind_kmh": 5.54,
+  "description": "Cloudy"
  },
  "today_so_far": {
-  "date_local": "2026-12-09",
-  "readings": 27,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 12.2,
-  "high_f": 54.0,
-  "high_time_utc": "2026-12-09T19:53:00Z",
-  "low_c": 7.8,
-  "low_f": 46.0,
-  "low_time_utc": "2026-12-10T04:53:00Z"
+  "date_local": "2026-12-10",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Birmingham area (ThreadEx; airport)",
@@ -42,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-08",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 66,
    "low_f": 33,
    "high_rank": {
@@ -259,12 +253,12 @@
   "grid": "BMX/61,87",
   "periods": [
    {
-    "name": "Tonight",
-    "start": "2026-12-09T23:00:00-06:00",
+    "name": "Overnight",
+    "start": "2026-12-10T00:00:00-06:00",
     "is_daytime": false,
     "temp_f": 38,
     "temp_c": 3.33,
-    "precip_chance_pct": 2,
+    "precip_chance_pct": 0,
     "short_forecast": "Mostly Cloudy"
    },
    {
@@ -389,13 +383,6 @@
  "hourly": {
   "issued_utc": "2026-12-10T05:06:20Z",
   "hours": [
-   {
-    "start": "2026-12-09T23:00:00-06:00",
-    "temp_f": 45,
-    "temp_c": 7.22,
-    "precip_chance_pct": 2,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-10T00:00:00-06:00",
     "temp_f": 43,
@@ -722,6 +709,13 @@
     "start": "2026-12-11T22:00:00-06:00",
     "temp_f": 38,
     "temp_c": 3.33,
+    "precip_chance_pct": 0,
+    "short_forecast": "Clear"
+   },
+   {
+    "start": "2026-12-11T23:00:00-06:00",
+    "temp_f": 37,
+    "temp_c": 2.78,
     "precip_chance_pct": 0,
     "short_forecast": "Clear"
    }
