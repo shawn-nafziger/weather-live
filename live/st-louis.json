@@ -11,34 +11,29 @@
   "lon": -90.3736,
   "history": "Same site as the official St. Louis record"
  },
- "as_of_utc": "2026-12-10T12:08:02Z",
+ "as_of_utc": "2026-12-10T13:07:57Z",
  "now": {
-  "time_utc": "2026-12-10T11:00:00Z",
+  "time_utc": "2026-12-10T11:51:00Z",
   "temp_c": 5,
   "temp_f": 41.0,
-  "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 0,
-  "humidity_pct": 70.1,
-  "wind_kmh": 11.12,
+  "precision": "tenths of a degree",
+  "dewpoint_c": 0.6,
+  "humidity_pct": 73.21,
+  "wind_kmh": 12.96,
   "description": "Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-10",
-  "readings": 4,
+  "readings": 5,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 4.4,
-  "high_f": 39.9,
-  "high_time_utc": "2026-12-10T07:51:00Z",
+  "high_c": 5,
+  "high_f": 41.0,
+  "high_time_utc": "2026-12-10T11:51:00Z",
   "low_c": 3.9,
   "low_f": 39.0,
   "low_time_utc": "2026-12-10T09:51:00Z",
-  "peak_between_reports": {
-   "at_least_f": 40.1,
-   "about_f": 41.0,
-   "time_utc": "2026-12-10T06:05:00Z"
-  },
   "dip_between_reports": {
    "at_most_f": 38.3,
    "about_f": 37.4,
@@ -95,7 +90,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Thursday",
+    "period": "Today",
     "date": "2026-12-10",
     "high_f": 44,
     "would_rank": {
@@ -264,16 +259,7 @@
   "grid": "LSX/89,80",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-10T05:00:00-06:00",
-    "is_daytime": false,
-    "temp_f": 37,
-    "temp_c": 2.78,
-    "precip_chance_pct": 38,
-    "short_forecast": "Chance Light Rain"
-   },
-   {
-    "name": "Thursday",
+    "name": "Today",
     "start": "2026-12-10T06:00:00-06:00",
     "is_daytime": true,
     "temp_f": 44,
@@ -282,7 +268,7 @@
     "short_forecast": "Light Rain Likely"
    },
    {
-    "name": "Thursday Night",
+    "name": "Tonight",
     "start": "2026-12-10T18:00:00-06:00",
     "is_daytime": false,
     "temp_f": 28,
@@ -388,52 +374,54 @@
     "temp_c": 6.67,
     "precip_chance_pct": 4,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "name": "Wednesday Night",
+    "start": "2026-12-16T18:00:00-06:00",
+    "is_daytime": false,
+    "temp_f": 25,
+    "temp_c": -3.89,
+    "precip_chance_pct": 13,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-10T10:50:56Z",
+  "issued_utc": "2026-12-10T12:21:05Z",
   "hours": [
    {
-    "start": "2026-12-10T06:00:00-06:00",
-    "temp_f": 38,
-    "temp_c": 3.33,
-    "precip_chance_pct": 30,
-    "short_forecast": "Chance Light Rain"
-   },
-   {
     "start": "2026-12-10T07:00:00-06:00",
-    "temp_f": 39,
-    "temp_c": 3.89,
-    "precip_chance_pct": 45,
+    "temp_f": 41,
+    "temp_c": 5.0,
+    "precip_chance_pct": 51,
     "short_forecast": "Chance Light Rain"
    },
    {
     "start": "2026-12-10T08:00:00-06:00",
-    "temp_f": 40,
-    "temp_c": 4.44,
-    "precip_chance_pct": 60,
+    "temp_f": 41,
+    "temp_c": 5.0,
+    "precip_chance_pct": 58,
     "short_forecast": "Light Rain Likely"
    },
    {
     "start": "2026-12-10T09:00:00-06:00",
     "temp_f": 41,
     "temp_c": 5.0,
-    "precip_chance_pct": 61,
+    "precip_chance_pct": 55,
     "short_forecast": "Light Rain Likely"
    },
    {
     "start": "2026-12-10T10:00:00-06:00",
     "temp_f": 41,
     "temp_c": 5.0,
-    "precip_chance_pct": 62,
-    "short_forecast": "Light Rain Likely"
+    "precip_chance_pct": 52,
+    "short_forecast": "Chance Light Rain"
    },
    {
     "start": "2026-12-10T11:00:00-06:00",
     "temp_f": 41,
     "temp_c": 5.0,
-    "precip_chance_pct": 46,
+    "precip_chance_pct": 37,
     "short_forecast": "Chance Light Rain"
    },
    {
@@ -729,6 +717,13 @@
     "temp_c": 6.67,
     "precip_chance_pct": 0,
     "short_forecast": "Clear"
+   },
+   {
+    "start": "2026-12-12T06:00:00-06:00",
+    "temp_f": 44,
+    "temp_c": 6.67,
+    "precip_chance_pct": 3,
+    "short_forecast": "Sunny"
    }
   ]
  },
