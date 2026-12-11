@@ -11,20 +11,20 @@
   "lon": -90.2508,
   "history": "Same site as the official New Orleans record"
  },
- "as_of_utc": "2026-12-11T00:08:03Z",
+ "as_of_utc": "2026-12-11T01:08:04Z",
  "now": {
-  "time_utc": "2026-12-10T23:40:00Z",
-  "temp_c": 15,
-  "temp_f": 59.0,
+  "time_utc": "2026-12-11T00:40:00Z",
+  "temp_c": 14,
+  "temp_f": 57.2,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 5,
-  "humidity_pct": 51.21,
-  "wind_kmh": 11.12,
-  "description": ""
+  "dewpoint_c": 4,
+  "humidity_pct": 50.94,
+  "wind_kmh": 12.96,
+  "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-10",
-  "readings": 12,
+  "readings": 13,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -80,26 +80,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-10",
-    "high_f": 63,
-    "would_rank": {
-     "value_f": 63,
-     "warm_rank": 44,
-     "cool_rank": 37,
-     "years": 81,
-     "first_year": 1946,
-     "tied_years": [
-      1986
-     ],
-     "standing": "cool",
-     "notable": false,
-     "since": 2018,
-     "record": false,
-     "phrase": "typical for December 10"
-    }
-   },
    {
     "period": "Friday",
     "date": "2026-12-11",
@@ -223,6 +203,30 @@
      "record": false,
      "phrase": "typical for December 16"
     }
+   },
+   {
+    "period": "Thursday",
+    "date": "2026-12-17",
+    "high_f": 59,
+    "would_rank": {
+     "value_f": 59,
+     "warm_rank": 52,
+     "cool_rank": 25,
+     "years": 81,
+     "first_year": 1946,
+     "tied_years": [
+      1975,
+      1978,
+      1985,
+      2004,
+      2014
+     ],
+     "standing": "cool",
+     "notable": false,
+     "since": 2022,
+     "record": false,
+     "phrase": "typical for December 17"
+    }
    }
   ]
  },
@@ -230,15 +234,6 @@
   "issued_utc": "2026-12-10T23:01:22Z",
   "grid": "LIX/61,90",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-10T17:00:00-06:00",
-    "is_daytime": true,
-    "temp_f": 63,
-    "temp_c": 17.22,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-10T18:00:00-06:00",
@@ -355,19 +350,21 @@
     "temp_c": 6.67,
     "precip_chance_pct": 9,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "name": "Thursday",
+    "start": "2026-12-17T06:00:00-06:00",
+    "is_daytime": true,
+    "temp_f": 59,
+    "temp_c": 15.0,
+    "precip_chance_pct": 4,
+    "short_forecast": "Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-10T23:01:22Z",
   "hours": [
-   {
-    "start": "2026-12-10T18:00:00-06:00",
-    "temp_f": 58,
-    "temp_c": 14.44,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
    {
     "start": "2026-12-10T19:00:00-06:00",
     "temp_f": 55,
@@ -696,6 +693,13 @@
     "temp_c": 17.78,
     "precip_chance_pct": 73,
     "short_forecast": "Rain Showers Likely"
+   },
+   {
+    "start": "2026-12-12T18:00:00-06:00",
+    "temp_f": 63,
+    "temp_c": 17.22,
+    "precip_chance_pct": 97,
+    "short_forecast": "Rain Showers"
    }
   ]
  },
