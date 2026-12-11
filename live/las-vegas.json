@@ -11,29 +11,23 @@
   "lon": -115.1634,
   "history": "Same site as the official Las Vegas record"
  },
- "as_of_utc": "2026-12-11T07:07:56Z",
+ "as_of_utc": "2026-12-11T08:08:01Z",
  "now": {
-  "time_utc": "2026-12-11T06:50:00Z",
-  "temp_c": 8,
-  "temp_f": 46.4,
+  "time_utc": "2026-12-11T07:35:00Z",
+  "temp_c": 7,
+  "temp_f": 44.6,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": -1,
-  "humidity_pct": 53.02,
+  "humidity_pct": 56.77,
   "wind_kmh": 5.54,
   "description": "Clear"
  },
  "today_so_far": {
-  "date_local": "2026-12-10",
-  "readings": 18,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 16.7,
-  "high_f": 62.1,
-  "high_time_utc": "2026-12-10T22:56:00Z",
-  "low_c": 5.6,
-  "low_f": 42.1,
-  "low_time_utc": "2026-12-10T13:56:00Z"
+  "date_local": "2026-12-11",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Las Vegas area (ThreadEx; airport)",
@@ -42,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-09",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 63,
    "low_f": 41,
    "high_rank": {
@@ -134,40 +128,41 @@
    {
     "period": "Sunday",
     "date": "2026-12-13",
-    "high_f": 53,
+    "high_f": 52,
     "would_rank": {
-     "value_f": 53,
-     "warm_rank": 67,
-     "cool_rank": 22,
+     "value_f": 52,
+     "warm_rank": 69,
+     "cool_rank": 18,
      "years": 90,
      "first_year": 1937,
      "tied_years": [
-      1951,
-      1959
+      1963,
+      1965,
+      1985,
+      1992
      ],
      "standing": "cool",
-     "notable": false,
+     "notable": true,
      "since": 2022,
      "record": false,
-     "phrase": "typical for December 13"
+     "phrase": "18th coolest December 13 high (tied) of 90 since 1937, coolest since 2022"
     }
    },
    {
     "period": "Monday",
     "date": "2026-12-14",
-    "high_f": 58,
+    "high_f": 59,
     "would_rank": {
-     "value_f": 58,
-     "warm_rank": 40,
-     "cool_rank": 46,
+     "value_f": 59,
+     "warm_rank": 36,
+     "cool_rank": 51,
      "years": 90,
      "first_year": 1937,
      "tied_years": [
-      1948,
-      1954,
-      1970,
-      1996,
-      2009
+      1978,
+      1979,
+      1989,
+      2013
      ],
      "standing": "warm",
      "notable": false,
@@ -179,22 +174,21 @@
    {
     "period": "Tuesday",
     "date": "2026-12-15",
-    "high_f": 60,
+    "high_f": 61,
     "would_rank": {
-     "value_f": 60,
-     "warm_rank": 33,
-     "cool_rank": 50,
+     "value_f": 61,
+     "warm_rank": 26,
+     "cool_rank": 58,
      "years": 90,
      "first_year": 1937,
      "tied_years": [
-      1955,
-      1958,
-      1962,
-      1966,
-      1973,
-      1978,
-      1989,
-      2006
+      1953,
+      1956,
+      1968,
+      1969,
+      1979,
+      1997,
+      2017
      ],
      "standing": "warm",
      "notable": false,
@@ -257,12 +251,12 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-10T20:21:51Z",
+  "issued_utc": "2026-12-11T07:47:56Z",
   "grid": "VEF/121,94",
   "periods": [
    {
-    "name": "Tonight",
-    "start": "2026-12-10T18:00:00-08:00",
+    "name": "Overnight",
+    "start": "2026-12-11T00:00:00-08:00",
     "is_daytime": false,
     "temp_f": 43,
     "temp_c": 6.11,
@@ -276,14 +270,14 @@
     "temp_f": 59,
     "temp_c": 15.0,
     "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
+    "short_forecast": "Mostly Sunny"
    },
    {
     "name": "Friday Night",
     "start": "2026-12-11T18:00:00-08:00",
     "is_daytime": false,
-    "temp_f": 44,
-    "temp_c": 6.67,
+    "temp_f": 43,
+    "temp_c": 6.11,
     "precip_chance_pct": 0,
     "short_forecast": "Partly Cloudy"
    },
@@ -300,8 +294,8 @@
     "name": "Saturday Night",
     "start": "2026-12-12T18:00:00-08:00",
     "is_daytime": false,
-    "temp_f": 37,
-    "temp_c": 2.78,
+    "temp_f": 38,
+    "temp_c": 3.33,
     "precip_chance_pct": 0,
     "short_forecast": "Clear"
    },
@@ -309,8 +303,8 @@
     "name": "Sunday",
     "start": "2026-12-13T06:00:00-08:00",
     "is_daytime": true,
-    "temp_f": 53,
-    "temp_c": 11.67,
+    "temp_f": 52,
+    "temp_c": 11.11,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    },
@@ -318,8 +312,8 @@
     "name": "Sunday Night",
     "start": "2026-12-13T18:00:00-08:00",
     "is_daytime": false,
-    "temp_f": 39,
-    "temp_c": 3.89,
+    "temp_f": 38,
+    "temp_c": 3.33,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
    },
@@ -327,8 +321,8 @@
     "name": "Monday",
     "start": "2026-12-14T06:00:00-08:00",
     "is_daytime": true,
-    "temp_f": 58,
-    "temp_c": 14.44,
+    "temp_f": 59,
+    "temp_c": 15.0,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    },
@@ -345,8 +339,8 @@
     "name": "Tuesday",
     "start": "2026-12-15T06:00:00-08:00",
     "is_daytime": true,
-    "temp_f": 60,
-    "temp_c": 15.56,
+    "temp_f": 61,
+    "temp_c": 16.11,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    },
@@ -374,7 +368,7 @@
     "is_daytime": false,
     "temp_f": 43,
     "temp_c": 6.11,
-    "precip_chance_pct": 1,
+    "precip_chance_pct": 2,
     "short_forecast": "Mostly Clear"
    },
    {
@@ -383,21 +377,14 @@
     "is_daytime": true,
     "temp_f": 62,
     "temp_c": 16.67,
-    "precip_chance_pct": 3,
+    "precip_chance_pct": 4,
     "short_forecast": "Sunny"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-11T06:33:06Z",
+  "issued_utc": "2026-12-11T07:08:14Z",
   "hours": [
-   {
-    "start": "2026-12-10T23:00:00-08:00",
-    "temp_f": 49,
-    "temp_c": 9.44,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
    {
     "start": "2026-12-11T00:00:00-08:00",
     "temp_f": 48,
@@ -724,6 +711,13 @@
     "start": "2026-12-12T22:00:00-08:00",
     "temp_f": 46,
     "temp_c": 7.78,
+    "precip_chance_pct": 0,
+    "short_forecast": "Clear"
+   },
+   {
+    "start": "2026-12-12T23:00:00-08:00",
+    "temp_f": 45,
+    "temp_c": 7.22,
     "precip_chance_pct": 0,
     "short_forecast": "Clear"
    }
