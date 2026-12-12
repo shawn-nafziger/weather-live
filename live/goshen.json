@@ -11,14 +11,14 @@
   "lon": -85.7867,
   "history": "Provisional: Goshen Municipal Airport. The long record (GOSHEN 3SW) is a once-a-day volunteer station, so today's readings and the record come from different stations (question D2)"
  },
- "as_of_utc": "2026-12-12T00:07:58Z",
+ "as_of_utc": "2026-12-12T01:07:57Z",
  "now": {
-  "time_utc": "2026-12-11T23:45:00Z",
-  "temp_c": 2,
-  "temp_f": 35.6,
+  "time_utc": "2026-12-12T00:10:00Z",
+  "temp_c": 0,
+  "temp_f": 32.0,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": -4,
-  "humidity_pct": 64.48,
+  "humidity_pct": 74.46,
   "wind_kmh": 9.25,
   "description": "Clear"
  },
@@ -33,7 +33,12 @@
   "high_time_utc": "2026-12-11T17:53:00Z",
   "low_c": 0.6,
   "low_f": 33.1,
-  "low_time_utc": "2026-12-11T12:53:00Z"
+  "low_time_utc": "2026-12-11T12:53:00Z",
+  "dip_between_reports": {
+   "at_most_f": 32.9,
+   "about_f": 32.0,
+   "time_utc": "2026-12-12T00:10:00Z"
+  }
  },
  "record": {
   "series": "GOSHEN 3SW (COOP 123418)",
@@ -87,12 +92,12 @@
   "note": "Today's readings come from a different station than this record, so today and the forecast aren't ranked against it."
  },
  "forecast": {
-  "issued_utc": "2026-12-11T23:00:13Z",
+  "issued_utc": "2026-12-11T23:29:38Z",
   "grid": "IWX/45,57",
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-11T18:00:00-05:00",
+    "start": "2026-12-11T20:00:00-05:00",
     "is_daytime": false,
     "temp_f": 31,
     "temp_c": -0.56,
@@ -219,15 +224,8 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-11T23:00:13Z",
+  "issued_utc": "2026-12-11T23:29:38Z",
   "hours": [
-   {
-    "start": "2026-12-11T19:00:00-05:00",
-    "temp_f": 36,
-    "temp_c": 2.22,
-    "precip_chance_pct": 3,
-    "short_forecast": "Clear"
-   },
    {
     "start": "2026-12-11T20:00:00-05:00",
     "temp_f": 35,
@@ -555,6 +553,13 @@
     "temp_f": 40,
     "temp_c": 4.44,
     "precip_chance_pct": 6,
+    "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2026-12-13T19:00:00-05:00",
+    "temp_f": 38,
+    "temp_c": 3.33,
+    "precip_chance_pct": 10,
     "short_forecast": "Mostly Cloudy"
    }
   ]
