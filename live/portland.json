@@ -11,7 +11,7 @@
   "lon": -122.6092,
   "history": "Same site as the official Portland record"
  },
- "as_of_utc": "2026-12-12T07:08:05Z",
+ "as_of_utc": "2026-12-12T08:08:08Z",
  "now": {
   "time_utc": "2026-12-12T06:30:00Z",
   "temp_c": 5,
@@ -23,17 +23,11 @@
   "description": "Mostly Cloudy"
  },
  "today_so_far": {
-  "date_local": "2026-12-11",
-  "readings": 22,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 8.3,
-  "high_f": 46.9,
-  "high_time_utc": "2026-12-11T20:53:00Z",
-  "low_c": 4.4,
-  "low_f": 39.9,
-  "low_time_utc": "2026-12-11T23:28:00Z"
+  "date_local": "2026-12-12",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Portland area (ThreadEx; airport)",
@@ -42,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-10",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 58,
    "low_f": 42,
    "high_rank": {
@@ -249,17 +243,17 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-12T06:40:51Z",
+  "issued_utc": "2026-12-12T07:41:05Z",
   "grid": "PQR/116,107",
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-11T22:00:00-08:00",
+    "start": "2026-12-11T23:00:00-08:00",
     "is_daytime": false,
     "temp_f": 37,
     "temp_c": 2.78,
-    "precip_chance_pct": 17,
-    "short_forecast": "Slight Chance Rain Showers then Patchy Fog"
+    "precip_chance_pct": 12,
+    "short_forecast": "Mostly Cloudy then Patchy Fog"
    },
    {
     "name": "Saturday",
@@ -381,15 +375,8 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-12T06:40:51Z",
+  "issued_utc": "2026-12-12T07:41:05Z",
   "hours": [
-   {
-    "start": "2026-12-11T23:00:00-08:00",
-    "temp_f": 40,
-    "temp_c": 4.44,
-    "precip_chance_pct": 9,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-12T00:00:00-08:00",
     "temp_f": 40,
@@ -714,6 +701,13 @@
    },
    {
     "start": "2026-12-13T22:00:00-08:00",
+    "temp_f": 48,
+    "temp_c": 8.89,
+    "precip_chance_pct": 35,
+    "short_forecast": "Chance Light Rain"
+   },
+   {
+    "start": "2026-12-13T23:00:00-08:00",
     "temp_f": 48,
     "temp_c": 8.89,
     "precip_chance_pct": 35,
