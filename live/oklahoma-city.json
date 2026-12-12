@@ -11,29 +11,29 @@
   "lon": -97.6003,
   "history": "Same site as the official Oklahoma City record"
  },
- "as_of_utc": "2026-12-12T12:07:49Z",
+ "as_of_utc": "2026-12-12T13:07:52Z",
  "now": {
-  "time_utc": "2026-12-12T11:15:00Z",
+  "time_utc": "2026-12-12T12:45:00Z",
   "temp_c": 11,
   "temp_f": 51.8,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": null,
   "humidity_pct": null,
-  "wind_kmh": null,
-  "description": "Clear"
+  "wind_kmh": 31.5,
+  "description": "Clear and Windy"
  },
  "today_so_far": {
   "date_local": "2026-12-12",
-  "readings": 3,
+  "readings": 4,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
   "high_c": 12.2,
   "high_f": 54.0,
   "high_time_utc": "2026-12-12T06:52:00Z",
-  "low_c": 10.6,
-  "low_f": 51.1,
-  "low_time_utc": "2026-12-12T10:52:00Z",
+  "low_c": 10,
+  "low_f": 50.0,
+  "low_time_utc": "2026-12-12T11:52:00Z",
   "peak_between_reports": {
    "at_least_f": 54.5,
    "about_f": 55.4,
@@ -87,7 +87,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Saturday",
+    "period": "Today",
     "date": "2026-12-12",
     "high_f": 57,
     "would_rank": {
@@ -259,16 +259,7 @@
   "grid": "OUN/94,90",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-12T00:00:00-06:00",
-    "is_daytime": false,
-    "temp_f": 49,
-    "temp_c": 9.44,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
-   {
-    "name": "Saturday",
+    "name": "Today",
     "start": "2026-12-12T06:00:00-06:00",
     "is_daytime": true,
     "temp_f": 57,
@@ -277,7 +268,7 @@
     "short_forecast": "Sunny"
    },
    {
-    "name": "Saturday Night",
+    "name": "Tonight",
     "start": "2026-12-12T18:00:00-06:00",
     "is_daytime": false,
     "temp_f": 34,
@@ -383,19 +374,21 @@
     "temp_c": 11.67,
     "precip_chance_pct": 5,
     "short_forecast": "Sunny"
+   },
+   {
+    "name": "Friday Night",
+    "start": "2026-12-18T18:00:00-06:00",
+    "is_daytime": false,
+    "temp_f": 36,
+    "temp_c": 2.22,
+    "precip_chance_pct": 11,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-12T06:27:18Z",
   "hours": [
-   {
-    "start": "2026-12-12T06:00:00-06:00",
-    "temp_f": 49,
-    "temp_c": 9.44,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "start": "2026-12-12T07:00:00-06:00",
     "temp_f": 49,
@@ -724,6 +717,13 @@
     "temp_c": 0.0,
     "precip_chance_pct": 37,
     "short_forecast": "Chance Snow Showers"
+   },
+   {
+    "start": "2026-12-14T06:00:00-06:00",
+    "temp_f": 31,
+    "temp_c": -0.56,
+    "precip_chance_pct": 2,
+    "short_forecast": "Partly Sunny"
    }
   ]
  },
