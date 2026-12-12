@@ -11,9 +11,9 @@
   "lon": -83.3308,
   "history": "Same site as the official Detroit record"
  },
- "as_of_utc": "2026-12-12T04:34:45Z",
+ "as_of_utc": "2026-12-12T05:08:00Z",
  "now": {
-  "time_utc": "2026-12-12T04:00:00Z",
+  "time_utc": "2026-12-12T04:20:00Z",
   "temp_c": 0,
   "temp_f": 32.0,
   "precision": "nearest whole \u00b0C",
@@ -23,27 +23,11 @@
   "description": ""
  },
  "today_so_far": {
-  "date_local": "2026-12-11",
-  "readings": 22,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 6.1,
-  "high_f": 43.0,
-  "high_time_utc": "2026-12-11T20:53:00Z",
-  "low_c": 0,
-  "low_f": 32.0,
-  "low_time_utc": "2026-12-12T01:53:00Z",
-  "peak_between_reports": {
-   "at_least_f": 43.7,
-   "about_f": 44.6,
-   "time_utc": "2026-12-11T20:35:00Z"
-  },
-  "dip_between_reports": {
-   "at_most_f": 31.1,
-   "about_f": 30.2,
-   "time_utc": "2026-12-12T01:20:00Z"
-  }
+  "date_local": "2026-12-12",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Detroit area (ThreadEx; Metro airport)",
@@ -52,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-10",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 49,
    "low_f": 30,
    "high_rank": {
@@ -411,13 +395,6 @@
   "issued_utc": "2026-12-12T03:13:22Z",
   "hours": [
    {
-    "start": "2026-12-11T23:00:00-05:00",
-    "temp_f": 31,
-    "temp_c": -0.56,
-    "precip_chance_pct": 1,
-    "short_forecast": "Mostly Clear"
-   },
-   {
     "start": "2026-12-12T00:00:00-05:00",
     "temp_f": 30,
     "temp_c": -1.11,
@@ -741,6 +718,13 @@
    },
    {
     "start": "2026-12-13T22:00:00-05:00",
+    "temp_f": 38,
+    "temp_c": 3.33,
+    "precip_chance_pct": 22,
+    "short_forecast": "Slight Chance Light Rain"
+   },
+   {
+    "start": "2026-12-13T23:00:00-05:00",
     "temp_f": 38,
     "temp_c": 3.33,
     "precip_chance_pct": 22,

@@ -11,29 +11,23 @@
   "lon": -72.6825,
   "history": "Same site as the official Hartford record"
  },
- "as_of_utc": "2026-12-12T04:34:45Z",
+ "as_of_utc": "2026-12-12T05:08:00Z",
  "now": {
-  "time_utc": "2026-12-12T04:20:00Z",
+  "time_utc": "2026-12-12T04:50:00Z",
   "temp_c": 3,
   "temp_f": 37.4,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -3,
-  "humidity_pct": 64.71,
-  "wind_kmh": 11.12,
-  "description": "Clear"
+  "dewpoint_c": -2,
+  "humidity_pct": 69.69,
+  "wind_kmh": 14.83,
+  "description": "Mostly Clear"
  },
  "today_so_far": {
-  "date_local": "2026-12-11",
-  "readings": 18,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 10.6,
-  "high_f": 51.1,
-  "high_time_utc": "2026-12-11T18:51:00Z",
-  "low_c": -1.1,
-  "low_f": 30.0,
-  "low_time_utc": "2026-12-11T06:51:00Z"
+  "date_local": "2026-12-12",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Hartford area (ThreadEx; Bradley airport)",
@@ -42,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-10",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 46,
    "low_f": 24,
    "high_rank": {
@@ -80,23 +74,6 @@
     "record": false,
     "phrase": "typical for December 10"
    }
-  },
-  "today_high_so_far": {
-   "value_f": 51,
-   "warm_rank": 15,
-   "cool_rank": 105,
-   "years": 122,
-   "first_year": 1905,
-   "tied_years": [
-    1907,
-    1950,
-    2006
-   ],
-   "standing": "warm",
-   "notable": true,
-   "since": 2024,
-   "record": false,
-   "phrase": "already the 15th warmest December 11 high (tied) of 122 since 1905, warmest since 2024"
   },
   "forecast_highs": [
    {
@@ -252,8 +229,8 @@
   "grid": "BOX/20,72",
   "periods": [
    {
-    "name": "Tonight",
-    "start": "2026-12-11T23:00:00-05:00",
+    "name": "Overnight",
+    "start": "2026-12-12T00:00:00-05:00",
     "is_daytime": false,
     "temp_f": 32,
     "temp_c": 0.0,
@@ -382,13 +359,6 @@
  "hourly": {
   "issued_utc": "2026-12-12T03:10:48Z",
   "hours": [
-   {
-    "start": "2026-12-11T23:00:00-05:00",
-    "temp_f": 36,
-    "temp_c": 2.22,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy"
-   },
    {
     "start": "2026-12-12T00:00:00-05:00",
     "temp_f": 36,
@@ -717,6 +687,13 @@
     "temp_c": 4.44,
     "precip_chance_pct": 0,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "start": "2026-12-13T23:00:00-05:00",
+    "temp_f": 40,
+    "temp_c": 4.44,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Cloudy"
    }
   ]
  },
