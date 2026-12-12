@@ -11,29 +11,23 @@
   "lon": -89.9863,
   "history": "Same site as the official Memphis record"
  },
- "as_of_utc": "2026-12-12T05:08:00Z",
+ "as_of_utc": "2026-12-12T06:07:50Z",
  "now": {
-  "time_utc": "2026-12-12T04:55:00Z",
+  "time_utc": "2026-12-12T05:20:00Z",
   "temp_c": 10,
   "temp_f": 50.0,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": -1,
   "humidity_pct": 46.33,
-  "wind_kmh": 20.38,
+  "wind_kmh": 16.67,
   "description": "Clear"
  },
  "today_so_far": {
-  "date_local": "2026-12-11",
-  "readings": 16,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 16.7,
-  "high_f": 62.1,
-  "high_time_utc": "2026-12-11T19:54:00Z",
-  "low_c": 1.7,
-  "low_f": 35.1,
-  "low_time_utc": "2026-12-11T12:54:00Z"
+  "date_local": "2026-12-12",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Memphis area (ThreadEx; airport)",
@@ -42,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-10",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 55,
    "low_f": 40,
    "high_rank": {
@@ -259,12 +253,12 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-11T23:15:40Z",
+  "issued_utc": "2026-12-12T05:15:43Z",
   "grid": "MEG/45,63",
   "periods": [
    {
-    "name": "Tonight",
-    "start": "2026-12-11T23:00:00-06:00",
+    "name": "Overnight",
+    "start": "2026-12-12T00:00:00-06:00",
     "is_daytime": false,
     "temp_f": 44,
     "temp_c": 6.67,
@@ -391,15 +385,8 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-11T23:15:40Z",
+  "issued_utc": "2026-12-12T05:15:43Z",
   "hours": [
-   {
-    "start": "2026-12-11T23:00:00-06:00",
-    "temp_f": 46,
-    "temp_c": 7.78,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
    {
     "start": "2026-12-12T00:00:00-06:00",
     "temp_f": 46,
@@ -726,6 +713,13 @@
     "start": "2026-12-13T22:00:00-06:00",
     "temp_f": 51,
     "temp_c": 10.56,
+    "precip_chance_pct": 79,
+    "short_forecast": "Rain Showers"
+   },
+   {
+    "start": "2026-12-13T23:00:00-06:00",
+    "temp_f": 50,
+    "temp_c": 10.0,
     "precip_chance_pct": 79,
     "short_forecast": "Rain Showers"
    }
