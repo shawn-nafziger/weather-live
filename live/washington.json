@@ -11,9 +11,9 @@
   "lon": -77.0342,
   "history": "Same site as the official Washington record"
  },
- "as_of_utc": "2026-12-12T11:07:56Z",
+ "as_of_utc": "2026-12-12T12:07:49Z",
  "now": {
-  "time_utc": "2026-12-12T10:40:00Z",
+  "time_utc": "2026-12-12T11:10:00Z",
   "temp_c": 3,
   "temp_f": 37.4,
   "precision": "nearest whole \u00b0C",
@@ -24,16 +24,16 @@
  },
  "today_so_far": {
   "date_local": "2026-12-12",
-  "readings": 3,
+  "readings": 4,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
   "high_c": 4.4,
   "high_f": 39.9,
   "high_time_utc": "2026-12-12T05:52:00Z",
-  "low_c": 4.4,
-  "low_f": 39.9,
-  "low_time_utc": "2026-12-12T05:52:00Z",
+  "low_c": 2.8,
+  "low_f": 37.0,
+  "low_time_utc": "2026-12-12T10:52:00Z",
   "dip_between_reports": {
    "at_most_f": 36.5,
    "about_f": 35.6,
@@ -46,50 +46,52 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-10",
-   "is_yesterday": false,
-   "high_f": 52,
-   "low_f": 42,
+   "date": "2026-12-11",
+   "is_yesterday": true,
+   "high_f": 54,
+   "low_f": 40,
    "high_rank": {
-    "value_f": 52,
-    "warm_rank": 51,
-    "cool_rank": 100,
+    "value_f": 54,
+    "warm_rank": 30,
+    "cool_rank": 123,
     "years": 155,
     "first_year": 1872,
     "tied_years": [
-     1929,
-     1935,
-     1943,
-     1973,
-     1991
-    ],
-    "standing": "warm",
-    "notable": false,
-    "since": 2024,
-    "record": false,
-    "phrase": "typical for December 10"
-   },
-   "low_rank": {
-    "value_f": 42,
-    "warm_rank": 13,
-    "cool_rank": 140,
-    "years": 155,
-    "first_year": 1872,
-    "tied_years": [
-     1986,
-     1991,
-     2007
+     1928,
+     1965,
+     2004
     ],
     "standing": "warm",
     "notable": true,
-    "since": 2012,
+    "since": 2024,
     "record": false,
-    "phrase": "13th warmest December 10 low (tied) of 155 since 1872, warmest since 2012"
+    "phrase": "30th warmest December 11 high (tied) of 155 since 1872, warmest since 2024"
+   },
+   "low_rank": {
+    "value_f": 40,
+    "warm_rank": 23,
+    "cool_rank": 126,
+    "years": 155,
+    "first_year": 1872,
+    "tied_years": [
+     1879,
+     1884,
+     1967,
+     1971,
+     1979,
+     1985,
+     1996
+    ],
+    "standing": "warm",
+    "notable": true,
+    "since": 2021,
+    "record": false,
+    "phrase": "23rd warmest December 11 low (tied) of 155 since 1872, warmest since 2021"
    }
   },
   "forecast_highs": [
    {
-    "period": "Saturday",
+    "period": "Today",
     "date": "2026-12-12",
     "high_f": 50,
     "would_rank": {
@@ -259,16 +261,7 @@
   "grid": "LWX/97,69",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-12T04:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 33,
-    "temp_c": 0.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
-   {
-    "name": "Saturday",
+    "name": "Today",
     "start": "2026-12-12T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 50,
@@ -277,7 +270,7 @@
     "short_forecast": "Sunny"
    },
    {
-    "name": "Saturday Night",
+    "name": "Tonight",
     "start": "2026-12-12T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 37,
@@ -383,19 +376,21 @@
     "temp_c": 9.44,
     "precip_chance_pct": 8,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "name": "Friday Night",
+    "start": "2026-12-18T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 30,
+    "temp_c": -1.11,
+    "precip_chance_pct": 6,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-12T08:52:43Z",
   "hours": [
-   {
-    "start": "2026-12-12T06:00:00-05:00",
-    "temp_f": 34,
-    "temp_c": 1.11,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "start": "2026-12-12T07:00:00-05:00",
     "temp_f": 33,
@@ -720,6 +715,13 @@
    },
    {
     "start": "2026-12-14T05:00:00-05:00",
+    "temp_f": 55,
+    "temp_c": 12.78,
+    "precip_chance_pct": 50,
+    "short_forecast": "Chance Light Rain"
+   },
+   {
+    "start": "2026-12-14T06:00:00-05:00",
     "temp_f": 55,
     "temp_c": 12.78,
     "precip_chance_pct": 50,
