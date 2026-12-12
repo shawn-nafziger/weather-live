@@ -11,16 +11,16 @@
   "lon": -77.3233,
   "history": "Same site as the official Richmond record"
  },
- "as_of_utc": "2026-12-12T14:07:52Z",
+ "as_of_utc": "2026-12-12T15:07:51Z",
  "now": {
-  "time_utc": "2026-12-12T12:54:00Z",
-  "temp_c": 1.7,
-  "temp_f": 35.1,
-  "precision": "tenths of a degree",
-  "dewpoint_c": -4.4,
-  "humidity_pct": 63.93,
+  "time_utc": "2026-12-12T13:54:00Z",
+  "temp_c": 5,
+  "temp_f": 41.0,
+  "precision": "nearest whole \u00b0C",
+  "dewpoint_c": -3.9,
+  "humidity_pct": 52.59,
   "wind_kmh": 7.56,
-  "description": "Clear"
+  "description": ""
  },
  "today_so_far": {
   "date_local": "2026-12-12",
@@ -34,6 +34,11 @@
   "low_c": 1.1,
   "low_f": 34.0,
   "low_time_utc": "2026-12-12T10:54:00Z",
+  "peak_between_reports": {
+   "at_least_f": 40.1,
+   "about_f": 41.0,
+   "time_utc": "2026-12-12T13:54:00Z"
+  },
   "dip_between_reports": {
    "at_most_f": 32.9,
    "about_f": 32.0,
@@ -248,7 +253,7 @@
   "periods": [
    {
     "name": "Today",
-    "start": "2026-12-12T09:00:00-05:00",
+    "start": "2026-12-12T07:00:00-05:00",
     "is_daytime": true,
     "temp_f": 53,
     "temp_c": 11.67,
@@ -377,13 +382,6 @@
  "hourly": {
   "issued_utc": "2026-12-12T11:38:40Z",
   "hours": [
-   {
-    "start": "2026-12-12T09:00:00-05:00",
-    "temp_f": 37,
-    "temp_c": 2.78,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "start": "2026-12-12T10:00:00-05:00",
     "temp_f": 41,
@@ -710,6 +708,13 @@
     "start": "2026-12-14T08:00:00-05:00",
     "temp_f": 53,
     "temp_c": 11.67,
+    "precip_chance_pct": 97,
+    "short_forecast": "Rain Showers"
+   },
+   {
+    "start": "2026-12-14T09:00:00-05:00",
+    "temp_f": 57,
+    "temp_c": 13.89,
     "precip_chance_pct": 97,
     "short_forecast": "Rain Showers"
    }
