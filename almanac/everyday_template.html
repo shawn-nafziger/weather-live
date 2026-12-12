@@ -35,19 +35,19 @@ a{color:#ffb38a}
 .wrap{max-width:1180px;margin:0 auto;padding:0 22px}
 .crumbs{font:400 13px Inter,sans-serif;color:var(--ink3);margin:22px 0 14px}
 .crumbs a{color:var(--ink2);text-decoration:none}.crumbs a:hover{text-decoration:underline}
-h1{font:700 clamp(36px,5.6vw,66px)/1.02 Fraunces,Georgia,serif;letter-spacing:-.02em;margin:18px 0 18px;max-width:1100px}
-.subtitle{font:600 clamp(19px,2.4vw,24px)/1.35 Inter,system-ui,sans-serif;color:var(--ink);max-width:820px;margin:-6px 0 14px}
+h1{font:700 clamp(36px,5.6vw,66px)/1.04 Fraunces,Georgia,serif;letter-spacing:-.02em;margin:18px 0 26px;max-width:1100px}
+.subtitle{font:600 clamp(19px,2.4vw,23px)/1.4 Inter,system-ui,sans-serif;color:var(--ink);max-width:820px;margin:0 0 22px}
 .chart{margin:0}
 .chart-title{font:600 17px/1.35 Inter,sans-serif;color:var(--ink);margin:4px 0 10px;max-width:900px}
 .ramp-t{font:400 12px Inter,sans-serif;color:var(--ink3);margin:0 0 4px}
-h1 span{display:inline-block;background:linear-gradient(90deg,#59a5ff,#c9c3d6 48%,#ff7a3d 70%,#ffd28a);-webkit-background-clip:text;background-clip:text;color:transparent}
-.answer{font-size:clamp(17px,2vw,19.5px);color:var(--ink);max-width:780px;margin:0 0 12px}
-.newest{display:flex;gap:10px;align-items:baseline;max-width:780px;margin:0 0 14px;color:var(--ink2);font-size:15.5px}
+h1 span{display:inline-block;padding-bottom:.18em;margin-bottom:-.18em;background:linear-gradient(90deg,#59a5ff,#c9c3d6 48%,#ff7a3d 70%,#ffd28a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.answer{font-size:clamp(17px,2vw,19px);color:var(--ink2);max-width:780px;margin:0 0 20px}
+.newest{display:flex;gap:10px;align-items:baseline;max-width:780px;margin:0 0 20px;color:var(--ink2);font-size:15.5px}
 .newest i{flex:none;width:9px;height:9px;border-radius:2px;background:var(--hot);box-shadow:0 0 0 0 rgba(255,210,138,.6);transform:translateY(-1px)}
 .js .newest i{animation:pulse 2.2s infinite}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,210,138,.55)}70%{box-shadow:0 0 0 8px rgba(255,210,138,0)}100%{box-shadow:0 0 0 0 rgba(255,210,138,0)}}
-.deck{color:var(--ink2);max-width:720px;margin:0 0 18px}
-.byline{font:400 13px "JetBrains Mono",monospace;color:var(--ink3);margin:0 0 18px}
+.deck{color:var(--ink2);max-width:720px;margin:0 0 28px}
+.byline{font:400 13px "JetBrains Mono",monospace;color:var(--ink3);margin:0 0 18px;padding-top:14px;border-top:1px solid var(--line);max-width:780px}
 .tabs{display:flex;flex-wrap:wrap;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--bg2);max-width:640px}
 .tabs a{flex:1 1 110px;display:grid;gap:2px;padding:10px 14px;min-height:44px;text-decoration:none;color:var(--ink2);border-right:1px solid var(--line)}
 .tabs a:last-child{border-right:0}
@@ -58,7 +58,7 @@ h1 span{display:inline-block;background:linear-gradient(90deg,#59a5ff,#c9c3d6 48
 .tabs a:focus-visible{outline:2px solid var(--hot);outline-offset:-2px}
 .controls{display:none;flex-wrap:wrap;gap:10px 14px;align-items:center;margin:4px 0 12px}
 .js .controls{display:flex}
-.ctl-label{font:500 11px "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3)}
+.ctl-label{font:500 11px "JetBrains Mono",monospace;letter-spacing: 0;text-transform: none;color:var(--ink3)}
 .seg{display:inline-flex;background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:3px;height:44px}
 .seg button{all:unset;cursor:pointer;padding:0 13px;border-radius:7px;font:500 14px Inter,sans-serif;color:var(--ink2);display:flex;align-items:center}
 .seg button[aria-pressed="true"]{background:#272b36;color:var(--ink)}
@@ -100,7 +100,7 @@ h2.sec{font:700 26px/1.2 Fraunces,Georgia,serif;margin:46px 0 10px}
 .prose b{color:var(--ink)}
 table{border-collapse:collapse;width:100%;max-width:720px;font-size:14px;margin:6px 0 10px}
 th,td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
-th{font:500 11px "JetBrains Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--ink3)}
+th{font:500 11px "JetBrains Mono",monospace;letter-spacing: 0;text-transform: none;color:var(--ink3)}
 th:first-child,td:first-child{text-align:left}
 td{font-family:"JetBrains Mono",monospace;font-size:13px;color:var(--ink2)}
 caption{caption-side:top;text-align:left;font-size:14px;color:var(--ink2);padding:0 0 8px}
@@ -114,14 +114,14 @@ summary{cursor:pointer;font:600 15px Inter,sans-serif;padding:12px 0;min-height:
 .nearby{list-style:none;padding:0;margin:8px 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:6px 18px;font-size:14.5px;color:var(--ink3)}
 .places{columns:4 150px;column-gap:20px;margin:10px 0}
 .places .st{break-inside:avoid;margin:0 0 12px}
-.places h3{font:500 11px "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3);margin:0 0 4px}
+.places h3{font:500 11px "JetBrains Mono",monospace;letter-spacing: 0;text-transform: none;color:var(--ink3);margin:0 0 4px}
 .places ul{list-style:none;margin:0;padding:0;font-size:14.5px;line-height:1.7}
 /* steps: all five are in the HTML (read without scripts); with scripts, one at a time */
 .steps{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:14px 18px 12px;margin:0 0 14px;max-width:780px}
 .step{margin:0 0 14px}
 .js .step{display:none;margin:0}
 .js .step.on{display:block}
-.step-k{font:500 11px "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3);margin:0 0 4px}
+.step-k{font:500 11px "JetBrains Mono",monospace;letter-spacing: 0;text-transform: none;color:var(--ink3);margin:0 0 4px}
 .step h2{font:700 21px/1.25 Fraunces,Georgia,serif;margin:0 0 6px}
 .step p{margin:0;color:var(--ink2);font-size:15.5px}
 .step-nav{display:none;align-items:center;gap:12px;margin:12px 0 0}
@@ -190,16 +190,16 @@ body.city .hub-only{display:none}
 .site-foot { margin-top: 50px; text-align: center; }
 .site-foot p { margin: 0; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-.subscribe .kicker { font: 500 12px/1.2 var(--font-data); letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); margin: 0; }
-.subscribe h2 { font: 700 clamp(26px, 4vw, 32px)/.95 var(--font-display); text-transform: uppercase; margin: 0; }
+.subscribe .kicker { font: 500 14px/1.2 var(--font-body); letter-spacing: 0; text-transform: none; color: var(--ink-3); margin: 0; }
+.subscribe h2 { font: 700 clamp(26px, 4vw, 32px)/.95 var(--font-display); text-transform: none; margin: 0; }
 main .share-row { margin: 44px 0 20px; }
 main .subscribe.sub-end { margin-top: 0; }
 /* site-header:start */
 /* Site header (sitewide, Nov 2, 2026): pinned to the top while you scroll.
    On phones (680px and narrower) it slides away while you scroll down and comes back as soon as you scroll up
-   (assets/site-header.js). Menu (Nov 16, 2026): Data stories ("Stories" on narrow phones), Weather, NBA, each with a
-   faint underline; then About, Subscribe (outlined; an envelope icon on phones), the Saved bookmark (once something
-   is saved), the search icon and the light/dark button. The menu itself is written by tools/apply-header.py.
+   (assets/site-header.js). Menu (Nov 16, 2026; restyled Dec 11, 2026): Data stories ("Stories" on narrow phones), Weather,
+   NBA, a thin divider, About, Subscribe (a small teal button), the Saved bookmark (once something is saved), the search
+   icon and the light/dark button. Under 780px it becomes two rows (see below). The menu itself is written by tools/apply-header.py.
    Master copy: tallorderdigital-site/assets/site-header.css. Self-contained pages (stories, dashboards)
    carry an inline copy written by tools/apply-header.py; edit this file, then re-run that tool. */
 :root { --header-h: 76px; }
@@ -211,9 +211,9 @@ html { scroll-padding-top: calc(var(--header-h) + 12px); }
 .nav-search { display: inline-grid; place-items: center; width: 44px; height: 44px; margin: -12px -10px -12px -6px;
   border-radius: 50%; color: var(--ink-2); }
 .nav-search svg { width: 20px; height: 20px; }
-.site-bar .nav-search:hover { color: var(--amber); }
+.site-bar .nav-search:hover { color: var(--ink); }
 .site-nav .nav-search[aria-current="page"] { color: var(--ink); box-shadow: none; padding-bottom: 0; }
-.site-bar .nav-search:focus-visible { outline: 2px solid var(--amber); outline-offset: -4px; }
+.site-bar .nav-search:focus-visible { outline: 2px solid var(--ink); outline-offset: -4px; }
 /* Saved (Nov 30, 2026): a bookmark linking to saved/, with how many stories and charts are saved in a small ink badge.
    Hidden until the reader saves something (the line after it in the menu shows it before the page draws). */
 .site-nav .nav-saved { position: relative; display: inline-grid; place-items: center; width: 44px; height: 44px; margin: -12px -10px -12px -6px;
@@ -223,70 +223,76 @@ html { scroll-padding-top: calc(var(--header-h) + 12px); }
 .nav-saved .n { position: absolute; top: 6px; right: 5px; min-width: 15px; height: 15px; padding: 0 3px; border-radius: 8px;
   background: var(--ink); color: var(--bg); font: 600 9.5px/15px var(--font-data, monospace); letter-spacing: 0; text-align: center; }
 .nav-saved .n:empty { display: none; }
-.site-bar .nav-saved:hover { color: var(--amber); }
+.site-bar .nav-saved:hover { color: var(--ink); }
 .site-nav .nav-saved[aria-current="page"] { color: var(--ink); box-shadow: none; padding-bottom: 0; }
 .site-nav .nav-saved[aria-current="page"] svg { fill: currentColor; }
-.site-bar .nav-saved:focus-visible { outline: 2px solid var(--amber); outline-offset: -4px; }
-/* The menu drops under the logo whenever it doesn't fit beside it (Nov 30, 2026). Story templates only wrapped at 420px
-   and under, so between about 420 and 600px the menu ran off the right edge, hiding Subscribe, search and the theme button. */
+.site-bar .nav-saved:focus-visible { outline: 2px solid var(--ink); outline-offset: -4px; }
+/* Menu style (redesign, Dec 11, 2026; docs/design-system-and-dataviz-playbook.md §6.7): sentence case in the body font,
+   no monospace capitals. The current section gets a 2px ink underline, never orange (orange is reserved for data);
+   hover darkens to ink. These rules override each page's own .site-nav base rules, so they're one step more specific. */
+.site-bar .site-nav { gap: 22px; font: 500 15px/1.2 var(--font-body, "IBM Plex Sans", "Segoe UI", system-ui, sans-serif);
+  letter-spacing: 0; text-transform: none; color: var(--ink); align-items: center; margin-left: auto; }
+.site-bar .site-nav a { color: var(--ink); }
+.site-bar .site-nav a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 6px; text-decoration-color: var(--ink-3); }
+.site-bar .site-nav a[aria-current="page"] { color: var(--ink); box-shadow: inset 0 -2px 0 var(--ink); padding-bottom: 4px; text-decoration: none; }
+.site-bar .site-nav .nav-about { color: var(--ink-3); }
+.site-bar .nav-search:hover, .site-bar .nav-saved:hover, .site-bar .theme-toggle:hover { color: var(--ink); text-decoration: none; }
+.site-bar .nav-search:focus-visible, .site-bar .nav-saved:focus-visible { outline-color: var(--ink); }
 .site-bar { flex-wrap: wrap; row-gap: 4px; }
-.site-bar .site-nav { margin-left: auto; }
-/* When the menu sits under the logo (under 780px, where it no longer fits beside it; Nov 30, 2026): 12px more space under
-   the logo, so the Saved badge doesn't crowd "DIGITAL", and the menu runs the full width, starting under the left edge
-   of the logo's orange bar and ending at the right margin (spread evenly on phones, 480px and under). */
-@media (max-width: 779px) {
-  .site-bar { row-gap: 16px; }
-  .site-bar .site-nav { flex: 1 1 100%; margin-left: 0; justify-content: space-between; }
-}
-/* Wider than a phone, spreading every item evenly leaves big gaps between the topics: keep the topics together on the
-   left and the site links on the right. */
-@media (min-width: 481px) and (max-width: 779px) {
-  .site-bar .site-nav { justify-content: flex-start; }
-  .site-bar .site-nav .nav-about { margin-left: auto; }
-}
-/* Subscribe (Nov 4, 2026): the one outlined menu item, so the weekly email is easy to find. Ink, never orange
-   (orange is reserved for data meaning). Text on wider screens, an envelope icon on phones. */
-.site-nav .nav-sub { display: inline-flex; align-items: center; gap: 6px; padding: 7px 11px; margin: -8px 0;
-  border: 1px solid var(--ink-3); border-radius: 999px; color: var(--ink); }
-.nav-sub svg { display: none; width: 20px; height: 20px; }
-.site-bar .nav-sub:hover { color: var(--amber); border-color: var(--amber); }
-.site-nav .nav-sub[aria-current="page"] { box-shadow: none; padding-bottom: 7px; border-color: var(--ink); }
-.site-bar .nav-sub:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
-@media (max-width: 680px) {
-  .site-nav .nav-sub { width: 44px; height: 44px; padding: 0; margin: -12px -6px; justify-content: center; border: 0; color: var(--ink-2); }
-  .nav-sub .t { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-  .nav-sub svg { display: block; }
-  .site-nav .nav-sub[aria-current="page"] { color: var(--ink); padding-bottom: 0; }
-}
-/* The three topics (Nov 16, 2026): a faint underline under each, so "Data stories", "Weather" and "NBA" read as three
-   items rather than one run of words. The current section keeps its orange underline (aria-current rule in site.css). */
-.site-nav .nav-topic { padding-bottom: 4px; box-shadow: inset 0 -1px 0 color-mix(in srgb, var(--ink-3) 35%, transparent); }
-.site-bar .site-nav .nav-topic:hover { box-shadow: inset 0 -1px 0 var(--amber); }
-.site-bar .site-nav .nav-topic[aria-current="page"] { box-shadow: inset 0 -2px 0 var(--amber); }
-/* "Data stories" shortens to "Stories" where the menu would otherwise not fit on one line (its aria-label keeps the full name). */
-@media (max-width: 480px) { .nav-long { display: none; } }
-/* Thin divider before About (Nov 9, 2026): topics on the left, then About, Subscribe and the tools. */
-.site-nav .nav-about { position: relative; margin-left: 14px; }
-.site-nav .nav-about::before { content: ""; position: absolute; left: -17px; top: 50%; width: 1px; height: 16px; margin-top: -8px;
+/* Thin divider before About (Nov 9, 2026, kept in the redesign): topics on the left, then About, Subscribe and the tools. */
+.site-bar .site-nav .nav-about { position: relative; margin-left: 14px; }
+.site-bar .site-nav .nav-about::before { content: ""; position: absolute; left: -19px; top: 50%; width: 1px; height: 18px; margin-top: -9px;
   background: var(--ink-3); opacity: .55; pointer-events: none; }
-@media (max-width: 680px) {
-  .site-nav .nav-about { margin-left: 8px; }
-  .site-nav .nav-about::before { left: -11px; height: 14px; margin-top: -7px; }
+/* Subscribe (Dec 11, 2026): a small teal button, the only filled item in the header, because the email list comes first.
+   Logo teal with paper text in light mode; dark teal with a sky outline in dark mode (tokens --sub-* in assets/colors.css). */
+.site-bar .site-nav .nav-sub { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 0 14px; margin: -6px 0;
+  border: 0; border-radius: 2px; background: var(--sub-bg, #0a3746); color: var(--sub-fg, #f3f4ef);
+  box-shadow: inset 0 0 0 1.5px var(--sub-line, transparent); font-weight: 600; text-decoration: none; }
+.site-bar .site-nav .nav-sub:hover { background: var(--sub-hover, #134b5e); color: var(--sub-fg, #f3f4ef); text-decoration: none; }
+.site-bar .site-nav .nav-sub[aria-current="page"] { box-shadow: inset 0 0 0 1.5px var(--sub-line, transparent); padding-bottom: 0; }
+.site-bar .site-nav .nav-sub:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.site-bar .nav-sub svg { display: none; width: 18px; height: 18px; }
+/* "Data stories" shortens to "Stories" on narrow screens (its aria-label keeps the full name). */
+@media (max-width: 480px) { .nav-long { display: none; } }
+/* Under 780px the header is two rows (Dec 11, 2026): the logo with Saved, search and the light/dark button on the right;
+   then the topics on the left and Subscribe on the right. About sits after the topics (without the divider on phones)
+   until a footer link for it exists. The menu's own box is dropped (display: contents) so its links can sit on both rows. */
+@media (max-width: 779px) {
+  .site-bar { row-gap: 10px; column-gap: 4px; align-items: center; justify-content: flex-start; }
+  .site-bar .site-nav { display: contents; }
+  .site-bar .brand { order: 0; margin-right: auto; }
+  .site-bar .site-nav .nav-saved, .site-bar .site-nav .nav-search, .site-bar .theme-toggle { order: 1; margin: 0; }
+  .site-bar::after { content: ""; order: 2; flex-basis: 100%; height: 0; }
+  .site-bar .site-nav .nav-topic, .site-bar .site-nav .nav-about { order: 3; margin-right: 18px; font-size: 16px; display: inline-block; line-height: 44px; padding-bottom: 0; }
+  /* "stories" alone (with "Data " hidden) still starts with a capital. */
+  .site-bar .site-nav .nav-topic::first-letter { text-transform: uppercase; }
+  .site-bar .site-nav a[aria-current="page"].nav-topic { box-shadow: inset 0 -2px 0 var(--ink); padding-bottom: 0; }
+  .site-bar .site-nav .nav-about { margin-left: 14px; }
+  .site-bar .site-nav .nav-sub { order: 4; margin: 0 0 0 auto; min-height: 38px; padding: 0 12px; }
+  .site-bar .nav-sub svg { display: block; }
 }
-/* Phones (420px and under) get a tighter menu, and the narrowest (360px and under) tighter still, so everything fits
-   on one row with the divider (Nov 23, 2026: tightened again after "Stories / Weather / NBA" ran 18px off a 320px
-   screen; Nov 30, 2026: again for the Saved bookmark). */
-@media (max-width: 420px) {
-  .site-bar .site-nav { gap: 8px; letter-spacing: .02em; }
+/* Phones: About stays after the topics (no divider) wherever it fits, since no footer links it yet; Subscribe drops its
+   envelope to make room. Below 385px About hides; it's still reachable from the footer's privacy link. */
+@media (max-width: 480px) {
+  .site-bar .site-nav .nav-topic, .site-bar .site-nav .nav-about { margin-right: 14px; }
+  .site-bar .site-nav .nav-about { margin-left: 0; }
+  .site-bar .site-nav .nav-about::before { display: none; }
+  .site-bar .nav-sub svg { display: none; }
+}
+@media (max-width: 384px) { .site-bar .site-nav .nav-about { display: none; } }
+@media (max-width: 400px) {
+  .site-bar .brand .mark { width: 34px; height: 34px; }
+  .site-bar .brand .wm-1 { font-size: 21px; }
+  .site-bar .site-nav .nav-topic, .site-bar .site-nav .nav-about { margin-right: 10px; font-size: 15px; }
+  .site-bar .site-nav .nav-sub { padding: 0 10px; }
 }
 @media (max-width: 360px) {
-  .site-bar .site-nav { gap: 6px; letter-spacing: 0; }
-  .site-bar .site-nav .nav-about { margin-left: 4px; }
-  .site-bar .site-nav .nav-about::before { left: -6px; }
-  /* Room for the Saved bookmark (Nov 30, 2026): the four icons get 38px boxes instead of 44px. */
-  .site-bar .site-nav .nav-sub, .site-bar .site-nav .nav-saved, .site-bar .site-nav .nav-search, .site-bar .theme-toggle { width: 38px; }
+  .site-bar .site-nav .nav-topic { margin-right: 10px; font-size: 15px; }
+  .site-bar .site-nav .nav-sub { padding: 0 9px; }
+  .site-bar .site-nav .nav-saved, .site-bar .site-nav .nav-search, .site-bar .theme-toggle { width: 38px; }
+  .site-bar .brand .mark { width: 32px; height: 32px; }
+  .site-bar .brand .wm-1 { font-size: 20px; }
 }
-@media (max-width: 340px) { .site-bar .site-nav { gap: 4px; } }
 /* Animated logo intro: hide the static logo until assets/site-header.js takes over (home: the hero; elsewhere: the header logo). */
 .tod-intro .hero-logo .mark rect, .tod-intro .hero-logo .wm,
 .tod-intro body:not(:has(.hero-logo)) .site-bar .brand .mark rect,
@@ -314,21 +320,22 @@ html { scroll-padding-top: calc(var(--header-h) + 12px); }
 .theme-toggle[data-showing="dark"] .i-moon { display: none; }
 /* theme-toggle:end */
 /* subscribe:start */
-/* Weekly-email signup (Buttondown). Same markup on the home page, subscribe/ and, later, the end of each story.
-   White card, ink button (orange is reserved for data meaning; the button turns Burnt/Orange on hover only). */
-.subscribe { background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; padding: 24px; display: grid; gap: 12px; max-width: 640px; }
+/* Email signup (Buttondown; restyled Dec 11, 2026, playbook §6.7). One block, same words everywhere: "Get new stories by
+   email. Be the first to see what's new. Unsubscribe anytime." It promises no schedule or contents. White card, 4px corners,
+   Barlow heading in sentence case, teal Subscribe button (the --sub-* colors, as in the header). Never orange. */
+.subscribe { background: var(--surface); border: 1px solid var(--rule); border-radius: 4px; padding: 24px 28px; display: grid; gap: 10px; max-width: 680px; }
 .subscribe .kicker { margin: 0; }
-.subscribe h2 { font-size: clamp(26px, 4vw, 32px); }
-.subscribe .sub-dek { color: var(--ink-2); max-width: 34em; }
-.sub-form { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
-.sub-form input[type="email"] { flex: 1 1 220px; min-width: 0; min-height: 44px; padding: 10px 12px; font: 400 16px/1.2 var(--font-body);
-  color: var(--ink); background: var(--bg); border: 1px solid var(--ghost); border-radius: 6px; }
+.subscribe h2 { font: 700 clamp(26px, 4vw, 32px)/1.05 "Barlow Semi Condensed", "Arial Narrow", sans-serif; text-transform: none; letter-spacing: 0; margin: 0; }
+.subscribe .sub-dek { color: var(--ink-2); max-width: 34em; margin: 0; }
+.sub-form { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+.sub-form input[type="email"] { flex: 1 1 220px; min-width: 0; min-height: 48px; padding: 10px 14px; font: 400 16px/1.2 var(--font-body);
+  color: var(--ink); background: var(--bg); border: 1px solid var(--ink-3); border-radius: 2px; }
 .sub-form input[type="email"]::placeholder { color: var(--ink-3); }
-.sub-form button { min-height: 44px; padding: 10px 20px; font: 600 15px/1 var(--font-body); color: var(--bg); background: var(--ink);
-  border: 0; border-radius: 6px; cursor: pointer; }
-.sub-form button:hover { background: var(--amber); }
-.sub-form input:focus-visible, .sub-form button:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
-.subscribe .sub-note { font: 400 12px/1.5 var(--font-data); color: var(--ink-3); }
+.sub-form button { min-height: 48px; padding: 10px 22px; font: 600 16px/1 var(--font-body); color: var(--sub-fg, #f3f4ef); background: var(--sub-bg, #0a3746);
+  box-shadow: inset 0 0 0 1.5px var(--sub-line, transparent); border: 0; border-radius: 2px; cursor: pointer; }
+.sub-form button:hover { background: var(--sub-hover, #134b5e); }
+.sub-form input:focus-visible, .sub-form button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.subscribe .sub-note { font: 400 12px/1.5 var(--font-data); color: var(--ink-3); margin: 0; }
 .subscribe .sub-note a { color: var(--ink-2); }
 .subscribe .sub-done { font-weight: 600; }
 .subscribe .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
@@ -347,10 +354,10 @@ html { scroll-padding-top: calc(var(--header-h) + 12px); }
 .story-end .share-row { margin: 0 0 20px; } /* pages with no subscribe card below (the weird stat of the day) */
 .share-row .share-ask { margin: 0; color: var(--ink-2); }
 .share-btn { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 10px 18px; font: 600 15px/1 var(--font-body);
-  color: var(--ink); background: transparent; border: 1.5px solid var(--ink); border-radius: 6px; cursor: pointer; }
+  color: var(--ink); background: transparent; border: 1.5px solid var(--ink); border-radius: 2px; cursor: pointer; }
 .share-btn svg { width: 18px; height: 18px; flex: none; }
-.share-btn:hover { border-color: var(--amber); color: var(--amber); }
-.share-btn:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
+.share-btn:hover { background: var(--chip); }
+.share-btn:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 .share-row .share-msg { flex-basis: 100%; margin: 0; font: 400 13px/1.5 var(--font-data); color: var(--ink-2); overflow-wrap: anywhere; }
 /* Small Share button under a story's intro: reads like the byline it sits under (mono, secondary ink, underlined),
    with a share icon and a 32px-tall hit area. */
@@ -359,7 +366,7 @@ html { scroll-padding-top: calc(var(--header-h) + 12px); }
 .share-top .share-btn { min-height: 32px; padding: 4px 0; gap: 6px; border: 0; border-radius: 0; font: 400 13px/1.4 var(--font-data);
   color: var(--ink-3); text-decoration: underline; text-underline-offset: 3px; }
 .share-top .share-btn svg { width: 15px; height: 15px; }
-.share-top .share-btn:hover { color: var(--ink); }
+.share-top .share-btn:hover { color: var(--ink); background: transparent; }
 .share-top .share-msg:not([hidden]) { display: block; margin-top: 2px; font: 400 12px/1.5 var(--font-data); color: var(--ink-2); overflow-wrap: anywhere; }
 /* share:end */
 /* saved:start */
@@ -518,9 +525,8 @@ html { scroll-padding-top: calc(var(--header-h) + 12px); }
   <!-- share:end -->
   <!-- subscribe:start -->
   <section class="subscribe sub-end" id="subscribe" aria-labelledby="sub-h">
-    <p class="kicker">The weekly email</p>
-    <h2 id="sub-h">Get each new story by email</h2>
-    <p class="sub-dek">One email a week with the newest stories and what they found. Unsubscribe anytime.</p>
+    <h2 id="sub-h">Get new stories by email</h2>
+    <p class="sub-dek">Be the first to see what's new. Unsubscribe anytime.</p>
     <form class="sub-form" action="https://buttondown.com/api/emails/embed-subscribe/tallorderdigital" method="post" target="_blank">
       <label for="sub-email" class="sr-only">Email address</label>
       <input id="sub-email" type="email" name="email" required autocomplete="email" placeholder="you@example.com">
@@ -536,7 +542,7 @@ html { scroll-padding-top: calc(var(--header-h) + 12px); }
 
 <footer class="site-foot">
   <p>Data: official daily weather records from NOAA, through the <a href="https://www.rcc-acis.org/">Regional Climate Centers</a> (public domain). Analysis and design: Shawn Nafziger, Tall Order Digital.</p>
-  <p class="sub-foot"><a href="{{MAIN}}subscribe/">Get the weekly email</a></p>
+  <p class="sub-foot"><a href="{{MAIN}}about/">About</a> · <a href="{{MAIN}}subscribe/">Get new stories by email</a></p>
   <p>© 2026 Tall Order Digital LLC. Charts and text may be shared with credit and a link.</p>
   <p>No cookies. Visits are counted anonymously (<a href="{{MAIN}}about/#privacy">privacy</a>).</p>
 </footer>
