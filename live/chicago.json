@@ -11,29 +11,29 @@
   "lon": -87.9044,
   "history": "Same station as the official Chicago record (ThreadEx, O'Hare since 1980)"
  },
- "as_of_utc": "2026-12-13T11:07:57Z",
+ "as_of_utc": "2026-12-13T12:08:03Z",
  "now": {
-  "time_utc": "2026-12-13T10:00:00Z",
-  "temp_c": 2,
-  "temp_f": 35.6,
+  "time_utc": "2026-12-13T11:20:00Z",
+  "temp_c": 1,
+  "temp_f": 33.8,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -2,
-  "humidity_pct": 74.82,
+  "dewpoint_c": -3,
+  "humidity_pct": 74.64,
   "wind_kmh": 18.5,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-13",
-  "readings": 4,
+  "readings": 5,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
   "high_c": 4.4,
   "high_f": 39.9,
   "high_time_utc": "2026-12-13T06:51:00Z",
-  "low_c": 2.2,
-  "low_f": 36.0,
-  "low_time_utc": "2026-12-13T09:25:00Z",
+  "low_c": 1.1,
+  "low_f": 34.0,
+  "low_time_utc": "2026-12-13T10:51:00Z",
   "peak_between_reports": {
    "at_least_f": 40.1,
    "about_f": 41.0,
@@ -46,42 +46,44 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-11",
-   "is_yesterday": false,
-   "high_f": 43,
-   "low_f": 28,
+   "date": "2026-12-12",
+   "is_yesterday": true,
+   "high_f": 57,
+   "low_f": 38,
    "high_rank": {
-    "value_f": 43,
-    "warm_rank": 35,
-    "cool_rank": 119,
+    "value_f": 57,
+    "warm_rank": 3,
+    "cool_rank": 150,
     "years": 155,
     "first_year": 1872,
     "tied_years": [
-     1953,
-     1984
+     1896,
+     1965,
+     2015
     ],
     "standing": "warm",
-    "notable": false,
-    "since": 2021,
+    "notable": true,
+    "since": 2015,
     "record": false,
-    "phrase": "typical for December 11"
+    "phrase": "3rd warmest December 12 high (tied) of 155 since 1872, warmest since 2015"
    },
    "low_rank": {
-    "value_f": 28,
-    "warm_rank": 60,
-    "cool_rank": 93,
+    "value_f": 38,
+    "warm_rank": 9,
+    "cool_rank": 143,
     "years": 155,
     "first_year": 1872,
     "tied_years": [
-     1916,
-     1998,
-     2023
+     1889,
+     1991,
+     2001,
+     2006
     ],
     "standing": "warm",
-    "notable": false,
-    "since": 2023,
+    "notable": true,
+    "since": 2015,
     "record": false,
-    "phrase": "typical for December 11"
+    "phrase": "9th warmest December 12 low (tied) of 155 since 1872, warmest since 2015"
    }
   },
   "forecast_highs": [
@@ -260,7 +262,7 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-13T09:11:08Z",
+  "issued_utc": "2026-12-13T10:11:05Z",
   "grid": "LOT/66,77",
   "periods": [
    {
@@ -394,13 +396,6 @@
  "hourly": {
   "issued_utc": "2026-12-13T10:11:05Z",
   "hours": [
-   {
-    "start": "2026-12-13T05:00:00-06:00",
-    "temp_f": 35,
-    "temp_c": 1.67,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-13T06:00:00-06:00",
     "temp_f": 34,
@@ -727,6 +722,13 @@
     "start": "2026-12-15T04:00:00-06:00",
     "temp_f": 27,
     "temp_c": -2.78,
+    "precip_chance_pct": 13,
+    "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2026-12-15T05:00:00-06:00",
+    "temp_f": 26,
+    "temp_c": -3.33,
     "precip_chance_pct": 13,
     "short_forecast": "Mostly Cloudy"
    }

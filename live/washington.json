@@ -11,20 +11,20 @@
   "lon": -77.0342,
   "history": "Same site as the official Washington record"
  },
- "as_of_utc": "2026-12-13T11:07:57Z",
+ "as_of_utc": "2026-12-13T12:08:03Z",
  "now": {
-  "time_utc": "2026-12-13T10:10:00Z",
-  "temp_c": 6,
-  "temp_f": 42.8,
+  "time_utc": "2026-12-13T11:20:00Z",
+  "temp_c": 5,
+  "temp_f": 41.0,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 0,
-  "humidity_pct": 65.4,
-  "wind_kmh": 11.12,
+  "humidity_pct": 70.1,
+  "wind_kmh": 12.96,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-13",
-  "readings": 5,
+  "readings": 6,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -33,7 +33,12 @@
   "high_time_utc": "2026-12-13T09:52:00Z",
   "low_c": 5.6,
   "low_f": 42.1,
-  "low_time_utc": "2026-12-13T05:52:00Z"
+  "low_time_utc": "2026-12-13T05:52:00Z",
+  "dip_between_reports": {
+   "at_most_f": 41.9,
+   "about_f": 41.0,
+   "time_utc": "2026-12-13T11:20:00Z"
+  }
  },
  "record": {
   "series": "Washington area (ThreadEx; Reagan National airport)",
@@ -41,52 +46,50 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-11",
-   "is_yesterday": false,
-   "high_f": 54,
-   "low_f": 40,
+   "date": "2026-12-12",
+   "is_yesterday": true,
+   "high_f": 52,
+   "low_f": 36,
    "high_rank": {
-    "value_f": 54,
-    "warm_rank": 30,
-    "cool_rank": 123,
+    "value_f": 52,
+    "warm_rank": 39,
+    "cool_rank": 114,
     "years": 155,
     "first_year": 1872,
     "tied_years": [
-     1928,
-     1965,
-     2004
+     1891,
+     1975,
+     2000
     ],
     "standing": "warm",
-    "notable": true,
-    "since": 2024,
+    "notable": false,
+    "since": 2020,
     "record": false,
-    "phrase": "30th warmest December 11 high (tied) of 155 since 1872, warmest since 2024"
+    "phrase": "typical for December 12"
    },
    "low_rank": {
-    "value_f": 40,
-    "warm_rank": 23,
-    "cool_rank": 126,
+    "value_f": 36,
+    "warm_rank": 46,
+    "cool_rank": 105,
     "years": 155,
     "first_year": 1872,
     "tied_years": [
-     1879,
-     1884,
-     1967,
-     1971,
-     1979,
-     1985,
-     1996
+     1877,
+     1897,
+     1942,
+     1986,
+     2014
     ],
     "standing": "warm",
-    "notable": true,
-    "since": 2021,
+    "notable": false,
+    "since": 2022,
     "record": false,
-    "phrase": "23rd warmest December 11 low (tied) of 155 since 1872, warmest since 2021"
+    "phrase": "typical for December 12"
    }
   },
   "forecast_highs": [
    {
-    "period": "Sunday",
+    "period": "Today",
     "date": "2026-12-13",
     "high_f": 58,
     "would_rank": {
@@ -243,16 +246,7 @@
   "grid": "LWX/97,69",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-13T04:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 38,
-    "temp_c": 3.33,
-    "precip_chance_pct": 1,
-    "short_forecast": "Partly Cloudy"
-   },
-   {
-    "name": "Sunday",
+    "name": "Today",
     "start": "2026-12-13T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 58,
@@ -261,7 +255,7 @@
     "short_forecast": "Mostly Sunny"
    },
    {
-    "name": "Sunday Night",
+    "name": "Tonight",
     "start": "2026-12-13T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 49,
@@ -367,19 +361,21 @@
     "temp_c": 9.44,
     "precip_chance_pct": 2,
     "short_forecast": "Sunny"
+   },
+   {
+    "name": "Saturday Night",
+    "start": "2026-12-19T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 31,
+    "temp_c": -0.56,
+    "precip_chance_pct": 6,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-13T08:52:45Z",
   "hours": [
-   {
-    "start": "2026-12-13T06:00:00-05:00",
-    "temp_f": 38,
-    "temp_c": 3.33,
-    "precip_chance_pct": 1,
-    "short_forecast": "Sunny"
-   },
    {
     "start": "2026-12-13T07:00:00-05:00",
     "temp_f": 38,
@@ -706,6 +702,13 @@
     "start": "2026-12-15T05:00:00-05:00",
     "temp_f": 63,
     "temp_c": 17.22,
+    "precip_chance_pct": 13,
+    "short_forecast": "Cloudy"
+   },
+   {
+    "start": "2026-12-15T06:00:00-05:00",
+    "temp_f": 62,
+    "temp_c": 16.67,
     "precip_chance_pct": 13,
     "short_forecast": "Cloudy"
    }

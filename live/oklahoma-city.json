@@ -11,20 +11,20 @@
   "lon": -97.6003,
   "history": "Same site as the official Oklahoma City record"
  },
- "as_of_utc": "2026-12-13T11:07:57Z",
+ "as_of_utc": "2026-12-13T12:08:03Z",
  "now": {
-  "time_utc": "2026-12-13T10:10:00Z",
+  "time_utc": "2026-12-13T11:20:00Z",
   "temp_c": 3,
   "temp_f": 37.4,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": null,
   "humidity_pct": null,
-  "wind_kmh": 29.63,
+  "wind_kmh": 27.79,
   "description": "Light Snow"
  },
  "today_so_far": {
   "date_local": "2026-12-13",
-  "readings": 4,
+  "readings": 5,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -41,48 +41,51 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-11",
-   "is_yesterday": false,
-   "high_f": 65,
-   "low_f": 37,
+   "date": "2026-12-12",
+   "is_yesterday": true,
+   "high_f": 55,
+   "low_f": 43,
    "high_rank": {
-    "value_f": 65,
-    "warm_rank": 15,
-    "cool_rank": 120,
+    "value_f": 55,
+    "warm_rank": 42,
+    "cool_rank": 89,
     "years": 137,
     "first_year": 1890,
     "tied_years": [
-     1949,
-     1950,
-     1996
-    ],
-    "standing": "warm",
-    "notable": true,
-    "since": 2025,
-    "record": false,
-    "phrase": "15th warmest December 11 high (tied) of 137 since 1890, warmest since 2025"
-   },
-   "low_rank": {
-    "value_f": 37,
-    "warm_rank": 29,
-    "cool_rank": 106,
-    "years": 137,
-    "first_year": 1890,
-    "tied_years": [
-     1895,
-     1935,
-     2022
+     1915,
+     1942,
+     1976,
+     1995,
+     2008,
+     2019,
+     2025
     ],
     "standing": "warm",
     "notable": false,
+    "since": 2025,
+    "record": false,
+    "phrase": "typical for December 12"
+   },
+   "low_rank": {
+    "value_f": 43,
+    "warm_rank": 8,
+    "cool_rank": 128,
+    "years": 137,
+    "first_year": 1890,
+    "tied_years": [
+     1992,
+     1993
+    ],
+    "standing": "warm",
+    "notable": true,
     "since": 2022,
     "record": false,
-    "phrase": "typical for December 11"
+    "phrase": "8th warmest December 12 low (tied) of 137 since 1890, warmest since 2022"
    }
   },
   "forecast_highs": [
    {
-    "period": "Sunday",
+    "period": "Today",
     "date": "2026-12-13",
     "high_f": 45,
     "would_rank": {
@@ -256,16 +259,7 @@
   "grid": "OUN/94,90",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-13T01:00:00-06:00",
-    "is_daytime": false,
-    "temp_f": 35,
-    "temp_c": 1.67,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy"
-   },
-   {
-    "name": "Sunday",
+    "name": "Today",
     "start": "2026-12-13T06:00:00-06:00",
     "is_daytime": true,
     "temp_f": 45,
@@ -274,7 +268,7 @@
     "short_forecast": "Mostly Cloudy then Chance Rain And Snow Showers"
    },
    {
-    "name": "Sunday Night",
+    "name": "Tonight",
     "start": "2026-12-13T18:00:00-06:00",
     "is_daytime": false,
     "temp_f": 31,
@@ -380,19 +374,21 @@
     "temp_c": 11.67,
     "precip_chance_pct": 10,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "name": "Saturday Night",
+    "start": "2026-12-19T18:00:00-06:00",
+    "is_daytime": false,
+    "temp_f": 35,
+    "temp_c": 1.67,
+    "precip_chance_pct": 7,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-13T06:52:11Z",
   "hours": [
-   {
-    "start": "2026-12-13T05:00:00-06:00",
-    "temp_f": 37,
-    "temp_c": 2.78,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy"
-   },
    {
     "start": "2026-12-13T06:00:00-06:00",
     "temp_f": 36,
@@ -719,6 +715,13 @@
     "start": "2026-12-15T04:00:00-06:00",
     "temp_f": 27,
     "temp_c": -2.78,
+    "precip_chance_pct": 0,
+    "short_forecast": "Clear"
+   },
+   {
+    "start": "2026-12-15T05:00:00-06:00",
+    "temp_f": 26,
+    "temp_c": -3.33,
     "precip_chance_pct": 0,
     "short_forecast": "Clear"
    }
