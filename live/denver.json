@@ -11,29 +11,29 @@
   "lon": -104.6562,
   "history": "Same site as the official Denver record"
  },
- "as_of_utc": "2026-12-13T13:07:56Z",
+ "as_of_utc": "2026-12-13T14:07:56Z",
  "now": {
-  "time_utc": "2026-12-13T12:55:00Z",
+  "time_utc": "2026-12-13T13:40:00Z",
   "temp_c": -8,
   "temp_f": 17.6,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -16,
-  "humidity_pct": 52.61,
-  "wind_kmh": 14.83,
-  "description": "Clear"
+  "dewpoint_c": -17,
+  "humidity_pct": 48.4,
+  "wind_kmh": 16.67,
+  "description": ""
  },
  "today_so_far": {
   "date_local": "2026-12-13",
-  "readings": 5,
+  "readings": 6,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
   "high_c": -6.1,
   "high_f": 21.0,
   "high_time_utc": "2026-12-13T07:53:00Z",
-  "low_c": -7.8,
-  "low_f": 18.0,
-  "low_time_utc": "2026-12-13T10:53:00Z",
+  "low_c": -8.3,
+  "low_f": 17.1,
+  "low_time_utc": "2026-12-13T12:53:00Z",
   "dip_between_reports": {
    "at_most_f": 16.7,
    "about_f": 15.8,
@@ -92,7 +92,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Sunday",
+    "period": "Today",
     "date": "2026-12-13",
     "high_f": 33,
     "would_rank": {
@@ -254,16 +254,7 @@
   "grid": "BOU/75,66",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-13T00:00:00-07:00",
-    "is_daytime": false,
-    "temp_f": 13,
-    "temp_c": -10.56,
-    "precip_chance_pct": 9,
-    "short_forecast": "Mostly Cloudy"
-   },
-   {
-    "name": "Sunday",
+    "name": "Today",
     "start": "2026-12-13T06:00:00-07:00",
     "is_daytime": true,
     "temp_f": 33,
@@ -272,7 +263,7 @@
     "short_forecast": "Sunny"
    },
    {
-    "name": "Sunday Night",
+    "name": "Tonight",
     "start": "2026-12-13T18:00:00-07:00",
     "is_daytime": false,
     "temp_f": 17,
@@ -378,19 +369,21 @@
     "temp_c": 12.78,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "name": "Saturday Night",
+    "start": "2026-12-19T18:00:00-07:00",
+    "is_daytime": false,
+    "temp_f": 33,
+    "temp_c": 0.56,
+    "precip_chance_pct": 1,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-13T06:45:56Z",
   "hours": [
-   {
-    "start": "2026-12-13T06:00:00-07:00",
-    "temp_f": 16,
-    "temp_c": -8.89,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "start": "2026-12-13T07:00:00-07:00",
     "temp_f": 14,
@@ -719,6 +712,13 @@
     "temp_c": -3.33,
     "precip_chance_pct": 0,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "start": "2026-12-15T06:00:00-07:00",
+    "temp_f": 26,
+    "temp_c": -3.33,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },
