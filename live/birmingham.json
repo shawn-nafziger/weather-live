@@ -11,23 +11,29 @@
   "lon": -86.745,
   "history": "Same site as the official Birmingham record"
  },
- "as_of_utc": "2026-12-13T06:07:54Z",
+ "as_of_utc": "2026-12-13T07:07:51Z",
  "now": {
-  "time_utc": "2026-12-13T05:55:00Z",
+  "time_utc": "2026-12-13T06:55:00Z",
   "temp_c": 11,
   "temp_f": 51.8,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 1,
-  "humidity_pct": 50.11,
-  "wind_kmh": 14.83,
+  "dewpoint_c": 2,
+  "humidity_pct": 53.83,
+  "wind_kmh": 7.42,
   "description": "Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-13",
-  "readings": 0,
+  "readings": 2,
   "basis": "5-minute readings (whole \u00b0C, approximate)",
   "approximate": true,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
+  "high_c": 11,
+  "high_f": 51.8,
+  "high_time_utc": "2026-12-13T06:50:00Z",
+  "low_c": 11,
+  "low_f": 51.8,
+  "low_time_utc": "2026-12-13T06:50:00Z"
  },
  "record": {
   "series": "Birmingham area (ThreadEx; airport)",
@@ -237,17 +243,17 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-13T05:56:24Z",
+  "issued_utc": "2026-12-13T06:11:14Z",
   "grid": "BMX/61,87",
   "periods": [
    {
     "name": "Overnight",
-    "start": "2026-12-13T00:00:00-06:00",
+    "start": "2026-12-13T01:00:00-06:00",
     "is_daytime": false,
     "temp_f": 47,
     "temp_c": 8.33,
-    "precip_chance_pct": 11,
-    "short_forecast": "Cloudy"
+    "precip_chance_pct": 18,
+    "short_forecast": "Slight Chance Light Rain"
    },
    {
     "name": "Sunday",
@@ -369,28 +375,21 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-13T05:56:24Z",
+  "issued_utc": "2026-12-13T06:11:14Z",
   "hours": [
-   {
-    "start": "2026-12-13T00:00:00-06:00",
-    "temp_f": 47,
-    "temp_c": 8.33,
-    "precip_chance_pct": 9,
-    "short_forecast": "Cloudy"
-   },
    {
     "start": "2026-12-13T01:00:00-06:00",
     "temp_f": 48,
     "temp_c": 8.89,
-    "precip_chance_pct": 9,
-    "short_forecast": "Cloudy"
+    "precip_chance_pct": 18,
+    "short_forecast": "Slight Chance Light Rain"
    },
    {
     "start": "2026-12-13T02:00:00-06:00",
     "temp_f": 47,
     "temp_c": 8.33,
-    "precip_chance_pct": 9,
-    "short_forecast": "Cloudy"
+    "precip_chance_pct": 18,
+    "short_forecast": "Slight Chance Light Rain"
    },
    {
     "start": "2026-12-13T03:00:00-06:00",
@@ -706,6 +705,13 @@
     "temp_c": 8.33,
     "precip_chance_pct": 43,
     "short_forecast": "Chance Light Rain"
+   },
+   {
+    "start": "2026-12-15T00:00:00-06:00",
+    "temp_f": 45,
+    "temp_c": 7.22,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Cloudy"
    }
   ]
  },
