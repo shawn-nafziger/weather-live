@@ -11,20 +11,20 @@
   "lon": -97.6003,
   "history": "Same site as the official Oklahoma City record"
  },
- "as_of_utc": "2026-12-14T00:07:53Z",
+ "as_of_utc": "2026-12-14T01:08:01Z",
  "now": {
-  "time_utc": "2026-12-13T23:55:00Z",
-  "temp_c": 4,
-  "temp_f": 39.2,
-  "precision": "nearest whole \u00b0C",
+  "time_utc": "2026-12-14T00:40:00Z",
+  "temp_c": 2.2,
+  "temp_f": 36.0,
+  "precision": "tenths of a degree",
   "dewpoint_c": null,
   "humidity_pct": null,
-  "wind_kmh": null,
-  "description": "Light Rain"
+  "wind_kmh": 29.52,
+  "description": "Light Rain and Light Snow"
  },
  "today_so_far": {
   "date_local": "2026-12-13",
-  "readings": 17,
+  "readings": 20,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -84,27 +84,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-13",
-    "high_f": 45,
-    "would_rank": {
-     "value_f": 45,
-     "warm_rank": 85,
-     "cool_rank": 51,
-     "years": 137,
-     "first_year": 1890,
-     "tied_years": [
-      1944,
-      2001
-     ],
-     "standing": "cool",
-     "notable": false,
-     "since": 2020,
-     "record": false,
-     "phrase": "typical for December 13"
-    }
-   },
    {
     "period": "Monday",
     "date": "2026-12-14",
@@ -251,6 +230,31 @@
      "record": false,
      "phrase": "typical for December 19"
     }
+   },
+   {
+    "period": "Sunday",
+    "date": "2026-12-20",
+    "high_f": 59,
+    "would_rank": {
+     "value_f": 59,
+     "warm_rank": 22,
+     "cool_rank": 110,
+     "years": 137,
+     "first_year": 1890,
+     "tied_years": [
+      1891,
+      1898,
+      1923,
+      1944,
+      1979,
+      2007
+     ],
+     "standing": "warm",
+     "notable": true,
+     "since": 2025,
+     "record": false,
+     "phrase": "22nd warmest December 20 high (tied) of 137 since 1890, warmest since 2025"
+    }
    }
   ]
  },
@@ -258,15 +262,6 @@
   "issued_utc": "2026-12-13T18:26:15Z",
   "grid": "OUN/94,90",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-13T12:00:00-06:00",
-    "is_daytime": true,
-    "temp_f": 45,
-    "temp_c": 7.22,
-    "precip_chance_pct": 57,
-    "short_forecast": "Rain And Snow Showers Likely"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-13T18:00:00-06:00",
@@ -383,19 +378,21 @@
     "temp_c": 0.56,
     "precip_chance_pct": 4,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "name": "Sunday",
+    "start": "2026-12-20T06:00:00-06:00",
+    "is_daytime": true,
+    "temp_f": 59,
+    "temp_c": 15.0,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-13T18:26:15Z",
   "hours": [
-   {
-    "start": "2026-12-13T18:00:00-06:00",
-    "temp_f": 39,
-    "temp_c": 3.89,
-    "precip_chance_pct": 54,
-    "short_forecast": "Chance Rain And Snow Showers"
-   },
    {
     "start": "2026-12-13T19:00:00-06:00",
     "temp_f": 38,
@@ -724,6 +721,13 @@
     "temp_c": 8.33,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
+   },
+   {
+    "start": "2026-12-15T18:00:00-06:00",
+    "temp_f": 44,
+    "temp_c": 6.67,
+    "precip_chance_pct": 0,
+    "short_forecast": "Clear"
    }
   ]
  },

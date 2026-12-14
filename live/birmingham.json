@@ -11,15 +11,15 @@
   "lon": -86.745,
   "history": "Same site as the official Birmingham record"
  },
- "as_of_utc": "2026-12-14T00:07:53Z",
+ "as_of_utc": "2026-12-14T01:08:01Z",
  "now": {
-  "time_utc": "2026-12-13T23:50:00Z",
+  "time_utc": "2026-12-14T00:05:00Z",
   "temp_c": 16,
   "temp_f": 60.8,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 12,
   "humidity_pct": 77.16,
-  "wind_kmh": 11.12,
+  "wind_kmh": 9.25,
   "description": "Cloudy"
  },
  "today_so_far": {
@@ -84,28 +84,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-13",
-    "high_f": 63,
-    "would_rank": {
-     "value_f": 63,
-     "warm_rank": 41,
-     "cool_rank": 89,
-     "years": 132,
-     "first_year": 1895,
-     "tied_years": [
-      1919,
-      1987,
-      2016
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2025,
-     "record": false,
-     "phrase": "typical for December 13"
-    }
-   },
    {
     "period": "Monday",
     "date": "2026-12-14",
@@ -235,6 +213,28 @@
      "record": false,
      "phrase": "typical for December 19"
     }
+   },
+   {
+    "period": "Sunday",
+    "date": "2026-12-20",
+    "high_f": 53,
+    "would_rank": {
+     "value_f": 53,
+     "warm_rank": 73,
+     "cool_rank": 57,
+     "years": 132,
+     "first_year": 1895,
+     "tied_years": [
+      1936,
+      1948,
+      2018
+     ],
+     "standing": "cool",
+     "notable": false,
+     "since": 2022,
+     "record": false,
+     "phrase": "typical for December 20"
+    }
    }
   ]
  },
@@ -243,17 +243,8 @@
   "grid": "BMX/61,87",
   "periods": [
    {
-    "name": "This Afternoon",
-    "start": "2026-12-13T17:00:00-06:00",
-    "is_daytime": true,
-    "temp_f": 63,
-    "temp_c": 17.22,
-    "precip_chance_pct": 23,
-    "short_forecast": "Slight Chance Light Rain"
-   },
-   {
     "name": "Tonight",
-    "start": "2026-12-13T18:00:00-06:00",
+    "start": "2026-12-13T19:00:00-06:00",
     "is_daytime": false,
     "temp_f": 57,
     "temp_c": 13.89,
@@ -367,19 +358,21 @@
     "temp_c": -0.56,
     "precip_chance_pct": 9,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "name": "Sunday",
+    "start": "2026-12-20T06:00:00-06:00",
+    "is_daytime": true,
+    "temp_f": 53,
+    "temp_c": 11.67,
+    "precip_chance_pct": 11,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-13T23:06:39Z",
   "hours": [
-   {
-    "start": "2026-12-13T18:00:00-06:00",
-    "temp_f": 58,
-    "temp_c": 14.44,
-    "precip_chance_pct": 37,
-    "short_forecast": "Chance Showers And Thunderstorms"
-   },
    {
     "start": "2026-12-13T19:00:00-06:00",
     "temp_f": 57,
@@ -708,6 +701,13 @@
     "temp_c": 5.0,
     "precip_chance_pct": 3,
     "short_forecast": "Sunny"
+   },
+   {
+    "start": "2026-12-15T18:00:00-06:00",
+    "temp_f": 39,
+    "temp_c": 3.89,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },
