@@ -11,20 +11,20 @@
   "lon": -78.7819,
   "history": "Same site as the official Raleigh record"
  },
- "as_of_utc": "2026-12-14T22:08:02Z",
+ "as_of_utc": "2026-12-14T23:07:59Z",
  "now": {
-  "time_utc": "2026-12-14T21:35:00Z",
-  "temp_c": 20,
-  "temp_f": 68.0,
-  "precision": "tenths of a degree",
-  "dewpoint_c": 18.3,
-  "humidity_pct": 89.95,
-  "wind_kmh": 18.36,
-  "description": "Cloudy"
+  "time_utc": "2026-12-14T22:55:00Z",
+  "temp_c": 19,
+  "temp_f": 66.2,
+  "precision": "nearest whole \u00b0C",
+  "dewpoint_c": 18,
+  "humidity_pct": 93.93,
+  "wind_kmh": 16.67,
+  "description": "Mostly Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-14",
-  "readings": 20,
+  "readings": 21,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -105,24 +105,6 @@
    "phrase": "already the 13th warmest December 14 high (tied) of 139 since 1887, warmest since 2015"
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-14",
-    "high_f": 66,
-    "would_rank": {
-     "value_f": 66,
-     "warm_rank": 19,
-     "cool_rank": 121,
-     "years": 139,
-     "first_year": 1887,
-     "tied_years": [],
-     "standing": "warm",
-     "notable": true,
-     "since": 2015,
-     "record": false,
-     "phrase": "19th warmest December 14 high of 139 since 1887, warmest since 2015"
-    }
-   },
    {
     "period": "Tuesday",
     "date": "2026-12-15",
@@ -262,6 +244,31 @@
      "record": false,
      "phrase": "typical for December 20"
     }
+   },
+   {
+    "period": "Monday",
+    "date": "2026-12-21",
+    "high_f": 57,
+    "would_rank": {
+     "value_f": 57,
+     "warm_rank": 39,
+     "cool_rank": 96,
+     "years": 140,
+     "first_year": 1887,
+     "tied_years": [
+      1912,
+      1933,
+      1936,
+      1953,
+      2002,
+      2015
+     ],
+     "standing": "warm",
+     "notable": false,
+     "since": 2025,
+     "record": false,
+     "phrase": "typical for December 21"
+    }
    }
   ]
  },
@@ -269,15 +276,6 @@
   "issued_utc": "2026-12-14T18:16:21Z",
   "grid": "RAH/69,62",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-14T16:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 66,
-    "temp_c": 18.89,
-    "precip_chance_pct": 14,
-    "short_forecast": "Cloudy"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-14T18:00:00-05:00",
@@ -394,19 +392,21 @@
     "temp_c": 0.0,
     "precip_chance_pct": 15,
     "short_forecast": "Slight Chance Rain Showers"
+   },
+   {
+    "name": "Monday",
+    "start": "2026-12-21T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 57,
+    "temp_c": 13.89,
+    "precip_chance_pct": 5,
+    "short_forecast": "Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-14T18:16:21Z",
   "hours": [
-   {
-    "start": "2026-12-14T17:00:00-05:00",
-    "temp_f": 65,
-    "temp_c": 18.33,
-    "precip_chance_pct": 14,
-    "short_forecast": "Cloudy"
-   },
    {
     "start": "2026-12-14T18:00:00-05:00",
     "temp_f": 65,
@@ -733,6 +733,13 @@
     "start": "2026-12-16T16:00:00-05:00",
     "temp_f": 45,
     "temp_c": 7.22,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
+   },
+   {
+    "start": "2026-12-16T17:00:00-05:00",
+    "temp_f": 43,
+    "temp_c": 6.11,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    }

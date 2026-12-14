@@ -11,20 +11,20 @@
   "lon": -83.3308,
   "history": "Same site as the official Detroit record"
  },
- "as_of_utc": "2026-12-14T22:08:02Z",
+ "as_of_utc": "2026-12-14T23:07:59Z",
  "now": {
-  "time_utc": "2026-12-14T21:36:00Z",
-  "temp_c": 0.6,
-  "temp_f": 33.1,
-  "precision": "tenths of a degree",
-  "dewpoint_c": -0.6,
-  "humidity_pct": 91.67,
-  "wind_kmh": 22.32,
-  "description": "Light Snow and Fog/Mist"
+  "time_utc": "2026-12-14T22:55:00Z",
+  "temp_c": 1,
+  "temp_f": 33.8,
+  "precision": "nearest whole \u00b0C",
+  "dewpoint_c": -1,
+  "humidity_pct": 86.5,
+  "wind_kmh": 22.21,
+  "description": "Light Rain and Fog/Mist"
  },
  "today_so_far": {
   "date_local": "2026-12-14",
-  "readings": 29,
+  "readings": 31,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -84,28 +84,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-14",
-    "high_f": 39,
-    "would_rank": {
-     "value_f": 39,
-     "warm_rank": 50,
-     "cool_rank": 101,
-     "years": 153,
-     "first_year": 1874,
-     "tied_years": [
-      1880,
-      1901,
-      1982
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2023,
-     "record": false,
-     "phrase": "typical for December 14"
-    }
-   },
    {
     "period": "Tuesday",
     "date": "2026-12-15",
@@ -258,22 +236,38 @@
      "record": false,
      "phrase": "typical for December 20"
     }
+   },
+   {
+    "period": "Monday",
+    "date": "2026-12-21",
+    "high_f": 39,
+    "would_rank": {
+     "value_f": 39,
+     "warm_rank": 42,
+     "cool_rank": 106,
+     "years": 153,
+     "first_year": 1874,
+     "tied_years": [
+      1903,
+      1927,
+      1986,
+      2007,
+      2020,
+      2021
+     ],
+     "standing": "warm",
+     "notable": false,
+     "since": 2023,
+     "record": false,
+     "phrase": "typical for December 21"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-14T20:24:10Z",
+  "issued_utc": "2026-12-14T22:49:11Z",
   "grid": "DTX/57,28",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-14T17:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 39,
-    "temp_c": 3.89,
-    "precip_chance_pct": 83,
-    "short_forecast": "Light Rain"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-14T18:00:00-05:00",
@@ -390,19 +384,21 @@
     "temp_c": -2.22,
     "precip_chance_pct": 23,
     "short_forecast": "Slight Chance Rain And Snow then Mostly Cloudy"
+   },
+   {
+    "name": "Monday",
+    "start": "2026-12-21T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 39,
+    "temp_c": 3.89,
+    "precip_chance_pct": 2,
+    "short_forecast": "Partly Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-14T20:24:10Z",
   "hours": [
-   {
-    "start": "2026-12-14T17:00:00-05:00",
-    "temp_f": 36,
-    "temp_c": 2.22,
-    "precip_chance_pct": 83,
-    "short_forecast": "Light Rain"
-   },
    {
     "start": "2026-12-14T18:00:00-05:00",
     "temp_f": 36,
@@ -729,6 +725,13 @@
     "start": "2026-12-16T16:00:00-05:00",
     "temp_f": 31,
     "temp_c": -0.56,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
+   },
+   {
+    "start": "2026-12-16T17:00:00-05:00",
+    "temp_f": 29,
+    "temp_c": -1.67,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    }

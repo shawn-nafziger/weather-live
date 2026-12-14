@@ -11,20 +11,20 @@
   "lon": -77.3233,
   "history": "Same site as the official Richmond record"
  },
- "as_of_utc": "2026-12-14T22:08:02Z",
+ "as_of_utc": "2026-12-14T23:07:59Z",
  "now": {
-  "time_utc": "2026-12-14T21:30:00Z",
+  "time_utc": "2026-12-14T22:55:00Z",
   "temp_c": 17,
   "temp_f": 62.6,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 16,
-  "humidity_pct": 93.84,
-  "wind_kmh": 22.21,
+  "dewpoint_c": 17,
+  "humidity_pct": 100,
+  "wind_kmh": 24.08,
   "description": "Light Rain and Fog/Mist"
  },
  "today_so_far": {
   "date_local": "2026-12-14",
-  "readings": 26,
+  "readings": 28,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -99,28 +99,6 @@
    "phrase": "already the 16th warmest December 14 high of 130 since 1897, warmest since 2015"
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-14",
-    "high_f": 67,
-    "would_rank": {
-     "value_f": 67,
-     "warm_rank": 8,
-     "cool_rank": 120,
-     "years": 130,
-     "first_year": 1897,
-     "tied_years": [
-      1920,
-      1931,
-      1948
-     ],
-     "standing": "warm",
-     "notable": true,
-     "since": 2015,
-     "record": false,
-     "phrase": "8th warmest December 14 high (tied) of 130 since 1897, warmest since 2015"
-    }
-   },
    {
     "period": "Tuesday",
     "date": "2026-12-15",
@@ -253,6 +231,27 @@
      "record": false,
      "phrase": "typical for December 20"
     }
+   },
+   {
+    "period": "Monday",
+    "date": "2026-12-21",
+    "high_f": 56,
+    "would_rank": {
+     "value_f": 56,
+     "warm_rank": 30,
+     "cool_rank": 99,
+     "years": 130,
+     "first_year": 1897,
+     "tied_years": [
+      1984,
+      1987
+     ],
+     "standing": "warm",
+     "notable": false,
+     "since": 2018,
+     "record": false,
+     "phrase": "typical for December 21"
+    }
    }
   ]
  },
@@ -260,15 +259,6 @@
   "issued_utc": "2026-12-14T19:34:27Z",
   "grid": "AKQ/50,76",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-14T16:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 67,
-    "temp_c": 19.44,
-    "precip_chance_pct": 82,
-    "short_forecast": "Light Rain"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-14T18:00:00-05:00",
@@ -385,19 +375,21 @@
     "temp_c": 0.0,
     "precip_chance_pct": 15,
     "short_forecast": "Slight Chance Rain And Snow Showers"
+   },
+   {
+    "name": "Monday",
+    "start": "2026-12-21T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 56,
+    "temp_c": 13.33,
+    "precip_chance_pct": 3,
+    "short_forecast": "Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-14T19:34:27Z",
   "hours": [
-   {
-    "start": "2026-12-14T17:00:00-05:00",
-    "temp_f": 65,
-    "temp_c": 18.33,
-    "precip_chance_pct": 65,
-    "short_forecast": "Light Rain Likely"
-   },
    {
     "start": "2026-12-14T18:00:00-05:00",
     "temp_f": 64,
@@ -724,6 +716,13 @@
     "start": "2026-12-16T16:00:00-05:00",
     "temp_f": 45,
     "temp_c": 7.22,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
+   },
+   {
+    "start": "2026-12-16T17:00:00-05:00",
+    "temp_f": 44,
+    "temp_c": 6.67,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    }
