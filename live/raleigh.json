@@ -11,20 +11,20 @@
   "lon": -78.7819,
   "history": "Same site as the official Raleigh record"
  },
- "as_of_utc": "2026-12-14T11:08:01Z",
+ "as_of_utc": "2026-12-14T12:07:59Z",
  "now": {
-  "time_utc": "2026-12-14T10:10:00Z",
+  "time_utc": "2026-12-14T11:00:00Z",
   "temp_c": 14,
   "temp_f": 57.2,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 12,
-  "humidity_pct": 87.75,
-  "wind_kmh": 14.83,
-  "description": "Light Rain"
+  "dewpoint_c": 13,
+  "humidity_pct": 93.7,
+  "wind_kmh": 16.67,
+  "description": "Rain"
  },
  "today_so_far": {
   "date_local": "2026-12-14",
-  "readings": 3,
+  "readings": 4,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -46,51 +46,56 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-12",
-   "is_yesterday": false,
-   "high_f": 55,
-   "low_f": 28,
+   "date": "2026-12-13",
+   "is_yesterday": true,
+   "high_f": 60,
+   "low_f": 36,
    "high_rank": {
-    "value_f": 55,
-    "warm_rank": 56,
-    "cool_rank": 82,
-    "years": 140,
+    "value_f": 60,
+    "warm_rank": 43,
+    "cool_rank": 91,
+    "years": 139,
     "first_year": 1887,
     "tied_years": [
-     1943,
-     1952,
-     2002
+     1896,
+     1906,
+     1985,
+     2014,
+     2021,
+     2023
     ],
     "standing": "warm",
     "notable": false,
-    "since": 2021,
-    "record": false,
-    "phrase": "typical for December 12"
-   },
-   "low_rank": {
-    "value_f": 28,
-    "warm_rank": 98,
-    "cool_rank": 37,
-    "years": 140,
-    "first_year": 1887,
-    "tied_years": [
-     1903,
-     1912,
-     1975,
-     2003,
-     2006,
-     2019
-    ],
-    "standing": "cool",
-    "notable": false,
     "since": 2023,
     "record": false,
-    "phrase": "typical for December 12"
+    "phrase": "typical for December 13"
+   },
+   "low_rank": {
+    "value_f": 36,
+    "warm_rank": 56,
+    "cool_rank": 76,
+    "years": 139,
+    "first_year": 1887,
+    "tied_years": [
+     1902,
+     1929,
+     1938,
+     1968,
+     1970,
+     1980,
+     2009,
+     2019
+    ],
+    "standing": "warm",
+    "notable": false,
+    "since": 2020,
+    "record": false,
+    "phrase": "typical for December 13"
    }
   },
   "forecast_highs": [
    {
-    "period": "Monday",
+    "period": "Today",
     "date": "2026-12-14",
     "high_f": 65,
     "would_rank": {
@@ -248,21 +253,12 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-14T06:12:10Z",
+  "issued_utc": "2026-12-14T11:48:18Z",
   "grid": "RAH/69,62",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-14T04:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 56,
-    "temp_c": 13.33,
-    "precip_chance_pct": 58,
-    "short_forecast": "Light Rain Likely"
-   },
-   {
-    "name": "Monday",
-    "start": "2026-12-14T06:00:00-05:00",
+    "name": "Today",
+    "start": "2026-12-14T07:00:00-05:00",
     "is_daytime": true,
     "temp_f": 65,
     "temp_c": 18.33,
@@ -270,7 +266,7 @@
     "short_forecast": "Rain"
    },
    {
-    "name": "Monday Night",
+    "name": "Tonight",
     "start": "2026-12-14T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 60,
@@ -376,19 +372,21 @@
     "temp_c": 11.11,
     "precip_chance_pct": 15,
     "short_forecast": "Slight Chance Rain Showers then Mostly Sunny"
+   },
+   {
+    "name": "Sunday Night",
+    "start": "2026-12-20T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 33,
+    "temp_c": 0.56,
+    "precip_chance_pct": 10,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-14T06:12:10Z",
   "hours": [
-   {
-    "start": "2026-12-14T06:00:00-05:00",
-    "temp_f": 57,
-    "temp_c": 13.89,
-    "precip_chance_pct": 95,
-    "short_forecast": "Light Rain"
-   },
    {
     "start": "2026-12-14T07:00:00-05:00",
     "temp_f": 57,
@@ -717,6 +715,13 @@
     "temp_c": 2.78,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-16T06:00:00-05:00",
+    "temp_f": 36,
+    "temp_c": 2.22,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },

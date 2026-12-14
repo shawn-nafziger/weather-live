@@ -11,20 +11,20 @@
   "lon": -90.2508,
   "history": "Same site as the official New Orleans record"
  },
- "as_of_utc": "2026-12-14T11:08:01Z",
+ "as_of_utc": "2026-12-14T12:07:59Z",
  "now": {
-  "time_utc": "2026-12-14T09:55:00Z",
+  "time_utc": "2026-12-14T11:00:00Z",
   "temp_c": 18,
   "temp_f": 64.4,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 18,
   "humidity_pct": 100,
   "wind_kmh": 12.96,
-  "description": "Cloudy"
+  "description": "Mostly Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-14",
-  "readings": 4,
+  "readings": 5,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -41,45 +41,45 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-12",
-   "is_yesterday": false,
-   "high_f": 69,
-   "low_f": 47,
+   "date": "2026-12-13",
+   "is_yesterday": true,
+   "high_f": 70,
+   "low_f": 61,
    "high_rank": {
-    "value_f": 69,
-    "warm_rank": 29,
-    "cool_rank": 51,
+    "value_f": 70,
+    "warm_rank": 26,
+    "cool_rank": 55,
     "years": 81,
     "first_year": 1946,
     "tied_years": [
-     1967,
-     1976
+     1992
     ],
     "standing": "warm",
     "notable": false,
     "since": 2025,
     "record": false,
-    "phrase": "typical for December 12"
+    "phrase": "typical for December 13"
    },
    "low_rank": {
-    "value_f": 47,
-    "warm_rank": 35,
-    "cool_rank": 46,
+    "value_f": 61,
+    "warm_rank": 8,
+    "cool_rank": 72,
     "years": 81,
     "first_year": 1946,
     "tied_years": [
-     2017
+     1956,
+     1984
     ],
     "standing": "warm",
-    "notable": false,
+    "notable": true,
     "since": 2022,
     "record": false,
-    "phrase": "typical for December 12"
+    "phrase": "8th warmest December 13 low (tied) of 81 since 1946, warmest since 2022"
    }
   },
   "forecast_highs": [
    {
-    "period": "Monday",
+    "period": "Today",
     "date": "2026-12-14",
     "high_f": 68,
     "would_rank": {
@@ -236,16 +236,7 @@
   "grid": "LIX/61,90",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-14T01:00:00-06:00",
-    "is_daytime": false,
-    "temp_f": 64,
-    "temp_c": 17.78,
-    "precip_chance_pct": 17,
-    "short_forecast": "Patchy Fog"
-   },
-   {
-    "name": "Monday",
+    "name": "Today",
     "start": "2026-12-14T06:00:00-06:00",
     "is_daytime": true,
     "temp_f": 68,
@@ -254,7 +245,7 @@
     "short_forecast": "Patchy Fog then Mostly Cloudy"
    },
    {
-    "name": "Monday Night",
+    "name": "Tonight",
     "start": "2026-12-14T18:00:00-06:00",
     "is_daytime": false,
     "temp_f": 40,
@@ -360,19 +351,21 @@
     "temp_c": 15.0,
     "precip_chance_pct": 21,
     "short_forecast": "Slight Chance Rain Showers"
+   },
+   {
+    "name": "Sunday Night",
+    "start": "2026-12-20T18:00:00-06:00",
+    "is_daytime": false,
+    "temp_f": 48,
+    "temp_c": 8.89,
+    "precip_chance_pct": 15,
+    "short_forecast": "Slight Chance Rain Showers then Partly Cloudy"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-14T07:31:58Z",
   "hours": [
-   {
-    "start": "2026-12-14T05:00:00-06:00",
-    "temp_f": 65,
-    "temp_c": 18.33,
-    "precip_chance_pct": 6,
-    "short_forecast": "Patchy Fog"
-   },
    {
     "start": "2026-12-14T06:00:00-06:00",
     "temp_f": 65,
@@ -699,6 +692,13 @@
     "start": "2026-12-16T04:00:00-06:00",
     "temp_f": 39,
     "temp_c": 3.89,
+    "precip_chance_pct": 0,
+    "short_forecast": "Clear"
+   },
+   {
+    "start": "2026-12-16T05:00:00-06:00",
+    "temp_f": 38,
+    "temp_c": 3.33,
     "precip_chance_pct": 0,
     "short_forecast": "Clear"
    }

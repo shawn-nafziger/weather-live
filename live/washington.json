@@ -11,20 +11,20 @@
   "lon": -77.0342,
   "history": "Same site as the official Washington record"
  },
- "as_of_utc": "2026-12-14T11:08:01Z",
+ "as_of_utc": "2026-12-14T12:07:59Z",
  "now": {
-  "time_utc": "2026-12-14T10:10:00Z",
+  "time_utc": "2026-12-14T11:00:00Z",
   "temp_c": 9,
   "temp_f": 48.2,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 6,
-  "humidity_pct": 81.49,
-  "wind_kmh": 5.54,
-  "description": "Partly Cloudy"
+  "dewpoint_c": 7,
+  "humidity_pct": 87.29,
+  "wind_kmh": 9.25,
+  "description": "Light Rain"
  },
  "today_so_far": {
   "date_local": "2026-12-14",
-  "readings": 4,
+  "readings": 5,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -41,50 +41,49 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-12",
-   "is_yesterday": false,
-   "high_f": 52,
-   "low_f": 36,
+   "date": "2026-12-13",
+   "is_yesterday": true,
+   "high_f": 57,
+   "low_f": 40,
    "high_rank": {
-    "value_f": 52,
-    "warm_rank": 39,
-    "cool_rank": 114,
+    "value_f": 57,
+    "warm_rank": 37,
+    "cool_rank": 119,
     "years": 155,
     "first_year": 1872,
-    "tied_years": [
-     1891,
-     1975,
-     2000
-    ],
+    "tied_years": [],
     "standing": "warm",
     "notable": false,
     "since": 2020,
     "record": false,
-    "phrase": "typical for December 12"
+    "phrase": "typical for December 13"
    },
    "low_rank": {
-    "value_f": 36,
-    "warm_rank": 46,
-    "cool_rank": 105,
+    "value_f": 40,
+    "warm_rank": 25,
+    "cool_rank": 123,
     "years": 155,
     "first_year": 1872,
     "tied_years": [
      1877,
-     1897,
-     1942,
-     1986,
-     2014
+     1911,
+     1918,
+     1924,
+     1926,
+     1972,
+     1998,
+     2016
     ],
     "standing": "warm",
-    "notable": false,
-    "since": 2022,
+    "notable": true,
+    "since": 2020,
     "record": false,
-    "phrase": "typical for December 12"
+    "phrase": "25th warmest December 13 low (tied) of 155 since 1872, warmest since 2020"
    }
   },
   "forecast_highs": [
    {
-    "period": "Monday",
+    "period": "Today",
     "date": "2026-12-14",
     "high_f": 63,
     "would_rank": {
@@ -251,16 +250,7 @@
   "grid": "LWX/97,69",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-14T05:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 49,
-    "temp_c": 9.44,
-    "precip_chance_pct": 50,
-    "short_forecast": "Chance Light Rain"
-   },
-   {
-    "name": "Monday",
+    "name": "Today",
     "start": "2026-12-14T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 63,
@@ -269,7 +259,7 @@
     "short_forecast": "Rain"
    },
    {
-    "name": "Monday Night",
+    "name": "Tonight",
     "start": "2026-12-14T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 60,
@@ -375,19 +365,21 @@
     "temp_c": 10.0,
     "precip_chance_pct": 3,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "name": "Sunday Night",
+    "start": "2026-12-20T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 36,
+    "temp_c": 2.22,
+    "precip_chance_pct": 5,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-14T10:08:14Z",
   "hours": [
-   {
-    "start": "2026-12-14T06:00:00-05:00",
-    "temp_f": 52,
-    "temp_c": 11.11,
-    "precip_chance_pct": 58,
-    "short_forecast": "Light Rain Likely"
-   },
    {
     "start": "2026-12-14T07:00:00-05:00",
     "temp_f": 53,
@@ -716,6 +708,13 @@
     "temp_c": 5.0,
     "precip_chance_pct": 11,
     "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2026-12-16T06:00:00-05:00",
+    "temp_f": 40,
+    "temp_c": 4.44,
+    "precip_chance_pct": 11,
+    "short_forecast": "Partly Sunny"
    }
   ]
  },

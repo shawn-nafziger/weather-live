@@ -11,20 +11,20 @@
   "lon": -71.0106,
   "history": "Same site as the official Boston record"
  },
- "as_of_utc": "2026-12-14T11:08:01Z",
+ "as_of_utc": "2026-12-14T12:07:59Z",
  "now": {
-  "time_utc": "2026-12-14T10:10:00Z",
-  "temp_c": 7,
-  "temp_f": 44.6,
+  "time_utc": "2026-12-14T11:00:00Z",
+  "temp_c": 8,
+  "temp_f": 46.4,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 7,
-  "humidity_pct": 100,
-  "wind_kmh": 7.42,
-  "description": "Clear"
+  "humidity_pct": 93.4,
+  "wind_kmh": 0,
+  "description": "Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-14",
-  "readings": 3,
+  "readings": 4,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -46,52 +46,50 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-12",
-   "is_yesterday": false,
-   "high_f": 49,
-   "low_f": 37,
+   "date": "2026-12-13",
+   "is_yesterday": true,
+   "high_f": 51,
+   "low_f": 31,
    "high_rank": {
-    "value_f": 49,
-    "warm_rank": 26,
-    "cool_rank": 124,
+    "value_f": 51,
+    "warm_rank": 32,
+    "cool_rank": 122,
     "years": 155,
     "first_year": 1872,
     "tied_years": [
-     1894,
-     1952,
-     1964,
-     1974,
-     1991,
-     2011
+     1972,
+     2001
     ],
     "standing": "warm",
-    "notable": true,
-    "since": 2024,
-    "record": false,
-    "phrase": "26th warmest December 12 high (tied) of 155 since 1872, warmest since 2024"
-   },
-   "low_rank": {
-    "value_f": 37,
-    "warm_rank": 21,
-    "cool_rank": 131,
-    "years": 155,
-    "first_year": 1872,
-    "tied_years": [
-     1886,
-     1887,
-     1991,
-     1996
-    ],
-    "standing": "warm",
-    "notable": true,
+    "notable": false,
     "since": 2021,
     "record": false,
-    "phrase": "21st warmest December 12 low (tied) of 155 since 1872, warmest since 2021"
+    "phrase": "typical for December 13"
+   },
+   "low_rank": {
+    "value_f": 31,
+    "warm_rank": 54,
+    "cool_rank": 96,
+    "years": 155,
+    "first_year": 1872,
+    "tied_years": [
+     1877,
+     1938,
+     1946,
+     1959,
+     1961,
+     1978
+    ],
+    "standing": "warm",
+    "notable": false,
+    "since": 2023,
+    "record": false,
+    "phrase": "typical for December 13"
    }
   },
   "forecast_highs": [
    {
-    "period": "Monday",
+    "period": "Today",
     "date": "2026-12-14",
     "high_f": 62,
     "would_rank": {
@@ -253,20 +251,11 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-14T09:14:29Z",
+  "issued_utc": "2026-12-14T11:27:53Z",
   "grid": "BOX/73,101",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-14T04:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 43,
-    "temp_c": 6.11,
-    "precip_chance_pct": 1,
-    "short_forecast": "Cloudy"
-   },
-   {
-    "name": "Monday",
+    "name": "Today",
     "start": "2026-12-14T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 62,
@@ -275,7 +264,7 @@
     "short_forecast": "Cloudy then Chance Light Rain"
    },
    {
-    "name": "Monday Night",
+    "name": "Tonight",
     "start": "2026-12-14T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 57,
@@ -381,19 +370,21 @@
     "temp_c": 7.22,
     "precip_chance_pct": 6,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "name": "Sunday Night",
+    "start": "2026-12-20T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 38,
+    "temp_c": 3.33,
+    "precip_chance_pct": 18,
+    "short_forecast": "Partly Cloudy then Slight Chance Light Rain"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-14T09:14:29Z",
+  "issued_utc": "2026-12-14T11:27:53Z",
   "hours": [
-   {
-    "start": "2026-12-14T06:00:00-05:00",
-    "temp_f": 45,
-    "temp_c": 7.22,
-    "precip_chance_pct": 2,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-14T07:00:00-05:00",
     "temp_f": 47,
@@ -721,6 +712,13 @@
     "temp_f": 50,
     "temp_c": 10.0,
     "precip_chance_pct": 72,
+    "short_forecast": "Rain Showers Likely"
+   },
+   {
+    "start": "2026-12-16T06:00:00-05:00",
+    "temp_f": 49,
+    "temp_c": 9.44,
+    "precip_chance_pct": 60,
     "short_forecast": "Rain Showers Likely"
    }
   ]

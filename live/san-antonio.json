@@ -11,20 +11,20 @@
   "lon": -98.4636,
   "history": "Same site as the official San Antonio record"
  },
- "as_of_utc": "2026-12-14T11:08:01Z",
+ "as_of_utc": "2026-12-14T12:07:59Z",
  "now": {
-  "time_utc": "2026-12-14T09:55:00Z",
-  "temp_c": 6,
-  "temp_f": 42.8,
+  "time_utc": "2026-12-14T11:00:00Z",
+  "temp_c": 5,
+  "temp_f": 41.0,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 1,
-  "humidity_pct": 70.3,
-  "wind_kmh": 18.5,
-  "description": "Mostly Clear"
+  "humidity_pct": 75.35,
+  "wind_kmh": 16.67,
+  "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-14",
-  "readings": 3,
+  "readings": 4,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -46,56 +46,54 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-12",
-   "is_yesterday": false,
-   "high_f": 75,
-   "low_f": 49,
+   "date": "2026-12-13",
+   "is_yesterday": true,
+   "high_f": 63,
+   "low_f": 45,
    "high_rank": {
-    "value_f": 75,
-    "warm_rank": 20,
-    "cool_rank": 115,
+    "value_f": 63,
+    "warm_rank": 80,
+    "cool_rank": 57,
     "years": 142,
     "first_year": 1885,
     "tied_years": [
      1897,
-     1910,
-     1926,
-     1946,
-     1965,
-     2015,
-     2022,
-     2025
+     1902,
+     1918,
+     1944,
+     1954,
+     2003
     ],
-    "standing": "warm",
-    "notable": true,
-    "since": 2025,
+    "standing": "cool",
+    "notable": false,
+    "since": 2023,
     "record": false,
-    "phrase": "20th warmest December 12 high (tied) of 142 since 1885, warmest since 2025"
+    "phrase": "typical for December 13"
    },
    "low_rank": {
-    "value_f": 49,
-    "warm_rank": 38,
-    "cool_rank": 99,
+    "value_f": 45,
+    "warm_rank": 60,
+    "cool_rank": 77,
     "years": 142,
     "first_year": 1885,
     "tied_years": [
      1892,
-     1921,
-     1965,
-     1971,
-     1981,
-     1996
+     1902,
+     1935,
+     1940,
+     1941,
+     2007
     ],
     "standing": "warm",
     "notable": false,
     "since": 2025,
     "record": false,
-    "phrase": "typical for December 12"
+    "phrase": "typical for December 13"
    }
   },
   "forecast_highs": [
    {
-    "period": "Monday",
+    "period": "Today",
     "date": "2026-12-14",
     "high_f": 55,
     "would_rank": {
@@ -270,20 +268,11 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-14T10:32:21Z",
+  "issued_utc": "2026-12-14T11:42:20Z",
   "grid": "EWX/128,59",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-14T04:00:00-06:00",
-    "is_daytime": false,
-    "temp_f": 37,
-    "temp_c": 2.78,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
-   {
-    "name": "Monday",
+    "name": "Today",
     "start": "2026-12-14T06:00:00-06:00",
     "is_daytime": true,
     "temp_f": 55,
@@ -292,7 +281,7 @@
     "short_forecast": "Sunny"
    },
    {
-    "name": "Monday Night",
+    "name": "Tonight",
     "start": "2026-12-14T18:00:00-06:00",
     "is_daytime": false,
     "temp_f": 32,
@@ -398,37 +387,39 @@
     "temp_c": 18.33,
     "precip_chance_pct": 15,
     "short_forecast": "Slight Chance Rain Showers then Sunny"
+   },
+   {
+    "name": "Sunday Night",
+    "start": "2026-12-20T18:00:00-06:00",
+    "is_daytime": false,
+    "temp_f": 42,
+    "temp_c": 5.56,
+    "precip_chance_pct": 3,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-14T10:04:26Z",
+  "issued_utc": "2026-12-14T11:18:23Z",
   "hours": [
    {
-    "start": "2026-12-14T05:00:00-06:00",
-    "temp_f": 39,
-    "temp_c": 3.89,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
-   },
-   {
     "start": "2026-12-14T06:00:00-06:00",
-    "temp_f": 39,
-    "temp_c": 3.89,
+    "temp_f": 41,
+    "temp_c": 5.0,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    },
    {
     "start": "2026-12-14T07:00:00-06:00",
-    "temp_f": 38,
-    "temp_c": 3.33,
+    "temp_f": 40,
+    "temp_c": 4.44,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    },
    {
     "start": "2026-12-14T08:00:00-06:00",
-    "temp_f": 37,
-    "temp_c": 2.78,
+    "temp_f": 40,
+    "temp_c": 4.44,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    },
@@ -735,6 +726,13 @@
    },
    {
     "start": "2026-12-16T04:00:00-06:00",
+    "temp_f": 32,
+    "temp_c": 0.0,
+    "precip_chance_pct": 0,
+    "short_forecast": "Clear"
+   },
+   {
+    "start": "2026-12-16T05:00:00-06:00",
     "temp_f": 32,
     "temp_c": 0.0,
     "precip_chance_pct": 0,

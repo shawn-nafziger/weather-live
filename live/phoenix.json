@@ -11,38 +11,33 @@
   "lon": -112.0035,
   "history": "Same station as the official Phoenix record (Sky Harbor since 1933)"
  },
- "as_of_utc": "2026-12-14T11:08:01Z",
+ "as_of_utc": "2026-12-14T12:07:59Z",
  "now": {
-  "time_utc": "2026-12-14T10:10:00Z",
+  "time_utc": "2026-12-14T11:00:00Z",
   "temp_c": 7,
   "temp_f": 44.6,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -4,
-  "humidity_pct": 45.46,
-  "wind_kmh": 7.42,
+  "dewpoint_c": -5,
+  "humidity_pct": 42.16,
+  "wind_kmh": 0,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-14",
-  "readings": 1,
+  "readings": 2,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
   "high_c": 8.3,
   "high_f": 46.9,
   "high_time_utc": "2026-12-14T07:51:00Z",
-  "low_c": 8.3,
-  "low_f": 46.9,
-  "low_time_utc": "2026-12-14T07:51:00Z",
+  "low_c": 6.7,
+  "low_f": 44.1,
+  "low_time_utc": "2026-12-14T10:51:00Z",
   "peak_between_reports": {
    "at_least_f": 47.3,
    "about_f": 48.2,
    "time_utc": "2026-12-14T07:10:00Z"
-  },
-  "dip_between_reports": {
-   "at_most_f": 45.5,
-   "about_f": 44.6,
-   "time_utc": "2026-12-14T08:30:00Z"
   }
  },
  "record": {
@@ -51,48 +46,48 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-12",
-   "is_yesterday": false,
-   "high_f": 67,
-   "low_f": 47,
+   "date": "2026-12-13",
+   "is_yesterday": true,
+   "high_f": 61,
+   "low_f": 46,
    "high_rank": {
-    "value_f": 67,
-    "warm_rank": 60,
-    "cool_rank": 69,
+    "value_f": 61,
+    "warm_rank": 95,
+    "cool_rank": 31,
     "years": 132,
     "first_year": 1895,
     "tied_years": [
-     1919,
-     1964,
-     1986,
-     2006
+     1918,
+     1923,
+     1924,
+     1975,
+     1994,
+     2015,
+     2020
     ],
-    "standing": "warm",
+    "standing": "cool",
     "notable": false,
-    "since": 2025,
+    "since": 2022,
     "record": false,
-    "phrase": "typical for December 12"
+    "phrase": "typical for December 13"
    },
    "low_rank": {
-    "value_f": 47,
-    "warm_rank": 31,
-    "cool_rank": 95,
+    "value_f": 46,
+    "warm_rank": 29,
+    "cool_rank": 100,
     "years": 132,
     "first_year": 1895,
     "tied_years": [
      1926,
-     1939,
-     1980,
-     1987,
-     1994,
-     2019,
-     2020
+     1933,
+     1977,
+     2017
     ],
     "standing": "warm",
     "notable": false,
     "since": 2025,
     "record": false,
-    "phrase": "typical for December 12"
+    "phrase": "typical for December 13"
    }
   },
   "forecast_highs": [
@@ -282,12 +277,12 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-14T07:32:21Z",
+  "issued_utc": "2026-12-14T11:03:01Z",
   "grid": "PSR/161,57",
   "periods": [
    {
     "name": "Overnight",
-    "start": "2026-12-14T00:00:00-07:00",
+    "start": "2026-12-14T04:00:00-07:00",
     "is_daytime": false,
     "temp_f": 38,
     "temp_c": 3.33,
@@ -414,15 +409,8 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-14T07:32:21Z",
+  "issued_utc": "2026-12-14T11:03:01Z",
   "hours": [
-   {
-    "start": "2026-12-14T04:00:00-07:00",
-    "temp_f": 39,
-    "temp_c": 3.89,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
    {
     "start": "2026-12-14T05:00:00-07:00",
     "temp_f": 38,
@@ -749,6 +737,13 @@
     "start": "2026-12-16T03:00:00-07:00",
     "temp_f": 44,
     "temp_c": 6.67,
+    "precip_chance_pct": 0,
+    "short_forecast": "Clear"
+   },
+   {
+    "start": "2026-12-16T04:00:00-07:00",
+    "temp_f": 43,
+    "temp_c": 6.11,
     "precip_chance_pct": 0,
     "short_forecast": "Clear"
    }
