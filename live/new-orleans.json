@@ -11,20 +11,20 @@
   "lon": -90.2508,
   "history": "Same site as the official New Orleans record"
  },
- "as_of_utc": "2026-12-14T04:08:24Z",
+ "as_of_utc": "2026-12-14T05:07:55Z",
  "now": {
-  "time_utc": "2026-12-14T03:30:00Z",
+  "time_utc": "2026-12-14T04:45:00Z",
   "temp_c": 18,
   "temp_f": 64.4,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 17,
   "humidity_pct": 93.88,
-  "wind_kmh": null,
-  "description": "Light Rain"
+  "wind_kmh": 11.12,
+  "description": "Mostly Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-13",
-  "readings": 28,
+  "readings": 29,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -107,38 +107,42 @@
    {
     "period": "Tuesday",
     "date": "2026-12-15",
-    "high_f": 52,
+    "high_f": 53,
     "would_rank": {
-     "value_f": 52,
-     "warm_rank": 71,
+     "value_f": 53,
+     "warm_rank": 69,
      "cool_rank": 11,
      "years": 81,
      "first_year": 1946,
-     "tied_years": [],
+     "tied_years": [
+      1955,
+      1993
+     ],
      "standing": "cool",
      "notable": true,
      "since": 2025,
      "record": false,
-     "phrase": "11th coolest December 15 high of 81 since 1946, coolest since 2025"
+     "phrase": "11th coolest December 15 high (tied) of 81 since 1946, coolest since 2025"
     }
    },
    {
     "period": "Wednesday",
     "date": "2026-12-16",
-    "high_f": 55,
+    "high_f": 56,
     "would_rank": {
-     "value_f": 55,
-     "warm_rank": 63,
-     "cool_rank": 17,
+     "value_f": 56,
+     "warm_rank": 60,
+     "cool_rank": 19,
      "years": 81,
      "first_year": 1946,
      "tied_years": [
-      1947,
-      1950
+      1949,
+      1992,
+      2018
      ],
      "standing": "cool",
      "notable": false,
-     "since": 2007,
+     "since": 2018,
      "record": false,
      "phrase": "typical for December 16"
     }
@@ -146,17 +150,15 @@
    {
     "period": "Thursday",
     "date": "2026-12-17",
-    "high_f": 60,
+    "high_f": 61,
     "would_rank": {
-     "value_f": 60,
-     "warm_rank": 49,
-     "cool_rank": 30,
+     "value_f": 61,
+     "warm_rank": 48,
+     "cool_rank": 33,
      "years": 81,
      "first_year": 1946,
      "tied_years": [
-      1998,
-      2010,
-      2011
+      1955
      ],
      "standing": "cool",
      "notable": false,
@@ -188,19 +190,19 @@
    {
     "period": "Saturday",
     "date": "2026-12-19",
-    "high_f": 57,
+    "high_f": 55,
     "would_rank": {
-     "value_f": 57,
-     "warm_rank": 59,
-     "cool_rank": 22,
+     "value_f": 55,
+     "warm_rank": 63,
+     "cool_rank": 18,
      "years": 81,
      "first_year": 1946,
      "tied_years": [
-      2019
+      1946
      ],
      "standing": "cool",
      "notable": false,
-     "since": 2023,
+     "since": 2022,
      "record": false,
      "phrase": "typical for December 19"
     }
@@ -208,15 +210,19 @@
    {
     "period": "Sunday",
     "date": "2026-12-20",
-    "high_f": 58,
+    "high_f": 59,
     "would_rank": {
-     "value_f": 58,
-     "warm_rank": 57,
-     "cool_rank": 24,
+     "value_f": 59,
+     "warm_rank": 52,
+     "cool_rank": 25,
      "years": 81,
      "first_year": 1946,
      "tied_years": [
-      1950
+      1959,
+      1986,
+      1999,
+      2001,
+      2003
      ],
      "standing": "cool",
      "notable": false,
@@ -228,16 +234,16 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-14T00:01:08Z",
+  "issued_utc": "2026-12-14T03:31:45Z",
   "grid": "LIX/61,90",
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-13T18:00:00-06:00",
+    "start": "2026-12-13T21:00:00-06:00",
     "is_daytime": false,
     "temp_f": 64,
     "temp_c": 17.78,
-    "precip_chance_pct": 89,
+    "precip_chance_pct": 33,
     "short_forecast": "Patchy Fog"
    },
    {
@@ -246,24 +252,24 @@
     "is_daytime": true,
     "temp_f": 68,
     "temp_c": 20.0,
-    "precip_chance_pct": 15,
-    "short_forecast": "Areas Of Fog then Slight Chance Rain Showers"
+    "precip_chance_pct": 21,
+    "short_forecast": "Patchy Fog then Mostly Cloudy"
    },
    {
     "name": "Monday Night",
     "start": "2026-12-14T18:00:00-06:00",
     "is_daytime": false,
-    "temp_f": 39,
-    "temp_c": 3.89,
-    "precip_chance_pct": 0,
+    "temp_f": 40,
+    "temp_c": 4.44,
+    "precip_chance_pct": 1,
     "short_forecast": "Mostly Cloudy"
    },
    {
     "name": "Tuesday",
     "start": "2026-12-15T06:00:00-06:00",
     "is_daytime": true,
-    "temp_f": 52,
-    "temp_c": 11.11,
+    "temp_f": 53,
+    "temp_c": 11.67,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    },
@@ -271,8 +277,8 @@
     "name": "Tuesday Night",
     "start": "2026-12-15T18:00:00-06:00",
     "is_daytime": false,
-    "temp_f": 39,
-    "temp_c": 3.89,
+    "temp_f": 38,
+    "temp_c": 3.33,
     "precip_chance_pct": 0,
     "short_forecast": "Clear"
    },
@@ -280,8 +286,8 @@
     "name": "Wednesday",
     "start": "2026-12-16T06:00:00-06:00",
     "is_daytime": true,
-    "temp_f": 55,
-    "temp_c": 12.78,
+    "temp_f": 56,
+    "temp_c": 13.33,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    },
@@ -289,19 +295,19 @@
     "name": "Wednesday Night",
     "start": "2026-12-16T18:00:00-06:00",
     "is_daytime": false,
-    "temp_f": 45,
-    "temp_c": 7.22,
-    "precip_chance_pct": 1,
+    "temp_f": 44,
+    "temp_c": 6.67,
+    "precip_chance_pct": 2,
     "short_forecast": "Mostly Clear"
    },
    {
     "name": "Thursday",
     "start": "2026-12-17T06:00:00-06:00",
     "is_daytime": true,
-    "temp_f": 60,
-    "temp_c": 15.56,
-    "precip_chance_pct": 8,
-    "short_forecast": "Sunny"
+    "temp_f": 61,
+    "temp_c": 16.11,
+    "precip_chance_pct": 25,
+    "short_forecast": "Chance Rain Showers"
    },
    {
     "name": "Thursday Night",
@@ -309,7 +315,7 @@
     "is_daytime": false,
     "temp_f": 43,
     "temp_c": 6.11,
-    "precip_chance_pct": 4,
+    "precip_chance_pct": 3,
     "short_forecast": "Partly Cloudy"
    },
    {
@@ -325,50 +331,43 @@
     "name": "Friday Night",
     "start": "2026-12-18T18:00:00-06:00",
     "is_daytime": false,
-    "temp_f": 45,
-    "temp_c": 7.22,
-    "precip_chance_pct": 28,
-    "short_forecast": "Mostly Cloudy then Chance Rain Showers"
+    "temp_f": 42,
+    "temp_c": 5.56,
+    "precip_chance_pct": 11,
+    "short_forecast": "Mostly Cloudy"
    },
    {
     "name": "Saturday",
     "start": "2026-12-19T06:00:00-06:00",
     "is_daytime": true,
-    "temp_f": 57,
-    "temp_c": 13.89,
-    "precip_chance_pct": 27,
-    "short_forecast": "Chance Rain Showers"
+    "temp_f": 55,
+    "temp_c": 12.78,
+    "precip_chance_pct": 20,
+    "short_forecast": "Slight Chance Rain Showers"
    },
    {
     "name": "Saturday Night",
     "start": "2026-12-19T18:00:00-06:00",
     "is_daytime": false,
-    "temp_f": 44,
-    "temp_c": 6.67,
-    "precip_chance_pct": 20,
-    "short_forecast": "Mostly Cloudy then Slight Chance Rain Showers"
+    "temp_f": 42,
+    "temp_c": 5.56,
+    "precip_chance_pct": 24,
+    "short_forecast": "Slight Chance Rain Showers"
    },
    {
     "name": "Sunday",
     "start": "2026-12-20T06:00:00-06:00",
     "is_daytime": true,
-    "temp_f": 58,
-    "temp_c": 14.44,
-    "precip_chance_pct": 18,
-    "short_forecast": "Slight Chance Rain Showers then Mostly Sunny"
+    "temp_f": 59,
+    "temp_c": 15.0,
+    "precip_chance_pct": 21,
+    "short_forecast": "Slight Chance Rain Showers"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-14T03:31:45Z",
   "hours": [
-   {
-    "start": "2026-12-13T22:00:00-06:00",
-    "temp_f": 66,
-    "temp_c": 18.89,
-    "precip_chance_pct": 18,
-    "short_forecast": "Patchy Fog"
-   },
    {
     "start": "2026-12-13T23:00:00-06:00",
     "temp_f": 66,
@@ -695,6 +694,13 @@
     "start": "2026-12-15T21:00:00-06:00",
     "temp_f": 45,
     "temp_c": 7.22,
+    "precip_chance_pct": 0,
+    "short_forecast": "Clear"
+   },
+   {
+    "start": "2026-12-15T22:00:00-06:00",
+    "temp_f": 44,
+    "temp_c": 6.67,
     "precip_chance_pct": 0,
     "short_forecast": "Clear"
    }
