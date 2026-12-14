@@ -11,20 +11,20 @@
   "lon": -82.5403,
   "history": "Same site as the official Tampa record"
  },
- "as_of_utc": "2026-12-13T23:07:52Z",
+ "as_of_utc": "2026-12-14T00:05:18Z",
  "now": {
-  "time_utc": "2026-12-13T22:05:00Z",
-  "temp_c": 24,
-  "temp_f": 75.2,
+  "time_utc": "2026-12-13T23:50:00Z",
+  "temp_c": 23,
+  "temp_f": 73.4,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 18,
-  "humidity_pct": 69.16,
-  "wind_kmh": 20.38,
-  "description": "Mostly Cloudy"
+  "dewpoint_c": 19,
+  "humidity_pct": 78.21,
+  "wind_kmh": 11.12,
+  "description": "Light Rain"
  },
  "today_so_far": {
   "date_local": "2026-12-13",
-  "readings": 16,
+  "readings": 17,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -86,40 +86,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-13",
-    "high_f": 80,
-    "would_rank": {
-     "value_f": 80,
-     "warm_rank": 18,
-     "cool_rank": 105,
-     "years": 137,
-     "first_year": 1890,
-     "tied_years": [
-      1894,
-      1901,
-      1920,
-      1929,
-      1940,
-      1946,
-      1949,
-      1953,
-      1967,
-      1979,
-      1984,
-      1999,
-      2009,
-      2022,
-      2025
-     ],
-     "standing": "warm",
-     "notable": true,
-     "since": 2025,
-     "record": false,
-     "phrase": "18th warmest December 13 high (tied) of 137 since 1890, warmest since 2025"
-    }
-   },
    {
     "period": "Monday",
     "date": "2026-12-14",
@@ -259,6 +225,29 @@
      "record": false,
      "phrase": "23rd coolest December 19 high (tied) of 137 since 1890, coolest since 2023"
     }
+   },
+   {
+    "period": "Sunday",
+    "date": "2026-12-20",
+    "high_f": 66,
+    "would_rank": {
+     "value_f": 66,
+     "warm_rank": 103,
+     "cool_rank": 31,
+     "years": 137,
+     "first_year": 1890,
+     "tied_years": [
+      1912,
+      1913,
+      1919,
+      1985
+     ],
+     "standing": "cool",
+     "notable": false,
+     "since": 2010,
+     "record": false,
+     "phrase": "typical for December 20"
+    }
    }
   ]
  },
@@ -266,15 +255,6 @@
   "issued_utc": "2026-12-13T19:57:45Z",
   "grid": "TBW/68,98",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-13T15:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 80,
-    "temp_c": 26.67,
-    "precip_chance_pct": 19,
-    "short_forecast": "Isolated Rain Showers"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-13T18:00:00-05:00",
@@ -391,19 +371,21 @@
     "temp_c": 12.78,
     "precip_chance_pct": 26,
     "short_forecast": "Scattered Rain Showers"
+   },
+   {
+    "name": "Sunday",
+    "start": "2026-12-20T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 66,
+    "temp_c": 18.89,
+    "precip_chance_pct": 26,
+    "short_forecast": "Scattered Rain Showers"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-13T19:57:45Z",
   "hours": [
-   {
-    "start": "2026-12-13T18:00:00-05:00",
-    "temp_f": 75,
-    "temp_c": 23.89,
-    "precip_chance_pct": 30,
-    "short_forecast": "Scattered Rain Showers"
-   },
    {
     "start": "2026-12-13T19:00:00-05:00",
     "temp_f": 74,
@@ -730,6 +712,13 @@
     "start": "2026-12-15T17:00:00-05:00",
     "temp_f": 65,
     "temp_c": 18.33,
+    "precip_chance_pct": 69,
+    "short_forecast": "Chance Rain Showers"
+   },
+   {
+    "start": "2026-12-15T18:00:00-05:00",
+    "temp_f": 64,
+    "temp_c": 17.78,
     "precip_chance_pct": 69,
     "short_forecast": "Chance Rain Showers"
    }

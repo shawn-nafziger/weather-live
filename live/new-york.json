@@ -11,20 +11,20 @@
   "lon": -73.9667,
   "history": "Same site as the official New York record"
  },
- "as_of_utc": "2026-12-13T23:07:52Z",
+ "as_of_utc": "2026-12-14T00:05:18Z",
  "now": {
-  "time_utc": "2026-12-13T21:51:00Z",
+  "time_utc": "2026-12-13T22:51:00Z",
   "temp_c": 11.7,
   "temp_f": 53.1,
   "precision": "tenths of a degree",
   "dewpoint_c": 4.4,
   "humidity_pct": 60.89,
   "wind_kmh": null,
-  "description": "Clear"
+  "description": ""
  },
  "today_so_far": {
   "date_local": "2026-12-13",
-  "readings": 17,
+  "readings": 18,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -101,29 +101,6 @@
    "phrase": "already the 23rd warmest December 13 high (tied) of 157 since 1869, warmest since 2020"
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-13",
-    "high_f": 54,
-    "would_rank": {
-     "value_f": 54,
-     "warm_rank": 25,
-     "cool_rank": 129,
-     "years": 157,
-     "first_year": 1869,
-     "tied_years": [
-      1903,
-      1914,
-      1931,
-      2001
-     ],
-     "standing": "warm",
-     "notable": true,
-     "since": 2020,
-     "record": false,
-     "phrase": "25th warmest December 13 high (tied) of 157 since 1869, warmest since 2020"
-    }
-   },
    {
     "period": "Monday",
     "date": "2026-12-14",
@@ -260,25 +237,37 @@
      "record": false,
      "phrase": "32nd warmest December 19 high (tied) of 158 since 1869, warmest since 2025"
     }
+   },
+   {
+    "period": "Sunday",
+    "date": "2026-12-20",
+    "high_f": 48,
+    "would_rank": {
+     "value_f": 48,
+     "warm_rank": 29,
+     "cool_rank": 128,
+     "years": 158,
+     "first_year": 1869,
+     "tied_years": [
+      2001,
+      2011
+     ],
+     "standing": "warm",
+     "notable": true,
+     "since": 2017,
+     "record": false,
+     "phrase": "29th warmest December 20 high (tied) of 158 since 1869, warmest since 2017"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-13T18:08:45Z",
+  "issued_utc": "2026-12-13T23:47:38Z",
   "grid": "OKX/34,45",
   "periods": [
    {
-    "name": "This Afternoon",
-    "start": "2026-12-13T13:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 54,
-    "temp_c": 12.22,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Sunny"
-   },
-   {
     "name": "Tonight",
-    "start": "2026-12-13T18:00:00-05:00",
+    "start": "2026-12-13T19:00:00-05:00",
     "is_daytime": false,
     "temp_f": 48,
     "temp_c": 8.89,
@@ -291,7 +280,7 @@
     "is_daytime": true,
     "temp_f": 64,
     "temp_c": 17.78,
-    "precip_chance_pct": 98,
+    "precip_chance_pct": 86,
     "short_forecast": "Rain"
    },
    {
@@ -392,19 +381,21 @@
     "temp_c": 1.67,
     "precip_chance_pct": 3,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "name": "Sunday",
+    "start": "2026-12-20T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 48,
+    "temp_c": 8.89,
+    "precip_chance_pct": 5,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-13T18:08:45Z",
   "hours": [
-   {
-    "start": "2026-12-13T18:00:00-05:00",
-    "temp_f": 52,
-    "temp_c": 11.11,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-13T19:00:00-05:00",
     "temp_f": 51,
@@ -731,6 +722,13 @@
     "start": "2026-12-15T17:00:00-05:00",
     "temp_f": 62,
     "temp_c": 16.67,
+    "precip_chance_pct": 56,
+    "short_forecast": "Light Rain Likely"
+   },
+   {
+    "start": "2026-12-15T18:00:00-05:00",
+    "temp_f": 61,
+    "temp_c": 16.11,
     "precip_chance_pct": 56,
     "short_forecast": "Light Rain Likely"
    }

@@ -11,20 +11,20 @@
   "lon": -71.0106,
   "history": "Same site as the official Boston record"
  },
- "as_of_utc": "2026-12-13T23:07:52Z",
+ "as_of_utc": "2026-12-14T00:05:18Z",
  "now": {
-  "time_utc": "2026-12-13T22:15:00Z",
+  "time_utc": "2026-12-13T23:55:00Z",
   "temp_c": 8,
   "temp_f": 46.4,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 3,
-  "humidity_pct": 70.7,
+  "dewpoint_c": 4,
+  "humidity_pct": 75.86,
   "wind_kmh": 16.67,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-13",
-  "readings": 16,
+  "readings": 17,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -85,30 +85,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-13",
-    "high_f": 50,
-    "would_rank": {
-     "value_f": 50,
-     "warm_rank": 34,
-     "cool_rank": 117,
-     "years": 155,
-     "first_year": 1872,
-     "tied_years": [
-      1885,
-      1953,
-      1971,
-      1980,
-      1999
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2021,
-     "record": false,
-     "phrase": "typical for December 13"
-    }
-   },
    {
     "period": "Monday",
     "date": "2026-12-14",
@@ -237,6 +213,29 @@
      "record": false,
      "phrase": "typical for December 19"
     }
+   },
+   {
+    "period": "Sunday",
+    "date": "2026-12-20",
+    "high_f": 45,
+    "would_rank": {
+     "value_f": 45,
+     "warm_rank": 35,
+     "cool_rank": 117,
+     "years": 155,
+     "first_year": 1872,
+     "tied_years": [
+      1930,
+      1974,
+      1996,
+      2011
+     ],
+     "standing": "warm",
+     "notable": false,
+     "since": 2018,
+     "record": false,
+     "phrase": "typical for December 20"
+    }
    }
   ]
  },
@@ -244,15 +243,6 @@
   "issued_utc": "2026-12-13T21:13:14Z",
   "grid": "BOX/73,101",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-13T16:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 50,
-    "temp_c": 10.0,
-    "precip_chance_pct": 1,
-    "short_forecast": "Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-13T18:00:00-05:00",
@@ -369,19 +359,21 @@
     "temp_c": 1.11,
     "precip_chance_pct": 4,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "name": "Sunday",
+    "start": "2026-12-20T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 45,
+    "temp_c": 7.22,
+    "precip_chance_pct": 8,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-13T21:13:14Z",
   "hours": [
-   {
-    "start": "2026-12-13T18:00:00-05:00",
-    "temp_f": 48,
-    "temp_c": 8.89,
-    "precip_chance_pct": 1,
-    "short_forecast": "Partly Cloudy"
-   },
    {
     "start": "2026-12-13T19:00:00-05:00",
     "temp_f": 47,
@@ -709,6 +701,13 @@
     "temp_f": 63,
     "temp_c": 17.22,
     "precip_chance_pct": 18,
+    "short_forecast": "Slight Chance Light Rain"
+   },
+   {
+    "start": "2026-12-15T18:00:00-05:00",
+    "temp_f": 61,
+    "temp_c": 16.11,
+    "precip_chance_pct": 21,
     "short_forecast": "Slight Chance Light Rain"
    }
   ]
