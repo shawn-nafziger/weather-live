@@ -11,20 +11,20 @@
   "lon": -90.3736,
   "history": "Same site as the official St. Louis record"
  },
- "as_of_utc": "2026-12-15T00:07:51Z",
+ "as_of_utc": "2026-12-15T01:08:04Z",
  "now": {
-  "time_utc": "2026-12-14T23:20:00Z",
+  "time_utc": "2026-12-15T00:40:00Z",
   "temp_c": 0,
   "temp_f": 32.0,
-  "precision": "tenths of a degree",
-  "dewpoint_c": -0.6,
-  "humidity_pct": 95.73,
-  "wind_kmh": 7.56,
-  "description": "Light Snow and Fog/Mist"
+  "precision": "nearest whole \u00b0C",
+  "dewpoint_c": 0,
+  "humidity_pct": 100,
+  "wind_kmh": 5.54,
+  "description": "Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-14",
-  "readings": 59,
+  "readings": 62,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -81,30 +81,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-14",
-    "high_f": 35,
-    "would_rank": {
-     "value_f": 35,
-     "warm_rank": 107,
-     "cool_rank": 42,
-     "years": 153,
-     "first_year": 1874,
-     "tied_years": [
-      1900,
-      1907,
-      1934,
-      1944,
-      2013
-     ],
-     "standing": "cool",
-     "notable": false,
-     "since": 2025,
-     "record": false,
-     "phrase": "typical for December 14"
-    }
-   },
    {
     "period": "Tuesday",
     "date": "2026-12-15",
@@ -242,30 +218,42 @@
      "record": false,
      "phrase": "typical for December 20"
     }
+   },
+   {
+    "period": "Monday",
+    "date": "2026-12-21",
+    "high_f": 55,
+    "would_rank": {
+     "value_f": 55,
+     "warm_rank": 25,
+     "cool_rank": 127,
+     "years": 153,
+     "first_year": 1874,
+     "tied_years": [
+      1933,
+      1940
+     ],
+     "standing": "warm",
+     "notable": true,
+     "since": 2023,
+     "record": false,
+     "phrase": "25th warmest December 21 high (tied) of 153 since 1874, warmest since 2023"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-14T22:36:15Z",
+  "issued_utc": "2026-12-15T00:20:56Z",
   "grid": "LSX/89,80",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-14T17:00:00-06:00",
-    "is_daytime": true,
-    "temp_f": 35,
-    "temp_c": 1.67,
-    "precip_chance_pct": 28,
-    "short_forecast": "Chance Light Snow"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-14T18:00:00-06:00",
     "is_daytime": false,
     "temp_f": 23,
     "temp_c": -5.0,
-    "precip_chance_pct": 17,
-    "short_forecast": "Slight Chance Light Snow then Mostly Cloudy"
+    "precip_chance_pct": 26,
+    "short_forecast": "Chance Light Snow then Mostly Cloudy"
    },
    {
     "name": "Tuesday",
@@ -374,24 +362,26 @@
     "temp_c": -0.56,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "name": "Monday",
+    "start": "2026-12-21T06:00:00-06:00",
+    "is_daytime": true,
+    "temp_f": 55,
+    "temp_c": 12.78,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-14T22:36:15Z",
+  "issued_utc": "2026-12-15T00:20:56Z",
   "hours": [
-   {
-    "start": "2026-12-14T18:00:00-06:00",
-    "temp_f": 33,
-    "temp_c": 0.56,
-    "precip_chance_pct": 17,
-    "short_forecast": "Slight Chance Light Snow"
-   },
    {
     "start": "2026-12-14T19:00:00-06:00",
     "temp_f": 32,
     "temp_c": 0.0,
-    "precip_chance_pct": 7,
+    "precip_chance_pct": 8,
     "short_forecast": "Mostly Cloudy"
    },
    {
@@ -715,6 +705,13 @@
     "temp_c": 3.89,
     "precip_chance_pct": 1,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "start": "2026-12-16T18:00:00-06:00",
+    "temp_f": 37,
+    "temp_c": 2.78,
+    "precip_chance_pct": 21,
+    "short_forecast": "Slight Chance Light Rain"
    }
   ]
  },
