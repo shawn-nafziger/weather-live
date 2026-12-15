@@ -11,20 +11,20 @@
   "lon": -86.745,
   "history": "Same site as the official Birmingham record"
  },
- "as_of_utc": "2026-12-14T23:07:59Z",
+ "as_of_utc": "2026-12-15T00:07:51Z",
  "now": {
-  "time_utc": "2026-12-14T22:55:00Z",
+  "time_utc": "2026-12-14T23:50:00Z",
   "temp_c": 18,
   "temp_f": 64.4,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 15,
   "humidity_pct": 82.63,
-  "wind_kmh": null,
-  "description": "Partly Cloudy"
+  "wind_kmh": 14.83,
+  "description": "Mostly Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-14",
-  "readings": 24,
+  "readings": 27,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -96,26 +96,6 @@
    "phrase": "already the 12th warmest December 14 high (tied) of 132 since 1895, warmest since 2011"
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-14",
-    "high_f": 70,
-    "would_rank": {
-     "value_f": 70,
-     "warm_rank": 11,
-     "cool_rank": 121,
-     "years": 132,
-     "first_year": 1895,
-     "tied_years": [
-      1921
-     ],
-     "standing": "warm",
-     "notable": true,
-     "since": 2011,
-     "record": false,
-     "phrase": "11th warmest December 14 high (tied) of 132 since 1895, warmest since 2011"
-    }
-   },
    {
     "period": "Tuesday",
     "date": "2026-12-15",
@@ -251,22 +231,38 @@
      "record": false,
      "phrase": "typical for December 20"
     }
+   },
+   {
+    "period": "Monday",
+    "date": "2026-12-21",
+    "high_f": 59,
+    "would_rank": {
+     "value_f": 59,
+     "warm_rank": 44,
+     "cool_rank": 83,
+     "years": 132,
+     "first_year": 1895,
+     "tied_years": [
+      1907,
+      1953,
+      2008,
+      2016,
+      2017,
+      2025
+     ],
+     "standing": "warm",
+     "notable": false,
+     "since": 2025,
+     "record": false,
+     "phrase": "typical for December 21"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-14T18:26:24Z",
+  "issued_utc": "2026-12-14T23:07:34Z",
   "grid": "BMX/61,87",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-14T13:00:00-06:00",
-    "is_daytime": true,
-    "temp_f": 70,
-    "temp_c": 21.11,
-    "precip_chance_pct": 65,
-    "short_forecast": "Showers And Thunderstorms Likely"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-14T18:00:00-06:00",
@@ -383,19 +379,21 @@
     "temp_c": 0.0,
     "precip_chance_pct": 5,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "name": "Monday",
+    "start": "2026-12-21T06:00:00-06:00",
+    "is_daytime": true,
+    "temp_f": 59,
+    "temp_c": 15.0,
+    "precip_chance_pct": 3,
+    "short_forecast": "Sunny"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-14T18:26:24Z",
+  "issued_utc": "2026-12-14T23:07:34Z",
   "hours": [
-   {
-    "start": "2026-12-14T17:00:00-06:00",
-    "temp_f": 61,
-    "temp_c": 16.11,
-    "precip_chance_pct": 65,
-    "short_forecast": "Showers And Thunderstorms Likely"
-   },
    {
     "start": "2026-12-14T18:00:00-06:00",
     "temp_f": 60,
@@ -722,6 +720,13 @@
     "start": "2026-12-16T16:00:00-06:00",
     "temp_f": 47,
     "temp_c": 8.33,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
+   },
+   {
+    "start": "2026-12-16T17:00:00-06:00",
+    "temp_f": 44,
+    "temp_c": 6.67,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    }

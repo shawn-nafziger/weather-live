@@ -11,20 +11,20 @@
   "lon": -97.7605,
   "history": "Same site as the official Austin record"
  },
- "as_of_utc": "2026-12-14T23:07:59Z",
+ "as_of_utc": "2026-12-15T00:07:51Z",
  "now": {
-  "time_utc": "2026-12-14T21:51:00Z",
-  "temp_c": 11.7,
-  "temp_f": 53.1,
+  "time_utc": "2026-12-14T22:51:00Z",
+  "temp_c": 10.6,
+  "temp_f": 51.1,
   "precision": "tenths of a degree",
-  "dewpoint_c": -2.8,
-  "humidity_pct": 36.24,
+  "dewpoint_c": -3.3,
+  "humidity_pct": 37.56,
   "wind_kmh": 14.76,
-  "description": "Clear"
+  "description": ""
  },
  "today_so_far": {
   "date_local": "2026-12-14",
-  "readings": 14,
+  "readings": 15,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -87,30 +87,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-14",
-    "high_f": 54,
-    "would_rank": {
-     "value_f": 54,
-     "warm_rank": 91,
-     "cool_rank": 33,
-     "years": 128,
-     "first_year": 1897,
-     "tied_years": [
-      1903,
-      1917,
-      1923,
-      1962,
-      1979
-     ],
-     "standing": "cool",
-     "notable": false,
-     "since": 2020,
-     "record": false,
-     "phrase": "typical for December 14"
-    }
-   },
    {
     "period": "Tuesday",
     "date": "2026-12-15",
@@ -256,22 +232,34 @@
      "record": false,
      "phrase": "typical for December 20"
     }
+   },
+   {
+    "period": "Monday",
+    "date": "2026-12-21",
+    "high_f": 70,
+    "would_rank": {
+     "value_f": 70,
+     "warm_rank": 35,
+     "cool_rank": 93,
+     "years": 129,
+     "first_year": 1897,
+     "tied_years": [
+      1898,
+      1936
+     ],
+     "standing": "warm",
+     "notable": false,
+     "since": 2025,
+     "record": false,
+     "phrase": "typical for December 21"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-14T21:48:18Z",
+  "issued_utc": "2026-12-14T23:44:20Z",
   "grid": "EWX/155,93",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-14T16:00:00-06:00",
-    "is_daytime": true,
-    "temp_f": 54,
-    "temp_c": 12.22,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-14T18:00:00-06:00",
@@ -388,44 +376,46 @@
     "temp_c": 7.22,
     "precip_chance_pct": 3,
     "short_forecast": "Clear"
+   },
+   {
+    "name": "Monday",
+    "start": "2026-12-21T06:00:00-06:00",
+    "is_daytime": true,
+    "temp_f": 70,
+    "temp_c": 21.11,
+    "precip_chance_pct": 1,
+    "short_forecast": "Sunny"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-14T22:42:17Z",
+  "issued_utc": "2026-12-14T23:18:35Z",
   "hours": [
    {
-    "start": "2026-12-14T17:00:00-06:00",
-    "temp_f": 52,
-    "temp_c": 11.11,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
-   {
     "start": "2026-12-14T18:00:00-06:00",
-    "temp_f": 47,
-    "temp_c": 8.33,
+    "temp_f": 46,
+    "temp_c": 7.78,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
    },
    {
     "start": "2026-12-14T19:00:00-06:00",
-    "temp_f": 45,
-    "temp_c": 7.22,
+    "temp_f": 44,
+    "temp_c": 6.67,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
    },
    {
     "start": "2026-12-14T20:00:00-06:00",
-    "temp_f": 43,
-    "temp_c": 6.11,
+    "temp_f": 42,
+    "temp_c": 5.56,
     "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
+    "short_forecast": "Partly Cloudy"
    },
    {
     "start": "2026-12-14T21:00:00-06:00",
-    "temp_f": 42,
-    "temp_c": 5.56,
+    "temp_f": 41,
+    "temp_c": 5.0,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
    },
@@ -727,6 +717,13 @@
     "start": "2026-12-16T16:00:00-06:00",
     "temp_f": 63,
     "temp_c": 17.22,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
+   },
+   {
+    "start": "2026-12-16T17:00:00-06:00",
+    "temp_f": 61,
+    "temp_c": 16.11,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    }
