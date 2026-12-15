@@ -11,20 +11,20 @@
   "lon": -110.9564,
   "history": "Same site as the official Tucson record"
  },
- "as_of_utc": "2026-12-15T13:07:51Z",
+ "as_of_utc": "2026-12-15T14:07:56Z",
  "now": {
-  "time_utc": "2026-12-15T12:35:00Z",
-  "temp_c": 1,
-  "temp_f": 33.8,
+  "time_utc": "2026-12-15T13:40:00Z",
+  "temp_c": 2,
+  "temp_f": 35.6,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -5,
-  "humidity_pct": 64.25,
-  "wind_kmh": 0,
+  "dewpoint_c": -6,
+  "humidity_pct": 55.43,
+  "wind_kmh": 9.25,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-15",
-  "readings": 3,
+  "readings": 4,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -85,7 +85,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Tuesday",
+    "period": "Today",
     "date": "2026-12-15",
     "high_f": 65,
     "would_rank": {
@@ -252,16 +252,7 @@
   "grid": "TWC/91,45",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-15T00:00:00-07:00",
-    "is_daytime": false,
-    "temp_f": 33,
-    "temp_c": 0.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
-   {
-    "name": "Tuesday",
+    "name": "Today",
     "start": "2026-12-15T06:00:00-07:00",
     "is_daytime": true,
     "temp_f": 65,
@@ -270,7 +261,7 @@
     "short_forecast": "Sunny"
    },
    {
-    "name": "Tuesday Night",
+    "name": "Tonight",
     "start": "2026-12-15T18:00:00-07:00",
     "is_daytime": false,
     "temp_f": 32,
@@ -376,19 +367,21 @@
     "temp_c": 24.44,
     "precip_chance_pct": 7,
     "short_forecast": "Sunny"
+   },
+   {
+    "name": "Monday Night",
+    "start": "2026-12-21T18:00:00-07:00",
+    "is_daytime": false,
+    "temp_f": 42,
+    "temp_c": 5.56,
+    "precip_chance_pct": 21,
+    "short_forecast": "Slight Chance Rain Showers"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-15T06:32:32Z",
   "hours": [
-   {
-    "start": "2026-12-15T06:00:00-07:00",
-    "temp_f": 33,
-    "temp_c": 0.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "start": "2026-12-15T07:00:00-07:00",
     "temp_f": 33,
@@ -717,6 +710,13 @@
     "temp_c": 3.89,
     "precip_chance_pct": 0,
     "short_forecast": "Clear"
+   },
+   {
+    "start": "2026-12-17T06:00:00-07:00",
+    "temp_f": 39,
+    "temp_c": 3.89,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },

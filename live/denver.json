@@ -11,34 +11,29 @@
   "lon": -104.6562,
   "history": "Same site as the official Denver record"
  },
- "as_of_utc": "2026-12-15T13:07:51Z",
+ "as_of_utc": "2026-12-15T14:07:56Z",
  "now": {
-  "time_utc": "2026-12-15T12:35:00Z",
+  "time_utc": "2026-12-15T13:40:00Z",
   "temp_c": -4,
   "temp_f": 24.8,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -12,
-  "humidity_pct": 53.77,
-  "wind_kmh": 14.83,
-  "description": "Clear"
+  "dewpoint_c": -11,
+  "humidity_pct": 58.24,
+  "wind_kmh": 16.67,
+  "description": "Partly Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-15",
-  "readings": 2,
+  "readings": 3,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": -6.7,
-  "high_f": 19.9,
-  "high_time_utc": "2026-12-15T09:53:00Z",
+  "high_c": -2.8,
+  "high_f": 27.0,
+  "high_time_utc": "2026-12-15T12:53:00Z",
   "low_c": -7.2,
   "low_f": 19.0,
   "low_time_utc": "2026-12-15T10:53:00Z",
-  "peak_between_reports": {
-   "at_least_f": 25.7,
-   "about_f": 26.6,
-   "time_utc": "2026-12-15T11:55:00Z"
-  },
   "dip_between_reports": {
    "at_most_f": 18.5,
    "about_f": 17.6,
@@ -92,7 +87,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Tuesday",
+    "period": "Today",
     "date": "2026-12-15",
     "high_f": 51,
     "would_rank": {
@@ -266,16 +261,7 @@
   "grid": "BOU/75,66",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-15T00:00:00-07:00",
-    "is_daytime": false,
-    "temp_f": 21,
-    "temp_c": -6.11,
-    "precip_chance_pct": 1,
-    "short_forecast": "Partly Cloudy"
-   },
-   {
-    "name": "Tuesday",
+    "name": "Today",
     "start": "2026-12-15T06:00:00-07:00",
     "is_daytime": true,
     "temp_f": 51,
@@ -284,7 +270,7 @@
     "short_forecast": "Sunny"
    },
    {
-    "name": "Tuesday Night",
+    "name": "Tonight",
     "start": "2026-12-15T18:00:00-07:00",
     "is_daytime": false,
     "temp_f": 25,
@@ -390,19 +376,21 @@
     "temp_c": 16.67,
     "precip_chance_pct": 9,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "name": "Monday Night",
+    "start": "2026-12-21T18:00:00-07:00",
+    "is_daytime": false,
+    "temp_f": 27,
+    "temp_c": -2.78,
+    "precip_chance_pct": 52,
+    "short_forecast": "Chance Light Snow"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-15T06:46:00Z",
   "hours": [
-   {
-    "start": "2026-12-15T06:00:00-07:00",
-    "temp_f": 29,
-    "temp_c": -1.67,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Sunny"
-   },
    {
     "start": "2026-12-15T07:00:00-07:00",
     "temp_f": 29,
@@ -731,6 +719,13 @@
     "temp_c": -3.89,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-17T06:00:00-07:00",
+    "temp_f": 24,
+    "temp_c": -4.44,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },
