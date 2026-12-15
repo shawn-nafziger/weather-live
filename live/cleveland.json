@@ -11,20 +11,20 @@
   "lon": -81.8519,
   "history": "Same site as the official Cleveland record"
  },
- "as_of_utc": "2026-12-15T07:07:56Z",
+ "as_of_utc": "2026-12-15T08:08:04Z",
  "now": {
-  "time_utc": "2026-12-15T06:50:00Z",
-  "temp_c": 4,
-  "temp_f": 39.2,
+  "time_utc": "2026-12-15T07:50:00Z",
+  "temp_c": 3,
+  "temp_f": 37.4,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 3,
-  "humidity_pct": 93.2,
-  "wind_kmh": 7.42,
-  "description": "Light Drizzle and Fog/Mist"
+  "humidity_pct": 100,
+  "wind_kmh": null,
+  "description": "Light Rain and Fog/Mist"
  },
  "today_so_far": {
   "date_local": "2026-12-15",
-  "readings": 1,
+  "readings": 3,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -33,7 +33,12 @@
   "high_time_utc": "2026-12-15T06:08:00Z",
   "low_c": 3.9,
   "low_f": 39.0,
-  "low_time_utc": "2026-12-15T06:08:00Z"
+  "low_time_utc": "2026-12-15T06:08:00Z",
+  "dip_between_reports": {
+   "at_most_f": 38.3,
+   "about_f": 37.4,
+   "time_utc": "2026-12-15T07:50:00Z"
+  }
  },
  "record": {
   "series": "Cleveland area (ThreadEx; airport)",
@@ -205,19 +210,22 @@
    {
     "period": "Sunday",
     "date": "2026-12-20",
-    "high_f": 41,
+    "high_f": 40,
     "would_rank": {
-     "value_f": 41,
-     "warm_rank": 46,
-     "cool_rank": 103,
+     "value_f": 40,
+     "warm_rank": 51,
+     "cool_rank": 95,
      "years": 153,
      "first_year": 1872,
      "tied_years": [
-      1887,
-      1911,
-      1913,
-      1938,
-      1979
+      1903,
+      1926,
+      1932,
+      1952,
+      1953,
+      1968,
+      1971,
+      2017
      ],
      "standing": "warm",
      "notable": false,
@@ -229,18 +237,16 @@
    {
     "period": "Monday",
     "date": "2026-12-21",
-    "high_f": 42,
+    "high_f": 43,
     "would_rank": {
-     "value_f": 42,
-     "warm_rank": 40,
-     "cool_rank": 112,
+     "value_f": 43,
+     "warm_rank": 38,
+     "cool_rank": 116,
      "years": 155,
      "first_year": 1872,
      "tied_years": [
-      1937,
-      1987,
-      2003,
-      2007
+      1951,
+      2021
      ],
      "standing": "warm",
      "notable": false,
@@ -252,12 +258,12 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-15T05:46:41Z",
+  "issued_utc": "2026-12-15T06:31:45Z",
   "grid": "CLE/78,60",
   "periods": [
    {
     "name": "Overnight",
-    "start": "2026-12-15T01:00:00-05:00",
+    "start": "2026-12-15T02:00:00-05:00",
     "is_daytime": false,
     "temp_f": 33,
     "temp_c": 0.56,
@@ -331,8 +337,8 @@
     "name": "Friday Night",
     "start": "2026-12-18T18:00:00-05:00",
     "is_daytime": false,
-    "temp_f": 25,
-    "temp_c": -3.89,
+    "temp_f": 24,
+    "temp_c": -4.44,
     "precip_chance_pct": 25,
     "short_forecast": "Chance Light Snow"
    },
@@ -343,56 +349,49 @@
     "temp_f": 36,
     "temp_c": 2.22,
     "precip_chance_pct": 15,
-    "short_forecast": "Slight Chance Light Snow then Partly Sunny"
+    "short_forecast": "Slight Chance Light Snow"
    },
    {
     "name": "Saturday Night",
     "start": "2026-12-19T18:00:00-05:00",
     "is_daytime": false,
-    "temp_f": 27,
-    "temp_c": -2.78,
-    "precip_chance_pct": 16,
+    "temp_f": 24,
+    "temp_c": -4.44,
+    "precip_chance_pct": 20,
     "short_forecast": "Slight Chance Light Snow"
    },
    {
     "name": "Sunday",
     "start": "2026-12-20T06:00:00-05:00",
     "is_daytime": true,
-    "temp_f": 41,
-    "temp_c": 5.0,
-    "precip_chance_pct": 23,
-    "short_forecast": "Slight Chance Light Snow"
+    "temp_f": 40,
+    "temp_c": 4.44,
+    "precip_chance_pct": 41,
+    "short_forecast": "Chance Light Snow"
    },
    {
     "name": "Sunday Night",
     "start": "2026-12-20T18:00:00-05:00",
     "is_daytime": false,
-    "temp_f": 30,
-    "temp_c": -1.11,
-    "precip_chance_pct": 23,
-    "short_forecast": "Slight Chance Rain And Snow"
+    "temp_f": 28,
+    "temp_c": -2.22,
+    "precip_chance_pct": 41,
+    "short_forecast": "Chance Rain And Snow"
    },
    {
     "name": "Monday",
     "start": "2026-12-21T06:00:00-05:00",
     "is_daytime": true,
-    "temp_f": 42,
-    "temp_c": 5.56,
-    "precip_chance_pct": 7,
-    "short_forecast": "Partly Sunny"
+    "temp_f": 43,
+    "temp_c": 6.11,
+    "precip_chance_pct": 18,
+    "short_forecast": "Slight Chance Light Snow"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-15T05:46:41Z",
+  "issued_utc": "2026-12-15T06:31:45Z",
   "hours": [
-   {
-    "start": "2026-12-15T02:00:00-05:00",
-    "temp_f": 36,
-    "temp_c": 2.22,
-    "precip_chance_pct": 31,
-    "short_forecast": "Chance Light Rain"
-   },
    {
     "start": "2026-12-15T03:00:00-05:00",
     "temp_f": 35,
@@ -717,6 +716,13 @@
    },
    {
     "start": "2026-12-17T01:00:00-05:00",
+    "temp_f": 22,
+    "temp_c": -5.56,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-17T02:00:00-05:00",
     "temp_f": 22,
     "temp_c": -5.56,
     "precip_chance_pct": 0,

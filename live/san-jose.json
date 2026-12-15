@@ -11,34 +11,23 @@
   "lon": -121.9242,
   "history": "Same site as the official San Jose record"
  },
- "as_of_utc": "2026-12-15T07:07:56Z",
+ "as_of_utc": "2026-12-15T08:08:04Z",
  "now": {
-  "time_utc": "2026-12-15T06:50:00Z",
-  "temp_c": 8,
-  "temp_f": 46.4,
+  "time_utc": "2026-12-15T07:50:00Z",
+  "temp_c": 7,
+  "temp_f": 44.6,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 5,
-  "humidity_pct": 81.35,
-  "wind_kmh": 0,
-  "description": "Partly Cloudy"
+  "dewpoint_c": 4,
+  "humidity_pct": 81.22,
+  "wind_kmh": 7.42,
+  "description": "Mostly Cloudy"
  },
  "today_so_far": {
-  "date_local": "2026-12-14",
-  "readings": 17,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 18.9,
-  "high_f": 66.0,
-  "high_time_utc": "2026-12-14T22:53:00Z",
-  "low_c": 3.9,
-  "low_f": 39.0,
-  "low_time_utc": "2026-12-14T11:53:00Z",
-  "dip_between_reports": {
-   "at_most_f": 38.3,
-   "about_f": 37.4,
-   "time_utc": "2026-12-14T12:10:00Z"
-  }
+  "date_local": "2026-12-15",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "San Jose area (ThreadEx; airport)",
@@ -47,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-13",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 61,
    "low_f": 38,
    "high_rank": {
@@ -88,21 +77,6 @@
     "record": false,
     "phrase": "typical for December 13"
    }
-  },
-  "today_high_so_far": {
-   "value_f": 66,
-   "warm_rank": 9,
-   "cool_rank": 118,
-   "years": 127,
-   "first_year": 1893,
-   "tied_years": [
-    1981
-   ],
-   "standing": "warm",
-   "notable": true,
-   "since": 2017,
-   "record": false,
-   "phrase": "already the 9th warmest December 14 high (tied) of 127 since 1893, warmest since 2017"
   },
   "forecast_highs": [
    {
@@ -262,28 +236,26 @@
    {
     "period": "Monday",
     "date": "2026-12-21",
-    "high_f": 57,
+    "high_f": 55,
     "would_rank": {
-     "value_f": 57,
-     "warm_rank": 63,
-     "cool_rank": 54,
+     "value_f": 55,
+     "warm_rank": 84,
+     "cool_rank": 35,
      "years": 126,
      "first_year": 1893,
      "tied_years": [
-      1912,
-      1917,
-      1918,
-      1921,
-      1928,
-      1933,
-      1956,
-      1971,
-      1976,
-      2012
+      1914,
+      1925,
+      1941,
+      1943,
+      1949,
+      1988,
+      1992,
+      1997
      ],
      "standing": "cool",
      "notable": false,
-     "since": 2012,
+     "since": 2008,
      "record": false,
      "phrase": "typical for December 21"
     }
@@ -291,12 +263,12 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-15T05:21:08Z",
+  "issued_utc": "2026-12-15T06:37:27Z",
   "grid": "MTR/98,83",
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-14T22:00:00-08:00",
+    "start": "2026-12-14T23:00:00-08:00",
     "is_daytime": false,
     "temp_f": 43,
     "temp_c": 6.11,
@@ -334,10 +306,10 @@
     "name": "Wednesday Night",
     "start": "2026-12-16T18:00:00-08:00",
     "is_daytime": false,
-    "temp_f": 43,
-    "temp_c": 6.11,
+    "temp_f": 41,
+    "temp_c": 5.0,
     "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy then Patchy Fog"
+    "short_forecast": "Mostly Clear then Patchy Fog"
    },
    {
     "name": "Thursday",
@@ -355,7 +327,7 @@
     "temp_f": 40,
     "temp_c": 4.44,
     "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy then Areas Of Fog"
+    "short_forecast": "Mostly Clear then Areas Of Fog"
    },
    {
     "name": "Friday",
@@ -364,7 +336,7 @@
     "temp_f": 63,
     "temp_c": 17.22,
     "precip_chance_pct": 0,
-    "short_forecast": "Areas Of Fog then Mostly Sunny"
+    "short_forecast": "Areas Of Fog then Sunny"
    },
    {
     "name": "Friday Night",
@@ -388,8 +360,8 @@
     "name": "Saturday Night",
     "start": "2026-12-19T18:00:00-08:00",
     "is_daytime": false,
-    "temp_f": 42,
-    "temp_c": 5.56,
+    "temp_f": 44,
+    "temp_c": 6.67,
     "precip_chance_pct": 1,
     "short_forecast": "Areas Of Fog"
    },
@@ -399,52 +371,45 @@
     "is_daytime": true,
     "temp_f": 64,
     "temp_c": 17.78,
-    "precip_chance_pct": 53,
+    "precip_chance_pct": 36,
     "short_forecast": "Areas Of Fog then Chance Light Rain"
    },
    {
     "name": "Sunday Night",
     "start": "2026-12-20T18:00:00-08:00",
     "is_daytime": false,
-    "temp_f": 42,
-    "temp_c": 5.56,
-    "precip_chance_pct": 53,
+    "temp_f": 39,
+    "temp_c": 3.89,
+    "precip_chance_pct": 55,
     "short_forecast": "Chance Light Rain"
    },
    {
     "name": "Monday",
     "start": "2026-12-21T06:00:00-08:00",
     "is_daytime": true,
-    "temp_f": 57,
-    "temp_c": 13.89,
+    "temp_f": 55,
+    "temp_c": 12.78,
     "precip_chance_pct": 43,
     "short_forecast": "Chance Light Rain"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-15T05:21:08Z",
+  "issued_utc": "2026-12-15T06:37:27Z",
   "hours": [
-   {
-    "start": "2026-12-14T23:00:00-08:00",
-    "temp_f": 46,
-    "temp_c": 7.78,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
    {
     "start": "2026-12-15T00:00:00-08:00",
     "temp_f": 45,
     "temp_c": 7.22,
     "precip_chance_pct": 0,
-    "short_forecast": "Clear"
+    "short_forecast": "Mostly Clear"
    },
    {
     "start": "2026-12-15T01:00:00-08:00",
     "temp_f": 44,
     "temp_c": 6.67,
     "precip_chance_pct": 0,
-    "short_forecast": "Clear"
+    "short_forecast": "Mostly Clear"
    },
    {
     "start": "2026-12-15T02:00:00-08:00",
@@ -490,24 +455,24 @@
    },
    {
     "start": "2026-12-15T08:00:00-08:00",
-    "temp_f": 44,
-    "temp_c": 6.67,
+    "temp_f": 43,
+    "temp_c": 6.11,
     "precip_chance_pct": 0,
     "short_forecast": "Areas Of Fog"
    },
    {
     "start": "2026-12-15T09:00:00-08:00",
-    "temp_f": 48,
-    "temp_c": 8.89,
+    "temp_f": 51,
+    "temp_c": 10.56,
     "precip_chance_pct": 0,
     "short_forecast": "Patchy Fog"
    },
    {
     "start": "2026-12-15T10:00:00-08:00",
-    "temp_f": 54,
-    "temp_c": 12.22,
+    "temp_f": 55,
+    "temp_c": 12.78,
     "precip_chance_pct": 0,
-    "short_forecast": "Mostly Sunny"
+    "short_forecast": "Partly Sunny"
    },
    {
     "start": "2026-12-15T11:00:00-08:00",
@@ -518,17 +483,17 @@
    },
    {
     "start": "2026-12-15T12:00:00-08:00",
-    "temp_f": 60,
-    "temp_c": 15.56,
+    "temp_f": 62,
+    "temp_c": 16.67,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Sunny"
    },
    {
     "start": "2026-12-15T13:00:00-08:00",
-    "temp_f": 63,
-    "temp_c": 17.22,
+    "temp_f": 62,
+    "temp_c": 16.67,
     "precip_chance_pct": 0,
-    "short_forecast": "Mostly Sunny"
+    "short_forecast": "Sunny"
    },
    {
     "start": "2026-12-15T14:00:00-08:00",
@@ -581,8 +546,8 @@
    },
    {
     "start": "2026-12-15T21:00:00-08:00",
-    "temp_f": 45,
-    "temp_c": 7.22,
+    "temp_f": 46,
+    "temp_c": 7.78,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
    },
@@ -591,26 +556,26 @@
     "temp_f": 44,
     "temp_c": 6.67,
     "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
+    "short_forecast": "Mostly Clear"
    },
    {
     "start": "2026-12-15T23:00:00-08:00",
-    "temp_f": 43,
-    "temp_c": 6.11,
+    "temp_f": 42,
+    "temp_c": 5.56,
     "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
+    "short_forecast": "Mostly Clear"
    },
    {
     "start": "2026-12-16T00:00:00-08:00",
     "temp_f": 42,
     "temp_c": 5.56,
     "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
+    "short_forecast": "Partly Cloudy"
    },
    {
     "start": "2026-12-16T01:00:00-08:00",
-    "temp_f": 41,
-    "temp_c": 5.0,
+    "temp_f": 40,
+    "temp_c": 4.44,
     "precip_chance_pct": 0,
     "short_forecast": "Patchy Fog"
    },
@@ -623,8 +588,8 @@
    },
    {
     "start": "2026-12-16T03:00:00-08:00",
-    "temp_f": 39,
-    "temp_c": 3.89,
+    "temp_f": 38,
+    "temp_c": 3.33,
     "precip_chance_pct": 0,
     "short_forecast": "Patchy Fog"
    },
@@ -651,15 +616,15 @@
    },
    {
     "start": "2026-12-16T07:00:00-08:00",
-    "temp_f": 38,
-    "temp_c": 3.33,
+    "temp_f": 37,
+    "temp_c": 2.78,
     "precip_chance_pct": 0,
     "short_forecast": "Areas Of Fog"
    },
    {
     "start": "2026-12-16T08:00:00-08:00",
-    "temp_f": 41,
-    "temp_c": 5.0,
+    "temp_f": 38,
+    "temp_c": 3.33,
     "precip_chance_pct": 0,
     "short_forecast": "Patchy Fog"
    },
@@ -668,7 +633,7 @@
     "temp_f": 46,
     "temp_c": 7.78,
     "precip_chance_pct": 0,
-    "short_forecast": "Partly Sunny"
+    "short_forecast": "Mostly Sunny"
    },
    {
     "start": "2026-12-16T10:00:00-08:00",
@@ -700,8 +665,8 @@
    },
    {
     "start": "2026-12-16T14:00:00-08:00",
-    "temp_f": 62,
-    "temp_c": 16.67,
+    "temp_f": 61,
+    "temp_c": 16.11,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    },
@@ -728,36 +693,43 @@
    },
    {
     "start": "2026-12-16T18:00:00-08:00",
-    "temp_f": 53,
-    "temp_c": 11.67,
+    "temp_f": 49,
+    "temp_c": 9.44,
     "precip_chance_pct": 0,
     "short_forecast": "Partly Cloudy"
    },
    {
     "start": "2026-12-16T19:00:00-08:00",
-    "temp_f": 50,
-    "temp_c": 10.0,
+    "temp_f": 49,
+    "temp_c": 9.44,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
    },
    {
     "start": "2026-12-16T20:00:00-08:00",
-    "temp_f": 47,
-    "temp_c": 8.33,
+    "temp_f": 44,
+    "temp_c": 6.67,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
    },
    {
     "start": "2026-12-16T21:00:00-08:00",
-    "temp_f": 46,
-    "temp_c": 7.78,
+    "temp_f": 44,
+    "temp_c": 6.67,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
    },
    {
     "start": "2026-12-16T22:00:00-08:00",
-    "temp_f": 45,
-    "temp_c": 7.22,
+    "temp_f": 44,
+    "temp_c": 6.67,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-16T23:00:00-08:00",
+    "temp_f": 42,
+    "temp_c": 5.56,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
    }
