@@ -11,14 +11,14 @@
   "lon": -94.7306,
   "history": "Same site as the official Kansas City record"
  },
- "as_of_utc": "2026-12-15T09:07:55Z",
+ "as_of_utc": "2026-12-15T10:08:03Z",
  "now": {
-  "time_utc": "2026-12-15T07:53:00Z",
-  "temp_c": -3.9,
-  "temp_f": 25.0,
-  "precision": "tenths of a degree",
-  "dewpoint_c": -6.1,
-  "humidity_pct": 84.68,
+  "time_utc": "2026-12-15T08:53:00Z",
+  "temp_c": -4.4,
+  "temp_f": 24.1,
+  "precision": "nearest whole \u00b0C",
+  "dewpoint_c": -6.7,
+  "humidity_pct": 83.97,
   "wind_kmh": 9.36,
   "description": ""
  },
@@ -33,7 +33,12 @@
   "high_time_utc": "2026-12-15T06:53:00Z",
   "low_c": -3.9,
   "low_f": 25.0,
-  "low_time_utc": "2026-12-15T07:53:00Z"
+  "low_time_utc": "2026-12-15T07:53:00Z",
+  "dip_between_reports": {
+   "at_most_f": 25.0,
+   "about_f": 24.1,
+   "time_utc": "2026-12-15T08:53:00Z"
+  }
  },
  "record": {
   "series": "Kansas City area (ThreadEx; airport)",
@@ -246,12 +251,12 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-15T06:26:22Z",
+  "issued_utc": "2026-12-15T09:56:44Z",
   "grid": "EAX/38,60",
   "periods": [
    {
     "name": "Overnight",
-    "start": "2026-12-15T00:00:00-06:00",
+    "start": "2026-12-15T04:00:00-06:00",
     "is_daytime": false,
     "temp_f": 20,
     "temp_c": -6.67,
@@ -378,15 +383,8 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-15T06:26:22Z",
+  "issued_utc": "2026-12-15T09:56:44Z",
   "hours": [
-   {
-    "start": "2026-12-15T03:00:00-06:00",
-    "temp_f": 26,
-    "temp_c": -3.33,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
-   },
    {
     "start": "2026-12-15T04:00:00-06:00",
     "temp_f": 25,
@@ -715,6 +713,13 @@
     "temp_c": 0.56,
     "precip_chance_pct": 34,
     "short_forecast": "Chance Rain And Snow"
+   },
+   {
+    "start": "2026-12-17T03:00:00-06:00",
+    "temp_f": 33,
+    "temp_c": 0.56,
+    "precip_chance_pct": 34,
+    "short_forecast": "Chance Light Snow"
    }
   ]
  },
