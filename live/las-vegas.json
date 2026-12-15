@@ -11,20 +11,20 @@
   "lon": -115.1634,
   "history": "Same site as the official Las Vegas record"
  },
- "as_of_utc": "2026-12-15T01:08:04Z",
+ "as_of_utc": "2026-12-15T02:08:02Z",
  "now": {
-  "time_utc": "2026-12-15T00:40:00Z",
-  "temp_c": 13,
-  "temp_f": 55.4,
-  "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -4,
-  "humidity_pct": 30.43,
-  "wind_kmh": 5.54,
+  "time_utc": "2026-12-15T00:56:00Z",
+  "temp_c": 12.8,
+  "temp_f": 55.0,
+  "precision": "tenths of a degree",
+  "dewpoint_c": -3.9,
+  "humidity_pct": 31.06,
+  "wind_kmh": 0,
   "description": ""
  },
  "today_so_far": {
   "date_local": "2026-12-14",
-  "readings": 12,
+  "readings": 13,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -81,30 +81,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-14",
-    "high_f": 58,
-    "would_rank": {
-     "value_f": 58,
-     "warm_rank": 40,
-     "cool_rank": 46,
-     "years": 90,
-     "first_year": 1937,
-     "tied_years": [
-      1948,
-      1954,
-      1970,
-      1996,
-      2009
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2025,
-     "record": false,
-     "phrase": "typical for December 14"
-    }
-   },
    {
     "period": "Tuesday",
     "date": "2026-12-15",
@@ -234,6 +210,27 @@
      "record": false,
      "phrase": "10th warmest December 20 high (tied) of 90 since 1937, warmest since 2024"
     }
+   },
+   {
+    "period": "Monday",
+    "date": "2026-12-21",
+    "high_f": 65,
+    "would_rank": {
+     "value_f": 65,
+     "warm_rank": 10,
+     "cool_rank": 79,
+     "years": 90,
+     "first_year": 1937,
+     "tied_years": [
+      1999,
+      2013
+     ],
+     "standing": "warm",
+     "notable": true,
+     "since": 2025,
+     "record": false,
+     "phrase": "10th warmest December 21 high (tied) of 90 since 1937, warmest since 2025"
+    }
    }
   ]
  },
@@ -241,15 +238,6 @@
   "issued_utc": "2026-12-14T21:33:11Z",
   "grid": "VEF/121,94",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-14T14:00:00-08:00",
-    "is_daytime": true,
-    "temp_f": 58,
-    "temp_c": 14.44,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-14T18:00:00-08:00",
@@ -366,19 +354,21 @@
     "temp_c": 8.33,
     "precip_chance_pct": 1,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "name": "Monday",
+    "start": "2026-12-21T06:00:00-08:00",
+    "is_daytime": true,
+    "temp_f": 65,
+    "temp_c": 18.33,
+    "precip_chance_pct": 10,
+    "short_forecast": "Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-14T21:33:11Z",
   "hours": [
-   {
-    "start": "2026-12-14T17:00:00-08:00",
-    "temp_f": 55,
-    "temp_c": 12.78,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "start": "2026-12-14T18:00:00-08:00",
     "temp_f": 53,
@@ -705,6 +695,13 @@
     "start": "2026-12-16T16:00:00-08:00",
     "temp_f": 59,
     "temp_c": 15.0,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Sunny"
+   },
+   {
+    "start": "2026-12-16T17:00:00-08:00",
+    "temp_f": 57,
+    "temp_c": 13.89,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Sunny"
    }
