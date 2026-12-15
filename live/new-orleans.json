@@ -11,33 +11,38 @@
   "lon": -90.2508,
   "history": "Same site as the official New Orleans record"
  },
- "as_of_utc": "2026-12-15T11:21:00Z",
+ "as_of_utc": "2026-12-15T12:07:57Z",
  "now": {
-  "time_utc": "2026-12-15T10:50:00Z",
-  "temp_c": 7,
-  "temp_f": 44.6,
+  "time_utc": "2026-12-15T11:50:00Z",
+  "temp_c": 6,
+  "temp_f": 42.8,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 3,
-  "humidity_pct": 75.69,
-  "wind_kmh": null,
+  "dewpoint_c": 2,
+  "humidity_pct": 75.52,
+  "wind_kmh": 27.79,
   "description": "Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-15",
-  "readings": 3,
+  "readings": 4,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
   "high_c": 8.9,
   "high_f": 48.0,
   "high_time_utc": "2026-12-15T06:53:00Z",
-  "low_c": 7.2,
-  "low_f": 45.0,
-  "low_time_utc": "2026-12-15T09:53:00Z",
+  "low_c": 6.7,
+  "low_f": 44.1,
+  "low_time_utc": "2026-12-15T10:53:00Z",
   "peak_between_reports": {
    "at_least_f": 49.1,
    "about_f": 50.0,
    "time_utc": "2026-12-15T06:00:00Z"
+  },
+  "dip_between_reports": {
+   "at_most_f": 43.7,
+   "about_f": 42.8,
+   "time_utc": "2026-12-15T11:50:00Z"
   }
  },
  "record": {
@@ -46,40 +51,42 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-13",
-   "is_yesterday": false,
-   "high_f": 70,
-   "low_f": 61,
+   "date": "2026-12-14",
+   "is_yesterday": true,
+   "high_f": 69,
+   "low_f": 50,
    "high_rank": {
-    "value_f": 70,
+    "value_f": 69,
     "warm_rank": 26,
-    "cool_rank": 55,
+    "cool_rank": 54,
     "years": 81,
     "first_year": 1946,
     "tied_years": [
-     1992
+     1946,
+     1974
     ],
     "standing": "warm",
     "notable": false,
-    "since": 2025,
+    "since": 2024,
     "record": false,
-    "phrase": "typical for December 13"
+    "phrase": "typical for December 14"
    },
    "low_rank": {
-    "value_f": 61,
-    "warm_rank": 8,
-    "cool_rank": 72,
+    "value_f": 50,
+    "warm_rank": 30,
+    "cool_rank": 49,
     "years": 81,
     "first_year": 1946,
     "tied_years": [
-     1956,
-     1984
+     1991,
+     2005,
+     2019
     ],
     "standing": "warm",
-    "notable": true,
-    "since": 2022,
+    "notable": false,
+    "since": 2024,
     "record": false,
-    "phrase": "8th warmest December 13 low (tied) of 81 since 1946, warmest since 2022"
+    "phrase": "typical for December 14"
    }
   },
   "forecast_highs": [
@@ -369,13 +376,6 @@
  "hourly": {
   "issued_utc": "2026-12-15T07:37:33Z",
   "hours": [
-   {
-    "start": "2026-12-15T05:00:00-06:00",
-    "temp_f": 43,
-    "temp_c": 6.11,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-15T06:00:00-06:00",
     "temp_f": 42,
@@ -700,6 +700,13 @@
    },
    {
     "start": "2026-12-17T04:00:00-06:00",
+    "temp_f": 50,
+    "temp_c": 10.0,
+    "precip_chance_pct": 7,
+    "short_forecast": "Partly Cloudy"
+   },
+   {
+    "start": "2026-12-17T05:00:00-06:00",
     "temp_f": 50,
     "temp_c": 10.0,
     "precip_chance_pct": 7,

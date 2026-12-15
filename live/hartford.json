@@ -11,29 +11,29 @@
   "lon": -72.6825,
   "history": "Same site as the official Hartford record"
  },
- "as_of_utc": "2026-12-15T11:21:00Z",
+ "as_of_utc": "2026-12-15T12:07:57Z",
  "now": {
-  "time_utc": "2026-12-15T10:50:00Z",
+  "time_utc": "2026-12-15T11:50:00Z",
   "temp_c": 16,
   "temp_f": 60.8,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 15,
   "humidity_pct": 93.79,
-  "wind_kmh": 16.67,
-  "description": "Cloudy"
+  "wind_kmh": 14.83,
+  "description": "Light Drizzle and Fog/Mist"
  },
  "today_so_far": {
   "date_local": "2026-12-15",
-  "readings": 9,
+  "readings": 10,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
   "high_c": 16.7,
   "high_f": 62.1,
   "high_time_utc": "2026-12-15T05:51:00Z",
-  "low_c": 16.1,
-  "low_f": 61.0,
-  "low_time_utc": "2026-12-15T05:02:00Z"
+  "low_c": 15.6,
+  "low_f": 60.1,
+  "low_time_utc": "2026-12-15T10:51:00Z"
  },
  "record": {
   "series": "Hartford area (ThreadEx; Bradley airport)",
@@ -41,42 +41,38 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-13",
-   "is_yesterday": false,
-   "high_f": 54,
-   "low_f": 22,
+   "date": "2026-12-14",
+   "is_yesterday": true,
+   "high_f": 61,
+   "low_f": 35,
    "high_rank": {
-    "value_f": 54,
-    "warm_rank": 13,
-    "cool_rank": 109,
+    "value_f": 61,
+    "warm_rank": 1,
+    "cool_rank": 122,
+    "years": 122,
+    "first_year": 1905,
+    "tied_years": [],
+    "standing": "warm",
+    "notable": true,
+    "since": null,
+    "record": true,
+    "phrase": "the warmest December 14 high on record (122 years since 1905)"
+   },
+   "low_rank": {
+    "value_f": 35,
+    "warm_rank": 15,
+    "cool_rank": 106,
     "years": 122,
     "first_year": 1905,
     "tied_years": [
-     2021
+     1918,
+     1965
     ],
     "standing": "warm",
     "notable": true,
-    "since": 2021,
+    "since": 2019,
     "record": false,
-    "phrase": "13th warmest December 13 high (tied) of 122 since 1905, warmest since 2021"
-   },
-   "low_rank": {
-    "value_f": 22,
-    "warm_rank": 73,
-    "cool_rank": 46,
-    "years": 122,
-    "first_year": 1905,
-    "tied_years": [
-     1909,
-     1939,
-     2007,
-     2012
-    ],
-    "standing": "cool",
-    "notable": false,
-    "since": 2025,
-    "record": false,
-    "phrase": "typical for December 13"
+    "phrase": "15th warmest December 14 low (tied) of 122 since 1905, warmest since 2019"
    }
   },
   "today_high_so_far": {
@@ -97,7 +93,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Tuesday",
+    "period": "Today",
     "date": "2026-12-15",
     "high_f": 66,
     "would_rank": {
@@ -252,16 +248,7 @@
   "grid": "BOX/20,72",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-15T05:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 56,
-    "temp_c": 13.33,
-    "precip_chance_pct": 13,
-    "short_forecast": "Patchy Fog"
-   },
-   {
-    "name": "Tuesday",
+    "name": "Today",
     "start": "2026-12-15T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 66,
@@ -270,7 +257,7 @@
     "short_forecast": "Light Rain Likely"
    },
    {
-    "name": "Tuesday Night",
+    "name": "Tonight",
     "start": "2026-12-15T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 44,
@@ -376,19 +363,21 @@
     "temp_c": 8.33,
     "precip_chance_pct": 17,
     "short_forecast": "Slight Chance Rain And Snow then Mostly Sunny"
+   },
+   {
+    "name": "Monday Night",
+    "start": "2026-12-21T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 29,
+    "temp_c": -1.67,
+    "precip_chance_pct": 2,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-15T09:14:23Z",
   "hours": [
-   {
-    "start": "2026-12-15T06:00:00-05:00",
-    "temp_f": 58,
-    "temp_c": 14.44,
-    "precip_chance_pct": 7,
-    "short_forecast": "Patchy Fog"
-   },
    {
     "start": "2026-12-15T07:00:00-05:00",
     "temp_f": 57,
@@ -717,6 +706,13 @@
     "temp_c": -1.11,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-17T06:00:00-05:00",
+    "temp_f": 29,
+    "temp_c": -1.67,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },

@@ -11,16 +11,16 @@
   "lon": -82.5403,
   "history": "Same site as the official Tampa record"
  },
- "as_of_utc": "2026-12-15T11:21:00Z",
+ "as_of_utc": "2026-12-15T12:07:57Z",
  "now": {
-  "time_utc": "2026-12-15T10:53:00Z",
-  "temp_c": 19.4,
-  "temp_f": 66.9,
-  "precision": "tenths of a degree",
-  "dewpoint_c": 18.3,
-  "humidity_pct": 93.36,
-  "wind_kmh": 12.96,
-  "description": "Cloudy"
+  "time_utc": "2026-12-15T11:50:00Z",
+  "temp_c": 19,
+  "temp_f": 66.2,
+  "precision": "nearest whole \u00b0C",
+  "dewpoint_c": 18,
+  "humidity_pct": 93.93,
+  "wind_kmh": 7.42,
+  "description": "Light Rain"
  },
  "today_so_far": {
   "date_local": "2026-12-15",
@@ -41,51 +41,53 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-13",
-   "is_yesterday": false,
-   "high_f": 77,
-   "low_f": 63,
+   "date": "2026-12-14",
+   "is_yesterday": true,
+   "high_f": 79,
+   "low_f": 66,
    "high_rank": {
-    "value_f": 77,
-    "warm_rank": 48,
-    "cool_rank": 83,
+    "value_f": 79,
+    "warm_rank": 24,
+    "cool_rank": 106,
     "years": 137,
     "first_year": 1890,
     "tied_years": [
-     1891,
-     1893,
+     1901,
+     1911,
+     1922,
      1963,
+     1975,
      1987,
-     1995,
-     1998,
-     2018
+     2009,
+     2011
     ],
     "standing": "warm",
-    "notable": false,
+    "notable": true,
     "since": 2025,
     "record": false,
-    "phrase": "typical for December 13"
+    "phrase": "24th warmest December 14 high (tied) of 137 since 1890, warmest since 2025"
    },
    "low_rank": {
-    "value_f": 63,
-    "warm_rank": 31,
-    "cool_rank": 105,
+    "value_f": 66,
+    "warm_rank": 13,
+    "cool_rank": 122,
     "years": 137,
     "first_year": 1890,
     "tied_years": [
-     1923,
-     1940
+     1918,
+     1961,
+     2022
     ],
     "standing": "warm",
-    "notable": false,
-    "since": 2021,
+    "notable": true,
+    "since": 2022,
     "record": false,
-    "phrase": "typical for December 13"
+    "phrase": "13th warmest December 14 low (tied) of 137 since 1890, warmest since 2022"
    }
   },
   "forecast_highs": [
    {
-    "period": "Tuesday",
+    "period": "Today",
     "date": "2026-12-15",
     "high_f": 72,
     "would_rank": {
@@ -249,16 +251,7 @@
   "grid": "TBW/68,98",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-15T03:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 68,
-    "temp_c": 20.0,
-    "precip_chance_pct": 81,
-    "short_forecast": "Showers And Thunderstorms"
-   },
-   {
-    "name": "Tuesday",
+    "name": "Today",
     "start": "2026-12-15T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 72,
@@ -267,7 +260,7 @@
     "short_forecast": "Widespread Showers And Thunderstorms"
    },
    {
-    "name": "Tuesday Night",
+    "name": "Tonight",
     "start": "2026-12-15T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 45,
@@ -373,19 +366,21 @@
     "temp_c": 18.33,
     "precip_chance_pct": 12,
     "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "name": "Monday Night",
+    "start": "2026-12-21T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 54,
+    "temp_c": 12.22,
+    "precip_chance_pct": 6,
+    "short_forecast": "Mostly Cloudy"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-15T08:12:04Z",
   "hours": [
-   {
-    "start": "2026-12-15T06:00:00-05:00",
-    "temp_f": 69,
-    "temp_c": 20.56,
-    "precip_chance_pct": 50,
-    "short_forecast": "Scattered Rain Showers"
-   },
    {
     "start": "2026-12-15T07:00:00-05:00",
     "temp_f": 69,
@@ -714,6 +709,13 @@
     "temp_c": 8.33,
     "precip_chance_pct": 1,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "start": "2026-12-17T06:00:00-05:00",
+    "temp_f": 47,
+    "temp_c": 8.33,
+    "precip_chance_pct": 1,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },
