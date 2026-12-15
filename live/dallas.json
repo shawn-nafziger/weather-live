@@ -11,15 +11,15 @@
   "lon": -97.022,
   "history": "Same site as the official Dallas record"
  },
- "as_of_utc": "2026-12-15T12:07:57Z",
+ "as_of_utc": "2026-12-15T13:07:51Z",
  "now": {
-  "time_utc": "2026-12-15T11:50:00Z",
-  "temp_c": 2,
-  "temp_f": 35.6,
+  "time_utc": "2026-12-15T12:35:00Z",
+  "temp_c": 0,
+  "temp_f": 32.0,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": -5,
-  "humidity_pct": 59.81,
-  "wind_kmh": 16.67,
+  "humidity_pct": 69.06,
+  "wind_kmh": 7.42,
   "description": "Clear"
  },
  "today_so_far": {
@@ -38,6 +38,11 @@
    "at_least_f": 40.1,
    "about_f": 41.0,
    "time_utc": "2026-12-15T06:00:00Z"
+  },
+  "dip_between_reports": {
+   "at_most_f": 32.9,
+   "about_f": 32.0,
+   "time_utc": "2026-12-15T12:35:00Z"
   }
  },
  "record": {
@@ -88,7 +93,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Tuesday",
+    "period": "Today",
     "date": "2026-12-15",
     "high_f": 57,
     "would_rank": {
@@ -254,16 +259,7 @@
   "grid": "FWD/81,109",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-15T05:00:00-06:00",
-    "is_daytime": false,
-    "temp_f": 34,
-    "temp_c": 1.11,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
-   {
-    "name": "Tuesday",
+    "name": "Today",
     "start": "2026-12-15T06:00:00-06:00",
     "is_daytime": true,
     "temp_f": 57,
@@ -272,7 +268,7 @@
     "short_forecast": "Sunny"
    },
    {
-    "name": "Tuesday Night",
+    "name": "Tonight",
     "start": "2026-12-15T18:00:00-06:00",
     "is_daytime": false,
     "temp_f": 41,
@@ -378,19 +374,21 @@
     "temp_c": 20.56,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
+   },
+   {
+    "name": "Monday Night",
+    "start": "2026-12-21T18:00:00-06:00",
+    "is_daytime": false,
+    "temp_f": 54,
+    "temp_c": 12.22,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-15T11:06:52Z",
   "hours": [
-   {
-    "start": "2026-12-15T06:00:00-06:00",
-    "temp_f": 34,
-    "temp_c": 1.11,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "start": "2026-12-15T07:00:00-06:00",
     "temp_f": 34,
@@ -719,6 +717,13 @@
     "temp_c": 4.44,
     "precip_chance_pct": 0,
     "short_forecast": "Clear"
+   },
+   {
+    "start": "2026-12-17T06:00:00-06:00",
+    "temp_f": 39,
+    "temp_c": 3.89,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },
