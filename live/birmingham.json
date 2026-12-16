@@ -11,20 +11,20 @@
   "lon": -86.745,
   "history": "Same site as the official Birmingham record"
  },
- "as_of_utc": "2026-12-16T03:07:49Z",
+ "as_of_utc": "2026-12-16T04:08:01Z",
  "now": {
-  "time_utc": "2026-12-16T02:35:00Z",
+  "time_utc": "2026-12-16T03:40:00Z",
   "temp_c": 4,
   "temp_f": 39.2,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -3,
-  "humidity_pct": 60.31,
-  "wind_kmh": 12.96,
-  "description": "Partly Cloudy"
+  "dewpoint_c": -2,
+  "humidity_pct": 64.95,
+  "wind_kmh": 14.83,
+  "description": "Mostly Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-15",
-  "readings": 21,
+  "readings": 22,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -111,21 +111,26 @@
    {
     "period": "Thursday",
     "date": "2026-12-17",
-    "high_f": 51,
+    "high_f": 55,
     "would_rank": {
-     "value_f": 51,
-     "warm_rank": 88,
-     "cool_rank": 42,
+     "value_f": 55,
+     "warm_rank": 65,
+     "cool_rank": 60,
      "years": 132,
      "first_year": 1895,
      "tied_years": [
-      1911,
-      1938,
-      1998
+      1899,
+      1916,
+      1931,
+      1968,
+      1969,
+      1983,
+      1985,
+      2023
      ],
      "standing": "cool",
      "notable": false,
-     "since": 2022,
+     "since": 2023,
      "record": false,
      "phrase": "typical for December 17"
     }
@@ -159,22 +164,24 @@
    {
     "period": "Saturday",
     "date": "2026-12-19",
-    "high_f": 49,
+    "high_f": 51,
     "would_rank": {
-     "value_f": 49,
-     "warm_rank": 95,
-     "cool_rank": 33,
+     "value_f": 51,
+     "warm_rank": 83,
+     "cool_rank": 43,
      "years": 131,
      "first_year": 1895,
      "tied_years": [
-      1911,
-      1915,
-      1918,
-      1922
+      1936,
+      1940,
+      1944,
+      1951,
+      1991,
+      2010
      ],
      "standing": "cool",
      "notable": false,
-     "since": 2022,
+     "since": 2023,
      "record": false,
      "phrase": "typical for December 19"
     }
@@ -256,17 +263,17 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-15T23:06:44Z",
+  "issued_utc": "2026-12-16T03:36:34Z",
   "grid": "BMX/61,87",
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-15T21:00:00-06:00",
+    "start": "2026-12-15T22:00:00-06:00",
     "is_daytime": false,
-    "temp_f": 27,
-    "temp_c": -2.78,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
+    "temp_f": 26,
+    "temp_c": -3.33,
+    "precip_chance_pct": 1,
+    "short_forecast": "Clear"
    },
    {
     "name": "Wednesday",
@@ -281,26 +288,26 @@
     "name": "Wednesday Night",
     "start": "2026-12-16T18:00:00-06:00",
     "is_daytime": false,
-    "temp_f": 36,
-    "temp_c": 2.22,
-    "precip_chance_pct": 0,
+    "temp_f": 35,
+    "temp_c": 1.67,
+    "precip_chance_pct": 1,
     "short_forecast": "Mostly Clear"
    },
    {
     "name": "Thursday",
     "start": "2026-12-17T06:00:00-06:00",
     "is_daytime": true,
-    "temp_f": 51,
-    "temp_c": 10.56,
-    "precip_chance_pct": 21,
+    "temp_f": 55,
+    "temp_c": 12.78,
+    "precip_chance_pct": 24,
     "short_forecast": "Slight Chance Light Rain then Mostly Sunny"
    },
    {
     "name": "Thursday Night",
     "start": "2026-12-17T18:00:00-06:00",
     "is_daytime": false,
-    "temp_f": 32,
-    "temp_c": 0.0,
+    "temp_f": 31,
+    "temp_c": -0.56,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
    },
@@ -317,19 +324,19 @@
     "name": "Friday Night",
     "start": "2026-12-18T18:00:00-06:00",
     "is_daytime": false,
-    "temp_f": 29,
-    "temp_c": -1.67,
-    "precip_chance_pct": 5,
-    "short_forecast": "Partly Cloudy"
+    "temp_f": 28,
+    "temp_c": -2.22,
+    "precip_chance_pct": 1,
+    "short_forecast": "Mostly Clear"
    },
    {
     "name": "Saturday",
     "start": "2026-12-19T06:00:00-06:00",
     "is_daytime": true,
-    "temp_f": 49,
-    "temp_c": 9.44,
-    "precip_chance_pct": 5,
-    "short_forecast": "Mostly Sunny"
+    "temp_f": 51,
+    "temp_c": 10.56,
+    "precip_chance_pct": 3,
+    "short_forecast": "Sunny"
    },
    {
     "name": "Saturday Night",
@@ -390,13 +397,6 @@
  "hourly": {
   "issued_utc": "2026-12-15T23:06:44Z",
   "hours": [
-   {
-    "start": "2026-12-15T21:00:00-06:00",
-    "temp_f": 37,
-    "temp_c": 2.78,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy"
-   },
    {
     "start": "2026-12-15T22:00:00-06:00",
     "temp_f": 36,
@@ -723,6 +723,13 @@
     "start": "2026-12-17T20:00:00-06:00",
     "temp_f": 41,
     "temp_c": 5.0,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-17T21:00:00-06:00",
+    "temp_f": 39,
+    "temp_c": 3.89,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
    }
