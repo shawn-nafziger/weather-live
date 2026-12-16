@@ -11,20 +11,20 @@
   "lon": -104.6562,
   "history": "Same site as the official Denver record"
  },
- "as_of_utc": "2026-12-16T01:07:58Z",
+ "as_of_utc": "2026-12-16T02:08:02Z",
  "now": {
-  "time_utc": "2026-12-15T23:53:00Z",
-  "temp_c": 5,
-  "temp_f": 41.0,
-  "precision": "tenths of a degree",
-  "dewpoint_c": -8.3,
-  "humidity_pct": 37.59,
-  "wind_kmh": 11.16,
-  "description": "Partly Cloudy"
+  "time_utc": "2026-12-16T01:15:00Z",
+  "temp_c": 4,
+  "temp_f": 39.2,
+  "precision": "nearest whole \u00b0C",
+  "dewpoint_c": -8,
+  "humidity_pct": 41.26,
+  "wind_kmh": 11.12,
+  "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-15",
-  "readings": 11,
+  "readings": 12,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -86,32 +86,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-15",
-    "high_f": 51,
-    "would_rank": {
-     "value_f": 51,
-     "warm_rank": 54,
-     "cool_rank": 95,
-     "years": 155,
-     "first_year": 1872,
-     "tied_years": [
-      1882,
-      1888,
-      1904,
-      1919,
-      1943,
-      1950,
-      1953
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2025,
-     "record": false,
-     "phrase": "typical for December 15"
-    }
-   },
    {
     "period": "Wednesday",
     "date": "2026-12-16",
@@ -242,6 +216,33 @@
      "record": false,
      "phrase": "18th warmest December 21 high (tied) of 155 since 1872, warmest since 2025"
     }
+   },
+   {
+    "period": "Tuesday",
+    "date": "2026-12-22",
+    "high_f": 38,
+    "would_rank": {
+     "value_f": 38,
+     "warm_rank": 99,
+     "cool_rank": 49,
+     "years": 155,
+     "first_year": 1872,
+     "tied_years": [
+      1891,
+      1908,
+      1912,
+      1949,
+      1979,
+      1999,
+      2003,
+      2018
+     ],
+     "standing": "cool",
+     "notable": false,
+     "since": 2022,
+     "record": false,
+     "phrase": "typical for December 22"
+    }
    }
   ]
  },
@@ -249,15 +250,6 @@
   "issued_utc": "2026-12-15T18:45:55Z",
   "grid": "BOU/75,66",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-15T12:00:00-07:00",
-    "is_daytime": true,
-    "temp_f": 51,
-    "temp_c": 10.56,
-    "precip_chance_pct": 1,
-    "short_forecast": "Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-15T18:00:00-07:00",
@@ -374,19 +366,21 @@
     "temp_c": -2.78,
     "precip_chance_pct": 41,
     "short_forecast": "Chance Light Snow"
+   },
+   {
+    "name": "Tuesday",
+    "start": "2026-12-22T06:00:00-07:00",
+    "is_daytime": true,
+    "temp_f": 38,
+    "temp_c": 3.33,
+    "precip_chance_pct": 51,
+    "short_forecast": "Chance Light Snow"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-15T18:45:55Z",
   "hours": [
-   {
-    "start": "2026-12-15T18:00:00-07:00",
-    "temp_f": 40,
-    "temp_c": 4.44,
-    "precip_chance_pct": 1,
-    "short_forecast": "Mostly Clear"
-   },
    {
     "start": "2026-12-15T19:00:00-07:00",
     "temp_f": 35,
@@ -715,6 +709,13 @@
     "temp_c": 4.44,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "start": "2026-12-17T18:00:00-07:00",
+    "temp_f": 37,
+    "temp_c": 2.78,
+    "precip_chance_pct": 0,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },

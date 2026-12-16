@@ -11,20 +11,20 @@
   "lon": -112.0035,
   "history": "Same station as the official Phoenix record (Sky Harbor since 1933)"
  },
- "as_of_utc": "2026-12-16T01:07:58Z",
+ "as_of_utc": "2026-12-16T02:08:02Z",
  "now": {
-  "time_utc": "2026-12-15T23:55:00Z",
-  "temp_c": 18,
-  "temp_f": 64.4,
+  "time_utc": "2026-12-16T01:15:00Z",
+  "temp_c": 17,
+  "temp_f": 62.6,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -5,
-  "humidity_pct": 20.48,
-  "wind_kmh": 5.54,
+  "dewpoint_c": -3,
+  "humidity_pct": 25.35,
+  "wind_kmh": 11.12,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-15",
-  "readings": 12,
+  "readings": 13,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -93,32 +93,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-15",
-    "high_f": 67,
-    "would_rank": {
-     "value_f": 67,
-     "warm_rank": 58,
-     "cool_rank": 68,
-     "years": 132,
-     "first_year": 1895,
-     "tied_years": [
-      1895,
-      1912,
-      1919,
-      1922,
-      1954,
-      1964,
-      1999
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2025,
-     "record": false,
-     "phrase": "typical for December 15"
-    }
-   },
    {
     "period": "Wednesday",
     "date": "2026-12-16",
@@ -274,6 +248,29 @@
      "record": false,
      "phrase": "10th warmest December 21 high (tied) of 132 since 1895, warmest since 2025"
     }
+   },
+   {
+    "period": "Tuesday",
+    "date": "2026-12-22",
+    "high_f": 67,
+    "would_rank": {
+     "value_f": 67,
+     "warm_rank": 48,
+     "cool_rank": 81,
+     "years": 132,
+     "first_year": 1895,
+     "tied_years": [
+      1908,
+      1961,
+      1964,
+      1987
+     ],
+     "standing": "warm",
+     "notable": false,
+     "since": 2025,
+     "record": false,
+     "phrase": "typical for December 22"
+    }
    }
   ]
  },
@@ -281,15 +278,6 @@
   "issued_utc": "2026-12-15T22:46:56Z",
   "grid": "PSR/161,57",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-15T16:00:00-07:00",
-    "is_daytime": true,
-    "temp_f": 67,
-    "temp_c": 19.44,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-15T18:00:00-07:00",
@@ -406,19 +394,21 @@
     "temp_c": 8.33,
     "precip_chance_pct": 7,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "name": "Tuesday",
+    "start": "2026-12-22T06:00:00-07:00",
+    "is_daytime": true,
+    "temp_f": 67,
+    "temp_c": 19.44,
+    "precip_chance_pct": 8,
+    "short_forecast": "Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-15T22:46:56Z",
   "hours": [
-   {
-    "start": "2026-12-15T18:00:00-07:00",
-    "temp_f": 61,
-    "temp_c": 16.11,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
    {
     "start": "2026-12-15T19:00:00-07:00",
     "temp_f": 58,
@@ -747,6 +737,13 @@
     "temp_c": 20.0,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
+   },
+   {
+    "start": "2026-12-17T18:00:00-07:00",
+    "temp_f": 65,
+    "temp_c": 18.33,
+    "precip_chance_pct": 0,
+    "short_forecast": "Clear"
    }
   ]
  },
