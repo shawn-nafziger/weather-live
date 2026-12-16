@@ -11,34 +11,29 @@
   "lon": -71.0106,
   "history": "Same site as the official Boston record"
  },
- "as_of_utc": "2026-12-16T18:07:55Z",
+ "as_of_utc": "2026-12-16T19:08:10Z",
  "now": {
-  "time_utc": "2026-12-16T17:30:00Z",
+  "time_utc": "2026-12-16T18:00:00Z",
   "temp_c": 11,
   "temp_f": 51.8,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 11,
   "humidity_pct": 100,
-  "wind_kmh": 0,
-  "description": "Fog/Mist"
+  "wind_kmh": 14.83,
+  "description": "Light Rain and Fog/Mist"
  },
  "today_so_far": {
   "date_local": "2026-12-16",
-  "readings": 17,
+  "readings": 20,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
   "high_c": 15.6,
   "high_f": 60.1,
   "high_time_utc": "2026-12-16T05:44:00Z",
-  "low_c": 11.7,
-  "low_f": 53.1,
-  "low_time_utc": "2026-12-16T11:54:00Z",
-  "dip_between_reports": {
-   "at_most_f": 52.7,
-   "about_f": 51.8,
-   "time_utc": "2026-12-16T17:30:00Z"
-  }
+  "low_c": 11.1,
+  "low_f": 52.0,
+  "low_time_utc": "2026-12-16T17:40:00Z"
  },
  "record": {
   "series": "Boston area (ThreadEx; Logan airport)",
@@ -95,7 +90,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Today",
+    "period": "This Afternoon",
     "date": "2026-12-16",
     "high_f": 55,
     "would_rank": {
@@ -273,16 +268,16 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-16T15:34:34Z",
+  "issued_utc": "2026-12-16T18:14:37Z",
   "grid": "BOX/73,101",
   "periods": [
    {
-    "name": "Today",
-    "start": "2026-12-16T11:00:00-05:00",
+    "name": "This Afternoon",
+    "start": "2026-12-16T13:00:00-05:00",
     "is_daytime": true,
     "temp_f": 55,
     "temp_c": 12.78,
-    "precip_chance_pct": 81,
+    "precip_chance_pct": 100,
     "short_forecast": "Light Rain"
    },
    {
@@ -291,8 +286,8 @@
     "is_daytime": false,
     "temp_f": 33,
     "temp_c": 0.56,
-    "precip_chance_pct": 38,
-    "short_forecast": "Chance Light Rain then Mostly Clear"
+    "precip_chance_pct": 62,
+    "short_forecast": "Slight Chance Rain And Snow then Partly Cloudy"
    },
    {
     "name": "Thursday",
@@ -405,21 +400,14 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-16T15:34:34Z",
+  "issued_utc": "2026-12-16T18:14:37Z",
   "hours": [
-   {
-    "start": "2026-12-16T13:00:00-05:00",
-    "temp_f": 51,
-    "temp_c": 10.56,
-    "precip_chance_pct": 66,
-    "short_forecast": "Light Rain Likely"
-   },
    {
     "start": "2026-12-16T14:00:00-05:00",
     "temp_f": 49,
     "temp_c": 9.44,
-    "precip_chance_pct": 64,
-    "short_forecast": "Light Rain Likely"
+    "precip_chance_pct": 76,
+    "short_forecast": "Light Rain"
    },
    {
     "start": "2026-12-16T15:00:00-05:00",
@@ -432,64 +420,64 @@
     "start": "2026-12-16T16:00:00-05:00",
     "temp_f": 43,
     "temp_c": 6.11,
-    "precip_chance_pct": 81,
+    "precip_chance_pct": 100,
     "short_forecast": "Light Rain"
    },
    {
     "start": "2026-12-16T17:00:00-05:00",
     "temp_f": 42,
     "temp_c": 5.56,
-    "precip_chance_pct": 63,
-    "short_forecast": "Light Rain Likely"
+    "precip_chance_pct": 76,
+    "short_forecast": "Light Rain"
    },
    {
     "start": "2026-12-16T18:00:00-05:00",
     "temp_f": 41,
     "temp_c": 5.0,
-    "precip_chance_pct": 38,
-    "short_forecast": "Chance Light Rain"
+    "precip_chance_pct": 62,
+    "short_forecast": "Light Rain Likely"
    },
    {
     "start": "2026-12-16T19:00:00-05:00",
     "temp_f": 40,
     "temp_c": 4.44,
-    "precip_chance_pct": 19,
-    "short_forecast": "Slight Chance Light Rain"
+    "precip_chance_pct": 43,
+    "short_forecast": "Chance Light Rain"
    },
    {
     "start": "2026-12-16T20:00:00-05:00",
     "temp_f": 39,
     "temp_c": 3.89,
-    "precip_chance_pct": 13,
-    "short_forecast": "Partly Cloudy"
+    "precip_chance_pct": 33,
+    "short_forecast": "Chance Light Rain"
    },
    {
     "start": "2026-12-16T21:00:00-05:00",
     "temp_f": 37,
     "temp_c": 2.78,
-    "precip_chance_pct": 6,
-    "short_forecast": "Partly Cloudy"
+    "precip_chance_pct": 16,
+    "short_forecast": "Slight Chance Rain And Snow"
    },
    {
     "start": "2026-12-16T22:00:00-05:00",
     "temp_f": 36,
     "temp_c": 2.22,
-    "precip_chance_pct": 0,
+    "precip_chance_pct": 12,
     "short_forecast": "Mostly Clear"
    },
    {
     "start": "2026-12-16T23:00:00-05:00",
     "temp_f": 36,
     "temp_c": 2.22,
-    "precip_chance_pct": 0,
+    "precip_chance_pct": 8,
     "short_forecast": "Mostly Clear"
    },
    {
     "start": "2026-12-17T00:00:00-05:00",
     "temp_f": 36,
     "temp_c": 2.22,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
+    "precip_chance_pct": 4,
+    "short_forecast": "Mostly Clear"
    },
    {
     "start": "2026-12-17T01:00:00-05:00",
@@ -742,6 +730,13 @@
     "temp_c": 5.0,
     "precip_chance_pct": 5,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "start": "2026-12-18T13:00:00-05:00",
+    "temp_f": 42,
+    "temp_c": 5.56,
+    "precip_chance_pct": 1,
+    "short_forecast": "Sunny"
    }
   ]
  },
