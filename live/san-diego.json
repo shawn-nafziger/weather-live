@@ -11,9 +11,9 @@
   "lon": -117.1831,
   "history": "Same site as the official San Diego record"
  },
- "as_of_utc": "2026-12-17T14:07:54Z",
+ "as_of_utc": "2026-12-17T15:07:57Z",
  "now": {
-  "time_utc": "2026-12-17T13:55:00Z",
+  "time_utc": "2026-12-17T14:15:00Z",
   "temp_c": 8,
   "temp_f": 46.4,
   "precision": "nearest whole \u00b0C",
@@ -38,6 +38,11 @@
    "at_least_f": 52.7,
    "about_f": 53.6,
    "time_utc": "2026-12-17T08:00:00Z"
+  },
+  "dip_between_reports": {
+   "at_most_f": 45.5,
+   "about_f": 44.6,
+   "time_utc": "2026-12-17T14:05:00Z"
   }
  },
  "record": {
@@ -98,7 +103,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Thursday",
+    "period": "Today",
     "date": "2026-12-17",
     "high_f": 75,
     "would_rank": {
@@ -279,16 +284,7 @@
   "grid": "SGX/56,15",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-17T05:00:00-08:00",
-    "is_daytime": false,
-    "temp_f": 50,
-    "temp_c": 10.0,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
-   },
-   {
-    "name": "Thursday",
+    "name": "Today",
     "start": "2026-12-17T06:00:00-08:00",
     "is_daytime": true,
     "temp_f": 75,
@@ -297,7 +293,7 @@
     "short_forecast": "Sunny"
    },
    {
-    "name": "Thursday Night",
+    "name": "Tonight",
     "start": "2026-12-17T18:00:00-08:00",
     "is_daytime": false,
     "temp_f": 50,
@@ -403,19 +399,21 @@
     "temp_c": 17.22,
     "precip_chance_pct": 1,
     "short_forecast": "Sunny"
+   },
+   {
+    "name": "Wednesday Night",
+    "start": "2026-12-23T18:00:00-08:00",
+    "is_daytime": false,
+    "temp_f": 41,
+    "temp_c": 5.0,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-17T10:58:27Z",
   "hours": [
-   {
-    "start": "2026-12-17T06:00:00-08:00",
-    "temp_f": 50,
-    "temp_c": 10.0,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "start": "2026-12-17T07:00:00-08:00",
     "temp_f": 50,
@@ -744,6 +742,13 @@
     "temp_c": 11.11,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-19T06:00:00-08:00",
+    "temp_f": 52,
+    "temp_c": 11.11,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },
