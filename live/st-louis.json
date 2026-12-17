@@ -11,20 +11,20 @@
   "lon": -90.3736,
   "history": "Same site as the official St. Louis record"
  },
- "as_of_utc": "2026-12-17T12:08:02Z",
+ "as_of_utc": "2026-12-17T13:08:06Z",
  "now": {
-  "time_utc": "2026-12-17T11:10:00Z",
+  "time_utc": "2026-12-17T12:45:00Z",
   "temp_c": 4,
   "temp_f": 39.2,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 3,
   "humidity_pct": 93.2,
-  "wind_kmh": 7.42,
-  "description": "Cloudy"
+  "wind_kmh": null,
+  "description": "Light Rain"
  },
  "today_so_far": {
   "date_local": "2026-12-17",
-  "readings": 5,
+  "readings": 6,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -86,7 +86,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Thursday",
+    "period": "Today",
     "date": "2026-12-17",
     "high_f": 41,
     "would_rank": {
@@ -261,16 +261,7 @@
   "grid": "LSX/89,80",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-17T05:00:00-06:00",
-    "is_daytime": false,
-    "temp_f": 36,
-    "temp_c": 2.22,
-    "precip_chance_pct": 22,
-    "short_forecast": "Slight Chance Light Rain"
-   },
-   {
-    "name": "Thursday",
+    "name": "Today",
     "start": "2026-12-17T06:00:00-06:00",
     "is_daytime": true,
     "temp_f": 41,
@@ -279,7 +270,7 @@
     "short_forecast": "Rain And Snow Likely then Mostly Cloudy"
    },
    {
-    "name": "Thursday Night",
+    "name": "Tonight",
     "start": "2026-12-17T18:00:00-06:00",
     "is_daytime": false,
     "temp_f": 24,
@@ -385,19 +376,21 @@
     "temp_c": 6.11,
     "precip_chance_pct": 40,
     "short_forecast": "Chance Rain And Snow"
+   },
+   {
+    "name": "Wednesday Night",
+    "start": "2026-12-23T18:00:00-06:00",
+    "is_daytime": false,
+    "temp_f": 23,
+    "temp_c": -5.0,
+    "precip_chance_pct": 36,
+    "short_forecast": "Chance Rain And Snow"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-17T11:21:11Z",
   "hours": [
-   {
-    "start": "2026-12-17T06:00:00-06:00",
-    "temp_f": 37,
-    "temp_c": 2.78,
-    "precip_chance_pct": 20,
-    "short_forecast": "Slight Chance Light Rain"
-   },
    {
     "start": "2026-12-17T07:00:00-06:00",
     "temp_f": 37,
@@ -726,6 +719,13 @@
     "temp_c": -2.78,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-19T06:00:00-06:00",
+    "temp_f": 27,
+    "temp_c": -2.78,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },

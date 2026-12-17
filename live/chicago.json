@@ -11,20 +11,20 @@
   "lon": -87.9044,
   "history": "Same station as the official Chicago record (ThreadEx, O'Hare since 1980)"
  },
- "as_of_utc": "2026-12-17T12:08:02Z",
+ "as_of_utc": "2026-12-17T13:08:06Z",
  "now": {
-  "time_utc": "2026-12-17T10:55:00Z",
-  "temp_c": 0,
-  "temp_f": 32.0,
+  "time_utc": "2026-12-17T12:45:00Z",
+  "temp_c": -1,
+  "temp_f": 30.2,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -4,
-  "humidity_pct": 74.46,
-  "wind_kmh": 7.42,
-  "description": "Cloudy"
+  "dewpoint_c": -3,
+  "humidity_pct": 86.29,
+  "wind_kmh": 0,
+  "description": "Light Snow"
  },
  "today_so_far": {
   "date_local": "2026-12-17",
-  "readings": 5,
+  "readings": 6,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -87,7 +87,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Thursday",
+    "period": "Today",
     "date": "2026-12-17",
     "high_f": 35,
     "would_rank": {
@@ -259,16 +259,7 @@
   "grid": "LOT/66,77",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-17T05:00:00-06:00",
-    "is_daytime": false,
-    "temp_f": 27,
-    "temp_c": -2.78,
-    "precip_chance_pct": 56,
-    "short_forecast": "Snow Likely"
-   },
-   {
-    "name": "Thursday",
+    "name": "Today",
     "start": "2026-12-17T06:00:00-06:00",
     "is_daytime": true,
     "temp_f": 35,
@@ -277,7 +268,7 @@
     "short_forecast": "Snow"
    },
    {
-    "name": "Thursday Night",
+    "name": "Tonight",
     "start": "2026-12-17T18:00:00-06:00",
     "is_daytime": false,
     "temp_f": 25,
@@ -383,19 +374,21 @@
     "temp_c": 5.56,
     "precip_chance_pct": 43,
     "short_forecast": "Chance Rain And Snow"
+   },
+   {
+    "name": "Wednesday Night",
+    "start": "2026-12-23T18:00:00-06:00",
+    "is_daytime": false,
+    "temp_f": 22,
+    "temp_c": -5.56,
+    "precip_chance_pct": 48,
+    "short_forecast": "Chance Rain And Snow"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-17T10:36:04Z",
   "hours": [
-   {
-    "start": "2026-12-17T06:00:00-06:00",
-    "temp_f": 31,
-    "temp_c": -0.56,
-    "precip_chance_pct": 65,
-    "short_forecast": "Snow Likely"
-   },
    {
     "start": "2026-12-17T07:00:00-06:00",
     "temp_f": 31,
@@ -724,6 +717,13 @@
     "temp_c": -7.78,
     "precip_chance_pct": 0,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "start": "2026-12-19T06:00:00-06:00",
+    "temp_f": 19,
+    "temp_c": -7.22,
+    "precip_chance_pct": 0,
+    "short_forecast": "Partly Sunny"
    }
   ]
  },
