@@ -11,16 +11,16 @@
   "lon": -87.9044,
   "history": "Same station as the official Chicago record (ThreadEx, O'Hare since 1980)"
  },
- "as_of_utc": "2026-12-17T00:08:04Z",
+ "as_of_utc": "2026-12-17T01:08:02Z",
  "now": {
-  "time_utc": "2026-12-16T23:20:00Z",
+  "time_utc": "2026-12-17T00:50:00Z",
   "temp_c": -2,
   "temp_f": 28.4,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -9,
-  "humidity_pct": 58.77,
-  "wind_kmh": 16.67,
-  "description": "Clear"
+  "dewpoint_c": -10,
+  "humidity_pct": 54.33,
+  "wind_kmh": 18.5,
+  "description": ""
  },
  "today_so_far": {
   "date_local": "2026-12-16",
@@ -84,30 +84,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-16",
-    "high_f": 33,
-    "would_rank": {
-     "value_f": 33,
-     "warm_rank": 95,
-     "cool_rank": 56,
-     "years": 155,
-     "first_year": 1872,
-     "tied_years": [
-      1937,
-      1975,
-      1980,
-      1982,
-      2002
-     ],
-     "standing": "cool",
-     "notable": false,
-     "since": 2022,
-     "record": false,
-     "phrase": "typical for December 16"
-    }
-   },
    {
     "period": "Thursday",
     "date": "2026-12-17",
@@ -241,6 +217,28 @@
      "record": false,
      "phrase": "3rd warmest December 22 high of 155 since 1872, warmest since 1957"
     }
+   },
+   {
+    "period": "Wednesday",
+    "date": "2026-12-23",
+    "high_f": 46,
+    "would_rank": {
+     "value_f": 46,
+     "warm_rank": 27,
+     "cool_rank": 126,
+     "years": 155,
+     "first_year": 1872,
+     "tied_years": [
+      1917,
+      1936,
+      2021
+     ],
+     "standing": "warm",
+     "notable": true,
+     "since": 2025,
+     "record": false,
+     "phrase": "27th warmest December 23 high (tied) of 155 since 1872, warmest since 2025"
+    }
    }
   ]
  },
@@ -248,15 +246,6 @@
   "issued_utc": "2026-12-16T20:40:46Z",
   "grid": "LOT/66,77",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-16T15:00:00-06:00",
-    "is_daytime": true,
-    "temp_f": 33,
-    "temp_c": 0.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-16T18:00:00-06:00",
@@ -373,19 +362,21 @@
     "temp_c": 3.33,
     "precip_chance_pct": 61,
     "short_forecast": "Rain Likely"
+   },
+   {
+    "name": "Wednesday",
+    "start": "2026-12-23T06:00:00-06:00",
+    "is_daytime": true,
+    "temp_f": 46,
+    "temp_c": 7.78,
+    "precip_chance_pct": 48,
+    "short_forecast": "Chance Rain"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-16T20:40:46Z",
   "hours": [
-   {
-    "start": "2026-12-16T18:00:00-06:00",
-    "temp_f": 29,
-    "temp_c": -1.67,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-16T19:00:00-06:00",
     "temp_f": 28,
@@ -714,6 +705,13 @@
     "temp_c": -1.67,
     "precip_chance_pct": 0,
     "short_forecast": "Partly Sunny"
+   },
+   {
+    "start": "2026-12-18T18:00:00-06:00",
+    "temp_f": 27,
+    "temp_c": -2.78,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Cloudy"
    }
   ]
  },
