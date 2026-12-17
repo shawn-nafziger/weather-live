@@ -11,14 +11,14 @@
   "lon": -84.4269,
   "history": "Same site as the official Atlanta record"
  },
- "as_of_utc": "2026-12-16T23:08:07Z",
+ "as_of_utc": "2026-12-17T00:08:04Z",
  "now": {
-  "time_utc": "2026-12-16T22:55:00Z",
-  "temp_c": 7,
-  "temp_f": 44.6,
+  "time_utc": "2026-12-16T23:20:00Z",
+  "temp_c": 6,
+  "temp_f": 42.8,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -5,
-  "humidity_pct": 42.16,
+  "dewpoint_c": -3,
+  "humidity_pct": 52.47,
   "wind_kmh": 5.54,
   "description": "Clear"
  },
@@ -89,29 +89,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-16",
-    "high_f": 47,
-    "would_rank": {
-     "value_f": 47,
-     "warm_rank": 111,
-     "cool_rank": 35,
-     "years": 149,
-     "first_year": 1878,
-     "tied_years": [
-      1919,
-      1923,
-      1944,
-      1947
-     ],
-     "standing": "cool",
-     "notable": false,
-     "since": 2020,
-     "record": false,
-     "phrase": "typical for December 16"
-    }
-   },
    {
     "period": "Thursday",
     "date": "2026-12-17",
@@ -245,6 +222,30 @@
      "record": false,
      "phrase": "typical for December 22"
     }
+   },
+   {
+    "period": "Wednesday",
+    "date": "2026-12-23",
+    "high_f": 66,
+    "would_rank": {
+     "value_f": 66,
+     "warm_rank": 14,
+     "cool_rank": 131,
+     "years": 149,
+     "first_year": 1878,
+     "tied_years": [
+      1893,
+      1895,
+      1900,
+      1970,
+      2015
+     ],
+     "standing": "warm",
+     "notable": true,
+     "since": 2025,
+     "record": false,
+     "phrase": "14th warmest December 23 high (tied) of 149 since 1878, warmest since 2025"
+    }
    }
   ]
  },
@@ -252,15 +253,6 @@
   "issued_utc": "2026-12-16T18:26:26Z",
   "grid": "FFC/50,82",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-16T13:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 47,
-    "temp_c": 8.33,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-16T18:00:00-05:00",
@@ -377,19 +369,21 @@
     "temp_c": 11.67,
     "precip_chance_pct": 70,
     "short_forecast": "Rain Showers Likely"
+   },
+   {
+    "name": "Wednesday",
+    "start": "2026-12-23T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 66,
+    "temp_c": 18.89,
+    "precip_chance_pct": 82,
+    "short_forecast": "Rain Showers"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-16T18:26:26Z",
   "hours": [
-   {
-    "start": "2026-12-16T18:00:00-05:00",
-    "temp_f": 45,
-    "temp_c": 7.22,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
    {
     "start": "2026-12-16T19:00:00-05:00",
     "temp_f": 41,
@@ -718,6 +712,13 @@
     "temp_c": 9.44,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
+   },
+   {
+    "start": "2026-12-18T18:00:00-05:00",
+    "temp_f": 46,
+    "temp_c": 7.78,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },
