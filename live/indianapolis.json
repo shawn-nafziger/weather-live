@@ -11,7 +11,7 @@
   "lon": -86.2816,
   "history": "Same site as the official Indianapolis record"
  },
- "as_of_utc": "2026-12-17T11:07:57Z",
+ "as_of_utc": "2026-12-17T12:08:02Z",
  "now": {
   "time_utc": "2026-12-17T10:55:00Z",
   "temp_c": 1,
@@ -24,7 +24,7 @@
  },
  "today_so_far": {
   "date_local": "2026-12-17",
-  "readings": 4,
+  "readings": 5,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -41,53 +41,53 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-15",
-   "is_yesterday": false,
+   "date": "2026-12-16",
+   "is_yesterday": true,
    "high_f": 37,
-   "low_f": 28,
+   "low_f": 21,
    "high_rank": {
     "value_f": 37,
-    "warm_rank": 77,
-    "cool_rank": 70,
+    "warm_rank": 79,
+    "cool_rank": 72,
     "years": 156,
     "first_year": 1871,
     "tied_years": [
-     1874,
      1876,
-     1887,
-     1896,
+     1916,
+     1949,
+     1979,
+     1999,
+     2011
+    ],
+    "standing": "cool",
+    "notable": false,
+    "since": 2022,
+    "record": false,
+    "phrase": "typical for December 16"
+   },
+   "low_rank": {
+    "value_f": 21,
+    "warm_rank": 100,
+    "cool_rank": 51,
+    "years": 155,
+    "first_year": 1872,
+    "tied_years": [
+     1872,
      1910,
-     1923,
-     1938,
-     1980,
-     1991,
-     2005
+     2000,
+     2005,
+     2010
     ],
     "standing": "cool",
     "notable": false,
     "since": 2025,
     "record": false,
-    "phrase": "typical for December 15"
-   },
-   "low_rank": {
-    "value_f": 28,
-    "warm_rank": 63,
-    "cool_rank": 92,
-    "years": 155,
-    "first_year": 1872,
-    "tied_years": [
-     2002
-    ],
-    "standing": "warm",
-    "notable": false,
-    "since": 2024,
-    "record": false,
-    "phrase": "typical for December 15"
+    "phrase": "typical for December 16"
    }
   },
   "forecast_highs": [
    {
-    "period": "Thursday",
+    "period": "Today",
     "date": "2026-12-17",
     "high_f": 38,
     "would_rank": {
@@ -255,20 +255,11 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-17T10:15:21Z",
+  "issued_utc": "2026-12-17T11:15:20Z",
   "grid": "IND/54,67",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-17T05:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 28,
-    "temp_c": -2.22,
-    "precip_chance_pct": 5,
-    "short_forecast": "Cloudy"
-   },
-   {
-    "name": "Thursday",
+    "name": "Today",
     "start": "2026-12-17T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 38,
@@ -277,7 +268,7 @@
     "short_forecast": "Chance Snow Showers"
    },
    {
-    "name": "Thursday Night",
+    "name": "Tonight",
     "start": "2026-12-17T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 27,
@@ -383,19 +374,21 @@
     "temp_c": 10.56,
     "precip_chance_pct": 82,
     "short_forecast": "Light Rain"
+   },
+   {
+    "name": "Wednesday Night",
+    "start": "2026-12-23T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 27,
+    "temp_c": -2.78,
+    "precip_chance_pct": 64,
+    "short_forecast": "Rain And Snow Likely"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-17T10:15:21Z",
+  "issued_utc": "2026-12-17T11:15:20Z",
   "hours": [
-   {
-    "start": "2026-12-17T06:00:00-05:00",
-    "temp_f": 32,
-    "temp_c": 0.0,
-    "precip_chance_pct": 5,
-    "short_forecast": "Cloudy"
-   },
    {
     "start": "2026-12-17T07:00:00-05:00",
     "temp_f": 32,
@@ -724,6 +717,13 @@
     "temp_c": -5.56,
     "precip_chance_pct": 0,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "start": "2026-12-19T06:00:00-05:00",
+    "temp_f": 22,
+    "temp_c": -5.56,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },
