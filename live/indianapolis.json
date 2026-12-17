@@ -11,20 +11,20 @@
   "lon": -86.2816,
   "history": "Same site as the official Indianapolis record"
  },
- "as_of_utc": "2026-12-17T23:08:05Z",
+ "as_of_utc": "2026-12-17T23:57:00Z",
  "now": {
-  "time_utc": "2026-12-17T22:40:00Z",
-  "temp_c": 2,
-  "temp_f": 35.6,
+  "time_utc": "2026-12-17T23:35:00Z",
+  "temp_c": 1,
+  "temp_f": 33.8,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 0,
-  "humidity_pct": 86.6,
-  "wind_kmh": 24.08,
+  "dewpoint_c": -1,
+  "humidity_pct": 86.5,
+  "wind_kmh": 29.63,
   "description": "Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-17",
-  "readings": 21,
+  "readings": 22,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -86,31 +86,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-17",
-    "high_f": 40,
-    "would_rank": {
-     "value_f": 40,
-     "warm_rank": 59,
-     "cool_rank": 92,
-     "years": 156,
-     "first_year": 1871,
-     "tied_years": [
-      1894,
-      1961,
-      1969,
-      1971,
-      2015,
-      2021
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2025,
-     "record": false,
-     "phrase": "typical for December 17"
-    }
-   },
    {
     "period": "Friday",
     "date": "2026-12-18",
@@ -244,22 +219,35 @@
      "record": false,
      "phrase": "12th warmest December 23 high (tied) of 156 since 1871, warmest since 2025"
     }
+   },
+   {
+    "period": "Thursday",
+    "date": "2026-12-24",
+    "high_f": 32,
+    "would_rank": {
+     "value_f": 32,
+     "warm_rank": 109,
+     "cool_rank": 45,
+     "years": 156,
+     "first_year": 1871,
+     "tied_years": [
+      1898,
+      1958,
+      2017
+     ],
+     "standing": "cool",
+     "notable": false,
+     "since": 2022,
+     "record": false,
+     "phrase": "typical for December 24"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-17T22:15:24Z",
+  "issued_utc": "2026-12-17T22:45:21Z",
   "grid": "IND/54,67",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-17T17:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 40,
-    "temp_c": 4.44,
-    "precip_chance_pct": 5,
-    "short_forecast": "Cloudy"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-17T18:00:00-05:00",
@@ -376,23 +364,32 @@
     "temp_c": -2.78,
     "precip_chance_pct": 78,
     "short_forecast": "Showers And Thunderstorms then Slight Chance Rain And Snow"
+   },
+   {
+    "name": "Thursday",
+    "start": "2026-12-24T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 32,
+    "temp_c": 0.0,
+    "precip_chance_pct": 23,
+    "short_forecast": "Slight Chance Rain And Snow then Partly Sunny"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-17T22:31:25Z",
+  "issued_utc": "2026-12-17T23:15:19Z",
   "hours": [
    {
     "start": "2026-12-17T18:00:00-05:00",
-    "temp_f": 40,
-    "temp_c": 4.44,
+    "temp_f": 36,
+    "temp_c": 2.22,
     "precip_chance_pct": 10,
     "short_forecast": "Cloudy"
    },
    {
     "start": "2026-12-17T19:00:00-05:00",
-    "temp_f": 37,
-    "temp_c": 2.78,
+    "temp_f": 36,
+    "temp_c": 2.22,
     "precip_chance_pct": 10,
     "short_forecast": "Cloudy"
    },
@@ -454,8 +451,8 @@
    },
    {
     "start": "2026-12-18T04:00:00-05:00",
-    "temp_f": 31,
-    "temp_c": -0.56,
+    "temp_f": 30,
+    "temp_c": -1.11,
     "precip_chance_pct": 10,
     "short_forecast": "Isolated Snow Showers"
    },
@@ -475,8 +472,8 @@
    },
    {
     "start": "2026-12-18T07:00:00-05:00",
-    "temp_f": 29,
-    "temp_c": -1.67,
+    "temp_f": 28,
+    "temp_c": -2.22,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Cloudy"
    },
