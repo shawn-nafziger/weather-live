@@ -11,15 +11,15 @@
   "lon": -90.2508,
   "history": "Same site as the official New Orleans record"
  },
- "as_of_utc": "2026-12-17T18:07:52Z",
+ "as_of_utc": "2026-12-17T19:08:03Z",
  "now": {
-  "time_utc": "2026-12-17T17:30:00Z",
+  "time_utc": "2026-12-17T18:15:00Z",
   "temp_c": 16,
   "temp_f": 60.8,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 6,
   "humidity_pct": 51.48,
-  "wind_kmh": 12.96,
+  "wind_kmh": 16.67,
   "description": "Clear"
  },
  "today_so_far": {
@@ -35,9 +35,9 @@
   "low_f": 50.0,
   "low_time_utc": "2026-12-17T10:53:00Z",
   "peak_between_reports": {
-   "at_least_f": 59.9,
-   "about_f": 60.8,
-   "time_utc": "2026-12-17T17:05:00Z"
+   "at_least_f": 61.7,
+   "about_f": 62.6,
+   "time_utc": "2026-12-17T18:05:00Z"
   },
   "dip_between_reports": {
    "at_most_f": 49.1,
@@ -90,7 +90,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Today",
+    "period": "This Afternoon",
     "date": "2026-12-17",
     "high_f": 63,
     "would_rank": {
@@ -198,38 +198,43 @@
    {
     "period": "Tuesday",
     "date": "2026-12-22",
-    "high_f": 73,
+    "high_f": 74,
     "would_rank": {
-     "value_f": 73,
-     "warm_rank": 18,
-     "cool_rank": 63,
+     "value_f": 74,
+     "warm_rank": 15,
+     "cool_rank": 64,
      "years": 81,
      "first_year": 1946,
      "tied_years": [
-      1992
+      1952,
+      2007,
+      2013
      ],
      "standing": "warm",
-     "notable": false,
+     "notable": true,
      "since": 2025,
      "record": false,
-     "phrase": "typical for December 22"
+     "phrase": "15th warmest December 22 high (tied) of 81 since 1946, warmest since 2025"
     }
    },
    {
     "period": "Wednesday",
     "date": "2026-12-23",
-    "high_f": 72,
+    "high_f": 73,
     "would_rank": {
-     "value_f": 72,
-     "warm_rank": 24,
-     "cool_rank": 54,
+     "value_f": 73,
+     "warm_rank": 17,
+     "cool_rank": 58,
      "years": 81,
      "first_year": 1946,
      "tied_years": [
-      1965,
-      1974,
-      1985,
-      2008
+      1947,
+      1956,
+      1958,
+      1987,
+      2009,
+      2016,
+      2017
      ],
      "standing": "warm",
      "notable": false,
@@ -241,12 +246,12 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-17T15:35:45Z",
+  "issued_utc": "2026-12-17T18:25:30Z",
   "grid": "LIX/61,90",
   "periods": [
    {
-    "name": "Today",
-    "start": "2026-12-17T10:00:00-06:00",
+    "name": "This Afternoon",
+    "start": "2026-12-17T12:00:00-06:00",
     "is_daytime": true,
     "temp_f": 63,
     "temp_c": 17.22,
@@ -311,9 +316,9 @@
     "name": "Sunday Night",
     "start": "2026-12-20T18:00:00-06:00",
     "is_daytime": false,
-    "temp_f": 48,
-    "temp_c": 8.89,
-    "precip_chance_pct": 2,
+    "temp_f": 50,
+    "temp_c": 10.0,
+    "precip_chance_pct": 11,
     "short_forecast": "Mostly Cloudy"
    },
    {
@@ -322,66 +327,59 @@
     "is_daytime": true,
     "temp_f": 67,
     "temp_c": 19.44,
-    "precip_chance_pct": 15,
+    "precip_chance_pct": 18,
     "short_forecast": "Partly Sunny then Slight Chance Rain Showers"
    },
    {
     "name": "Monday Night",
     "start": "2026-12-21T18:00:00-06:00",
     "is_daytime": false,
-    "temp_f": 58,
-    "temp_c": 14.44,
-    "precip_chance_pct": 55,
-    "short_forecast": "Rain Showers Likely"
+    "temp_f": 59,
+    "temp_c": 15.0,
+    "precip_chance_pct": 54,
+    "short_forecast": "Chance Rain Showers"
    },
    {
     "name": "Tuesday",
     "start": "2026-12-22T06:00:00-06:00",
     "is_daytime": true,
-    "temp_f": 73,
-    "temp_c": 22.78,
+    "temp_f": 74,
+    "temp_c": 23.33,
     "precip_chance_pct": 70,
-    "short_forecast": "Rain Showers Likely"
+    "short_forecast": "Showers And Thunderstorms Likely"
    },
    {
     "name": "Tuesday Night",
     "start": "2026-12-22T18:00:00-06:00",
     "is_daytime": false,
-    "temp_f": 62,
-    "temp_c": 16.67,
-    "precip_chance_pct": 67,
-    "short_forecast": "Showers And Thunderstorms Likely"
+    "temp_f": 63,
+    "temp_c": 17.22,
+    "precip_chance_pct": 82,
+    "short_forecast": "Showers And Thunderstorms"
    },
    {
     "name": "Wednesday",
     "start": "2026-12-23T06:00:00-06:00",
     "is_daytime": true,
-    "temp_f": 72,
-    "temp_c": 22.22,
-    "precip_chance_pct": 74,
-    "short_forecast": "Showers And Thunderstorms Likely"
+    "temp_f": 73,
+    "temp_c": 22.78,
+    "precip_chance_pct": 77,
+    "short_forecast": "Showers And Thunderstorms"
    },
    {
     "name": "Wednesday Night",
     "start": "2026-12-23T18:00:00-06:00",
     "is_daytime": false,
-    "temp_f": 47,
-    "temp_c": 8.33,
-    "precip_chance_pct": 61,
-    "short_forecast": "Rain Showers Likely"
+    "temp_f": 43,
+    "temp_c": 6.11,
+    "precip_chance_pct": 38,
+    "short_forecast": "Chance Showers And Thunderstorms"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-17T15:35:45Z",
+  "issued_utc": "2026-12-17T18:25:30Z",
   "hours": [
-   {
-    "start": "2026-12-17T12:00:00-06:00",
-    "temp_f": 62,
-    "temp_c": 16.67,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "start": "2026-12-17T13:00:00-06:00",
     "temp_f": 63,
@@ -708,6 +706,13 @@
     "start": "2026-12-19T11:00:00-06:00",
     "temp_f": 51,
     "temp_c": 10.56,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Sunny"
+   },
+   {
+    "start": "2026-12-19T12:00:00-06:00",
+    "temp_f": 53,
+    "temp_c": 11.67,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Sunny"
    }
