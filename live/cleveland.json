@@ -11,20 +11,20 @@
   "lon": -81.8519,
   "history": "Same site as the official Cleveland record"
  },
- "as_of_utc": "2026-12-18T19:07:51Z",
+ "as_of_utc": "2026-12-18T20:51:59Z",
  "now": {
-  "time_utc": "2026-12-18T18:40:00Z",
-  "temp_c": 1,
-  "temp_f": 33.8,
+  "time_utc": "2026-12-18T20:00:00Z",
+  "temp_c": 2,
+  "temp_f": 35.6,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -2,
-  "humidity_pct": 80.38,
-  "wind_kmh": 18.5,
-  "description": "Light Snow"
+  "dewpoint_c": -3,
+  "humidity_pct": 69.48,
+  "wind_kmh": 14.83,
+  "description": "Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-18",
-  "readings": 18,
+  "readings": 21,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -89,7 +89,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Today",
+    "period": "This Afternoon",
     "date": "2026-12-18",
     "high_f": 36,
     "would_rank": {
@@ -184,24 +184,21 @@
    {
     "period": "Tuesday",
     "date": "2026-12-22",
-    "high_f": 55,
+    "high_f": 54,
     "would_rank": {
-     "value_f": 55,
-     "warm_rank": 11,
-     "cool_rank": 142,
+     "value_f": 54,
+     "warm_rank": 15,
+     "cool_rank": 141,
      "years": 156,
      "first_year": 1871,
      "tied_years": [
-      1891,
-      1898,
-      1918,
-      1957
+      1881
      ],
      "standing": "warm",
      "notable": true,
      "since": 2015,
      "record": false,
-     "phrase": "11th warmest December 22 high (tied) of 156 since 1871, warmest since 2015"
+     "phrase": "15th warmest December 22 high (tied) of 156 since 1871, warmest since 2015"
     }
    },
    {
@@ -227,20 +224,24 @@
    {
     "period": "Thursday",
     "date": "2026-12-24",
-    "high_f": 42,
+    "high_f": 40,
     "would_rank": {
-     "value_f": 42,
-     "warm_rank": 48,
-     "cool_rank": 107,
+     "value_f": 40,
+     "warm_rank": 54,
+     "cool_rank": 97,
      "years": 156,
      "first_year": 1871,
      "tied_years": [
-      1873,
-      1994
+      1871,
+      1881,
+      1900,
+      1950,
+      1959,
+      1972
      ],
      "standing": "warm",
      "notable": false,
-     "since": 2023,
+     "since": 2025,
      "record": false,
      "phrase": "typical for December 24"
     }
@@ -248,17 +249,17 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-18T16:31:41Z",
+  "issued_utc": "2026-12-18T19:46:46Z",
   "grid": "CLE/78,60",
   "periods": [
    {
-    "name": "Today",
-    "start": "2026-12-18T11:00:00-05:00",
+    "name": "This Afternoon",
+    "start": "2026-12-18T15:00:00-05:00",
     "is_daytime": true,
     "temp_f": 36,
     "temp_c": 2.22,
-    "precip_chance_pct": 33,
-    "short_forecast": "Chance Light Snow"
+    "precip_chance_pct": 23,
+    "short_forecast": "Slight Chance Light Snow"
    },
    {
     "name": "Tonight",
@@ -327,19 +328,19 @@
     "name": "Tuesday",
     "start": "2026-12-22T06:00:00-05:00",
     "is_daytime": true,
-    "temp_f": 55,
-    "temp_c": 12.78,
-    "precip_chance_pct": 6,
+    "temp_f": 54,
+    "temp_c": 12.22,
+    "precip_chance_pct": 4,
     "short_forecast": "Partly Sunny"
    },
    {
     "name": "Tuesday Night",
     "start": "2026-12-22T18:00:00-05:00",
     "is_daytime": false,
-    "temp_f": 46,
-    "temp_c": 7.78,
-    "precip_chance_pct": 55,
-    "short_forecast": "Light Rain Likely"
+    "temp_f": 47,
+    "temp_c": 8.33,
+    "precip_chance_pct": 53,
+    "short_forecast": "Chance Light Rain"
    },
    {
     "name": "Wednesday",
@@ -347,7 +348,7 @@
     "is_daytime": true,
     "temp_f": 61,
     "temp_c": 16.11,
-    "precip_chance_pct": 86,
+    "precip_chance_pct": 90,
     "short_forecast": "Light Rain"
    },
    {
@@ -356,16 +357,16 @@
     "is_daytime": false,
     "temp_f": 36,
     "temp_c": 2.22,
-    "precip_chance_pct": 80,
+    "precip_chance_pct": 88,
     "short_forecast": "Light Rain"
    },
    {
     "name": "Thursday",
     "start": "2026-12-24T06:00:00-05:00",
     "is_daytime": true,
-    "temp_f": 42,
-    "temp_c": 5.56,
-    "precip_chance_pct": 58,
+    "temp_f": 40,
+    "temp_c": 4.44,
+    "precip_chance_pct": 47,
     "short_forecast": "Chance Rain And Snow"
    },
    {
@@ -374,21 +375,14 @@
     "is_daytime": false,
     "temp_f": 25,
     "temp_c": -3.89,
-    "precip_chance_pct": 17,
-    "short_forecast": "Slight Chance Rain And Snow then Mostly Cloudy"
+    "precip_chance_pct": 8,
+    "short_forecast": "Mostly Cloudy"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-18T18:31:28Z",
+  "issued_utc": "2026-12-18T19:46:46Z",
   "hours": [
-   {
-    "start": "2026-12-18T14:00:00-05:00",
-    "temp_f": 34,
-    "temp_c": 1.11,
-    "precip_chance_pct": 15,
-    "short_forecast": "Slight Chance Light Snow"
-   },
    {
     "start": "2026-12-18T15:00:00-05:00",
     "temp_f": 33,
@@ -717,6 +711,13 @@
     "temp_c": 5.56,
     "precip_chance_pct": 1,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "start": "2026-12-20T14:00:00-05:00",
+    "temp_f": 43,
+    "temp_c": 6.11,
+    "precip_chance_pct": 1,
+    "short_forecast": "Partly Sunny"
    }
   ]
  },
