@@ -11,15 +11,15 @@
   "lon": -86.6892,
   "history": "Same site as the official Nashville record"
  },
- "as_of_utc": "2026-12-18T16:50:42Z",
+ "as_of_utc": "2026-12-18T17:07:54Z",
  "now": {
-  "time_utc": "2026-12-18T16:30:00Z",
+  "time_utc": "2026-12-18T16:40:00Z",
   "temp_c": 6,
   "temp_f": 42.8,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": -3,
   "humidity_pct": 52.47,
-  "wind_kmh": null,
+  "wind_kmh": 18.5,
   "description": "Mostly Clear"
  },
  "today_so_far": {
@@ -126,23 +126,24 @@
    {
     "period": "Saturday",
     "date": "2026-12-19",
-    "high_f": 50,
+    "high_f": 47,
     "would_rank": {
-     "value_f": 50,
-     "warm_rank": 70,
-     "cool_rank": 80,
+     "value_f": 47,
+     "warm_rank": 88,
+     "cool_rank": 61,
      "years": 154,
      "first_year": 1873,
      "tied_years": [
-      1887,
-      1910,
-      1926,
-      1928,
-      1990
+      1873,
+      1921,
+      1930,
+      1953,
+      1994,
+      2021
      ],
-     "standing": "warm",
+     "standing": "cool",
      "notable": false,
-     "since": 2020,
+     "since": 2023,
      "record": false,
      "phrase": "typical for December 19"
     }
@@ -150,45 +151,47 @@
    {
     "period": "Sunday",
     "date": "2026-12-20",
-    "high_f": 59,
+    "high_f": 57,
     "would_rank": {
-     "value_f": 59,
-     "warm_rank": 27,
-     "cool_rank": 126,
+     "value_f": 57,
+     "warm_rank": 35,
+     "cool_rank": 116,
      "years": 154,
      "first_year": 1873,
      "tied_years": [
-      1957,
-      1987
+      1917,
+      1944,
+      1999,
+      2015
      ],
      "standing": "warm",
-     "notable": true,
+     "notable": false,
      "since": 2025,
      "record": false,
-     "phrase": "27th warmest December 20 high (tied) of 154 since 1873, warmest since 2025"
+     "phrase": "typical for December 20"
     }
    },
    {
     "period": "Monday",
     "date": "2026-12-21",
-    "high_f": 61,
+    "high_f": 59,
     "would_rank": {
-     "value_f": 61,
-     "warm_rank": 25,
-     "cool_rank": 126,
+     "value_f": 59,
+     "warm_rank": 33,
+     "cool_rank": 118,
      "years": 154,
      "first_year": 1873,
      "tied_years": [
-      1881,
-      1948,
-      2006,
-      2015
+      1898,
+      1920,
+      1957,
+      1962
      ],
      "standing": "warm",
-     "notable": true,
-     "since": 2015,
+     "notable": false,
+     "since": 2025,
      "record": false,
-     "phrase": "25th warmest December 21 high (tied) of 154 since 1873, warmest since 2015"
+     "phrase": "typical for December 21"
     }
    },
    {
@@ -257,12 +260,12 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-18T13:06:42Z",
+  "issued_utc": "2026-12-18T16:21:49Z",
   "grid": "OHX/54,55",
   "periods": [
    {
     "name": "Today",
-    "start": "2026-12-18T09:00:00-06:00",
+    "start": "2026-12-18T11:00:00-06:00",
     "is_daytime": true,
     "temp_f": 46,
     "temp_c": 7.78,
@@ -273,26 +276,26 @@
     "name": "Tonight",
     "start": "2026-12-18T18:00:00-06:00",
     "is_daytime": false,
-    "temp_f": 28,
-    "temp_c": -2.22,
+    "temp_f": 26,
+    "temp_c": -3.33,
     "precip_chance_pct": 1,
-    "short_forecast": "Mostly Cloudy"
+    "short_forecast": "Mostly Cloudy then Areas Of Fog"
    },
    {
     "name": "Saturday",
     "start": "2026-12-19T06:00:00-06:00",
     "is_daytime": true,
-    "temp_f": 50,
-    "temp_c": 10.0,
+    "temp_f": 47,
+    "temp_c": 8.33,
     "precip_chance_pct": 0,
-    "short_forecast": "Patchy Fog then Sunny"
+    "short_forecast": "Areas Of Fog then Sunny"
    },
    {
     "name": "Saturday Night",
     "start": "2026-12-19T18:00:00-06:00",
     "is_daytime": false,
-    "temp_f": 31,
-    "temp_c": -0.56,
+    "temp_f": 30,
+    "temp_c": -1.11,
     "precip_chance_pct": 0,
     "short_forecast": "Clear"
    },
@@ -300,8 +303,8 @@
     "name": "Sunday",
     "start": "2026-12-20T06:00:00-06:00",
     "is_daytime": true,
-    "temp_f": 59,
-    "temp_c": 15.0,
+    "temp_f": 57,
+    "temp_c": 13.89,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    },
@@ -309,17 +312,17 @@
     "name": "Sunday Night",
     "start": "2026-12-20T18:00:00-06:00",
     "is_daytime": false,
-    "temp_f": 36,
-    "temp_c": 2.22,
+    "temp_f": 34,
+    "temp_c": 1.11,
     "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
+    "short_forecast": "Clear"
    },
    {
     "name": "Monday",
     "start": "2026-12-21T06:00:00-06:00",
     "is_daytime": true,
-    "temp_f": 61,
-    "temp_c": 16.11,
+    "temp_f": 59,
+    "temp_c": 15.0,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    },
@@ -391,13 +394,6 @@
  "hourly": {
   "issued_utc": "2026-12-18T16:21:49Z",
   "hours": [
-   {
-    "start": "2026-12-18T10:00:00-06:00",
-    "temp_f": 38,
-    "temp_c": 3.33,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "start": "2026-12-18T11:00:00-06:00",
     "temp_f": 40,
@@ -724,6 +720,13 @@
     "start": "2026-12-20T09:00:00-06:00",
     "temp_f": 40,
     "temp_c": 4.44,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
+   },
+   {
+    "start": "2026-12-20T10:00:00-06:00",
+    "temp_f": 45,
+    "temp_c": 7.22,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    }
