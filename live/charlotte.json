@@ -11,20 +11,20 @@
   "lon": -80.9614,
   "history": "Same site as the official Charlotte record"
  },
- "as_of_utc": "2026-12-18T23:08:09Z",
+ "as_of_utc": "2026-12-18T23:58:33Z",
  "now": {
-  "time_utc": "2026-12-18T22:50:00Z",
-  "temp_c": 9,
-  "temp_f": 48.2,
+  "time_utc": "2026-12-18T23:35:00Z",
+  "temp_c": 8,
+  "temp_f": 46.4,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": -1,
-  "humidity_pct": 49.55,
-  "wind_kmh": 7.42,
+  "humidity_pct": 53.02,
+  "wind_kmh": 0,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-18",
-  "readings": 14,
+  "readings": 15,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -92,29 +92,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-18",
-    "high_f": 54,
-    "would_rank": {
-     "value_f": 54,
-     "warm_rank": 60,
-     "cool_rank": 86,
-     "years": 149,
-     "first_year": 1878,
-     "tied_years": [
-      1879,
-      1923,
-      1978,
-      1991
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2025,
-     "record": false,
-     "phrase": "typical for December 18"
-    }
-   },
    {
     "period": "Saturday",
     "date": "2026-12-19",
@@ -249,22 +226,39 @@
      "record": false,
      "phrase": "20th warmest December 24 high (tied) of 149 since 1878, warmest since 2025"
     }
+   },
+   {
+    "period": "Christmas Day",
+    "date": "2026-12-25",
+    "high_f": 49,
+    "would_rank": {
+     "value_f": 49,
+     "warm_rank": 80,
+     "cool_rank": 63,
+     "years": 149,
+     "first_year": 1878,
+     "tied_years": [
+      1881,
+      1882,
+      1892,
+      1907,
+      1924,
+      1925,
+      1942
+     ],
+     "standing": "cool",
+     "notable": false,
+     "since": 2022,
+     "record": false,
+     "phrase": "typical for December 25"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-18T18:23:10Z",
+  "issued_utc": "2026-12-18T23:08:22Z",
   "grid": "GSP/115,64",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-18T14:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 54,
-    "temp_c": 12.22,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-18T18:00:00-05:00",
@@ -381,6 +375,15 @@
     "temp_c": 1.11,
     "precip_chance_pct": 57,
     "short_forecast": "Light Rain Likely"
+   },
+   {
+    "name": "Christmas Day",
+    "start": "2026-12-25T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 49,
+    "temp_c": 9.44,
+    "precip_chance_pct": 23,
+    "short_forecast": "Slight Chance Light Rain then Mostly Sunny"
    }
   ]
  },
