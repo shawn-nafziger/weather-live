@@ -11,16 +11,16 @@
   "lon": -86.3186,
   "history": "Same station as the official South Bend record (South Bend airport). Also the nearest official city record to Goshen, about 27 miles; a candidate for Goshen's hourly readings (question D2)"
  },
- "as_of_utc": "2026-12-19T22:23:57Z",
+ "as_of_utc": "2026-12-19T23:08:00Z",
  "now": {
-  "time_utc": "2026-12-19T22:05:00Z",
+  "time_utc": "2026-12-19T22:15:00Z",
   "temp_c": 2,
   "temp_f": 35.6,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": -3,
   "humidity_pct": 69.48,
   "wind_kmh": null,
-  "description": "Mostly Clear"
+  "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-19",
@@ -85,30 +85,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-19",
-    "high_f": 36,
-    "would_rank": {
-     "value_f": 36,
-     "warm_rank": 52,
-     "cool_rank": 75,
-     "years": 131,
-     "first_year": 1893,
-     "tied_years": [
-      1893,
-      1921,
-      1937,
-      1966,
-      1993
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2021,
-     "record": false,
-     "phrase": "typical for December 19"
-    }
-   },
    {
     "period": "Sunday",
     "date": "2026-12-20",
@@ -250,22 +226,37 @@
      "record": false,
      "phrase": "typical for December 25"
     }
+   },
+   {
+    "period": "Saturday",
+    "date": "2026-12-26",
+    "high_f": 37,
+    "would_rank": {
+     "value_f": 37,
+     "warm_rank": 39,
+     "cool_rank": 89,
+     "years": 132,
+     "first_year": 1893,
+     "tied_years": [
+      1930,
+      1955,
+      1973,
+      1999,
+      2006
+     ],
+     "standing": "warm",
+     "notable": false,
+     "since": 2025,
+     "record": false,
+     "phrase": "typical for December 26"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-19T20:44:37Z",
+  "issued_utc": "2026-12-19T22:30:01Z",
   "grid": "IWX/27,64",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-19T16:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 36,
-    "temp_c": 2.22,
-    "precip_chance_pct": 1,
-    "short_forecast": "Cloudy"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-19T18:00:00-05:00",
@@ -382,23 +373,25 @@
     "temp_c": -4.44,
     "precip_chance_pct": 8,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "name": "Saturday",
+    "start": "2026-12-26T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 37,
+    "temp_c": 2.78,
+    "precip_chance_pct": 4,
+    "short_forecast": "Partly Sunny"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-19T20:44:37Z",
+  "issued_utc": "2026-12-19T22:30:01Z",
   "hours": [
    {
-    "start": "2026-12-19T17:00:00-05:00",
-    "temp_f": 35,
-    "temp_c": 1.67,
-    "precip_chance_pct": 1,
-    "short_forecast": "Cloudy"
-   },
-   {
     "start": "2026-12-19T18:00:00-05:00",
-    "temp_f": 35,
-    "temp_c": 1.67,
+    "temp_f": 34,
+    "temp_c": 1.11,
     "precip_chance_pct": 1,
     "short_forecast": "Cloudy"
    },
@@ -484,14 +477,14 @@
     "temp_f": 30,
     "temp_c": -1.11,
     "precip_chance_pct": 1,
-    "short_forecast": "Partly Sunny"
+    "short_forecast": "Mostly Cloudy"
    },
    {
     "start": "2026-12-20T07:00:00-05:00",
     "temp_f": 29,
     "temp_c": -1.67,
     "precip_chance_pct": 3,
-    "short_forecast": "Partly Sunny"
+    "short_forecast": "Mostly Cloudy"
    },
    {
     "start": "2026-12-20T08:00:00-05:00",
@@ -721,6 +714,13 @@
     "start": "2026-12-21T16:00:00-05:00",
     "temp_f": 42,
     "temp_c": 5.56,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Sunny"
+   },
+   {
+    "start": "2026-12-21T17:00:00-05:00",
+    "temp_f": 39,
+    "temp_c": 3.89,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Sunny"
    }
