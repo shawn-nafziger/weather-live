@@ -11,20 +11,20 @@
   "lon": -94.7306,
   "history": "Same site as the official Kansas City record"
  },
- "as_of_utc": "2026-12-19T00:07:52Z",
+ "as_of_utc": "2026-12-19T01:07:55Z",
  "now": {
-  "time_utc": "2026-12-18T22:53:00Z",
-  "temp_c": 3.9,
-  "temp_f": 39.0,
+  "time_utc": "2026-12-18T23:53:00Z",
+  "temp_c": 2.2,
+  "temp_f": 36.0,
   "precision": "tenths of a degree",
-  "dewpoint_c": -4.4,
-  "humidity_pct": 54.7,
+  "dewpoint_c": -3.9,
+  "humidity_pct": 64.05,
   "wind_kmh": 12.96,
   "description": ""
  },
  "today_so_far": {
   "date_local": "2026-12-18",
-  "readings": 14,
+  "readings": 15,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -80,31 +80,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-18",
-    "high_f": 46,
-    "would_rank": {
-     "value_f": 46,
-     "warm_rank": 48,
-     "cool_rank": 86,
-     "years": 139,
-     "first_year": 1888,
-     "tied_years": [
-      1910,
-      1938,
-      1965,
-      1977,
-      1992,
-      2006
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2025,
-     "record": false,
-     "phrase": "typical for December 18"
-    }
-   },
    {
     "period": "Saturday",
     "date": "2026-12-19",
@@ -228,6 +203,26 @@
      "record": false,
      "phrase": "typical for December 24"
     }
+   },
+   {
+    "period": "Christmas Day",
+    "date": "2026-12-25",
+    "high_f": 37,
+    "would_rank": {
+     "value_f": 37,
+     "warm_rank": 79,
+     "cool_rank": 58,
+     "years": 137,
+     "first_year": 1888,
+     "tied_years": [
+      2020
+     ],
+     "standing": "cool",
+     "notable": false,
+     "since": 2022,
+     "record": false,
+     "phrase": "typical for December 25"
+    }
    }
   ]
  },
@@ -235,15 +230,6 @@
   "issued_utc": "2026-12-18T20:11:14Z",
   "grid": "EAX/38,60",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-18T15:00:00-06:00",
-    "is_daytime": true,
-    "temp_f": 46,
-    "temp_c": 7.78,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-18T18:00:00-06:00",
@@ -360,19 +346,21 @@
     "temp_c": -9.44,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "name": "Christmas Day",
+    "start": "2026-12-25T06:00:00-06:00",
+    "is_daytime": true,
+    "temp_f": 37,
+    "temp_c": 2.78,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-18T20:11:14Z",
   "hours": [
-   {
-    "start": "2026-12-18T18:00:00-06:00",
-    "temp_f": 39,
-    "temp_c": 3.89,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
    {
     "start": "2026-12-18T19:00:00-06:00",
     "temp_f": 35,
@@ -701,6 +689,13 @@
     "temp_c": 11.11,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
+   },
+   {
+    "start": "2026-12-20T18:00:00-06:00",
+    "temp_f": 50,
+    "temp_c": 10.0,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },

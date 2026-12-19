@@ -11,20 +11,20 @@
   "lon": -87.9044,
   "history": "Same site as the official Milwaukee record"
  },
- "as_of_utc": "2026-12-19T00:07:52Z",
+ "as_of_utc": "2026-12-19T01:07:55Z",
  "now": {
-  "time_utc": "2026-12-18T23:40:00Z",
-  "temp_c": -2,
-  "temp_f": 28.4,
-  "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -10,
-  "humidity_pct": 54.33,
-  "wind_kmh": 7.42,
+  "time_utc": "2026-12-18T23:52:00Z",
+  "temp_c": -1.7,
+  "temp_f": 28.9,
+  "precision": "tenths of a degree",
+  "dewpoint_c": -9.4,
+  "humidity_pct": 55.71,
+  "wind_kmh": 12.96,
   "description": ""
  },
  "today_so_far": {
   "date_local": "2026-12-18",
-  "readings": 16,
+  "readings": 17,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -87,28 +87,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-18",
-    "high_f": 31,
-    "would_rank": {
-     "value_f": 31,
-     "warm_rank": 86,
-     "cool_rank": 68,
-     "years": 156,
-     "first_year": 1871,
-     "tied_years": [
-      1929,
-      1979,
-      1999
-     ],
-     "standing": "cool",
-     "notable": false,
-     "since": 2022,
-     "record": false,
-     "phrase": "typical for December 18"
-    }
-   },
    {
     "period": "Saturday",
     "date": "2026-12-19",
@@ -234,6 +212,30 @@
      "record": false,
      "phrase": "typical for December 24"
     }
+   },
+   {
+    "period": "Christmas Day",
+    "date": "2026-12-25",
+    "high_f": 30,
+    "would_rank": {
+     "value_f": 30,
+     "warm_rank": 88,
+     "cool_rank": 64,
+     "years": 156,
+     "first_year": 1871,
+     "tied_years": [
+      1904,
+      1910,
+      1920,
+      1929,
+      2002
+     ],
+     "standing": "cool",
+     "notable": false,
+     "since": 2022,
+     "record": false,
+     "phrase": "typical for December 25"
+    }
    }
   ]
  },
@@ -241,15 +243,6 @@
   "issued_utc": "2026-12-18T23:16:32Z",
   "grid": "MKX/89,61",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-18T17:00:00-06:00",
-    "is_daytime": true,
-    "temp_f": 31,
-    "temp_c": -0.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-18T18:00:00-06:00",
@@ -366,19 +359,21 @@
     "temp_c": -8.89,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "name": "Christmas Day",
+    "start": "2026-12-25T06:00:00-06:00",
+    "is_daytime": true,
+    "temp_f": 30,
+    "temp_c": -1.11,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-18T23:16:32Z",
   "hours": [
-   {
-    "start": "2026-12-18T18:00:00-06:00",
-    "temp_f": 24,
-    "temp_c": -4.44,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy"
-   },
    {
     "start": "2026-12-18T19:00:00-06:00",
     "temp_f": 23,
@@ -707,6 +702,13 @@
     "temp_c": 3.89,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "start": "2026-12-20T18:00:00-06:00",
+    "temp_f": 37,
+    "temp_c": 2.78,
+    "precip_chance_pct": 0,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
