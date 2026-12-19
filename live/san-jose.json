@@ -11,29 +11,23 @@
   "lon": -121.9242,
   "history": "Same site as the official San Jose record"
  },
- "as_of_utc": "2026-12-19T07:08:01Z",
+ "as_of_utc": "2026-12-19T08:08:04Z",
  "now": {
-  "time_utc": "2026-12-19T06:50:00Z",
-  "temp_c": 9,
-  "temp_f": 48.2,
+  "time_utc": "2026-12-19T07:55:00Z",
+  "temp_c": 8,
+  "temp_f": 46.4,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 6,
-  "humidity_pct": 81.49,
-  "wind_kmh": 5.54,
-  "description": ""
+  "humidity_pct": 87.19,
+  "wind_kmh": 0,
+  "description": "Clear"
  },
  "today_so_far": {
-  "date_local": "2026-12-18",
-  "readings": 14,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 17.8,
-  "high_f": 64.0,
-  "high_time_utc": "2026-12-18T22:53:00Z",
-  "low_c": 4.4,
-  "low_f": 39.9,
-  "low_time_utc": "2026-12-18T14:53:00Z"
+  "date_local": "2026-12-19",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "San Jose area (ThreadEx; airport)",
@@ -42,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-17",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 60,
    "low_f": 39,
    "high_rank": {
@@ -87,22 +81,6 @@
     "record": false,
     "phrase": "typical for December 17"
    }
-  },
-  "today_high_so_far": {
-   "value_f": 64,
-   "warm_rank": 13,
-   "cool_rank": 113,
-   "years": 127,
-   "first_year": 1893,
-   "tied_years": [
-    1931,
-    2018
-   ],
-   "standing": "warm",
-   "notable": true,
-   "since": 2023,
-   "record": false,
-   "phrase": "already the 13th warmest December 18 high (tied) of 127 since 1893, warmest since 2023"
   },
   "forecast_highs": [
    {
@@ -299,8 +277,8 @@
   "grid": "MTR/98,83",
   "periods": [
    {
-    "name": "Tonight",
-    "start": "2026-12-18T23:00:00-08:00",
+    "name": "Overnight",
+    "start": "2026-12-19T00:00:00-08:00",
     "is_daytime": false,
     "temp_f": 41,
     "temp_c": 5.0,
@@ -429,13 +407,6 @@
  "hourly": {
   "issued_utc": "2026-12-19T06:51:26Z",
   "hours": [
-   {
-    "start": "2026-12-18T23:00:00-08:00",
-    "temp_f": 46,
-    "temp_c": 7.78,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy"
-   },
    {
     "start": "2026-12-19T00:00:00-08:00",
     "temp_f": 45,
@@ -762,6 +733,13 @@
     "start": "2026-12-20T22:00:00-08:00",
     "temp_f": 47,
     "temp_c": 8.33,
+    "precip_chance_pct": 72,
+    "short_forecast": "Light Rain Likely"
+   },
+   {
+    "start": "2026-12-20T23:00:00-08:00",
+    "temp_f": 46,
+    "temp_c": 7.78,
     "precip_chance_pct": 72,
     "short_forecast": "Light Rain Likely"
    }

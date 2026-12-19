@@ -11,29 +11,23 @@
   "lon": -121.496,
   "history": "About 9 km from the official Sacramento record's site, so today and the forecast aren't ranked against it"
  },
- "as_of_utc": "2026-12-19T07:08:01Z",
+ "as_of_utc": "2026-12-19T08:08:04Z",
  "now": {
-  "time_utc": "2026-12-19T06:50:00Z",
-  "temp_c": 5,
-  "temp_f": 41.0,
+  "time_utc": "2026-12-19T07:55:00Z",
+  "temp_c": 3,
+  "temp_f": 37.4,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 5,
+  "dewpoint_c": 3,
   "humidity_pct": 100,
   "wind_kmh": 0,
   "description": "Fog/Mist"
  },
  "today_so_far": {
-  "date_local": "2026-12-18",
-  "readings": 25,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 15,
-  "high_f": 59.0,
-  "high_time_utc": "2026-12-18T22:53:00Z",
-  "low_c": 1.7,
-  "low_f": 35.1,
-  "low_time_utc": "2026-12-18T14:19:00Z"
+  "date_local": "2026-12-19",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Sacramento area (ThreadEx; downtown)",
@@ -42,7 +36,7 @@
   "rank_today": false,
   "latest_final": {
    "date": "2026-12-17",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 59,
    "low_f": 35,
    "high_rank": {
@@ -94,17 +88,17 @@
   "note": "Today's readings come from a different station than this record, so today and the forecast aren't ranked against it."
  },
  "forecast": {
-  "issued_utc": "2026-12-19T06:31:40Z",
+  "issued_utc": "2026-12-19T08:01:27Z",
   "grid": "STO/40,65",
   "periods": [
    {
-    "name": "Tonight",
-    "start": "2026-12-18T23:00:00-08:00",
+    "name": "Overnight",
+    "start": "2026-12-19T00:00:00-08:00",
     "is_daytime": false,
     "temp_f": 35,
     "temp_c": 1.67,
     "precip_chance_pct": 0,
-    "short_forecast": "Areas Of Fog"
+    "short_forecast": "Widespread Fog"
    },
    {
     "name": "Saturday",
@@ -113,7 +107,7 @@
     "temp_f": 55,
     "temp_c": 12.78,
     "precip_chance_pct": 1,
-    "short_forecast": "Areas Of Fog then Partly Sunny"
+    "short_forecast": "Widespread Fog then Partly Sunny"
    },
    {
     "name": "Saturday Night",
@@ -122,7 +116,7 @@
     "temp_f": 38,
     "temp_c": 3.33,
     "precip_chance_pct": 2,
-    "short_forecast": "Patchy Fog then Mostly Cloudy"
+    "short_forecast": "Areas Of Fog"
    },
    {
     "name": "Sunday",
@@ -228,13 +222,6 @@
  "hourly": {
   "issued_utc": "2026-12-19T06:31:40Z",
   "hours": [
-   {
-    "start": "2026-12-18T23:00:00-08:00",
-    "temp_f": 41,
-    "temp_c": 5.0,
-    "precip_chance_pct": 0,
-    "short_forecast": "Patchy Fog"
-   },
    {
     "start": "2026-12-19T00:00:00-08:00",
     "temp_f": 40,
@@ -561,6 +548,13 @@
     "start": "2026-12-20T22:00:00-08:00",
     "temp_f": 46,
     "temp_c": 7.78,
+    "precip_chance_pct": 3,
+    "short_forecast": "Partly Cloudy"
+   },
+   {
+    "start": "2026-12-20T23:00:00-08:00",
+    "temp_f": 45,
+    "temp_c": 7.22,
     "precip_chance_pct": 3,
     "short_forecast": "Partly Cloudy"
    }
