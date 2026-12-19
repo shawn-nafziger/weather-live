@@ -11,15 +11,15 @@
   "lon": -97.022,
   "history": "Same site as the official Dallas record"
  },
- "as_of_utc": "2026-12-19T16:07:51Z",
+ "as_of_utc": "2026-12-19T17:08:00Z",
  "now": {
-  "time_utc": "2026-12-19T15:50:00Z",
-  "temp_c": 7,
-  "temp_f": 44.6,
+  "time_utc": "2026-12-19T16:50:00Z",
+  "temp_c": 11,
+  "temp_f": 51.8,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -1,
-  "humidity_pct": 56.77,
-  "wind_kmh": 0,
+  "dewpoint_c": 0,
+  "humidity_pct": 46.62,
+  "wind_kmh": 5.54,
   "description": "Clear"
  },
  "today_so_far": {
@@ -35,9 +35,9 @@
   "low_f": 33.1,
   "low_time_utc": "2026-12-19T11:53:00Z",
   "peak_between_reports": {
-   "at_least_f": 43.7,
-   "about_f": 44.6,
-   "time_utc": "2026-12-19T15:40:00Z"
+   "at_least_f": 50.9,
+   "about_f": 51.8,
+   "time_utc": "2026-12-19T16:45:00Z"
   }
  },
  "record": {
@@ -96,16 +96,20 @@
    {
     "period": "Today",
     "date": "2026-12-19",
-    "high_f": 61,
+    "high_f": 60,
     "would_rank": {
-     "value_f": 61,
-     "warm_rank": 47,
-     "cool_rank": 81,
+     "value_f": 60,
+     "warm_rank": 49,
+     "cool_rank": 75,
      "years": 129,
      "first_year": 1898,
      "tied_years": [
-      1910,
-      2017
+      1900,
+      1902,
+      1968,
+      1974,
+      2002,
+      2023
      ],
      "standing": "warm",
      "notable": false,
@@ -254,15 +258,15 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-19T11:06:14Z",
+  "issued_utc": "2026-12-19T16:41:14Z",
   "grid": "FWD/81,109",
   "periods": [
    {
     "name": "Today",
-    "start": "2026-12-19T07:00:00-06:00",
+    "start": "2026-12-19T10:00:00-06:00",
     "is_daytime": true,
-    "temp_f": 61,
-    "temp_c": 16.11,
+    "temp_f": 60,
+    "temp_c": 15.56,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    },
@@ -270,8 +274,8 @@
     "name": "Tonight",
     "start": "2026-12-19T18:00:00-06:00",
     "is_daytime": false,
-    "temp_f": 41,
-    "temp_c": 5.0,
+    "temp_f": 42,
+    "temp_c": 5.56,
     "precip_chance_pct": 0,
     "short_forecast": "Clear"
    },
@@ -288,8 +292,8 @@
     "name": "Sunday Night",
     "start": "2026-12-20T18:00:00-06:00",
     "is_daytime": false,
-    "temp_f": 52,
-    "temp_c": 11.11,
+    "temp_f": 51,
+    "temp_c": 10.56,
     "precip_chance_pct": 0,
     "short_forecast": "Partly Cloudy"
    },
@@ -388,13 +392,6 @@
  "hourly": {
   "issued_utc": "2026-12-19T11:06:14Z",
   "hours": [
-   {
-    "start": "2026-12-19T10:00:00-06:00",
-    "temp_f": 45,
-    "temp_c": 7.22,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "start": "2026-12-19T11:00:00-06:00",
     "temp_f": 49,
@@ -723,6 +720,13 @@
     "temp_c": 14.44,
     "precip_chance_pct": 1,
     "short_forecast": "Cloudy"
+   },
+   {
+    "start": "2026-12-21T10:00:00-06:00",
+    "temp_f": 61,
+    "temp_c": 16.11,
+    "precip_chance_pct": 1,
+    "short_forecast": "Mostly Cloudy"
    }
   ]
  },
