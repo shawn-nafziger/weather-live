@@ -11,20 +11,20 @@
   "lon": -81.8519,
   "history": "Same site as the official Cleveland record"
  },
- "as_of_utc": "2026-12-19T11:07:53Z",
+ "as_of_utc": "2026-12-19T12:07:56Z",
  "now": {
-  "time_utc": "2026-12-19T10:00:00Z",
+  "time_utc": "2026-12-19T11:50:00Z",
   "temp_c": -1,
   "temp_f": 30.2,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -5,
-  "humidity_pct": 74.28,
+  "dewpoint_c": -4,
+  "humidity_pct": 80.08,
   "wind_kmh": 7.42,
   "description": "Light Snow"
  },
  "today_so_far": {
   "date_local": "2026-12-19",
-  "readings": 4,
+  "readings": 5,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -41,55 +41,50 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-17",
-   "is_yesterday": false,
-   "high_f": 40,
-   "low_f": 23,
+   "date": "2026-12-18",
+   "is_yesterday": true,
+   "high_f": 36,
+   "low_f": 30,
    "high_rank": {
-    "value_f": 40,
-    "warm_rank": 48,
-    "cool_rank": 104,
-    "years": 154,
+    "value_f": 36,
+    "warm_rank": 69,
+    "cool_rank": 82,
+    "years": 155,
     "first_year": 1871,
     "tied_years": [
-     1923,
-     1941,
-     1991
+     1874,
+     1887,
+     1894,
+     1902,
+     1930
     ],
     "standing": "warm",
     "notable": false,
     "since": 2025,
     "record": false,
-    "phrase": "typical for December 17"
+    "phrase": "typical for December 18"
    },
    "low_rank": {
-    "value_f": 23,
-    "warm_rank": 85,
-    "cool_rank": 61,
+    "value_f": 30,
+    "warm_rank": 42,
+    "cool_rank": 111,
     "years": 155,
-    "first_year": 1871,
+    "first_year": 1872,
     "tied_years": [
-     1879,
-     1880,
-     1896,
-     1946,
-     1949,
-     1981,
-     1997,
-     1999,
-     2017,
-     2019
+     1885,
+     1924,
+     1970
     ],
-    "standing": "cool",
+    "standing": "warm",
     "notable": false,
-    "since": 2019,
+    "since": 2025,
     "record": false,
-    "phrase": "typical for December 17"
+    "phrase": "typical for December 18"
    }
   },
   "forecast_highs": [
    {
-    "period": "Saturday",
+    "period": "Today",
     "date": "2026-12-19",
     "high_f": 34,
     "would_rank": {
@@ -246,16 +241,7 @@
   "grid": "CLE/78,60",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-19T03:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 27,
-    "temp_c": -2.78,
-    "precip_chance_pct": 16,
-    "short_forecast": "Slight Chance Light Snow"
-   },
-   {
-    "name": "Saturday",
+    "name": "Today",
     "start": "2026-12-19T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 34,
@@ -264,7 +250,7 @@
     "short_forecast": "Mostly Cloudy"
    },
    {
-    "name": "Saturday Night",
+    "name": "Tonight",
     "start": "2026-12-19T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 29,
@@ -370,19 +356,21 @@
     "temp_c": 0.56,
     "precip_chance_pct": 12,
     "short_forecast": "Partly Sunny"
+   },
+   {
+    "name": "Friday Night",
+    "start": "2026-12-25T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 25,
+    "temp_c": -3.89,
+    "precip_chance_pct": 10,
+    "short_forecast": "Mostly Cloudy"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-19T07:46:23Z",
   "hours": [
-   {
-    "start": "2026-12-19T06:00:00-05:00",
-    "temp_f": 27,
-    "temp_c": -2.78,
-    "precip_chance_pct": 5,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-19T07:00:00-05:00",
     "temp_f": 27,
@@ -711,6 +699,13 @@
     "temp_c": 0.0,
     "precip_chance_pct": 0,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "start": "2026-12-21T06:00:00-05:00",
+    "temp_f": 32,
+    "temp_c": 0.0,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },

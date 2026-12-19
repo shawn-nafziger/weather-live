@@ -11,20 +11,20 @@
   "lon": -73.9667,
   "history": "Same site as the official New York record"
  },
- "as_of_utc": "2026-12-19T11:07:53Z",
+ "as_of_utc": "2026-12-19T12:07:56Z",
  "now": {
-  "time_utc": "2026-12-19T09:51:00Z",
+  "time_utc": "2026-12-19T10:51:00Z",
   "temp_c": 2.2,
   "temp_f": 36.0,
   "precision": "tenths of a degree",
   "dewpoint_c": -3.9,
   "humidity_pct": 64.05,
-  "wind_kmh": null,
-  "description": ""
+  "wind_kmh": 7.56,
+  "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-19",
-  "readings": 4,
+  "readings": 5,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -41,63 +41,50 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-17",
-   "is_yesterday": false,
-   "high_f": 44,
+   "date": "2026-12-18",
+   "is_yesterday": true,
+   "high_f": 47,
    "low_f": 36,
    "high_rank": {
-    "value_f": 44,
-    "warm_rank": 53,
-    "cool_rank": 97,
+    "value_f": 47,
+    "warm_rank": 35,
+    "cool_rank": 120,
     "years": 158,
     "first_year": 1869,
     "tied_years": [
-     1892,
-     1899,
-     1912,
-     1934,
-     1967,
-     1982,
-     1986,
-     1999,
-     2022
+     1913,
+     1933,
+     1956,
+     2017
     ],
     "standing": "warm",
     "notable": false,
     "since": 2025,
     "record": false,
-    "phrase": "typical for December 17"
+    "phrase": "typical for December 18"
    },
    "low_rank": {
     "value_f": 36,
-    "warm_rank": 33,
-    "cool_rank": 114,
+    "warm_rank": 30,
+    "cool_rank": 125,
     "years": 158,
     "first_year": 1869,
     "tied_years": [
-     1877,
-     1892,
-     1898,
-     1911,
      1938,
-     1946,
-     1957,
-     1964,
-     1965,
-     1967,
-     1977,
-     2022
+     1992,
+     2008,
+     2025
     ],
     "standing": "warm",
-    "notable": false,
-    "since": 2024,
+    "notable": true,
+    "since": 2025,
     "record": false,
-    "phrase": "typical for December 17"
+    "phrase": "30th warmest December 18 low (tied) of 158 since 1869, warmest since 2025"
    }
   },
   "forecast_highs": [
    {
-    "period": "Saturday",
+    "period": "Today",
     "date": "2026-12-19",
     "high_f": 41,
     "would_rank": {
@@ -264,16 +251,7 @@
   "grid": "OKX/34,45",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-19T01:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 35,
-    "temp_c": 1.67,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
-   {
-    "name": "Saturday",
+    "name": "Today",
     "start": "2026-12-19T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 41,
@@ -282,7 +260,7 @@
     "short_forecast": "Mostly Cloudy"
    },
    {
-    "name": "Saturday Night",
+    "name": "Tonight",
     "start": "2026-12-19T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 30,
@@ -388,19 +366,21 @@
     "temp_c": 10.0,
     "precip_chance_pct": 73,
     "short_forecast": "Light Rain Likely"
+   },
+   {
+    "name": "Friday Night",
+    "start": "2026-12-25T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 36,
+    "temp_c": 2.22,
+    "precip_chance_pct": 18,
+    "short_forecast": "Slight Chance Rain And Snow"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-19T06:20:17Z",
   "hours": [
-   {
-    "start": "2026-12-19T06:00:00-05:00",
-    "temp_f": 35,
-    "temp_c": 1.67,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-19T07:00:00-05:00",
     "temp_f": 35,
@@ -729,6 +709,13 @@
     "temp_c": 5.0,
     "precip_chance_pct": 1,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "start": "2026-12-21T06:00:00-05:00",
+    "temp_f": 41,
+    "temp_c": 5.0,
+    "precip_chance_pct": 1,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },

@@ -11,38 +11,33 @@
   "lon": -89.9863,
   "history": "Same site as the official Memphis record"
  },
- "as_of_utc": "2026-12-19T11:07:53Z",
+ "as_of_utc": "2026-12-19T12:07:56Z",
  "now": {
-  "time_utc": "2026-12-19T10:00:00Z",
-  "temp_c": 1,
-  "temp_f": 33.8,
+  "time_utc": "2026-12-19T11:50:00Z",
+  "temp_c": -1,
+  "temp_f": 30.2,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -1,
-  "humidity_pct": 86.5,
-  "wind_kmh": 5.54,
+  "dewpoint_c": -2,
+  "humidity_pct": 92.92,
+  "wind_kmh": 0,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-19",
-  "readings": 4,
+  "readings": 5,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
   "high_c": 2.2,
   "high_f": 36.0,
   "high_time_utc": "2026-12-19T06:54:00Z",
-  "low_c": 0.6,
-  "low_f": 33.1,
-  "low_time_utc": "2026-12-19T07:54:00Z",
+  "low_c": -0.6,
+  "low_f": 30.9,
+  "low_time_utc": "2026-12-19T10:54:00Z",
   "peak_between_reports": {
    "at_least_f": 36.5,
    "about_f": 37.4,
    "time_utc": "2026-12-19T06:10:00Z"
-  },
-  "dip_between_reports": {
-   "at_most_f": 32.9,
-   "about_f": 32.0,
-   "time_utc": "2026-12-19T09:45:00Z"
   }
  },
  "record": {
@@ -51,52 +46,55 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-17",
-   "is_yesterday": false,
-   "high_f": 52,
-   "low_f": 33,
+   "date": "2026-12-18",
+   "is_yesterday": true,
+   "high_f": 49,
+   "low_f": 31,
    "high_rank": {
-    "value_f": 52,
-    "warm_rank": 71,
-    "cool_rank": 74,
-    "years": 152,
-    "first_year": 1875,
-    "tied_years": [
-     1879,
-     1882,
-     1935,
-     1947,
-     1961,
-     1970,
-     1971,
-     2007
-    ],
-    "standing": "warm",
-    "notable": false,
-    "since": 2025,
-    "record": false,
-    "phrase": "typical for December 17"
-   },
-   "low_rank": {
-    "value_f": 33,
+    "value_f": 49,
     "warm_rank": 83,
-    "cool_rank": 68,
-    "years": 152,
+    "cool_rank": 62,
+    "years": 150,
     "first_year": 1875,
     "tied_years": [
-     1915,
-     2008
+     1943,
+     1972,
+     1986,
+     1991,
+     1994,
+     2017
     ],
     "standing": "cool",
     "notable": false,
     "since": 2022,
     "record": false,
-    "phrase": "typical for December 17"
+    "phrase": "typical for December 18"
+   },
+   "low_rank": {
+    "value_f": 31,
+    "warm_rank": 92,
+    "cool_rank": 54,
+    "years": 152,
+    "first_year": 1875,
+    "tied_years": [
+     1890,
+     1912,
+     1921,
+     1978,
+     1991,
+     2005,
+     2011
+    ],
+    "standing": "cool",
+    "notable": false,
+    "since": 2022,
+    "record": false,
+    "phrase": "typical for December 18"
    }
   },
   "forecast_highs": [
    {
-    "period": "Saturday",
+    "period": "Today",
     "date": "2026-12-19",
     "high_f": 52,
     "would_rank": {
@@ -258,20 +256,11 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-19T09:05:29Z",
+  "issued_utc": "2026-12-19T11:15:30Z",
   "grid": "MEG/45,63",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-19T04:00:00-06:00",
-    "is_daytime": false,
-    "temp_f": 28,
-    "temp_c": -2.22,
-    "precip_chance_pct": 0,
-    "short_forecast": "Patchy Fog"
-   },
-   {
-    "name": "Saturday",
+    "name": "Today",
     "start": "2026-12-19T06:00:00-06:00",
     "is_daytime": true,
     "temp_f": 52,
@@ -280,7 +269,7 @@
     "short_forecast": "Patchy Fog then Sunny"
    },
    {
-    "name": "Saturday Night",
+    "name": "Tonight",
     "start": "2026-12-19T18:00:00-06:00",
     "is_daytime": false,
     "temp_f": 35,
@@ -386,19 +375,21 @@
     "temp_c": 7.78,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
+   },
+   {
+    "name": "Friday Night",
+    "start": "2026-12-25T18:00:00-06:00",
+    "is_daytime": false,
+    "temp_f": 29,
+    "temp_c": -1.67,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-19T09:05:29Z",
+  "issued_utc": "2026-12-19T11:15:30Z",
   "hours": [
-   {
-    "start": "2026-12-19T05:00:00-06:00",
-    "temp_f": 28,
-    "temp_c": -2.22,
-    "precip_chance_pct": 0,
-    "short_forecast": "Patchy Fog"
-   },
    {
     "start": "2026-12-19T06:00:00-06:00",
     "temp_f": 28,
@@ -725,6 +716,13 @@
     "start": "2026-12-21T04:00:00-06:00",
     "temp_f": 40,
     "temp_c": 4.44,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-21T05:00:00-06:00",
+    "temp_f": 39,
+    "temp_c": 3.89,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
    }

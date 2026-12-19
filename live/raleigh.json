@@ -11,20 +11,20 @@
   "lon": -78.7819,
   "history": "Same site as the official Raleigh record"
  },
- "as_of_utc": "2026-12-19T11:07:53Z",
+ "as_of_utc": "2026-12-19T12:07:56Z",
  "now": {
-  "time_utc": "2026-12-19T10:00:00Z",
+  "time_utc": "2026-12-19T11:50:00Z",
   "temp_c": 2,
   "temp_f": 35.6,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": -3,
   "humidity_pct": 69.48,
-  "wind_kmh": 0,
+  "wind_kmh": 9.25,
   "description": "Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-19",
-  "readings": 4,
+  "readings": 5,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -46,49 +46,44 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-17",
-   "is_yesterday": false,
-   "high_f": 51,
-   "low_f": 27,
+   "date": "2026-12-18",
+   "is_yesterday": true,
+   "high_f": 53,
+   "low_f": 32,
    "high_rank": {
-    "value_f": 51,
-    "warm_rank": 76,
-    "cool_rank": 59,
+    "value_f": 53,
+    "warm_rank": 56,
+    "cool_rank": 79,
     "years": 139,
     "first_year": 1887,
     "tied_years": [
-     1940,
-     1949,
-     1968,
-     2017,
-     2022
+     1923,
+     1942,
+     1986,
+     1996,
+     2018
     ],
-    "standing": "cool",
-    "notable": false,
-    "since": 2022,
-    "record": false,
-    "phrase": "typical for December 17"
-   },
-   "low_rank": {
-    "value_f": 27,
-    "warm_rank": 97,
-    "cool_rank": 36,
-    "years": 139,
-    "first_year": 1887,
-    "tied_years": [
-     1899,
-     1927,
-     1967,
-     1976,
-     1980,
-     2004,
-     2017
-    ],
-    "standing": "cool",
+    "standing": "warm",
     "notable": false,
     "since": 2025,
     "record": false,
-    "phrase": "typical for December 17"
+    "phrase": "typical for December 18"
+   },
+   "low_rank": {
+    "value_f": 32,
+    "warm_rank": 63,
+    "cool_rank": 76,
+    "years": 140,
+    "first_year": 1887,
+    "tied_years": [
+     1894,
+     1909
+    ],
+    "standing": "warm",
+    "notable": false,
+    "since": 2025,
+    "record": false,
+    "phrase": "typical for December 18"
    }
   },
   "forecast_highs": [
@@ -259,7 +254,7 @@
   "periods": [
    {
     "name": "Today",
-    "start": "2026-12-19T06:00:00-05:00",
+    "start": "2026-12-19T07:00:00-05:00",
     "is_daytime": true,
     "temp_f": 45,
     "temp_c": 7.22,
@@ -388,13 +383,6 @@
  "hourly": {
   "issued_utc": "2026-12-19T10:43:36Z",
   "hours": [
-   {
-    "start": "2026-12-19T06:00:00-05:00",
-    "temp_f": 34,
-    "temp_c": 1.11,
-    "precip_chance_pct": 0,
-    "short_forecast": "Cloudy"
-   },
    {
     "start": "2026-12-19T07:00:00-05:00",
     "temp_f": 34,
@@ -723,6 +711,13 @@
     "temp_c": 0.56,
     "precip_chance_pct": 0,
     "short_forecast": "Clear"
+   },
+   {
+    "start": "2026-12-21T06:00:00-05:00",
+    "temp_f": 32,
+    "temp_c": 0.0,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },
