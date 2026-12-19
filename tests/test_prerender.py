@@ -72,7 +72,7 @@ class TestPublished(unittest.TestCase):
     def test_every_place_has_a_published_date(self):
         missing = [s for s in a.CITIES if s not in a.PUBLISHED["overview"]]
         self.assertEqual(missing, [], "add these places to config/almanac_published.json")
-        for kind in ("records", "every-day", "how-it-works"):
+        for kind in ("records", "every-day", "rainfall", "how-it-works"):
             self.assertRegex(a.published(kind), r"^2026-\d\d-\d\d$")
 
 
