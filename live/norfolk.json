@@ -11,33 +11,33 @@
   "lon": -76.1919,
   "history": "Same site as the official Norfolk record"
  },
- "as_of_utc": "2026-12-20T18:07:53Z",
+ "as_of_utc": "2026-12-20T19:08:00Z",
  "now": {
-  "time_utc": "2026-12-20T17:15:00Z",
-  "temp_c": 7,
-  "temp_f": 44.6,
+  "time_utc": "2026-12-20T18:55:00Z",
+  "temp_c": 10,
+  "temp_f": 50.0,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -6,
-  "humidity_pct": 39.08,
-  "wind_kmh": 12.96,
+  "dewpoint_c": -5,
+  "humidity_pct": 34.41,
+  "wind_kmh": null,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-20",
-  "readings": 8,
+  "readings": 9,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 7.2,
-  "high_f": 45.0,
-  "high_time_utc": "2026-12-20T16:51:00Z",
+  "high_c": 8.3,
+  "high_f": 46.9,
+  "high_time_utc": "2026-12-20T17:51:00Z",
   "low_c": 2.2,
   "low_f": 36.0,
   "low_time_utc": "2026-12-20T10:51:00Z",
   "peak_between_reports": {
-   "at_least_f": 45.5,
-   "about_f": 46.4,
-   "time_utc": "2026-12-20T17:00:00Z"
+   "at_least_f": 49.1,
+   "about_f": 50.0,
+   "time_utc": "2026-12-20T18:50:00Z"
   }
  },
  "record": {
@@ -218,19 +218,22 @@
    {
     "period": "Christmas Day",
     "date": "2026-12-25",
-    "high_f": 46,
+    "high_f": 47,
     "would_rank": {
-     "value_f": 46,
-     "warm_rank": 95,
-     "cool_rank": 54,
+     "value_f": 47,
+     "warm_rank": 87,
+     "cool_rank": 59,
      "years": 153,
      "first_year": 1874,
      "tied_years": [
-      1928,
-      1963,
-      1991,
-      1992,
-      2001
+      1898,
+      1909,
+      1925,
+      1950,
+      1959,
+      1967,
+      2002,
+      2003
      ],
      "standing": "cool",
      "notable": false,
@@ -269,12 +272,12 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-20T16:58:34Z",
+  "issued_utc": "2026-12-20T18:57:57Z",
   "grid": "AKQ/93,55",
   "periods": [
    {
     "name": "This Afternoon",
-    "start": "2026-12-20T13:00:00-05:00",
+    "start": "2026-12-20T14:00:00-05:00",
     "is_daytime": true,
     "temp_f": 50,
     "temp_c": 10.0,
@@ -341,7 +344,7 @@
     "is_daytime": false,
     "temp_f": 64,
     "temp_c": 17.78,
-    "precip_chance_pct": 98,
+    "precip_chance_pct": 96,
     "short_forecast": "Showers And Thunderstorms"
    },
    {
@@ -350,7 +353,7 @@
     "is_daytime": true,
     "temp_f": 71,
     "temp_c": 21.67,
-    "precip_chance_pct": 98,
+    "precip_chance_pct": 96,
     "short_forecast": "Showers And Thunderstorms"
    },
    {
@@ -359,24 +362,24 @@
     "is_daytime": false,
     "temp_f": 37,
     "temp_c": 2.78,
-    "precip_chance_pct": 70,
+    "precip_chance_pct": 69,
     "short_forecast": "Rain Showers Likely"
    },
    {
     "name": "Christmas Day",
     "start": "2026-12-25T06:00:00-05:00",
     "is_daytime": true,
-    "temp_f": 46,
-    "temp_c": 7.78,
-    "precip_chance_pct": 45,
+    "temp_f": 47,
+    "temp_c": 8.33,
+    "precip_chance_pct": 49,
     "short_forecast": "Chance Rain Showers"
    },
    {
     "name": "Friday Night",
     "start": "2026-12-25T18:00:00-05:00",
     "is_daytime": false,
-    "temp_f": 33,
-    "temp_c": 0.56,
+    "temp_f": 34,
+    "temp_c": 1.11,
     "precip_chance_pct": 8,
     "short_forecast": "Mostly Clear"
    },
@@ -401,15 +404,8 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-20T16:58:34Z",
+  "issued_utc": "2026-12-20T18:57:57Z",
   "hours": [
-   {
-    "start": "2026-12-20T13:00:00-05:00",
-    "temp_f": 47,
-    "temp_c": 8.33,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "start": "2026-12-20T14:00:00-05:00",
     "temp_f": 49,
@@ -738,6 +734,13 @@
     "temp_c": 14.44,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
+   },
+   {
+    "start": "2026-12-22T13:00:00-05:00",
+    "temp_f": 58,
+    "temp_c": 14.44,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },
