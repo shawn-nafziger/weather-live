@@ -11,29 +11,29 @@
   "lon": -77.0342,
   "history": "Same site as the official Washington record"
  },
- "as_of_utc": "2026-12-20T10:07:54Z",
+ "as_of_utc": "2026-12-20T11:07:55Z",
  "now": {
-  "time_utc": "2026-12-20T09:10:00Z",
+  "time_utc": "2026-12-20T10:25:00Z",
   "temp_c": -1,
   "temp_f": 30.2,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": -5,
   "humidity_pct": 74.28,
-  "wind_kmh": 5.54,
+  "wind_kmh": 7.42,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-20",
-  "readings": 3,
+  "readings": 4,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
   "high_c": 0.6,
   "high_f": 33.1,
   "high_time_utc": "2026-12-20T06:52:00Z",
-  "low_c": -0.6,
-  "low_f": 30.9,
-  "low_time_utc": "2026-12-20T07:52:00Z"
+  "low_c": -1.1,
+  "low_f": 30.0,
+  "low_time_utc": "2026-12-20T09:52:00Z"
  },
  "record": {
   "series": "Washington area (ThreadEx; Reagan National airport)",
@@ -89,7 +89,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Sunday",
+    "period": "Today",
     "date": "2026-12-20",
     "high_f": 49,
     "would_rank": {
@@ -244,20 +244,11 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-20T08:52:49Z",
+  "issued_utc": "2026-12-20T10:06:45Z",
   "grid": "LWX/97,69",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-20T04:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 26,
-    "temp_c": -3.33,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy"
-   },
-   {
-    "name": "Sunday",
+    "name": "Today",
     "start": "2026-12-20T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 49,
@@ -266,7 +257,7 @@
     "short_forecast": "Mostly Sunny"
    },
    {
-    "name": "Sunday Night",
+    "name": "Tonight",
     "start": "2026-12-20T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 37,
@@ -372,19 +363,21 @@
     "temp_c": 11.67,
     "precip_chance_pct": 1,
     "short_forecast": "Sunny"
+   },
+   {
+    "name": "Saturday Night",
+    "start": "2026-12-26T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 37,
+    "temp_c": 2.78,
+    "precip_chance_pct": 5,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-20T08:52:49Z",
+  "issued_utc": "2026-12-20T10:06:45Z",
   "hours": [
-   {
-    "start": "2026-12-20T05:00:00-05:00",
-    "temp_f": 26,
-    "temp_c": -3.33,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy"
-   },
    {
     "start": "2026-12-20T06:00:00-05:00",
     "temp_f": 26,
@@ -713,6 +706,13 @@
     "temp_c": 1.67,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-22T05:00:00-05:00",
+    "temp_f": 34,
+    "temp_c": 1.11,
+    "precip_chance_pct": 0,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },

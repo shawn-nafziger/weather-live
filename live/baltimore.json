@@ -11,38 +11,33 @@
   "lon": -76.684,
   "history": "Same site as the official Baltimore record"
  },
- "as_of_utc": "2026-12-20T10:07:54Z",
+ "as_of_utc": "2026-12-20T11:07:55Z",
  "now": {
-  "time_utc": "2026-12-20T09:10:00Z",
+  "time_utc": "2026-12-20T10:25:00Z",
   "temp_c": -3,
   "temp_f": 26.6,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": -6,
   "humidity_pct": 79.78,
-  "wind_kmh": 0,
+  "wind_kmh": 5.54,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-20",
-  "readings": 3,
+  "readings": 4,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
   "high_c": -2.2,
   "high_f": 28.0,
   "high_time_utc": "2026-12-20T06:54:00Z",
-  "low_c": -3.3,
-  "low_f": 26.1,
-  "low_time_utc": "2026-12-20T08:54:00Z",
+  "low_c": -4.4,
+  "low_f": 24.1,
+  "low_time_utc": "2026-12-20T09:54:00Z",
   "peak_between_reports": {
    "at_least_f": 29.3,
    "about_f": 30.2,
    "time_utc": "2026-12-20T05:00:00Z"
-  },
-  "dip_between_reports": {
-   "at_most_f": 25.7,
-   "about_f": 24.8,
-   "time_utc": "2026-12-20T08:25:00Z"
   }
  },
  "record": {
@@ -101,7 +96,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Sunday",
+    "period": "Today",
     "date": "2026-12-20",
     "high_f": 47,
     "would_rank": {
@@ -256,20 +251,11 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-20T08:52:49Z",
+  "issued_utc": "2026-12-20T10:06:45Z",
   "grid": "LWX/107,85",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-20T04:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 23,
-    "temp_c": -5.0,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy"
-   },
-   {
-    "name": "Sunday",
+    "name": "Today",
     "start": "2026-12-20T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 47,
@@ -278,7 +264,7 @@
     "short_forecast": "Mostly Sunny"
    },
    {
-    "name": "Sunday Night",
+    "name": "Tonight",
     "start": "2026-12-20T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 33,
@@ -384,19 +370,21 @@
     "temp_c": 10.56,
     "precip_chance_pct": 1,
     "short_forecast": "Sunny"
+   },
+   {
+    "name": "Saturday Night",
+    "start": "2026-12-26T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 33,
+    "temp_c": 0.56,
+    "precip_chance_pct": 5,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-20T08:52:49Z",
+  "issued_utc": "2026-12-20T10:06:45Z",
   "hours": [
-   {
-    "start": "2026-12-20T05:00:00-05:00",
-    "temp_f": 24,
-    "temp_c": -4.44,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
-   },
    {
     "start": "2026-12-20T06:00:00-05:00",
     "temp_f": 25,
@@ -723,6 +711,13 @@
     "start": "2026-12-22T04:00:00-05:00",
     "temp_f": 32,
     "temp_c": 0.0,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-22T05:00:00-05:00",
+    "temp_f": 31,
+    "temp_c": -0.56,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
    }

@@ -11,20 +11,20 @@
   "lon": -72.6825,
   "history": "Same site as the official Hartford record"
  },
- "as_of_utc": "2026-12-20T10:07:54Z",
+ "as_of_utc": "2026-12-20T11:07:55Z",
  "now": {
-  "time_utc": "2026-12-20T09:10:00Z",
-  "temp_c": -3,
-  "temp_f": 26.6,
-  "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -8,
-  "humidity_pct": 68.41,
-  "wind_kmh": 9.25,
-  "description": "Clear"
+  "time_utc": "2026-12-20T09:51:00Z",
+  "temp_c": -4.4,
+  "temp_f": 24.1,
+  "precision": "tenths of a degree",
+  "dewpoint_c": -8.3,
+  "humidity_pct": 74.21,
+  "wind_kmh": 7.56,
+  "description": "Mostly Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-20",
-  "readings": 3,
+  "readings": 4,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -87,7 +87,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Sunday",
+    "period": "Today",
     "date": "2026-12-20",
     "high_f": 39,
     "would_rank": {
@@ -234,16 +234,7 @@
   "grid": "BOX/20,72",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-20T05:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 23,
-    "temp_c": -5.0,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
-   },
-   {
-    "name": "Sunday",
+    "name": "Today",
     "start": "2026-12-20T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 39,
@@ -252,7 +243,7 @@
     "short_forecast": "Sunny"
    },
    {
-    "name": "Sunday Night",
+    "name": "Tonight",
     "start": "2026-12-20T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 30,
@@ -358,19 +349,21 @@
     "temp_c": 8.33,
     "precip_chance_pct": 1,
     "short_forecast": "Sunny"
+   },
+   {
+    "name": "Saturday Night",
+    "start": "2026-12-26T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 32,
+    "temp_c": 0.0,
+    "precip_chance_pct": 2,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-20T09:13:05Z",
   "hours": [
-   {
-    "start": "2026-12-20T05:00:00-05:00",
-    "temp_f": 25,
-    "temp_c": -3.89,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
-   },
    {
     "start": "2026-12-20T06:00:00-05:00",
     "temp_f": 24,
@@ -697,6 +690,13 @@
     "start": "2026-12-22T04:00:00-05:00",
     "temp_f": 29,
     "temp_c": -1.67,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-22T05:00:00-05:00",
+    "temp_f": 28,
+    "temp_c": -2.22,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
    }
