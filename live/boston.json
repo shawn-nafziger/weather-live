@@ -11,20 +11,20 @@
   "lon": -71.0106,
   "history": "Same site as the official Boston record"
  },
- "as_of_utc": "2026-12-20T23:07:54Z",
+ "as_of_utc": "2026-12-20T23:58:20Z",
  "now": {
-  "time_utc": "2026-12-20T22:40:00Z",
+  "time_utc": "2026-12-20T23:05:00Z",
   "temp_c": 2,
   "temp_f": 35.6,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -8,
-  "humidity_pct": 47.53,
-  "wind_kmh": 16.67,
+  "dewpoint_c": -7,
+  "humidity_pct": 51.35,
+  "wind_kmh": 12.96,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-20",
-  "readings": 12,
+  "readings": 13,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -90,40 +90,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-20",
-    "high_f": 39,
-    "would_rank": {
-     "value_f": 39,
-     "warm_rank": 69,
-     "cool_rank": 72,
-     "years": 155,
-     "first_year": 1872,
-     "tied_years": [
-      1872,
-      1880,
-      1898,
-      1911,
-      1912,
-      1917,
-      1920,
-      1924,
-      1931,
-      1933,
-      1958,
-      1961,
-      1990,
-      1994,
-      2004
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2023,
-     "record": false,
-     "phrase": "typical for December 20"
-    }
-   },
    {
     "period": "Monday",
     "date": "2026-12-21",
@@ -250,6 +216,26 @@
      "record": false,
      "phrase": "22nd warmest December 26 high (tied) of 153 since 1872, warmest since 2023"
     }
+   },
+   {
+    "period": "Sunday",
+    "date": "2026-12-27",
+    "high_f": 48,
+    "would_rank": {
+     "value_f": 48,
+     "warm_rank": 27,
+     "cool_rank": 128,
+     "years": 155,
+     "first_year": 1872,
+     "tied_years": [
+      2003
+     ],
+     "standing": "warm",
+     "notable": true,
+     "since": 2023,
+     "record": false,
+     "phrase": "27th warmest December 27 high (tied) of 155 since 1872, warmest since 2023"
+    }
    }
   ]
  },
@@ -257,15 +243,6 @@
   "issued_utc": "2026-12-20T21:14:16Z",
   "grid": "BOX/73,101",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-20T17:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 39,
-    "temp_c": 3.89,
-    "precip_chance_pct": 1,
-    "short_forecast": "Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-20T18:00:00-05:00",
@@ -382,6 +359,15 @@
     "temp_c": 3.33,
     "precip_chance_pct": 2,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "name": "Sunday",
+    "start": "2026-12-27T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 48,
+    "temp_c": 8.89,
+    "precip_chance_pct": 12,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },
