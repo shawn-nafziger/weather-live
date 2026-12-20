@@ -11,20 +11,20 @@
   "lon": -72.6825,
   "history": "Same site as the official Hartford record"
  },
- "as_of_utc": "2026-12-20T11:07:55Z",
+ "as_of_utc": "2026-12-20T12:07:49Z",
  "now": {
-  "time_utc": "2026-12-20T09:51:00Z",
-  "temp_c": -4.4,
-  "temp_f": 24.1,
-  "precision": "tenths of a degree",
-  "dewpoint_c": -8.3,
-  "humidity_pct": 74.21,
-  "wind_kmh": 7.56,
-  "description": "Mostly Clear"
+  "time_utc": "2026-12-20T11:05:00Z",
+  "temp_c": -4,
+  "temp_f": 24.8,
+  "precision": "nearest whole \u00b0C",
+  "dewpoint_c": -8,
+  "humidity_pct": 73.71,
+  "wind_kmh": 0,
+  "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-20",
-  "readings": 4,
+  "readings": 5,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -38,6 +38,11 @@
    "at_least_f": 29.3,
    "about_f": 30.2,
    "time_utc": "2026-12-20T05:00:00Z"
+  },
+  "dip_between_reports": {
+   "at_most_f": 23.9,
+   "about_f": 23.0,
+   "time_utc": "2026-12-20T11:00:00Z"
   }
  },
  "record": {
@@ -46,43 +51,42 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-18",
-   "is_yesterday": false,
-   "high_f": 44,
-   "low_f": 23,
+   "date": "2026-12-19",
+   "is_yesterday": true,
+   "high_f": 42,
+   "low_f": 30,
    "high_rank": {
-    "value_f": 44,
-    "warm_rank": 25,
-    "cool_rank": 96,
+    "value_f": 42,
+    "warm_rank": 32,
+    "cool_rank": 89,
     "years": 122,
     "first_year": 1905,
     "tied_years": [
-     1913,
-     1997
+     1925,
+     1976
     ],
     "standing": "warm",
     "notable": false,
     "since": 2025,
     "record": false,
-    "phrase": "typical for December 18"
+    "phrase": "typical for December 19"
    },
    "low_rank": {
-    "value_f": 23,
-    "warm_rank": 52,
-    "cool_rank": 67,
+    "value_f": 30,
+    "warm_rank": 22,
+    "cool_rank": 98,
     "years": 122,
     "first_year": 1905,
     "tied_years": [
-     1909,
-     1957,
-     1974,
-     2025
+     1910,
+     1939,
+     1941
     ],
     "standing": "warm",
-    "notable": false,
+    "notable": true,
     "since": 2025,
     "record": false,
-    "phrase": "typical for December 18"
+    "phrase": "22nd warmest December 19 low (tied) of 122 since 1905, warmest since 2025"
    }
   },
   "forecast_highs": [
@@ -235,12 +239,12 @@
   "periods": [
    {
     "name": "Today",
-    "start": "2026-12-20T06:00:00-05:00",
+    "start": "2026-12-20T07:00:00-05:00",
     "is_daytime": true,
     "temp_f": 39,
     "temp_c": 3.89,
     "precip_chance_pct": 1,
-    "short_forecast": "Sunny"
+    "short_forecast": "Mostly Sunny"
    },
    {
     "name": "Tonight",
@@ -364,13 +368,6 @@
  "hourly": {
   "issued_utc": "2026-12-20T09:13:05Z",
   "hours": [
-   {
-    "start": "2026-12-20T06:00:00-05:00",
-    "temp_f": 24,
-    "temp_c": -4.44,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "start": "2026-12-20T07:00:00-05:00",
     "temp_f": 25,
@@ -699,6 +696,13 @@
     "temp_c": -2.22,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-22T06:00:00-05:00",
+    "temp_f": 27,
+    "temp_c": -2.78,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },

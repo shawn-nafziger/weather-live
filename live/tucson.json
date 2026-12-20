@@ -11,20 +11,20 @@
   "lon": -110.9564,
   "history": "Same site as the official Tucson record"
  },
- "as_of_utc": "2026-12-20T11:07:55Z",
+ "as_of_utc": "2026-12-20T12:07:49Z",
  "now": {
-  "time_utc": "2026-12-20T10:15:00Z",
-  "temp_c": 7,
-  "temp_f": 44.6,
+  "time_utc": "2026-12-20T11:05:00Z",
+  "temp_c": 6,
+  "temp_f": 42.8,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -3,
-  "humidity_pct": 48.98,
-  "wind_kmh": 12.96,
+  "dewpoint_c": -4,
+  "humidity_pct": 48.7,
+  "wind_kmh": 11.12,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-20",
-  "readings": 3,
+  "readings": 4,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -46,47 +46,49 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-18",
-   "is_yesterday": false,
-   "high_f": 70,
-   "low_f": 38,
+   "date": "2026-12-19",
+   "is_yesterday": true,
+   "high_f": 73,
+   "low_f": 39,
    "high_rank": {
-    "value_f": 70,
-    "warm_rank": 40,
-    "cool_rank": 88,
+    "value_f": 73,
+    "warm_rank": 23,
+    "cool_rank": 105,
+    "years": 133,
+    "first_year": 1894,
+    "tied_years": [
+     1943,
+     1944,
+     1969,
+     1979,
+     1980,
+     1998
+    ],
+    "standing": "warm",
+    "notable": true,
+    "since": 2025,
+    "record": false,
+    "phrase": "23rd warmest December 19 high (tied) of 133 since 1894, warmest since 2025"
+   },
+   "low_rank": {
+    "value_f": 39,
+    "warm_rank": 59,
+    "cool_rank": 68,
     "years": 132,
     "first_year": 1894,
     "tied_years": [
-     1907,
-     1916,
-     1921,
-     1942,
-     1954
+     1897,
+     1929,
+     1972,
+     1982,
+     2000,
+     2019
     ],
     "standing": "warm",
     "notable": false,
     "since": 2025,
     "record": false,
-    "phrase": "typical for December 18"
-   },
-   "low_rank": {
-    "value_f": 38,
-    "warm_rank": 68,
-    "cool_rank": 60,
-    "years": 132,
-    "first_year": 1894,
-    "tied_years": [
-     1906,
-     1926,
-     1963,
-     2006,
-     2012
-    ],
-    "standing": "cool",
-    "notable": false,
-    "since": 2021,
-    "record": false,
-    "phrase": "typical for December 18"
+    "phrase": "typical for December 19"
    }
   },
   "forecast_highs": [
@@ -250,8 +252,8 @@
   "grid": "TWC/91,45",
   "periods": [
    {
-    "name": "Tonight",
-    "start": "2026-12-19T23:00:00-07:00",
+    "name": "Overnight",
+    "start": "2026-12-20T01:00:00-07:00",
     "is_daytime": false,
     "temp_f": 43,
     "temp_c": 6.11,
@@ -380,13 +382,6 @@
  "hourly": {
   "issued_utc": "2026-12-20T06:32:43Z",
   "hours": [
-   {
-    "start": "2026-12-20T04:00:00-07:00",
-    "temp_f": 44,
-    "temp_c": 6.67,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
    {
     "start": "2026-12-20T05:00:00-07:00",
     "temp_f": 44,
@@ -713,6 +708,13 @@
     "start": "2026-12-22T03:00:00-07:00",
     "temp_f": 42,
     "temp_c": 5.56,
+    "precip_chance_pct": 77,
+    "short_forecast": "Rain Showers"
+   },
+   {
+    "start": "2026-12-22T04:00:00-07:00",
+    "temp_f": 41,
+    "temp_c": 5.0,
     "precip_chance_pct": 77,
     "short_forecast": "Rain Showers"
    }
