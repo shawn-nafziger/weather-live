@@ -11,20 +11,20 @@
   "lon": -97.7605,
   "history": "Same site as the official Austin record"
  },
- "as_of_utc": "2026-12-20T00:08:05Z",
+ "as_of_utc": "2026-12-20T01:07:55Z",
  "now": {
-  "time_utc": "2026-12-19T22:51:00Z",
-  "temp_c": 16.1,
-  "temp_f": 61.0,
+  "time_utc": "2026-12-19T23:51:00Z",
+  "temp_c": 13.3,
+  "temp_f": 55.9,
   "precision": "tenths of a degree",
   "dewpoint_c": 0,
-  "humidity_pct": 33.45,
-  "wind_kmh": 0,
+  "humidity_pct": 40.07,
+  "wind_kmh": 5.4,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-19",
-  "readings": 14,
+  "readings": 15,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -84,31 +84,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-19",
-    "high_f": 65,
-    "would_rank": {
-     "value_f": 65,
-     "warm_rank": 52,
-     "cool_rank": 71,
-     "years": 128,
-     "first_year": 1897,
-     "tied_years": [
-      1910,
-      1923,
-      1944,
-      1952,
-      1973,
-      1982
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2025,
-     "record": false,
-     "phrase": "typical for December 19"
-    }
-   },
    {
     "period": "Sunday",
     "date": "2026-12-20",
@@ -253,22 +228,31 @@
      "record": false,
      "phrase": "typical for December 25"
     }
+   },
+   {
+    "period": "Saturday",
+    "date": "2026-12-26",
+    "high_f": 67,
+    "would_rank": {
+     "value_f": 67,
+     "warm_rank": 40,
+     "cool_rank": 90,
+     "years": 129,
+     "first_year": 1897,
+     "tied_years": [],
+     "standing": "warm",
+     "notable": false,
+     "since": 2025,
+     "record": false,
+     "phrase": "typical for December 26"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-19T22:44:22Z",
+  "issued_utc": "2026-12-19T23:42:38Z",
   "grid": "EWX/155,93",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-19T17:00:00-06:00",
-    "is_daytime": true,
-    "temp_f": 65,
-    "temp_c": 18.33,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-19T18:00:00-06:00",
@@ -385,19 +369,21 @@
     "temp_c": 3.33,
     "precip_chance_pct": 1,
     "short_forecast": "Clear"
+   },
+   {
+    "name": "Saturday",
+    "start": "2026-12-26T06:00:00-06:00",
+    "is_daytime": true,
+    "temp_f": 67,
+    "temp_c": 19.44,
+    "precip_chance_pct": 1,
+    "short_forecast": "Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-19T23:42:38Z",
   "hours": [
-   {
-    "start": "2026-12-19T18:00:00-06:00",
-    "temp_f": 58,
-    "temp_c": 14.44,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
    {
     "start": "2026-12-19T19:00:00-06:00",
     "temp_f": 55,
@@ -726,6 +712,13 @@
     "temp_c": 20.56,
     "precip_chance_pct": 1,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "start": "2026-12-21T18:00:00-06:00",
+    "temp_f": 67,
+    "temp_c": 19.44,
+    "precip_chance_pct": 4,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
