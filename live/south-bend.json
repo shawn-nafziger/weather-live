@@ -11,20 +11,20 @@
   "lon": -86.3186,
   "history": "Same station as the official South Bend record (South Bend airport). Also the nearest official city record to Goshen, about 27 miles; a candidate for Goshen's hourly readings (question D2)"
  },
- "as_of_utc": "2026-12-20T22:07:56Z",
+ "as_of_utc": "2026-12-20T23:07:54Z",
  "now": {
-  "time_utc": "2026-12-20T20:54:00Z",
-  "temp_c": 7.2,
-  "temp_f": 45.0,
-  "precision": "tenths of a degree",
-  "dewpoint_c": 1.7,
-  "humidity_pct": 68.07,
-  "wind_kmh": 11.16,
-  "description": ""
+  "time_utc": "2026-12-20T22:15:00Z",
+  "temp_c": 6,
+  "temp_f": 42.8,
+  "precision": "nearest whole \u00b0C",
+  "dewpoint_c": 2,
+  "humidity_pct": 75.52,
+  "wind_kmh": 14.83,
+  "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-20",
-  "readings": 10,
+  "readings": 11,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -94,29 +94,6 @@
    "phrase": "already the 17th warmest December 20 high of 132 since 1893, warmest since 2018"
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-20",
-    "high_f": 43,
-    "would_rank": {
-     "value_f": 43,
-     "warm_rank": 18,
-     "cool_rank": 111,
-     "years": 132,
-     "first_year": 1893,
-     "tied_years": [
-      1902,
-      1987,
-      2013,
-      2025
-     ],
-     "standing": "warm",
-     "notable": true,
-     "since": 2025,
-     "record": false,
-     "phrase": "18th warmest December 20 high (tied) of 132 since 1893, warmest since 2025"
-    }
-   },
    {
     "period": "Monday",
     "date": "2026-12-21",
@@ -247,22 +224,36 @@
      "record": false,
      "phrase": "typical for December 26"
     }
+   },
+   {
+    "period": "Sunday",
+    "date": "2026-12-27",
+    "high_f": 37,
+    "would_rank": {
+     "value_f": 37,
+     "warm_rank": 49,
+     "cool_rank": 80,
+     "years": 132,
+     "first_year": 1893,
+     "tied_years": [
+      1895,
+      1947,
+      1956,
+      1991
+     ],
+     "standing": "warm",
+     "notable": false,
+     "since": 2025,
+     "record": false,
+     "phrase": "typical for December 27"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-20T20:44:48Z",
+  "issued_utc": "2026-12-20T22:44:54Z",
   "grid": "IWX/27,64",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-20T16:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 43,
-    "temp_c": 6.11,
-    "precip_chance_pct": 3,
-    "short_forecast": "Mostly Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-20T18:00:00-05:00",
@@ -379,19 +370,21 @@
     "temp_c": -3.33,
     "precip_chance_pct": 4,
     "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "name": "Sunday",
+    "start": "2026-12-27T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 37,
+    "temp_c": 2.78,
+    "precip_chance_pct": 20,
+    "short_forecast": "Slight Chance Light Snow"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-20T20:44:48Z",
+  "issued_utc": "2026-12-20T22:44:54Z",
   "hours": [
-   {
-    "start": "2026-12-20T17:00:00-05:00",
-    "temp_f": 41,
-    "temp_c": 5.0,
-    "precip_chance_pct": 1,
-    "short_forecast": "Sunny"
-   },
    {
     "start": "2026-12-20T18:00:00-05:00",
     "temp_f": 39,
@@ -720,6 +713,13 @@
     "temp_c": 12.78,
     "precip_chance_pct": 14,
     "short_forecast": "Partly Sunny"
+   },
+   {
+    "start": "2026-12-22T17:00:00-05:00",
+    "temp_f": 54,
+    "temp_c": 12.22,
+    "precip_chance_pct": 14,
+    "short_forecast": "Mostly Cloudy"
    }
   ]
  },
