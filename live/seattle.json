@@ -11,29 +11,23 @@
   "lon": -122.3136,
   "history": "Same station as the official Seattle record (Sea-Tac)"
  },
- "as_of_utc": "2026-12-20T07:08:03Z",
+ "as_of_utc": "2026-12-20T08:08:00Z",
  "now": {
-  "time_utc": "2026-12-20T06:35:00Z",
+  "time_utc": "2026-12-20T07:40:00Z",
   "temp_c": 4,
   "temp_f": 39.2,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 3,
   "humidity_pct": 93.2,
-  "wind_kmh": 9.25,
-  "description": "Mostly Cloudy"
+  "wind_kmh": 11.12,
+  "description": "Partly Cloudy"
  },
  "today_so_far": {
-  "date_local": "2026-12-19",
-  "readings": 31,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 7.2,
-  "high_f": 45.0,
-  "high_time_utc": "2026-12-19T08:53:00Z",
-  "low_c": 3.3,
-  "low_f": 37.9,
-  "low_time_utc": "2026-12-19T15:53:00Z"
+  "date_local": "2026-12-20",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Seattle area (ThreadEx, Sea-Tac)",
@@ -42,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-18",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 50,
    "low_f": 44,
    "high_rank": {
@@ -122,21 +116,22 @@
    {
     "period": "Tuesday",
     "date": "2026-12-22",
-    "high_f": 36,
+    "high_f": 37,
     "would_rank": {
-     "value_f": 36,
-     "warm_rank": 75,
-     "cool_rank": 7,
+     "value_f": 37,
+     "warm_rank": 73,
+     "cool_rank": 8,
      "years": 82,
      "first_year": 1945,
      "tied_years": [
-      1959
+      1948,
+      1965
      ],
      "standing": "cool",
      "notable": true,
      "since": 2022,
      "record": false,
-     "phrase": "7th coolest December 22 high (tied) of 82 since 1945, coolest since 2022"
+     "phrase": "8th coolest December 22 high (tied) of 82 since 1945, coolest since 2022"
     }
    },
    {
@@ -165,18 +160,17 @@
    {
     "period": "Thursday",
     "date": "2026-12-24",
-    "high_f": 44,
+    "high_f": 45,
     "would_rank": {
-     "value_f": 44,
-     "warm_rank": 44,
-     "cool_rank": 35,
+     "value_f": 45,
+     "warm_rank": 41,
+     "cool_rank": 39,
      "years": 82,
      "first_year": 1945,
      "tied_years": [
-      1960,
-      1997,
-      2020,
-      2023
+      1952,
+      1966,
+      2014
      ],
      "standing": "cool",
      "notable": false,
@@ -188,16 +182,17 @@
    {
     "period": "Christmas Day",
     "date": "2026-12-25",
-    "high_f": 46,
+    "high_f": 47,
     "would_rank": {
-     "value_f": 46,
-     "warm_rank": 30,
-     "cool_rank": 51,
+     "value_f": 47,
+     "warm_rank": 27,
+     "cool_rank": 53,
      "years": 82,
      "first_year": 1945,
      "tied_years": [
-      1953,
-      2014
+      1975,
+      1982,
+      2004
      ],
      "standing": "warm",
      "notable": false,
@@ -233,17 +228,17 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-19T18:26:40Z",
+  "issued_utc": "2026-12-20T06:26:43Z",
   "grid": "SEW/124,60",
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-19T18:00:00-08:00",
+    "start": "2026-12-19T22:00:00-08:00",
     "is_daytime": false,
     "temp_f": 35,
     "temp_c": 1.67,
-    "precip_chance_pct": 37,
-    "short_forecast": "Cloudy then Chance Rain And Snow"
+    "precip_chance_pct": 10,
+    "short_forecast": "Cloudy"
    },
    {
     "name": "Sunday",
@@ -251,16 +246,16 @@
     "is_daytime": true,
     "temp_f": 38,
     "temp_c": 3.33,
-    "precip_chance_pct": 95,
-    "short_forecast": "Rain And Snow Likely then Rain And Snow"
+    "precip_chance_pct": 100,
+    "short_forecast": "Rain And Snow"
    },
    {
     "name": "Sunday Night",
     "start": "2026-12-20T18:00:00-08:00",
     "is_daytime": false,
-    "temp_f": 33,
-    "temp_c": 0.56,
-    "precip_chance_pct": 92,
+    "temp_f": 32,
+    "temp_c": 0.0,
+    "precip_chance_pct": 98,
     "short_forecast": "Rain And Snow"
    },
    {
@@ -269,7 +264,7 @@
     "is_daytime": true,
     "temp_f": 39,
     "temp_c": 3.89,
-    "precip_chance_pct": 42,
+    "precip_chance_pct": 32,
     "short_forecast": "Chance Rain And Snow"
    },
    {
@@ -278,26 +273,26 @@
     "is_daytime": false,
     "temp_f": 29,
     "temp_c": -1.67,
-    "precip_chance_pct": 7,
+    "precip_chance_pct": 9,
     "short_forecast": "Partly Cloudy"
    },
    {
     "name": "Tuesday",
     "start": "2026-12-22T06:00:00-08:00",
     "is_daytime": true,
-    "temp_f": 36,
-    "temp_c": 2.22,
+    "temp_f": 37,
+    "temp_c": 2.78,
     "precip_chance_pct": 2,
-    "short_forecast": "Mostly Sunny"
+    "short_forecast": "Partly Sunny"
    },
    {
     "name": "Tuesday Night",
     "start": "2026-12-22T18:00:00-08:00",
     "is_daytime": false,
-    "temp_f": 30,
-    "temp_c": -1.11,
-    "precip_chance_pct": 16,
-    "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+    "temp_f": 31,
+    "temp_c": -0.56,
+    "precip_chance_pct": 33,
+    "short_forecast": "Chance Rain And Snow"
    },
    {
     "name": "Wednesday",
@@ -305,8 +300,8 @@
     "is_daytime": true,
     "temp_f": 41,
     "temp_c": 5.0,
-    "precip_chance_pct": 50,
-    "short_forecast": "Chance Light Rain"
+    "precip_chance_pct": 70,
+    "short_forecast": "Light Rain Likely"
    },
    {
     "name": "Wednesday Night",
@@ -314,16 +309,16 @@
     "is_daytime": false,
     "temp_f": 37,
     "temp_c": 2.78,
-    "precip_chance_pct": 93,
+    "precip_chance_pct": 98,
     "short_forecast": "Light Rain"
    },
    {
     "name": "Thursday",
     "start": "2026-12-24T06:00:00-08:00",
     "is_daytime": true,
-    "temp_f": 44,
-    "temp_c": 6.67,
-    "precip_chance_pct": 93,
+    "temp_f": 45,
+    "temp_c": 7.22,
+    "precip_chance_pct": 98,
     "short_forecast": "Light Rain"
    },
    {
@@ -332,15 +327,15 @@
     "is_daytime": false,
     "temp_f": 39,
     "temp_c": 3.89,
-    "precip_chance_pct": 82,
+    "precip_chance_pct": 86,
     "short_forecast": "Light Rain"
    },
    {
     "name": "Christmas Day",
     "start": "2026-12-25T06:00:00-08:00",
     "is_daytime": true,
-    "temp_f": 46,
-    "temp_c": 7.78,
+    "temp_f": 47,
+    "temp_c": 8.33,
     "precip_chance_pct": 70,
     "short_forecast": "Light Rain Likely"
    },
@@ -348,9 +343,9 @@
     "name": "Friday Night",
     "start": "2026-12-25T18:00:00-08:00",
     "is_daytime": false,
-    "temp_f": 39,
-    "temp_c": 3.89,
-    "precip_chance_pct": 50,
+    "temp_f": 37,
+    "temp_c": 2.78,
+    "precip_chance_pct": 33,
     "short_forecast": "Chance Light Rain"
    },
    {
@@ -359,21 +354,14 @@
     "is_daytime": true,
     "temp_f": 47,
     "temp_c": 8.33,
-    "precip_chance_pct": 79,
-    "short_forecast": "Light Rain"
+    "precip_chance_pct": 60,
+    "short_forecast": "Light Rain Likely"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-20T06:26:43Z",
   "hours": [
-   {
-    "start": "2026-12-19T23:00:00-08:00",
-    "temp_f": 39,
-    "temp_c": 3.89,
-    "precip_chance_pct": 7,
-    "short_forecast": "Cloudy"
-   },
    {
     "start": "2026-12-20T00:00:00-08:00",
     "temp_f": 39,
@@ -698,6 +686,13 @@
    },
    {
     "start": "2026-12-21T22:00:00-08:00",
+    "temp_f": 32,
+    "temp_c": 0.0,
+    "precip_chance_pct": 2,
+    "short_forecast": "Partly Cloudy"
+   },
+   {
+    "start": "2026-12-21T23:00:00-08:00",
     "temp_f": 32,
     "temp_c": 0.0,
     "precip_chance_pct": 2,
