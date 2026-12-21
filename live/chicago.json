@@ -11,29 +11,23 @@
   "lon": -87.9044,
   "history": "Same station as the official Chicago record (ThreadEx, O'Hare since 1980)"
  },
- "as_of_utc": "2026-12-21T05:19:32Z",
+ "as_of_utc": "2026-12-21T06:07:54Z",
  "now": {
-  "time_utc": "2026-12-21T04:10:00Z",
-  "temp_c": 3,
-  "temp_f": 37.4,
+  "time_utc": "2026-12-21T05:55:00Z",
+  "temp_c": 2,
+  "temp_f": 35.6,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -1,
-  "humidity_pct": 75.0,
+  "dewpoint_c": -3,
+  "humidity_pct": 69.48,
   "wind_kmh": 9.25,
   "description": "Clear"
  },
  "today_so_far": {
-  "date_local": "2026-12-20",
-  "readings": 16,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 8.9,
-  "high_f": 48.0,
-  "high_time_utc": "2026-12-20T20:51:00Z",
-  "low_c": 1.1,
-  "low_f": 34.0,
-  "low_time_utc": "2026-12-20T10:51:00Z"
+  "date_local": "2026-12-21",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Chicago area (ThreadEx, O'Hare since 1980)",
@@ -42,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-19",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 40,
    "low_f": 21,
    "high_rank": {
@@ -81,21 +75,6 @@
     "record": false,
     "phrase": "typical for December 19"
    }
-  },
-  "today_high_so_far": {
-   "value_f": 48,
-   "warm_rank": 17,
-   "cool_rank": 138,
-   "years": 155,
-   "first_year": 1872,
-   "tied_years": [
-    1895
-   ],
-   "standing": "warm",
-   "notable": true,
-   "since": 2015,
-   "record": false,
-   "phrase": "already the 17th warmest December 20 high (tied) of 155 since 1872, warmest since 2015"
   },
   "forecast_highs": [
    {
@@ -394,13 +373,6 @@
  "hourly": {
   "issued_utc": "2026-12-21T02:46:01Z",
   "hours": [
-   {
-    "start": "2026-12-20T23:00:00-06:00",
-    "temp_f": 36,
-    "temp_c": 2.22,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
-   },
    {
     "start": "2026-12-21T00:00:00-06:00",
     "temp_f": 34,
@@ -727,6 +699,13 @@
     "start": "2026-12-22T22:00:00-06:00",
     "temp_f": 54,
     "temp_c": 12.22,
+    "precip_chance_pct": 77,
+    "short_forecast": "Rain"
+   },
+   {
+    "start": "2026-12-22T23:00:00-06:00",
+    "temp_f": 53,
+    "temp_c": 11.67,
     "precip_chance_pct": 77,
     "short_forecast": "Rain"
    }
