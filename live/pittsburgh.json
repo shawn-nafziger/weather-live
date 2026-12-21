@@ -11,34 +11,23 @@
   "lon": -80.2145,
   "history": "Same site as the official Pittsburgh record"
  },
- "as_of_utc": "2026-12-21T04:08:01Z",
+ "as_of_utc": "2026-12-21T05:07:58Z",
  "now": {
-  "time_utc": "2026-12-21T03:30:00Z",
+  "time_utc": "2026-12-21T04:10:00Z",
   "temp_c": 7,
   "temp_f": 44.6,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": -2,
   "humidity_pct": 52.75,
-  "wind_kmh": 16.67,
+  "wind_kmh": 24.08,
   "description": "Clear"
  },
  "today_so_far": {
-  "date_local": "2026-12-20",
-  "readings": 15,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 7.2,
-  "high_f": 45.0,
-  "high_time_utc": "2026-12-20T21:51:00Z",
-  "low_c": 0,
-  "low_f": 32.0,
-  "low_time_utc": "2026-12-20T06:51:00Z",
-  "dip_between_reports": {
-   "at_most_f": 29.3,
-   "about_f": 28.4,
-   "time_utc": "2026-12-20T05:00:00Z"
-  }
+  "date_local": "2026-12-21",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Pittsburgh area (ThreadEx; airport)",
@@ -47,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-19",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 35,
    "low_f": 28,
    "high_rank": {
@@ -381,15 +370,8 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-21T02:01:12Z",
+  "issued_utc": "2026-12-21T04:26:19Z",
   "hours": [
-   {
-    "start": "2026-12-20T23:00:00-05:00",
-    "temp_f": 41,
-    "temp_c": 5.0,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy"
-   },
    {
     "start": "2026-12-21T00:00:00-05:00",
     "temp_f": 40,
@@ -718,6 +700,13 @@
     "temp_c": 6.67,
     "precip_chance_pct": 1,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "start": "2026-12-22T23:00:00-05:00",
+    "temp_f": 43,
+    "temp_c": 6.11,
+    "precip_chance_pct": 1,
+    "short_forecast": "Mostly Cloudy"
    }
   ]
  },
