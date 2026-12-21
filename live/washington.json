@@ -11,7 +11,7 @@
   "lon": -77.0342,
   "history": "Same site as the official Washington record"
  },
- "as_of_utc": "2026-12-21T11:07:59Z",
+ "as_of_utc": "2026-12-21T12:07:54Z",
  "now": {
   "time_utc": "2026-12-21T10:55:00Z",
   "temp_c": 3,
@@ -24,7 +24,7 @@
  },
  "today_so_far": {
   "date_local": "2026-12-21",
-  "readings": 4,
+  "readings": 5,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -41,55 +41,54 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-19",
-   "is_yesterday": false,
-   "high_f": 44,
-   "low_f": 33,
+   "date": "2026-12-20",
+   "is_yesterday": true,
+   "high_f": 49,
+   "low_f": 29,
    "high_rank": {
-    "value_f": 44,
-    "warm_rank": 70,
-    "cool_rank": 79,
+    "value_f": 49,
+    "warm_rank": 35,
+    "cool_rank": 112,
     "years": 155,
     "first_year": 1872,
     "tied_years": [
-     1896,
-     1905,
-     1915,
-     1925,
-     1937,
-     1996,
+     1881,
+     1902,
+     1903,
+     1921,
+     1941,
+     1999,
+     2001,
+     2007,
      2023
     ],
     "standing": "warm",
     "notable": false,
-    "since": 2025,
+    "since": 2023,
     "record": false,
-    "phrase": "typical for December 19"
+    "phrase": "typical for December 20"
    },
    "low_rank": {
-    "value_f": 33,
-    "warm_rank": 43,
-    "cool_rank": 107,
+    "value_f": 29,
+    "warm_rank": 76,
+    "cool_rank": 77,
     "years": 155,
     "first_year": 1872,
     "tied_years": [
-     1893,
-     1912,
-     1952,
-     1974,
-     1997,
-     2021
+     1906,
+     1908,
+     2023
     ],
     "standing": "warm",
     "notable": false,
-    "since": 2025,
+    "since": 2024,
     "record": false,
-    "phrase": "typical for December 19"
+    "phrase": "typical for December 20"
    }
   },
   "forecast_highs": [
    {
-    "period": "Monday",
+    "period": "Today",
     "date": "2026-12-21",
     "high_f": 56,
     "would_rank": {
@@ -244,16 +243,7 @@
   "grid": "LWX/97,69",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-21T04:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 37,
-    "temp_c": 2.78,
-    "precip_chance_pct": 2,
-    "short_forecast": "Partly Cloudy"
-   },
-   {
-    "name": "Monday",
+    "name": "Today",
     "start": "2026-12-21T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 56,
@@ -262,7 +252,7 @@
     "short_forecast": "Sunny"
    },
    {
-    "name": "Monday Night",
+    "name": "Tonight",
     "start": "2026-12-21T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 34,
@@ -368,19 +358,21 @@
     "temp_c": 10.56,
     "precip_chance_pct": 6,
     "short_forecast": "Partly Sunny"
+   },
+   {
+    "name": "Sunday Night",
+    "start": "2026-12-27T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 34,
+    "temp_c": 1.11,
+    "precip_chance_pct": 21,
+    "short_forecast": "Slight Chance Light Rain then Slight Chance Rain And Snow"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-21T08:53:04Z",
   "hours": [
-   {
-    "start": "2026-12-21T06:00:00-05:00",
-    "temp_f": 37,
-    "temp_c": 2.78,
-    "precip_chance_pct": 1,
-    "short_forecast": "Mostly Sunny"
-   },
    {
     "start": "2026-12-21T07:00:00-05:00",
     "temp_f": 37,
@@ -707,6 +699,13 @@
     "start": "2026-12-23T05:00:00-05:00",
     "temp_f": 43,
     "temp_c": 6.11,
+    "precip_chance_pct": 1,
+    "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2026-12-23T06:00:00-05:00",
+    "temp_f": 44,
+    "temp_c": 6.67,
     "precip_chance_pct": 1,
     "short_forecast": "Mostly Cloudy"
    }
