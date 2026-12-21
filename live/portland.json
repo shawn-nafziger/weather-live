@@ -11,34 +11,29 @@
   "lon": -122.6092,
   "history": "Same site as the official Portland record"
  },
- "as_of_utc": "2026-12-21T14:07:50Z",
+ "as_of_utc": "2026-12-21T15:07:49Z",
  "now": {
-  "time_utc": "2026-12-21T13:25:00Z",
+  "time_utc": "2026-12-21T14:05:00Z",
   "temp_c": 3,
   "temp_f": 37.4,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 1,
   "humidity_pct": 86.7,
-  "wind_kmh": 0,
-  "description": "Clear"
+  "wind_kmh": 5.54,
+  "description": "Mostly Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-21",
-  "readings": 3,
+  "readings": 4,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
   "high_c": 5,
   "high_f": 41.0,
   "high_time_utc": "2026-12-21T09:53:00Z",
-  "low_c": 3.9,
-  "low_f": 39.0,
-  "low_time_utc": "2026-12-21T08:53:00Z",
-  "dip_between_reports": {
-   "at_most_f": 38.3,
-   "about_f": 37.4,
-   "time_utc": "2026-12-21T08:10:00Z"
-  }
+  "low_c": 3.3,
+  "low_f": 37.9,
+  "low_time_utc": "2026-12-21T13:53:00Z"
  },
  "record": {
   "series": "Portland area (ThreadEx; airport)",
@@ -88,7 +83,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Monday",
+    "period": "Today",
     "date": "2026-12-21",
     "high_f": 42,
     "would_rank": {
@@ -262,16 +257,7 @@
   "grid": "PQR/116,107",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-21T05:00:00-08:00",
-    "is_daytime": false,
-    "temp_f": 36,
-    "temp_c": 2.22,
-    "precip_chance_pct": 33,
-    "short_forecast": "Chance Rain Showers"
-   },
-   {
-    "name": "Monday",
+    "name": "Today",
     "start": "2026-12-21T06:00:00-08:00",
     "is_daytime": true,
     "temp_f": 42,
@@ -280,7 +266,7 @@
     "short_forecast": "Rain And Snow Showers"
    },
    {
-    "name": "Monday Night",
+    "name": "Tonight",
     "start": "2026-12-21T18:00:00-08:00",
     "is_daytime": false,
     "temp_f": 34,
@@ -386,19 +372,21 @@
     "temp_c": 9.44,
     "precip_chance_pct": 57,
     "short_forecast": "Light Rain Likely"
+   },
+   {
+    "name": "Sunday Night",
+    "start": "2026-12-27T18:00:00-08:00",
+    "is_daytime": false,
+    "temp_f": 39,
+    "temp_c": 3.89,
+    "precip_chance_pct": 18,
+    "short_forecast": "Slight Chance Light Rain"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-21T13:41:02Z",
+  "issued_utc": "2026-12-21T14:41:07Z",
   "hours": [
-   {
-    "start": "2026-12-21T06:00:00-08:00",
-    "temp_f": 38,
-    "temp_c": 3.33,
-    "precip_chance_pct": 42,
-    "short_forecast": "Chance Rain And Snow Showers"
-   },
    {
     "start": "2026-12-21T07:00:00-08:00",
     "temp_f": 38,
@@ -725,6 +713,13 @@
     "start": "2026-12-23T05:00:00-08:00",
     "temp_f": 38,
     "temp_c": 3.33,
+    "precip_chance_pct": 2,
+    "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2026-12-23T06:00:00-08:00",
+    "temp_f": 39,
+    "temp_c": 3.89,
     "precip_chance_pct": 2,
     "short_forecast": "Mostly Cloudy"
    }
