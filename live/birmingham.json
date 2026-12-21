@@ -11,20 +11,20 @@
   "lon": -86.745,
   "history": "Same site as the official Birmingham record"
  },
- "as_of_utc": "2026-12-21T00:07:57Z",
+ "as_of_utc": "2026-12-21T01:07:55Z",
  "now": {
-  "time_utc": "2026-12-20T23:05:00Z",
-  "temp_c": 11,
-  "temp_f": 51.8,
+  "time_utc": "2026-12-21T00:40:00Z",
+  "temp_c": 8,
+  "temp_f": 46.4,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -2,
-  "humidity_pct": 40.28,
-  "wind_kmh": 7.42,
+  "dewpoint_c": -1,
+  "humidity_pct": 53.02,
+  "wind_kmh": 9.25,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-20",
-  "readings": 13,
+  "readings": 14,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -86,31 +86,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-20",
-    "high_f": 57,
-    "would_rank": {
-     "value_f": 57,
-     "warm_rank": 52,
-     "cool_rank": 75,
-     "years": 132,
-     "first_year": 1895,
-     "tied_years": [
-      1912,
-      1918,
-      1933,
-      1960,
-      2007,
-      2015
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2025,
-     "record": false,
-     "phrase": "typical for December 20"
-    }
-   },
    {
     "period": "Monday",
     "date": "2026-12-21",
@@ -257,25 +232,42 @@
      "record": false,
      "phrase": "typical for December 26"
     }
+   },
+   {
+    "period": "Sunday",
+    "date": "2026-12-27",
+    "high_f": 55,
+    "would_rank": {
+     "value_f": 55,
+     "warm_rank": 59,
+     "cool_rank": 67,
+     "years": 132,
+     "first_year": 1895,
+     "tied_years": [
+      1915,
+      1928,
+      1931,
+      1957,
+      1963,
+      1973,
+      2013
+     ],
+     "standing": "warm",
+     "notable": false,
+     "since": 2025,
+     "record": false,
+     "phrase": "typical for December 27"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-20T22:52:32Z",
+  "issued_utc": "2026-12-21T00:16:12Z",
   "grid": "BMX/61,87",
   "periods": [
    {
-    "name": "This Afternoon",
-    "start": "2026-12-20T17:00:00-06:00",
-    "is_daytime": true,
-    "temp_f": 57,
-    "temp_c": 13.89,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
-   {
     "name": "Tonight",
-    "start": "2026-12-20T18:00:00-06:00",
+    "start": "2026-12-20T19:00:00-06:00",
     "is_daytime": false,
     "temp_f": 33,
     "temp_c": 0.56,
@@ -389,37 +381,39 @@
     "temp_c": 1.67,
     "precip_chance_pct": 22,
     "short_forecast": "Partly Cloudy then Slight Chance Light Rain"
+   },
+   {
+    "name": "Sunday",
+    "start": "2026-12-27T06:00:00-06:00",
+    "is_daytime": true,
+    "temp_f": 55,
+    "temp_c": 12.78,
+    "precip_chance_pct": 16,
+    "short_forecast": "Slight Chance Light Rain then Mostly Sunny"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-20T22:52:32Z",
+  "issued_utc": "2026-12-21T00:16:12Z",
   "hours": [
    {
-    "start": "2026-12-20T18:00:00-06:00",
-    "temp_f": 48,
-    "temp_c": 8.89,
+    "start": "2026-12-20T19:00:00-06:00",
+    "temp_f": 47,
+    "temp_c": 8.33,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
    },
    {
-    "start": "2026-12-20T19:00:00-06:00",
+    "start": "2026-12-20T20:00:00-06:00",
     "temp_f": 44,
     "temp_c": 6.67,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
    },
    {
-    "start": "2026-12-20T20:00:00-06:00",
+    "start": "2026-12-20T21:00:00-06:00",
     "temp_f": 42,
     "temp_c": 5.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
-   },
-   {
-    "start": "2026-12-20T21:00:00-06:00",
-    "temp_f": 40,
-    "temp_c": 4.44,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
    },
@@ -730,6 +724,13 @@
     "temp_c": 16.67,
     "precip_chance_pct": 42,
     "short_forecast": "Chance Light Rain"
+   },
+   {
+    "start": "2026-12-22T18:00:00-06:00",
+    "temp_f": 60,
+    "temp_c": 15.56,
+    "precip_chance_pct": 99,
+    "short_forecast": "Showers And Thunderstorms"
    }
   ]
  },
