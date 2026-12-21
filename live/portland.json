@@ -11,20 +11,20 @@
   "lon": -122.6092,
   "history": "Same site as the official Portland record"
  },
- "as_of_utc": "2026-12-21T06:07:54Z",
+ "as_of_utc": "2026-12-21T07:07:58Z",
  "now": {
-  "time_utc": "2026-12-21T05:55:00Z",
+  "time_utc": "2026-12-21T06:35:00Z",
   "temp_c": 3,
   "temp_f": 37.4,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 1,
   "humidity_pct": 86.7,
-  "wind_kmh": null,
-  "description": "Light Rain"
+  "wind_kmh": 27.79,
+  "description": "Rain"
  },
  "today_so_far": {
   "date_local": "2026-12-20",
-  "readings": 26,
+  "readings": 28,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -233,43 +233,44 @@
    {
     "period": "Sunday",
     "date": "2026-12-27",
-    "high_f": 50,
+    "high_f": 49,
     "would_rank": {
-     "value_f": 50,
-     "warm_rank": 16,
-     "cool_rank": 65,
+     "value_f": 49,
+     "warm_rank": 23,
+     "cool_rank": 57,
      "years": 87,
      "first_year": 1940,
      "tied_years": [
-      1940,
-      1950,
-      1973,
-      1986,
-      2008,
-      2018,
-      2020
+      1945,
+      1958,
+      1975,
+      1991,
+      1999,
+      2000,
+      2010,
+      2023
      ],
      "standing": "warm",
-     "notable": true,
+     "notable": false,
      "since": 2024,
      "record": false,
-     "phrase": "16th warmest December 27 high (tied) of 87 since 1940, warmest since 2024"
+     "phrase": "typical for December 27"
     }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-21T05:41:02Z",
+  "issued_utc": "2026-12-21T06:27:17Z",
   "grid": "PQR/116,107",
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-20T21:00:00-08:00",
+    "start": "2026-12-20T22:00:00-08:00",
     "is_daytime": false,
     "temp_f": 36,
     "temp_c": 2.22,
-    "precip_chance_pct": 85,
-    "short_forecast": "Rain And Snow"
+    "precip_chance_pct": 58,
+    "short_forecast": "Rain And Snow Likely"
    },
    {
     "name": "Monday",
@@ -340,7 +341,7 @@
     "is_daytime": false,
     "temp_f": 41,
     "temp_c": 5.0,
-    "precip_chance_pct": 89,
+    "precip_chance_pct": 90,
     "short_forecast": "Light Rain"
    },
    {
@@ -349,7 +350,7 @@
     "is_daytime": true,
     "temp_f": 49,
     "temp_c": 9.44,
-    "precip_chance_pct": 74,
+    "precip_chance_pct": 73,
     "short_forecast": "Light Rain Likely"
    },
    {
@@ -358,7 +359,7 @@
     "is_daytime": false,
     "temp_f": 39,
     "temp_c": 3.89,
-    "precip_chance_pct": 44,
+    "precip_chance_pct": 43,
     "short_forecast": "Chance Light Rain"
    },
    {
@@ -367,7 +368,7 @@
     "is_daytime": true,
     "temp_f": 47,
     "temp_c": 8.33,
-    "precip_chance_pct": 94,
+    "precip_chance_pct": 92,
     "short_forecast": "Light Rain"
    },
    {
@@ -376,30 +377,23 @@
     "is_daytime": false,
     "temp_f": 41,
     "temp_c": 5.0,
-    "precip_chance_pct": 94,
+    "precip_chance_pct": 92,
     "short_forecast": "Light Rain"
    },
    {
     "name": "Sunday",
     "start": "2026-12-27T06:00:00-08:00",
     "is_daytime": true,
-    "temp_f": 50,
-    "temp_c": 10.0,
-    "precip_chance_pct": 59,
+    "temp_f": 49,
+    "temp_c": 9.44,
+    "precip_chance_pct": 57,
     "short_forecast": "Light Rain Likely"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-21T05:41:02Z",
+  "issued_utc": "2026-12-21T06:40:53Z",
   "hours": [
-   {
-    "start": "2026-12-20T22:00:00-08:00",
-    "temp_f": 38,
-    "temp_c": 3.33,
-    "precip_chance_pct": 58,
-    "short_forecast": "Rain And Snow Likely"
-   },
    {
     "start": "2026-12-20T23:00:00-08:00",
     "temp_f": 39,
@@ -728,6 +722,13 @@
     "temp_c": 3.89,
     "precip_chance_pct": 18,
     "short_forecast": "Slight Chance Light Rain"
+   },
+   {
+    "start": "2026-12-22T22:00:00-08:00",
+    "temp_f": 39,
+    "temp_c": 3.89,
+    "precip_chance_pct": 9,
+    "short_forecast": "Mostly Cloudy"
    }
   ]
  },
