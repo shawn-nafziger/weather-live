@@ -11,20 +11,20 @@
   "lon": -87.9044,
   "history": "Same station as the official Chicago record (ThreadEx, O'Hare since 1980)"
  },
- "as_of_utc": "2026-12-22T04:08:04Z",
+ "as_of_utc": "2026-12-22T05:08:02Z",
  "now": {
-  "time_utc": "2026-12-22T03:30:00Z",
+  "time_utc": "2026-12-22T03:51:00Z",
   "temp_c": 5,
   "temp_f": 41.0,
-  "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -2,
-  "humidity_pct": 60.56,
-  "wind_kmh": 18.5,
-  "description": "Clear"
+  "precision": "tenths of a degree",
+  "dewpoint_c": -1.7,
+  "humidity_pct": 61.91,
+  "wind_kmh": 18.36,
+  "description": ""
  },
  "today_so_far": {
   "date_local": "2026-12-21",
-  "readings": 16,
+  "readings": 17,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -105,19 +105,19 @@
    {
     "period": "Tuesday",
     "date": "2026-12-22",
-    "high_f": 56,
+    "high_f": 59,
     "would_rank": {
-     "value_f": 56,
-     "warm_rank": 3,
-     "cool_rank": 153,
+     "value_f": 59,
+     "warm_rank": 1,
+     "cool_rank": 155,
      "years": 155,
      "first_year": 1872,
      "tied_years": [],
      "standing": "warm",
      "notable": true,
-     "since": 1957,
-     "record": false,
-     "phrase": "3rd warmest December 22 high of 155 since 1872, warmest since 1957"
+     "since": null,
+     "record": true,
+     "phrase": "the warmest December 22 high on record (155 years since 1872)"
     }
    },
    {
@@ -270,15 +270,15 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-21T21:06:00Z",
+  "issued_utc": "2026-12-22T03:26:07Z",
   "grid": "LOT/66,77",
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-21T18:00:00-06:00",
+    "start": "2026-12-21T21:00:00-06:00",
     "is_daytime": false,
-    "temp_f": 40,
-    "temp_c": 4.44,
+    "temp_f": 41,
+    "temp_c": 5.0,
     "precip_chance_pct": 15,
     "short_forecast": "Mostly Cloudy then Slight Chance Rain Showers"
    },
@@ -286,8 +286,8 @@
     "name": "Tuesday",
     "start": "2026-12-22T06:00:00-06:00",
     "is_daytime": true,
-    "temp_f": 56,
-    "temp_c": 13.33,
+    "temp_f": 59,
+    "temp_c": 15.0,
     "precip_chance_pct": 22,
     "short_forecast": "Slight Chance Rain Showers"
    },
@@ -404,13 +404,6 @@
  "hourly": {
   "issued_utc": "2026-12-22T03:26:07Z",
   "hours": [
-   {
-    "start": "2026-12-21T22:00:00-06:00",
-    "temp_f": 41,
-    "temp_c": 5.0,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-21T23:00:00-06:00",
     "temp_f": 41,
@@ -737,6 +730,13 @@
     "start": "2026-12-23T21:00:00-06:00",
     "temp_f": 42,
     "temp_c": 5.56,
+    "precip_chance_pct": 44,
+    "short_forecast": "Chance Rain And Snow Showers"
+   },
+   {
+    "start": "2026-12-23T22:00:00-06:00",
+    "temp_f": 40,
+    "temp_c": 4.44,
     "precip_chance_pct": 44,
     "short_forecast": "Chance Rain And Snow Showers"
    }

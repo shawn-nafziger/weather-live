@@ -11,29 +11,23 @@
   "lon": -86.2816,
   "history": "Same site as the official Indianapolis record"
  },
- "as_of_utc": "2026-12-22T04:08:04Z",
+ "as_of_utc": "2026-12-22T05:08:02Z",
  "now": {
-  "time_utc": "2026-12-22T03:30:00Z",
-  "temp_c": 8,
-  "temp_f": 46.4,
-  "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 3,
-  "humidity_pct": 70.7,
-  "wind_kmh": 20.38,
+  "time_utc": "2026-12-22T03:54:00Z",
+  "temp_c": 7.8,
+  "temp_f": 46.0,
+  "precision": "tenths of a degree",
+  "dewpoint_c": 2.8,
+  "humidity_pct": 70.66,
+  "wind_kmh": 22.32,
   "description": ""
  },
  "today_so_far": {
-  "date_local": "2026-12-21",
-  "readings": 16,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 10.6,
-  "high_f": 51.1,
-  "high_time_utc": "2026-12-21T19:54:00Z",
-  "low_c": 0.6,
-  "low_f": 33.1,
-  "low_time_utc": "2026-12-21T13:54:00Z"
+  "date_local": "2026-12-22",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Indianapolis area (ThreadEx; airport)",
@@ -42,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-20",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 54,
    "low_f": 33,
    "high_rank": {
@@ -81,23 +75,6 @@
     "record": false,
     "phrase": "30th warmest December 20 low (tied) of 155 since 1872, warmest since 2018"
    }
-  },
-  "today_high_so_far": {
-   "value_f": 51,
-   "warm_rank": 21,
-   "cool_rank": 133,
-   "years": 156,
-   "first_year": 1871,
-   "tied_years": [
-    1911,
-    1957,
-    2023
-   ],
-   "standing": "warm",
-   "notable": true,
-   "since": 2023,
-   "record": false,
-   "phrase": "already the 21st warmest December 21 high (tied) of 156 since 1871, warmest since 2023"
   },
   "forecast_highs": [
    {
@@ -262,12 +239,12 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-22T03:15:25Z",
+  "issued_utc": "2026-12-22T04:15:21Z",
   "grid": "IND/54,67",
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-21T22:00:00-05:00",
+    "start": "2026-12-21T23:00:00-05:00",
     "is_daytime": false,
     "temp_f": 41,
     "temp_c": 5.0,
@@ -394,15 +371,8 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-22T03:15:25Z",
+  "issued_utc": "2026-12-22T04:45:22Z",
   "hours": [
-   {
-    "start": "2026-12-21T23:00:00-05:00",
-    "temp_f": 42,
-    "temp_c": 5.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Cloudy"
-   },
    {
     "start": "2026-12-22T00:00:00-05:00",
     "temp_f": 42,
@@ -729,6 +699,13 @@
     "start": "2026-12-23T22:00:00-05:00",
     "temp_f": 50,
     "temp_c": 10.0,
+    "precip_chance_pct": 79,
+    "short_forecast": "Light Rain"
+   },
+   {
+    "start": "2026-12-23T23:00:00-05:00",
+    "temp_f": 46,
+    "temp_c": 7.78,
     "precip_chance_pct": 79,
     "short_forecast": "Light Rain"
    }
