@@ -11,15 +11,15 @@
   "lon": -82.5403,
   "history": "Same site as the official Tampa record"
  },
- "as_of_utc": "2026-12-21T23:07:51Z",
+ "as_of_utc": "2026-12-22T00:07:52Z",
  "now": {
-  "time_utc": "2026-12-21T21:53:00Z",
-  "temp_c": 17.8,
-  "temp_f": 64.0,
-  "precision": "tenths of a degree",
-  "dewpoint_c": 15.6,
-  "humidity_pct": 86.96,
-  "wind_kmh": 9.36,
+  "time_utc": "2026-12-21T23:10:00Z",
+  "temp_c": 18,
+  "temp_f": 64.4,
+  "precision": "nearest whole \u00b0C",
+  "dewpoint_c": 15,
+  "humidity_pct": 82.63,
+  "wind_kmh": 7.42,
   "description": "Cloudy"
  },
  "today_so_far": {
@@ -89,30 +89,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-21",
-    "high_f": 67,
-    "would_rank": {
-     "value_f": 67,
-     "warm_rank": 89,
-     "cool_rank": 44,
-     "years": 137,
-     "first_year": 1890,
-     "tied_years": [
-      1899,
-      1936,
-      1974,
-      1976,
-      1994
-     ],
-     "standing": "cool",
-     "notable": false,
-     "since": 2024,
-     "record": false,
-     "phrase": "typical for December 21"
-    }
-   },
    {
     "period": "Tuesday",
     "date": "2026-12-22",
@@ -251,6 +227,30 @@
      "record": false,
      "phrase": "typical for December 27"
     }
+   },
+   {
+    "period": "Monday",
+    "date": "2026-12-28",
+    "high_f": 64,
+    "would_rank": {
+     "value_f": 64,
+     "warm_rank": 108,
+     "cool_rank": 25,
+     "years": 137,
+     "first_year": 1890,
+     "tied_years": [
+      1903,
+      1930,
+      1935,
+      1961,
+      2011
+     ],
+     "standing": "cool",
+     "notable": true,
+     "since": 2011,
+     "record": false,
+     "phrase": "25th coolest December 28 high (tied) of 137 since 1890, coolest since 2011"
+    }
    }
   ]
  },
@@ -258,15 +258,6 @@
   "issued_utc": "2026-12-21T20:36:08Z",
   "grid": "TBW/68,98",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-21T16:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 67,
-    "temp_c": 19.44,
-    "precip_chance_pct": 19,
-    "short_forecast": "Slight Chance Rain Showers"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-21T18:00:00-05:00",
@@ -383,19 +374,21 @@
     "temp_c": 9.44,
     "precip_chance_pct": 8,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "name": "Monday",
+    "start": "2026-12-28T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 64,
+    "temp_c": 17.78,
+    "precip_chance_pct": 2,
+    "short_forecast": "Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-21T20:36:08Z",
   "hours": [
-   {
-    "start": "2026-12-21T18:00:00-05:00",
-    "temp_f": 65,
-    "temp_c": 18.33,
-    "precip_chance_pct": 13,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-21T19:00:00-05:00",
     "temp_f": 64,
@@ -722,6 +715,13 @@
     "start": "2026-12-23T17:00:00-05:00",
     "temp_f": 78,
     "temp_c": 25.56,
+    "precip_chance_pct": 18,
+    "short_forecast": "Isolated Showers And Thunderstorms"
+   },
+   {
+    "start": "2026-12-23T18:00:00-05:00",
+    "temp_f": 77,
+    "temp_c": 25.0,
     "precip_chance_pct": 18,
     "short_forecast": "Isolated Showers And Thunderstorms"
    }

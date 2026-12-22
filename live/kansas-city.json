@@ -11,20 +11,20 @@
   "lon": -94.7306,
   "history": "Same site as the official Kansas City record"
  },
- "as_of_utc": "2026-12-21T23:07:51Z",
+ "as_of_utc": "2026-12-22T00:07:52Z",
  "now": {
-  "time_utc": "2026-12-21T21:53:00Z",
-  "temp_c": 13.3,
-  "temp_f": 55.9,
+  "time_utc": "2026-12-21T22:53:00Z",
+  "temp_c": 12.8,
+  "temp_f": 55.0,
   "precision": "tenths of a degree",
   "dewpoint_c": 9.4,
-  "humidity_pct": 77.25,
+  "humidity_pct": 79.81,
   "wind_kmh": null,
-  "description": "Cloudy"
+  "description": ""
  },
  "today_so_far": {
   "date_local": "2026-12-21",
-  "readings": 14,
+  "readings": 15,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -94,24 +94,6 @@
    "phrase": "already the 13th warmest December 21 high (tied) of 139 since 1888, warmest since 2023"
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-21",
-    "high_f": 58,
-    "would_rank": {
-     "value_f": 58,
-     "warm_rank": 10,
-     "cool_rank": 130,
-     "years": 139,
-     "first_year": 1888,
-     "tied_years": [],
-     "standing": "warm",
-     "notable": true,
-     "since": 2020,
-     "record": false,
-     "phrase": "10th warmest December 21 high of 139 since 1888, warmest since 2020"
-    }
-   },
    {
     "period": "Tuesday",
     "date": "2026-12-22",
@@ -251,6 +233,29 @@
      "record": false,
      "phrase": "typical for December 27"
     }
+   },
+   {
+    "period": "Monday",
+    "date": "2026-12-28",
+    "high_f": 44,
+    "would_rank": {
+     "value_f": 44,
+     "warm_rank": 50,
+     "cool_rank": 86,
+     "years": 139,
+     "first_year": 1888,
+     "tied_years": [
+      1980,
+      1992,
+      2008,
+      2010
+     ],
+     "standing": "warm",
+     "notable": false,
+     "since": 2025,
+     "record": false,
+     "phrase": "typical for December 28"
+    }
    }
   ]
  },
@@ -258,15 +263,6 @@
   "issued_utc": "2026-12-21T22:31:40Z",
   "grid": "EAX/38,60",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-21T16:00:00-06:00",
-    "is_daytime": true,
-    "temp_f": 58,
-    "temp_c": 14.44,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-21T18:00:00-06:00",
@@ -383,19 +379,21 @@
     "temp_c": -3.33,
     "precip_chance_pct": 1,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "name": "Monday",
+    "start": "2026-12-28T06:00:00-06:00",
+    "is_daytime": true,
+    "temp_f": 44,
+    "temp_c": 6.67,
+    "precip_chance_pct": 3,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-21T18:26:26Z",
+  "issued_utc": "2026-12-21T22:31:40Z",
   "hours": [
-   {
-    "start": "2026-12-21T17:00:00-06:00",
-    "temp_f": 58,
-    "temp_c": 14.44,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Sunny"
-   },
    {
     "start": "2026-12-21T18:00:00-06:00",
     "temp_f": 56,
@@ -722,6 +720,13 @@
     "start": "2026-12-23T16:00:00-06:00",
     "temp_f": 28,
     "temp_c": -2.22,
+    "precip_chance_pct": 25,
+    "short_forecast": "Chance Light Snow"
+   },
+   {
+    "start": "2026-12-23T17:00:00-06:00",
+    "temp_f": 27,
+    "temp_c": -2.78,
     "precip_chance_pct": 25,
     "short_forecast": "Chance Light Snow"
    }
