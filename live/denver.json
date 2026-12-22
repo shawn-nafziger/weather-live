@@ -11,20 +11,20 @@
   "lon": -104.6562,
   "history": "Same site as the official Denver record"
  },
- "as_of_utc": "2026-12-22T13:08:10Z",
+ "as_of_utc": "2026-12-22T14:08:17Z",
  "now": {
-  "time_utc": "2026-12-22T12:25:00Z",
-  "temp_c": -4,
-  "temp_f": 24.8,
+  "time_utc": "2026-12-22T13:26:00Z",
+  "temp_c": -3.3,
+  "temp_f": 26.1,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -8,
-  "humidity_pct": 73.71,
-  "wind_kmh": 25.92,
-  "description": "Light Snow and Fog/Mist"
+  "dewpoint_c": -11.7,
+  "humidity_pct": 52.27,
+  "wind_kmh": null,
+  "description": ""
  },
  "today_so_far": {
   "date_local": "2026-12-22",
-  "readings": 6,
+  "readings": 7,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -87,7 +87,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Tuesday",
+    "period": "Today",
     "date": "2026-12-22",
     "high_f": 32,
     "would_rank": {
@@ -250,16 +250,7 @@
   "grid": "BOU/75,66",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-22T04:00:00-07:00",
-    "is_daytime": false,
-    "temp_f": 25,
-    "temp_c": -3.89,
-    "precip_chance_pct": 56,
-    "short_forecast": "Light Snow Likely"
-   },
-   {
-    "name": "Tuesday",
+    "name": "Today",
     "start": "2026-12-22T06:00:00-07:00",
     "is_daytime": true,
     "temp_f": 32,
@@ -268,7 +259,7 @@
     "short_forecast": "Light Snow Likely"
    },
    {
-    "name": "Tuesday Night",
+    "name": "Tonight",
     "start": "2026-12-22T18:00:00-07:00",
     "is_daytime": false,
     "temp_f": 11,
@@ -374,19 +365,21 @@
     "temp_c": 7.78,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
+   },
+   {
+    "name": "Monday Night",
+    "start": "2026-12-28T18:00:00-07:00",
+    "is_daytime": false,
+    "temp_f": 22,
+    "temp_c": -5.56,
+    "precip_chance_pct": 0,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-22T11:45:55Z",
   "hours": [
-   {
-    "start": "2026-12-22T06:00:00-07:00",
-    "temp_f": 29,
-    "temp_c": -1.67,
-    "precip_chance_pct": 56,
-    "short_forecast": "Light Snow Likely"
-   },
    {
     "start": "2026-12-22T07:00:00-07:00",
     "temp_f": 27,
@@ -715,6 +708,13 @@
     "temp_c": -8.89,
     "precip_chance_pct": 0,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "start": "2026-12-24T06:00:00-07:00",
+    "temp_f": 17,
+    "temp_c": -8.33,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },
