@@ -11,9 +11,9 @@
   "lon": -122.3136,
   "history": "Same station as the official Seattle record (Sea-Tac)"
  },
- "as_of_utc": "2026-12-22T02:07:52Z",
+ "as_of_utc": "2026-12-22T02:54:32Z",
  "now": {
-  "time_utc": "2026-12-22T01:55:00Z",
+  "time_utc": "2026-12-22T02:15:00Z",
   "temp_c": 3,
   "temp_f": 37.4,
   "precision": "nearest whole \u00b0C",
@@ -24,7 +24,7 @@
  },
  "today_so_far": {
   "date_local": "2026-12-21",
-  "readings": 17,
+  "readings": 18,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -79,26 +79,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-21",
-    "high_f": 39,
-    "would_rank": {
-     "value_f": 39,
-     "warm_rank": 73,
-     "cool_rank": 9,
-     "years": 82,
-     "first_year": 1945,
-     "tied_years": [
-      1948
-     ],
-     "standing": "cool",
-     "notable": true,
-     "since": 2022,
-     "record": false,
-     "phrase": "9th coolest December 21 high (tied) of 82 since 1945, coolest since 2022"
-    }
-   },
    {
     "period": "Tuesday",
     "date": "2026-12-22",
@@ -232,6 +212,30 @@
      "record": false,
      "phrase": "typical for December 27"
     }
+   },
+   {
+    "period": "Monday",
+    "date": "2026-12-28",
+    "high_f": 48,
+    "would_rank": {
+     "value_f": 48,
+     "warm_rank": 22,
+     "cool_rank": 56,
+     "years": 82,
+     "first_year": 1945,
+     "tied_years": [
+      1963,
+      1973,
+      1987,
+      2010,
+      2017
+     ],
+     "standing": "warm",
+     "notable": false,
+     "since": 2024,
+     "record": false,
+     "phrase": "typical for December 28"
+    }
    }
   ]
  },
@@ -239,15 +243,6 @@
   "issued_utc": "2026-12-21T23:45:42Z",
   "grid": "SEW/124,60",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-21T17:00:00-08:00",
-    "is_daytime": true,
-    "temp_f": 39,
-    "temp_c": 3.89,
-    "precip_chance_pct": 1,
-    "short_forecast": "Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-21T18:00:00-08:00",
@@ -364,6 +359,15 @@
     "temp_c": 3.89,
     "precip_chance_pct": 18,
     "short_forecast": "Slight Chance Light Rain"
+   },
+   {
+    "name": "Monday",
+    "start": "2026-12-28T06:00:00-08:00",
+    "is_daytime": true,
+    "temp_f": 48,
+    "temp_c": 8.89,
+    "precip_chance_pct": 28,
+    "short_forecast": "Chance Light Rain"
    }
   ]
  },
