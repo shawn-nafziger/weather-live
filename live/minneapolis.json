@@ -11,9 +11,9 @@
   "lon": -93.2289,
   "history": "Same site as the official Minneapolis record"
  },
- "as_of_utc": "2026-12-22T00:07:52Z",
+ "as_of_utc": "2026-12-22T01:08:06Z",
  "now": {
-  "time_utc": "2026-12-21T23:15:00Z",
+  "time_utc": "2026-12-22T00:05:00Z",
   "temp_c": 2,
   "temp_f": 35.6,
   "precision": "nearest whole \u00b0C",
@@ -24,7 +24,7 @@
  },
  "today_so_far": {
   "date_local": "2026-12-21",
-  "readings": 13,
+  "readings": 14,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -86,32 +86,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-21",
-    "high_f": 40,
-    "would_rank": {
-     "value_f": 40,
-     "warm_rank": 16,
-     "cool_rank": 133,
-     "years": 155,
-     "first_year": 1872,
-     "tied_years": [
-      1875,
-      1885,
-      1907,
-      1922,
-      1933,
-      1937,
-      1957
-     ],
-     "standing": "warm",
-     "notable": true,
-     "since": 2019,
-     "record": false,
-     "phrase": "16th warmest December 21 high (tied) of 155 since 1872, warmest since 2019"
-    }
-   },
    {
     "period": "Tuesday",
     "date": "2026-12-22",
@@ -246,6 +220,31 @@
      "record": false,
      "phrase": "typical for December 27"
     }
+   },
+   {
+    "period": "Monday",
+    "date": "2026-12-28",
+    "high_f": 25,
+    "would_rank": {
+     "value_f": 25,
+     "warm_rank": 91,
+     "cool_rank": 59,
+     "years": 155,
+     "first_year": 1872,
+     "tied_years": [
+      1879,
+      1910,
+      1939,
+      1952,
+      1973,
+      2009
+     ],
+     "standing": "cool",
+     "notable": false,
+     "since": 2021,
+     "record": false,
+     "phrase": "typical for December 28"
+    }
    }
   ]
  },
@@ -253,15 +252,6 @@
   "issued_utc": "2026-12-21T21:56:59Z",
   "grid": "MPX/110,68",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-21T16:00:00-06:00",
-    "is_daytime": true,
-    "temp_f": 40,
-    "temp_c": 4.44,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-21T18:00:00-06:00",
@@ -378,19 +368,21 @@
     "temp_c": -10.56,
     "precip_chance_pct": 1,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "name": "Monday",
+    "start": "2026-12-28T06:00:00-06:00",
+    "is_daytime": true,
+    "temp_f": 25,
+    "temp_c": -3.89,
+    "precip_chance_pct": 6,
+    "short_forecast": "Partly Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-21T21:56:59Z",
   "hours": [
-   {
-    "start": "2026-12-21T18:00:00-06:00",
-    "temp_f": 37,
-    "temp_c": 2.78,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-21T19:00:00-06:00",
     "temp_f": 37,
@@ -719,6 +711,13 @@
     "temp_c": -4.44,
     "precip_chance_pct": 100,
     "short_forecast": "Snow And Areas Of Blowing Snow"
+   },
+   {
+    "start": "2026-12-23T18:00:00-06:00",
+    "temp_f": 24,
+    "temp_c": -4.44,
+    "precip_chance_pct": 83,
+    "short_forecast": "Light Snow And Patchy Blowing Snow"
    }
   ]
  },

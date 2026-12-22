@@ -11,20 +11,20 @@
   "lon": -86.745,
   "history": "Same site as the official Birmingham record"
  },
- "as_of_utc": "2026-12-22T00:07:52Z",
+ "as_of_utc": "2026-12-22T01:08:06Z",
  "now": {
-  "time_utc": "2026-12-21T23:10:00Z",
-  "temp_c": 12,
-  "temp_f": 53.6,
+  "time_utc": "2026-12-22T00:05:00Z",
+  "temp_c": 9,
+  "temp_f": 48.2,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 2,
-  "humidity_pct": 50.39,
+  "humidity_pct": 61.54,
   "wind_kmh": 0,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-21",
-  "readings": 10,
+  "readings": 11,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -86,28 +86,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-21",
-    "high_f": 61,
-    "would_rank": {
-     "value_f": 61,
-     "warm_rank": 34,
-     "cool_rank": 96,
-     "years": 132,
-     "first_year": 1895,
-     "tied_years": [
-      1895,
-      1940,
-      2020
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2020,
-     "record": false,
-     "phrase": "typical for December 21"
-    }
-   },
    {
     "period": "Tuesday",
     "date": "2026-12-22",
@@ -243,6 +221,29 @@
      "record": false,
      "phrase": "typical for December 27"
     }
+   },
+   {
+    "period": "Monday",
+    "date": "2026-12-28",
+    "high_f": 55,
+    "would_rank": {
+     "value_f": 55,
+     "warm_rank": 68,
+     "cool_rank": 60,
+     "years": 131,
+     "first_year": 1895,
+     "tied_years": [
+      1896,
+      1926,
+      1965,
+      1968
+     ],
+     "standing": "cool",
+     "notable": false,
+     "since": 2023,
+     "record": false,
+     "phrase": "typical for December 28"
+    }
    }
   ]
  },
@@ -251,17 +252,8 @@
   "grid": "BMX/61,87",
   "periods": [
    {
-    "name": "This Afternoon",
-    "start": "2026-12-21T17:00:00-06:00",
-    "is_daytime": true,
-    "temp_f": 61,
-    "temp_c": 16.11,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
-   {
     "name": "Tonight",
-    "start": "2026-12-21T18:00:00-06:00",
+    "start": "2026-12-21T19:00:00-06:00",
     "is_daytime": false,
     "temp_f": 37,
     "temp_c": 2.78,
@@ -375,19 +367,21 @@
     "temp_c": -1.67,
     "precip_chance_pct": 3,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "name": "Monday",
+    "start": "2026-12-28T06:00:00-06:00",
+    "is_daytime": true,
+    "temp_f": 55,
+    "temp_c": 12.78,
+    "precip_chance_pct": 3,
+    "short_forecast": "Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-21T23:06:06Z",
   "hours": [
-   {
-    "start": "2026-12-21T18:00:00-06:00",
-    "temp_f": 52,
-    "temp_c": 11.11,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
    {
     "start": "2026-12-21T19:00:00-06:00",
     "temp_f": 48,
@@ -716,6 +710,13 @@
     "temp_c": 18.33,
     "precip_chance_pct": 100,
     "short_forecast": "Showers And Thunderstorms"
+   },
+   {
+    "start": "2026-12-23T18:00:00-06:00",
+    "temp_f": 63,
+    "temp_c": 17.22,
+    "precip_chance_pct": 41,
+    "short_forecast": "Chance Light Rain"
    }
   ]
  },
