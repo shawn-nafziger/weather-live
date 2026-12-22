@@ -11,20 +11,20 @@
   "lon": -90.2508,
   "history": "Same site as the official New Orleans record"
  },
- "as_of_utc": "2026-12-22T11:08:06Z",
+ "as_of_utc": "2026-12-22T12:07:56Z",
  "now": {
-  "time_utc": "2026-12-22T10:55:00Z",
-  "temp_c": 16,
-  "temp_f": 60.8,
+  "time_utc": "2026-12-22T11:45:00Z",
+  "temp_c": 15,
+  "temp_f": 59.0,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 13,
-  "humidity_pct": 82.39,
+  "dewpoint_c": 14,
+  "humidity_pct": 93.75,
   "wind_kmh": 11.12,
-  "description": "Partly Cloudy"
+  "description": "Mostly Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-22",
-  "readings": 4,
+  "readings": 5,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -41,40 +41,44 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-20",
-   "is_yesterday": false,
-   "high_f": 58,
-   "low_f": 41,
+   "date": "2026-12-21",
+   "is_yesterday": true,
+   "high_f": 70,
+   "low_f": 53,
    "high_rank": {
-    "value_f": 58,
-    "warm_rank": 57,
-    "cool_rank": 24,
+    "value_f": 70,
+    "warm_rank": 30,
+    "cool_rank": 48,
     "years": 81,
     "first_year": 1946,
     "tied_years": [
-     1950
+     1964,
+     1966,
+     1982,
+     2008
     ],
-    "standing": "cool",
-    "notable": false,
-    "since": 2022,
-    "record": false,
-    "phrase": "typical for December 20"
-   },
-   "low_rank": {
-    "value_f": 41,
-    "warm_rank": 55,
-    "cool_rank": 25,
-    "years": 81,
-    "first_year": 1946,
-    "tied_years": [
-     2015,
-     2025
-    ],
-    "standing": "cool",
+    "standing": "warm",
     "notable": false,
     "since": 2025,
     "record": false,
-    "phrase": "typical for December 20"
+    "phrase": "typical for December 21"
+   },
+   "low_rank": {
+    "value_f": 53,
+    "warm_rank": 21,
+    "cool_rank": 58,
+    "years": 81,
+    "first_year": 1946,
+    "tied_years": [
+     1964,
+     1997,
+     2019
+    ],
+    "standing": "warm",
+    "notable": false,
+    "since": 2025,
+    "record": false,
+    "phrase": "typical for December 21"
    }
   },
   "forecast_highs": [
@@ -236,7 +240,7 @@
   "periods": [
    {
     "name": "Overnight",
-    "start": "2026-12-22T04:00:00-06:00",
+    "start": "2026-12-22T05:00:00-06:00",
     "is_daytime": false,
     "temp_f": 59,
     "temp_c": 15.0,
@@ -365,13 +369,6 @@
  "hourly": {
   "issued_utc": "2026-12-22T10:11:49Z",
   "hours": [
-   {
-    "start": "2026-12-22T05:00:00-06:00",
-    "temp_f": 61,
-    "temp_c": 16.11,
-    "precip_chance_pct": 7,
-    "short_forecast": "Partly Cloudy"
-   },
    {
     "start": "2026-12-22T06:00:00-06:00",
     "temp_f": 61,
@@ -698,6 +695,13 @@
     "start": "2026-12-24T04:00:00-06:00",
     "temp_f": 40,
     "temp_c": 4.44,
+    "precip_chance_pct": 1,
+    "short_forecast": "Partly Cloudy"
+   },
+   {
+    "start": "2026-12-24T05:00:00-06:00",
+    "temp_f": 39,
+    "temp_c": 3.89,
     "precip_chance_pct": 1,
     "short_forecast": "Partly Cloudy"
    }

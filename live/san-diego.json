@@ -11,29 +11,34 @@
   "lon": -117.1831,
   "history": "Same site as the official San Diego record"
  },
- "as_of_utc": "2026-12-22T11:08:06Z",
+ "as_of_utc": "2026-12-22T12:07:56Z",
  "now": {
-  "time_utc": "2026-12-22T10:55:00Z",
-  "temp_c": 12,
-  "temp_f": 53.6,
+  "time_utc": "2026-12-22T11:40:00Z",
+  "temp_c": 11,
+  "temp_f": 51.8,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 1,
-  "humidity_pct": 46.9,
-  "wind_kmh": 16.67,
+  "dewpoint_c": null,
+  "humidity_pct": null,
+  "wind_kmh": 14.83,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-22",
-  "readings": 2,
+  "readings": 3,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
   "high_c": 13.9,
   "high_f": 57.0,
   "high_time_utc": "2026-12-22T08:51:00Z",
-  "low_c": 12.2,
-  "low_f": 54.0,
-  "low_time_utc": "2026-12-22T09:51:00Z"
+  "low_c": 11.7,
+  "low_f": 53.1,
+  "low_time_utc": "2026-12-22T10:51:00Z",
+  "dip_between_reports": {
+   "at_most_f": 52.7,
+   "about_f": 51.8,
+   "time_utc": "2026-12-22T11:25:00Z"
+  }
  },
  "record": {
   "series": "San Diego area (ThreadEx; Lindbergh Field)",
@@ -41,62 +46,50 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-20",
-   "is_yesterday": false,
-   "high_f": 71,
-   "low_f": 48,
+   "date": "2026-12-21",
+   "is_yesterday": true,
+   "high_f": 65,
+   "low_f": 55,
    "high_rank": {
-    "value_f": 71,
-    "warm_rank": 25,
-    "cool_rank": 124,
+    "value_f": 65,
+    "warm_rank": 62,
+    "cool_rank": 82,
     "years": 153,
     "first_year": 1874,
     "tied_years": [
-     1936,
-     1957,
-     1958,
-     2009,
-     2018
+     1904,
+     1912,
+     1959,
+     1963,
+     1979,
+     1986,
+     1993,
+     1995,
+     2003,
+     2015
+    ],
+    "standing": "warm",
+    "notable": false,
+    "since": 2025,
+    "record": false,
+    "phrase": "typical for December 21"
+   },
+   "low_rank": {
+    "value_f": 55,
+    "warm_rank": 19,
+    "cool_rank": 132,
+    "years": 153,
+    "first_year": 1874,
+    "tied_years": [
+     1901,
+     2004,
+     2014
     ],
     "standing": "warm",
     "notable": true,
-    "since": 2020,
+    "since": 2025,
     "record": false,
-    "phrase": "25th warmest December 20 high (tied) of 153 since 1874, warmest since 2020"
-   },
-   "low_rank": {
-    "value_f": 48,
-    "warm_rank": 71,
-    "cool_rank": 63,
-    "years": 153,
-    "first_year": 1874,
-    "tied_years": [
-     1880,
-     1896,
-     1899,
-     1906,
-     1907,
-     1914,
-     1919,
-     1944,
-     1956,
-     1957,
-     1961,
-     1962,
-     1970,
-     1975,
-     1985,
-     1986,
-     1990,
-     1993,
-     2013,
-     2016
-    ],
-    "standing": "cool",
-    "notable": false,
-    "since": 2024,
-    "record": false,
-    "phrase": "typical for December 20"
+    "phrase": "19th warmest December 21 low (tied) of 153 since 1874, warmest since 2025"
    }
   },
   "forecast_highs": [
@@ -296,8 +289,8 @@
   "grid": "SGX/56,15",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-22T00:00:00-08:00",
+    "name": "Tonight",
+    "start": "2026-12-21T23:00:00-08:00",
     "is_daytime": false,
     "temp_f": 43,
     "temp_c": 6.11,
@@ -426,13 +419,6 @@
  "hourly": {
   "issued_utc": "2026-12-22T07:51:39Z",
   "hours": [
-   {
-    "start": "2026-12-22T03:00:00-08:00",
-    "temp_f": 49,
-    "temp_c": 9.44,
-    "precip_chance_pct": 68,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-22T04:00:00-08:00",
     "temp_f": 48,
@@ -759,6 +745,13 @@
     "start": "2026-12-24T02:00:00-08:00",
     "temp_f": 43,
     "temp_c": 6.11,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-24T03:00:00-08:00",
+    "temp_f": 42,
+    "temp_c": 5.56,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
    }
