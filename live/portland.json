@@ -11,14 +11,14 @@
   "lon": -122.6092,
   "history": "Same site as the official Portland record"
  },
- "as_of_utc": "2026-12-22T20:08:04Z",
+ "as_of_utc": "2026-12-22T21:07:58Z",
  "now": {
-  "time_utc": "2026-12-22T19:00:00Z",
-  "temp_c": 4,
-  "temp_f": 39.2,
+  "time_utc": "2026-12-22T20:25:00Z",
+  "temp_c": 5,
+  "temp_f": 41.0,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 3,
-  "humidity_pct": 93.2,
+  "humidity_pct": 86.9,
   "wind_kmh": 0,
   "description": "Cloudy"
  },
@@ -34,6 +34,11 @@
   "low_c": 2.8,
   "low_f": 37.0,
   "low_time_utc": "2026-12-22T11:53:00Z",
+  "peak_between_reports": {
+   "at_least_f": 40.1,
+   "about_f": 41.0,
+   "time_utc": "2026-12-22T20:00:00Z"
+  },
   "dip_between_reports": {
    "at_most_f": 36.9,
    "about_f": 36.0,
@@ -93,7 +98,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Today",
+    "period": "This Afternoon",
     "date": "2026-12-22",
     "high_f": 43,
     "would_rank": {
@@ -260,16 +265,16 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-22T19:40:57Z",
+  "issued_utc": "2026-12-22T20:41:13Z",
   "grid": "PQR/116,107",
   "periods": [
    {
-    "name": "Today",
-    "start": "2026-12-22T11:00:00-08:00",
+    "name": "This Afternoon",
+    "start": "2026-12-22T12:00:00-08:00",
     "is_daytime": true,
     "temp_f": 43,
     "temp_c": 6.11,
-    "precip_chance_pct": 17,
+    "precip_chance_pct": 16,
     "short_forecast": "Slight Chance Rain Showers"
    },
    {
@@ -392,15 +397,8 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-22T18:40:58Z",
+  "issued_utc": "2026-12-22T20:41:13Z",
   "hours": [
-   {
-    "start": "2026-12-22T12:00:00-08:00",
-    "temp_f": 40,
-    "temp_c": 4.44,
-    "precip_chance_pct": 12,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-22T13:00:00-08:00",
     "temp_f": 41,
@@ -727,6 +725,13 @@
     "start": "2026-12-24T11:00:00-08:00",
     "temp_f": 47,
     "temp_c": 8.33,
+    "precip_chance_pct": 94,
+    "short_forecast": "Light Rain"
+   },
+   {
+    "start": "2026-12-24T12:00:00-08:00",
+    "temp_f": 48,
+    "temp_c": 8.89,
     "precip_chance_pct": 94,
     "short_forecast": "Light Rain"
    }
