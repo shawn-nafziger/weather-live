@@ -11,20 +11,20 @@
   "lon": -85.7365,
   "history": "Same site as the official Louisville record"
  },
- "as_of_utc": "2026-12-22T23:08:01Z",
+ "as_of_utc": "2026-12-23T00:07:55Z",
  "now": {
-  "time_utc": "2026-12-22T22:40:00Z",
-  "temp_c": 16,
-  "temp_f": 60.8,
+  "time_utc": "2026-12-22T23:50:00Z",
+  "temp_c": 15,
+  "temp_f": 59.0,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": -1,
-  "humidity_pct": 31.3,
-  "wind_kmh": 9.25,
-  "description": "Clear"
+  "humidity_pct": 33.37,
+  "wind_kmh": 5.54,
+  "description": ""
  },
  "today_so_far": {
   "date_local": "2026-12-22",
-  "readings": 17,
+  "readings": 18,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -95,29 +95,6 @@
    "phrase": "already the warmest December 22 high on record (155 years since 1872)"
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-22",
-    "high_f": 63,
-    "would_rank": {
-     "value_f": 63,
-     "warm_rank": 3,
-     "cool_rank": 149,
-     "years": 155,
-     "first_year": 1872,
-     "tied_years": [
-      1877,
-      1889,
-      1895,
-      2013
-     ],
-     "standing": "warm",
-     "notable": true,
-     "since": 2013,
-     "record": false,
-     "phrase": "3rd warmest December 22 high (tied) of 155 since 1872, warmest since 2013"
-    }
-   },
    {
     "period": "Wednesday",
     "date": "2026-12-23",
@@ -250,22 +227,37 @@
      "record": false,
      "phrase": "typical for December 28"
     }
+   },
+   {
+    "period": "Tuesday",
+    "date": "2026-12-29",
+    "high_f": 41,
+    "would_rank": {
+     "value_f": 41,
+     "warm_rank": 84,
+     "cool_rank": 67,
+     "years": 155,
+     "first_year": 1872,
+     "tied_years": [
+      1893,
+      1911,
+      1979,
+      2014,
+      2020
+     ],
+     "standing": "cool",
+     "notable": false,
+     "since": 2023,
+     "record": false,
+     "phrase": "typical for December 29"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-22T18:36:24Z",
+  "issued_utc": "2026-12-22T22:36:07Z",
   "grid": "LMK/51,74",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-22T13:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 63,
-    "temp_c": 17.22,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-22T18:00:00-05:00",
@@ -291,7 +283,7 @@
     "temp_f": 30,
     "temp_c": -1.11,
     "precip_chance_pct": 92,
-    "short_forecast": "Showers And Thunderstorms then Mostly Cloudy"
+    "short_forecast": "Showers And Thunderstorms"
    },
    {
     "name": "Thursday",
@@ -382,19 +374,21 @@
     "temp_c": -0.56,
     "precip_chance_pct": 14,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "name": "Tuesday",
+    "start": "2026-12-29T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 41,
+    "temp_c": 5.0,
+    "precip_chance_pct": 8,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-22T22:36:07Z",
   "hours": [
-   {
-    "start": "2026-12-22T18:00:00-05:00",
-    "temp_f": 57,
-    "temp_c": 13.89,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
    {
     "start": "2026-12-22T19:00:00-05:00",
     "temp_f": 54,
@@ -719,6 +713,13 @@
    },
    {
     "start": "2026-12-24T17:00:00-05:00",
+    "temp_f": 33,
+    "temp_c": 0.56,
+    "precip_chance_pct": 8,
+    "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2026-12-24T18:00:00-05:00",
     "temp_f": 33,
     "temp_c": 0.56,
     "precip_chance_pct": 8,
