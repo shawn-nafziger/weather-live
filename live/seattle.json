@@ -11,20 +11,20 @@
   "lon": -122.3136,
   "history": "Same station as the official Seattle record (Sea-Tac)"
  },
- "as_of_utc": "2026-12-23T02:07:54Z",
+ "as_of_utc": "2026-12-23T02:51:49Z",
  "now": {
-  "time_utc": "2026-12-23T01:50:00Z",
-  "temp_c": 2,
-  "temp_f": 35.6,
+  "time_utc": "2026-12-23T02:25:00Z",
+  "temp_c": 3,
+  "temp_f": 37.4,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 0,
-  "humidity_pct": 86.6,
-  "wind_kmh": 0,
-  "description": "Cloudy"
+  "humidity_pct": 80.66,
+  "wind_kmh": 11.12,
+  "description": "Light Rain"
  },
  "today_so_far": {
   "date_local": "2026-12-22",
-  "readings": 23,
+  "readings": 24,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -80,26 +80,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "Today",
-    "date": "2026-12-22",
-    "high_f": 36,
-    "would_rank": {
-     "value_f": 36,
-     "warm_rank": 75,
-     "cool_rank": 7,
-     "years": 82,
-     "first_year": 1945,
-     "tied_years": [
-      1959
-     ],
-     "standing": "cool",
-     "notable": true,
-     "since": 2022,
-     "record": false,
-     "phrase": "7th coolest December 22 high (tied) of 82 since 1945, coolest since 2022"
-    }
-   },
    {
     "period": "Wednesday",
     "date": "2026-12-23",
@@ -245,6 +225,30 @@
      "record": false,
      "phrase": "typical for December 28"
     }
+   },
+   {
+    "period": "Tuesday",
+    "date": "2026-12-29",
+    "high_f": 48,
+    "would_rank": {
+     "value_f": 48,
+     "warm_rank": 23,
+     "cool_rank": 55,
+     "years": 82,
+     "first_year": 1945,
+     "tied_years": [
+      1966,
+      1979,
+      1986,
+      1991,
+      2016
+     ],
+     "standing": "warm",
+     "notable": false,
+     "since": 2023,
+     "record": false,
+     "phrase": "typical for December 29"
+    }
    }
   ]
  },
@@ -252,15 +256,6 @@
   "issued_utc": "2026-12-22T18:26:14Z",
   "grid": "SEW/124,60",
   "periods": [
-   {
-    "name": "Today",
-    "start": "2026-12-22T10:00:00-08:00",
-    "is_daytime": true,
-    "temp_f": 36,
-    "temp_c": 2.22,
-    "precip_chance_pct": 2,
-    "short_forecast": "Partly Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-22T18:00:00-08:00",
@@ -377,6 +372,15 @@
     "temp_c": 3.89,
     "precip_chance_pct": 25,
     "short_forecast": "Chance Light Rain"
+   },
+   {
+    "name": "Tuesday",
+    "start": "2026-12-29T06:00:00-08:00",
+    "is_daytime": true,
+    "temp_f": 48,
+    "temp_c": 8.89,
+    "precip_chance_pct": 57,
+    "short_forecast": "Light Rain Likely"
    }
   ]
  },
