@@ -11,9 +11,9 @@
   "lon": -78.736,
   "history": "Same site as the official Buffalo record"
  },
- "as_of_utc": "2026-12-23T05:07:56Z",
+ "as_of_utc": "2026-12-23T06:08:07Z",
  "now": {
-  "time_utc": "2026-12-23T04:50:00Z",
+  "time_utc": "2026-12-23T05:30:00Z",
   "temp_c": 7,
   "temp_f": 44.6,
   "precision": "nearest whole \u00b0C",
@@ -24,10 +24,16 @@
  },
  "today_so_far": {
   "date_local": "2026-12-23",
-  "readings": 0,
+  "readings": 2,
   "basis": "5-minute readings (whole \u00b0C, approximate)",
   "approximate": true,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
+  "high_c": 7,
+  "high_f": 44.6,
+  "high_time_utc": "2026-12-23T05:25:00Z",
+  "low_c": 7,
+  "low_f": 44.6,
+  "low_time_utc": "2026-12-23T05:25:00Z"
  },
  "record": {
   "series": "Buffalo area (ThreadEx; airport)",
@@ -75,6 +81,26 @@
     "record": false,
     "phrase": "23rd warmest December 21 low (tied) of 153 since 1873, warmest since 2020"
    }
+  },
+  "today_high_so_far": {
+   "value_f": 45,
+   "warm_rank": 29,
+   "cool_rank": 120,
+   "years": 154,
+   "first_year": 1873,
+   "tied_years": [
+    1875,
+    1881,
+    1893,
+    1931,
+    1982,
+    2001
+   ],
+   "standing": "warm",
+   "notable": true,
+   "since": 2020,
+   "record": false,
+   "phrase": "already the 29th warmest December 23 high (tied) of 154 since 1873, warmest since 2020"
   },
   "forecast_highs": [
    {
@@ -242,17 +268,17 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-23T02:57:41Z",
+  "issued_utc": "2026-12-23T05:57:30Z",
   "grid": "BUF/40,50",
   "periods": [
    {
-    "name": "Tonight",
-    "start": "2026-12-22T23:00:00-05:00",
+    "name": "Overnight",
+    "start": "2026-12-23T01:00:00-05:00",
     "is_daytime": false,
     "temp_f": 44,
     "temp_c": 6.67,
     "precip_chance_pct": 1,
-    "short_forecast": "Partly Cloudy"
+    "short_forecast": "Mostly Cloudy"
    },
    {
     "name": "Wednesday",
@@ -260,8 +286,8 @@
     "is_daytime": true,
     "temp_f": 62,
     "temp_c": 16.67,
-    "precip_chance_pct": 69,
-    "short_forecast": "Rain Showers Likely"
+    "precip_chance_pct": 80,
+    "short_forecast": "Rain Showers"
    },
    {
     "name": "Wednesday Night",
@@ -269,8 +295,8 @@
     "is_daytime": false,
     "temp_f": 55,
     "temp_c": 12.78,
-    "precip_chance_pct": 90,
-    "short_forecast": "Rain Showers"
+    "precip_chance_pct": 72,
+    "short_forecast": "Rain Showers Likely"
    },
    {
     "name": "Thursday",
@@ -278,8 +304,8 @@
     "is_daytime": true,
     "temp_f": 60,
     "temp_c": 15.56,
-    "precip_chance_pct": 87,
-    "short_forecast": "Rain Showers then Slight Chance Rain And Snow Showers"
+    "precip_chance_pct": 96,
+    "short_forecast": "Rain Showers"
    },
    {
     "name": "Thursday Night",
@@ -376,13 +402,6 @@
  "hourly": {
   "issued_utc": "2026-12-23T02:57:41Z",
   "hours": [
-   {
-    "start": "2026-12-23T00:00:00-05:00",
-    "temp_f": 46,
-    "temp_c": 7.78,
-    "precip_chance_pct": 1,
-    "short_forecast": "Clear"
-   },
    {
     "start": "2026-12-23T01:00:00-05:00",
     "temp_f": 42,
@@ -709,6 +728,13 @@
     "start": "2026-12-24T23:00:00-05:00",
     "temp_f": 33,
     "temp_c": 0.56,
+    "precip_chance_pct": 47,
+    "short_forecast": "Chance Snow Showers"
+   },
+   {
+    "start": "2026-12-25T00:00:00-05:00",
+    "temp_f": 31,
+    "temp_c": -0.56,
     "precip_chance_pct": 47,
     "short_forecast": "Chance Snow Showers"
    }
