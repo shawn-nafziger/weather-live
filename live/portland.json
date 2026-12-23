@@ -11,15 +11,15 @@
   "lon": -122.6092,
   "history": "Same site as the official Portland record"
  },
- "as_of_utc": "2026-12-23T02:51:49Z",
+ "as_of_utc": "2026-12-23T03:08:10Z",
  "now": {
-  "time_utc": "2026-12-23T02:25:00Z",
+  "time_utc": "2026-12-23T02:50:00Z",
   "temp_c": 5,
   "temp_f": 41.0,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 4,
-  "humidity_pct": 93.25,
-  "wind_kmh": 11.12,
+  "dewpoint_c": 3,
+  "humidity_pct": 86.9,
+  "wind_kmh": 9.25,
   "description": "Cloudy"
  },
  "today_so_far": {
@@ -92,30 +92,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-22",
-    "high_f": 43,
-    "would_rank": {
-     "value_f": 43,
-     "warm_rank": 60,
-     "cool_rank": 23,
-     "years": 87,
-     "first_year": 1940,
-     "tied_years": [
-      1944,
-      1962,
-      1963,
-      1976,
-      2000
-     ],
-     "standing": "cool",
-     "notable": false,
-     "since": 2022,
-     "record": false,
-     "phrase": "typical for December 22"
-    }
-   },
    {
     "period": "Wednesday",
     "date": "2026-12-23",
@@ -256,22 +232,37 @@
      "record": false,
      "phrase": "typical for December 28"
     }
+   },
+   {
+    "period": "Tuesday",
+    "date": "2026-12-29",
+    "high_f": 45,
+    "would_rank": {
+     "value_f": 45,
+     "warm_rank": 40,
+     "cool_rank": 43,
+     "years": 87,
+     "first_year": 1940,
+     "tied_years": [
+      1943,
+      1965,
+      1972,
+      1989,
+      2022
+     ],
+     "standing": "warm",
+     "notable": false,
+     "since": 2025,
+     "record": false,
+     "phrase": "typical for December 29"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-23T01:41:13Z",
+  "issued_utc": "2026-12-23T02:41:01Z",
   "grid": "PQR/116,107",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-22T17:00:00-08:00",
-    "is_daytime": true,
-    "temp_f": 43,
-    "temp_c": 6.11,
-    "precip_chance_pct": 9,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-22T18:00:00-08:00",
@@ -388,19 +379,21 @@
     "temp_c": 3.89,
     "precip_chance_pct": 22,
     "short_forecast": "Slight Chance Light Rain then Slight Chance Rain And Snow"
+   },
+   {
+    "name": "Tuesday",
+    "start": "2026-12-29T06:00:00-08:00",
+    "is_daytime": true,
+    "temp_f": 45,
+    "temp_c": 7.22,
+    "precip_chance_pct": 70,
+    "short_forecast": "Rain And Snow Likely"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-23T01:41:13Z",
   "hours": [
-   {
-    "start": "2026-12-22T18:00:00-08:00",
-    "temp_f": 41,
-    "temp_c": 5.0,
-    "precip_chance_pct": 12,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-22T19:00:00-08:00",
     "temp_f": 40,
@@ -727,6 +720,13 @@
     "start": "2026-12-24T17:00:00-08:00",
     "temp_f": 47,
     "temp_c": 8.33,
+    "precip_chance_pct": 57,
+    "short_forecast": "Light Rain Likely"
+   },
+   {
+    "start": "2026-12-24T18:00:00-08:00",
+    "temp_f": 46,
+    "temp_c": 7.78,
     "precip_chance_pct": 57,
     "short_forecast": "Light Rain Likely"
    }
