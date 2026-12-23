@@ -11,29 +11,23 @@
   "lon": -117.1831,
   "history": "Same site as the official San Diego record"
  },
- "as_of_utc": "2026-12-23T07:07:56Z",
+ "as_of_utc": "2026-12-23T08:08:07Z",
  "now": {
-  "time_utc": "2026-12-23T06:55:00Z",
-  "temp_c": 11,
-  "temp_f": 51.8,
+  "time_utc": "2026-12-23T07:35:00Z",
+  "temp_c": 10,
+  "temp_f": 50.0,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 0,
-  "humidity_pct": 46.62,
+  "humidity_pct": 49.83,
   "wind_kmh": 7.42,
   "description": "Clear"
  },
  "today_so_far": {
-  "date_local": "2026-12-22",
-  "readings": 20,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 16.1,
-  "high_f": 61.0,
-  "high_time_utc": "2026-12-22T19:51:00Z",
-  "low_c": 8.3,
-  "low_f": 46.9,
-  "low_time_utc": "2026-12-22T14:51:00Z"
+  "date_local": "2026-12-23",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "San Diego area (ThreadEx; Lindbergh Field)",
@@ -42,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-21",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 65,
    "low_f": 55,
    "high_rank": {
@@ -183,28 +177,24 @@
    {
     "period": "Saturday",
     "date": "2026-12-26",
-    "high_f": 69,
+    "high_f": 70,
     "would_rank": {
-     "value_f": 69,
-     "warm_rank": 23,
-     "cool_rank": 123,
+     "value_f": 70,
+     "warm_rank": 19,
+     "cool_rank": 131,
      "years": 153,
      "first_year": 1874,
      "tied_years": [
-      1896,
-      1897,
-      1901,
-      1957,
-      1963,
-      1975,
-      2000,
-      2011
+      1899,
+      1929,
+      1955,
+      1967
      ],
      "standing": "warm",
      "notable": true,
      "since": 2022,
      "record": false,
-     "phrase": "23rd warmest December 26 high (tied) of 153 since 1874, warmest since 2022"
+     "phrase": "19th warmest December 26 high (tied) of 153 since 1874, warmest since 2022"
     }
    },
    {
@@ -251,17 +241,16 @@
    {
     "period": "Tuesday",
     "date": "2026-12-29",
-    "high_f": 68,
+    "high_f": 67,
     "would_rank": {
-     "value_f": 68,
-     "warm_rank": 37,
-     "cool_rank": 114,
+     "value_f": 67,
+     "warm_rank": 40,
+     "cool_rank": 112,
      "years": 153,
      "first_year": 1874,
      "tied_years": [
-      1910,
-      1949,
-      1999
+      1909,
+      1939
      ],
      "standing": "warm",
      "notable": false,
@@ -273,15 +262,15 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-22T22:47:44Z",
+  "issued_utc": "2026-12-23T06:25:24Z",
   "grid": "SGX/56,15",
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-22T19:00:00-08:00",
+    "start": "2026-12-22T22:00:00-08:00",
     "is_daytime": false,
-    "temp_f": 41,
-    "temp_c": 5.0,
+    "temp_f": 40,
+    "temp_c": 4.44,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
    },
@@ -298,10 +287,10 @@
     "name": "Wednesday Night",
     "start": "2026-12-23T18:00:00-08:00",
     "is_daytime": false,
-    "temp_f": 41,
-    "temp_c": 5.0,
+    "temp_f": 39,
+    "temp_c": 3.89,
     "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy"
+    "short_forecast": "Mostly Clear"
    },
    {
     "name": "Thursday",
@@ -327,7 +316,7 @@
     "is_daytime": true,
     "temp_f": 66,
     "temp_c": 18.89,
-    "precip_chance_pct": 1,
+    "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    },
    {
@@ -336,15 +325,15 @@
     "is_daytime": false,
     "temp_f": 44,
     "temp_c": 6.67,
-    "precip_chance_pct": 1,
+    "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
    },
    {
     "name": "Saturday",
     "start": "2026-12-26T06:00:00-08:00",
     "is_daytime": true,
-    "temp_f": 69,
-    "temp_c": 20.56,
+    "temp_f": 70,
+    "temp_c": 21.11,
     "precip_chance_pct": 1,
     "short_forecast": "Sunny"
    },
@@ -352,8 +341,8 @@
     "name": "Saturday Night",
     "start": "2026-12-26T18:00:00-08:00",
     "is_daytime": false,
-    "temp_f": 45,
-    "temp_c": 7.22,
+    "temp_f": 46,
+    "temp_c": 7.78,
     "precip_chance_pct": 4,
     "short_forecast": "Mostly Clear"
    },
@@ -363,15 +352,15 @@
     "is_daytime": true,
     "temp_f": 71,
     "temp_c": 21.67,
-    "precip_chance_pct": 0,
+    "precip_chance_pct": 1,
     "short_forecast": "Sunny"
    },
    {
     "name": "Sunday Night",
     "start": "2026-12-27T18:00:00-08:00",
     "is_daytime": false,
-    "temp_f": 46,
-    "temp_c": 7.78,
+    "temp_f": 47,
+    "temp_c": 8.33,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
    },
@@ -381,39 +370,32 @@
     "is_daytime": true,
     "temp_f": 71,
     "temp_c": 21.67,
-    "precip_chance_pct": 13,
-    "short_forecast": "Sunny"
+    "precip_chance_pct": 26,
+    "short_forecast": "Mostly Sunny then Chance Rain Showers"
    },
    {
     "name": "Monday Night",
     "start": "2026-12-28T18:00:00-08:00",
     "is_daytime": false,
-    "temp_f": 50,
-    "temp_c": 10.0,
-    "precip_chance_pct": 64,
-    "short_forecast": "Rain Showers Likely"
+    "temp_f": 49,
+    "temp_c": 9.44,
+    "precip_chance_pct": 51,
+    "short_forecast": "Chance Rain Showers"
    },
    {
     "name": "Tuesday",
     "start": "2026-12-29T06:00:00-08:00",
     "is_daytime": true,
-    "temp_f": 68,
-    "temp_c": 20.0,
-    "precip_chance_pct": 64,
-    "short_forecast": "Rain Showers Likely"
+    "temp_f": 67,
+    "temp_c": 19.44,
+    "precip_chance_pct": 51,
+    "short_forecast": "Chance Rain Showers"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-23T06:25:24Z",
   "hours": [
-   {
-    "start": "2026-12-22T23:00:00-08:00",
-    "temp_f": 48,
-    "temp_c": 8.89,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
-   },
    {
     "start": "2026-12-23T00:00:00-08:00",
     "temp_f": 47,
@@ -740,6 +722,13 @@
     "start": "2026-12-24T22:00:00-08:00",
     "temp_f": 50,
     "temp_c": 10.0,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-24T23:00:00-08:00",
+    "temp_f": 49,
+    "temp_c": 9.44,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
    }
