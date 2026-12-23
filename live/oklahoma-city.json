@@ -11,9 +11,9 @@
   "lon": -97.6003,
   "history": "Same site as the official Oklahoma City record"
  },
- "as_of_utc": "2026-12-23T11:08:04Z",
+ "as_of_utc": "2026-12-23T12:07:49Z",
  "now": {
-  "time_utc": "2026-12-23T10:35:00Z",
+  "time_utc": "2026-12-23T11:10:00Z",
   "temp_c": 2,
   "temp_f": 35.6,
   "precision": "nearest whole \u00b0C",
@@ -24,7 +24,7 @@
  },
  "today_so_far": {
   "date_local": "2026-12-23",
-  "readings": 5,
+  "readings": 4,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -46,40 +46,42 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-21",
-   "is_yesterday": false,
-   "high_f": 70,
-   "low_f": 38,
+   "date": "2026-12-22",
+   "is_yesterday": true,
+   "high_f": 64,
+   "low_f": 44,
    "high_rank": {
-    "value_f": 70,
-    "warm_rank": 1,
-    "cool_rank": 137,
+    "value_f": 64,
+    "warm_rank": 22,
+    "cool_rank": 113,
     "years": 137,
     "first_year": 1890,
-    "tied_years": [],
+    "tied_years": [
+     1915,
+     1946,
+     1988
+    ],
     "standing": "warm",
     "notable": true,
-    "since": null,
-    "record": true,
-    "phrase": "the warmest December 21 high on record (137 years since 1890)"
+    "since": 2025,
+    "record": false,
+    "phrase": "22nd warmest December 22 high (tied) of 137 since 1890, warmest since 2025"
    },
    "low_rank": {
-    "value_f": 38,
-    "warm_rank": 18,
-    "cool_rank": 116,
+    "value_f": 44,
+    "warm_rank": 8,
+    "cool_rank": 128,
     "years": 137,
     "first_year": 1890,
     "tied_years": [
      1900,
-     1907,
-     1931,
-     1991
+     1941
     ],
     "standing": "warm",
     "notable": true,
-    "since": 2023,
+    "since": 2025,
     "record": false,
-    "phrase": "18th warmest December 21 low (tied) of 137 since 1890, warmest since 2023"
+    "phrase": "8th warmest December 22 low (tied) of 137 since 1890, warmest since 2025"
    }
   },
   "forecast_highs": [
@@ -390,13 +392,6 @@
  "hourly": {
   "issued_utc": "2026-12-23T06:52:14Z",
   "hours": [
-   {
-    "start": "2026-12-23T05:00:00-06:00",
-    "temp_f": 34,
-    "temp_c": 1.11,
-    "precip_chance_pct": 13,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-23T06:00:00-06:00",
     "temp_f": 33,
@@ -721,6 +716,13 @@
    },
    {
     "start": "2026-12-25T04:00:00-06:00",
+    "temp_f": 30,
+    "temp_c": -1.11,
+    "precip_chance_pct": 0,
+    "short_forecast": "Clear"
+   },
+   {
+    "start": "2026-12-25T05:00:00-06:00",
     "temp_f": 30,
     "temp_c": -1.11,
     "precip_chance_pct": 0,

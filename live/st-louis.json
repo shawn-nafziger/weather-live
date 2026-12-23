@@ -11,20 +11,20 @@
   "lon": -90.3736,
   "history": "Same site as the official St. Louis record"
  },
- "as_of_utc": "2026-12-23T11:08:04Z",
+ "as_of_utc": "2026-12-23T12:07:49Z",
  "now": {
-  "time_utc": "2026-12-23T10:44:00Z",
-  "temp_c": 12.2,
-  "temp_f": 54.0,
-  "precision": "tenths of a degree",
-  "dewpoint_c": 11.1,
-  "humidity_pct": 92.99,
-  "wind_kmh": 12.96,
+  "time_utc": "2026-12-23T11:10:00Z",
+  "temp_c": 13,
+  "temp_f": 55.4,
+  "precision": "nearest whole \u00b0C",
+  "dewpoint_c": 12,
+  "humidity_pct": 93.65,
+  "wind_kmh": 22.21,
   "description": "Light Rain"
  },
  "today_so_far": {
   "date_local": "2026-12-23",
-  "readings": 7,
+  "readings": 5,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -41,44 +41,37 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-21",
-   "is_yesterday": false,
-   "high_f": 59,
-   "low_f": 34,
+   "date": "2026-12-22",
+   "is_yesterday": true,
+   "high_f": 65,
+   "low_f": 56,
    "high_rank": {
-    "value_f": 59,
-    "warm_rank": 16,
-    "cool_rank": 135,
+    "value_f": 65,
+    "warm_rank": 3,
+    "cool_rank": 150,
+    "years": 152,
+    "first_year": 1874,
+    "tied_years": [],
+    "standing": "warm",
+    "notable": true,
+    "since": 1965,
+    "record": false,
+    "phrase": "3rd warmest December 22 high of 152 since 1874, warmest since 1965"
+   },
+   "low_rank": {
+    "value_f": 56,
+    "warm_rank": 1,
+    "cool_rank": 152,
     "years": 153,
     "first_year": 1874,
     "tied_years": [
-     1949,
-     1979,
-     2020
+     1877
     ],
     "standing": "warm",
     "notable": true,
-    "since": 2023,
-    "record": false,
-    "phrase": "16th warmest December 21 high (tied) of 153 since 1874, warmest since 2023"
-   },
-   "low_rank": {
-    "value_f": 34,
-    "warm_rank": 33,
-    "cool_rank": 116,
-    "years": 152,
-    "first_year": 1874,
-    "tied_years": [
-     1900,
-     1905,
-     1991,
-     2003
-    ],
-    "standing": "warm",
-    "notable": false,
-    "since": 2023,
-    "record": false,
-    "phrase": "typical for December 21"
+    "since": 1877,
+    "record": true,
+    "phrase": "ties the record for warmest December 22 low on record (153 years since 1874)"
    }
   },
   "forecast_highs": [
@@ -378,13 +371,6 @@
  "hourly": {
   "issued_utc": "2026-12-23T07:10:49Z",
   "hours": [
-   {
-    "start": "2026-12-23T05:00:00-06:00",
-    "temp_f": 55,
-    "temp_c": 12.78,
-    "precip_chance_pct": 82,
-    "short_forecast": "Showers And Thunderstorms"
-   },
    {
     "start": "2026-12-23T06:00:00-06:00",
     "temp_f": 56,
@@ -709,6 +695,13 @@
    },
    {
     "start": "2026-12-25T04:00:00-06:00",
+    "temp_f": 26,
+    "temp_c": -3.33,
+    "precip_chance_pct": 0,
+    "short_forecast": "Clear"
+   },
+   {
+    "start": "2026-12-25T05:00:00-06:00",
     "temp_f": 26,
     "temp_c": -3.33,
     "precip_chance_pct": 0,

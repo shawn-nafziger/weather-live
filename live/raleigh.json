@@ -11,16 +11,16 @@
   "lon": -78.7819,
   "history": "Same site as the official Raleigh record"
  },
- "as_of_utc": "2026-12-23T11:08:04Z",
+ "as_of_utc": "2026-12-23T12:07:49Z",
  "now": {
-  "time_utc": "2026-12-23T10:35:00Z",
+  "time_utc": "2026-12-23T11:10:00Z",
   "temp_c": 13,
   "temp_f": 55.4,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 11,
   "humidity_pct": 87.66,
-  "wind_kmh": 14.83,
-  "description": "Cloudy"
+  "wind_kmh": 16.67,
+  "description": "Mostly Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-23",
@@ -46,69 +46,69 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-21",
-   "is_yesterday": false,
-   "high_f": 62,
-   "low_f": 36,
+   "date": "2026-12-22",
+   "is_yesterday": true,
+   "high_f": 66,
+   "low_f": 32,
    "high_rank": {
-    "value_f": 62,
-    "warm_rank": 18,
-    "cool_rank": 122,
+    "value_f": 66,
+    "warm_rank": 12,
+    "cool_rank": 125,
     "years": 140,
     "first_year": 1887,
     "tied_years": [
-     1949
+     1898,
+     1940,
+     2004,
+     2016
     ],
     "standing": "warm",
     "notable": true,
-    "since": 2018,
+    "since": 2016,
     "record": false,
-    "phrase": "18th warmest December 21 high (tied) of 140 since 1887, warmest since 2018"
+    "phrase": "12th warmest December 22 high (tied) of 140 since 1887, warmest since 2016"
    },
    "low_rank": {
-    "value_f": 36,
-    "warm_rank": 48,
-    "cool_rank": 87,
+    "value_f": 32,
+    "warm_rank": 62,
+    "cool_rank": 74,
     "years": 140,
     "first_year": 1887,
     "tied_years": [
+     1937,
      1938,
-     1977,
-     1978,
-     2006,
-     2015,
-     2017
+     1966,
+     2012,
+     2020
     ],
     "standing": "warm",
     "notable": false,
-    "since": 2020,
+    "since": 2023,
     "record": false,
-    "phrase": "typical for December 21"
+    "phrase": "typical for December 22"
    }
   },
   "forecast_highs": [
    {
-    "period": "Wednesday",
+    "period": "Today",
     "date": "2026-12-23",
-    "high_f": 67,
+    "high_f": 66,
     "would_rank": {
-     "value_f": 67,
-     "warm_rank": 14,
-     "cool_rank": 122,
+     "value_f": 66,
+     "warm_rank": 19,
+     "cool_rank": 119,
      "years": 140,
      "first_year": 1887,
      "tied_years": [
-      1895,
-      1931,
-      1956,
-      1992,
-      2007
+      1904,
+      1907,
+      2003
      ],
      "standing": "warm",
      "notable": true,
      "since": 2017,
      "record": false,
-     "phrase": "14th warmest December 23 high (tied) of 140 since 1887, warmest since 2017"
+     "phrase": "19th warmest December 23 high (tied) of 140 since 1887, warmest since 2017"
     }
    },
    {
@@ -253,29 +253,20 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-23T06:17:38Z",
+  "issued_utc": "2026-12-23T10:32:21Z",
   "grid": "RAH/69,62",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-23T03:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 46,
-    "temp_c": 7.78,
-    "precip_chance_pct": 27,
-    "short_forecast": "Chance Light Rain"
-   },
-   {
-    "name": "Wednesday",
+    "name": "Today",
     "start": "2026-12-23T06:00:00-05:00",
     "is_daytime": true,
-    "temp_f": 67,
-    "temp_c": 19.44,
+    "temp_f": 66,
+    "temp_c": 18.89,
     "precip_chance_pct": 86,
     "short_forecast": "Rain Showers"
    },
    {
-    "name": "Wednesday Night",
+    "name": "Tonight",
     "start": "2026-12-23T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 63,
@@ -381,73 +372,75 @@
     "temp_c": 10.56,
     "precip_chance_pct": 5,
     "short_forecast": "Sunny"
+   },
+   {
+    "name": "Tuesday Night",
+    "start": "2026-12-29T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 27,
+    "temp_c": -2.78,
+    "precip_chance_pct": 5,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-23T06:17:38Z",
+  "issued_utc": "2026-12-23T10:32:21Z",
   "hours": [
-   {
-    "start": "2026-12-23T06:00:00-05:00",
-    "temp_f": 54,
-    "temp_c": 12.22,
-    "precip_chance_pct": 11,
-    "short_forecast": "Cloudy"
-   },
    {
     "start": "2026-12-23T07:00:00-05:00",
     "temp_f": 55,
     "temp_c": 12.78,
-    "precip_chance_pct": 3,
-    "short_forecast": "Cloudy"
+    "precip_chance_pct": 35,
+    "short_forecast": "Chance Light Rain"
    },
    {
     "start": "2026-12-23T08:00:00-05:00",
     "temp_f": 56,
     "temp_c": 13.33,
-    "precip_chance_pct": 5,
-    "short_forecast": "Cloudy"
+    "precip_chance_pct": 29,
+    "short_forecast": "Chance Rain Showers"
    },
    {
     "start": "2026-12-23T09:00:00-05:00",
     "temp_f": 59,
     "temp_c": 15.0,
-    "precip_chance_pct": 8,
-    "short_forecast": "Cloudy"
+    "precip_chance_pct": 22,
+    "short_forecast": "Slight Chance Rain Showers"
    },
    {
     "start": "2026-12-23T10:00:00-05:00",
     "temp_f": 62,
     "temp_c": 16.67,
-    "precip_chance_pct": 17,
-    "short_forecast": "Slight Chance Rain Showers"
+    "precip_chance_pct": 27,
+    "short_forecast": "Chance Rain Showers"
    },
    {
     "start": "2026-12-23T11:00:00-05:00",
     "temp_f": 65,
     "temp_c": 18.33,
-    "precip_chance_pct": 28,
+    "precip_chance_pct": 31,
     "short_forecast": "Chance Rain Showers"
    },
    {
     "start": "2026-12-23T12:00:00-05:00",
     "temp_f": 65,
     "temp_c": 18.33,
-    "precip_chance_pct": 42,
+    "precip_chance_pct": 48,
     "short_forecast": "Chance Rain Showers"
    },
    {
     "start": "2026-12-23T13:00:00-05:00",
     "temp_f": 66,
     "temp_c": 18.89,
-    "precip_chance_pct": 64,
+    "precip_chance_pct": 66,
     "short_forecast": "Rain Showers Likely"
    },
    {
     "start": "2026-12-23T14:00:00-05:00",
     "temp_f": 64,
     "temp_c": 17.78,
-    "precip_chance_pct": 84,
+    "precip_chance_pct": 76,
     "short_forecast": "Rain Showers"
    },
    {
@@ -720,6 +713,13 @@
     "start": "2026-12-25T05:00:00-05:00",
     "temp_f": 33,
     "temp_c": 0.56,
+    "precip_chance_pct": 27,
+    "short_forecast": "Chance Light Rain"
+   },
+   {
+    "start": "2026-12-25T06:00:00-05:00",
+    "temp_f": 31,
+    "temp_c": -0.56,
     "precip_chance_pct": 27,
     "short_forecast": "Chance Light Rain"
    }

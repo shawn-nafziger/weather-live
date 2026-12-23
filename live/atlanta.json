@@ -11,26 +11,26 @@
   "lon": -84.4269,
   "history": "Same site as the official Atlanta record"
  },
- "as_of_utc": "2026-12-23T11:08:04Z",
+ "as_of_utc": "2026-12-23T12:07:49Z",
  "now": {
-  "time_utc": "2026-12-23T10:50:00Z",
-  "temp_c": 14,
-  "temp_f": 57.2,
+  "time_utc": "2026-12-23T10:52:00Z",
+  "temp_c": 13.9,
+  "temp_f": 57.0,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 14,
+  "dewpoint_c": 13.9,
   "humidity_pct": 100,
-  "wind_kmh": 16.67,
-  "description": "Light Rain and Fog/Mist"
+  "wind_kmh": 16.56,
+  "description": ""
  },
  "today_so_far": {
   "date_local": "2026-12-23",
-  "readings": 6,
+  "readings": 5,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 14.4,
-  "high_f": 57.9,
-  "high_time_utc": "2026-12-23T10:30:00Z",
+  "high_c": 13.9,
+  "high_f": 57.0,
+  "high_time_utc": "2026-12-23T09:52:00Z",
   "low_c": 12.2,
   "low_f": 54.0,
   "low_time_utc": "2026-12-23T05:52:00Z"
@@ -41,53 +41,55 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-21",
-   "is_yesterday": false,
-   "high_f": 63,
-   "low_f": 33,
+   "date": "2026-12-22",
+   "is_yesterday": true,
+   "high_f": 62,
+   "low_f": 36,
    "high_rank": {
-    "value_f": 63,
-    "warm_rank": 18,
-    "cool_rank": 127,
+    "value_f": 62,
+    "warm_rank": 33,
+    "cool_rank": 113,
     "years": 149,
     "first_year": 1878,
     "tied_years": [
-     1931,
-     1948,
-     1966,
-     1991,
-     2016
+     1918,
+     1967,
+     2020,
+     2025
     ],
     "standing": "warm",
-    "notable": true,
-    "since": 2016,
+    "notable": false,
+    "since": 2025,
     "record": false,
-    "phrase": "18th warmest December 21 high (tied) of 149 since 1878, warmest since 2016"
+    "phrase": "typical for December 22"
    },
    "low_rank": {
-    "value_f": 33,
-    "warm_rank": 84,
-    "cool_rank": 60,
+    "value_f": 36,
+    "warm_rank": 69,
+    "cool_rank": 72,
     "years": 149,
     "first_year": 1878,
     "tied_years": [
-     1944,
-     1966,
-     1983,
-     1993,
-     2012,
-     2016
+     1883,
+     1886,
+     1903,
+     1904,
+     1912,
+     1922,
+     2004,
+     2010,
+     2018
     ],
-    "standing": "cool",
+    "standing": "warm",
     "notable": false,
-    "since": 2024,
+    "since": 2025,
     "record": false,
-    "phrase": "typical for December 21"
+    "phrase": "typical for December 22"
    }
   },
   "forecast_highs": [
    {
-    "period": "Wednesday",
+    "period": "Today",
     "date": "2026-12-23",
     "high_f": 67,
     "would_rank": {
@@ -258,20 +260,11 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-23T10:26:33Z",
+  "issued_utc": "2026-12-23T10:41:25Z",
   "grid": "FFC/50,82",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-23T05:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 53,
-    "temp_c": 11.67,
-    "precip_chance_pct": 62,
-    "short_forecast": "Showers And Thunderstorms Likely"
-   },
-   {
-    "name": "Wednesday",
+    "name": "Today",
     "start": "2026-12-23T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 67,
@@ -280,7 +273,7 @@
     "short_forecast": "Showers And Thunderstorms"
    },
    {
-    "name": "Wednesday Night",
+    "name": "Tonight",
     "start": "2026-12-23T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 40,
@@ -386,19 +379,21 @@
     "temp_c": 10.0,
     "precip_chance_pct": 4,
     "short_forecast": "Sunny"
+   },
+   {
+    "name": "Tuesday Night",
+    "start": "2026-12-29T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 30,
+    "temp_c": -1.11,
+    "precip_chance_pct": 4,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-23T10:41:25Z",
   "hours": [
-   {
-    "start": "2026-12-23T06:00:00-05:00",
-    "temp_f": 59,
-    "temp_c": 15.0,
-    "precip_chance_pct": 64,
-    "short_forecast": "Showers And Thunderstorms Likely"
-   },
    {
     "start": "2026-12-23T07:00:00-05:00",
     "temp_f": 59,
@@ -727,6 +722,13 @@
     "temp_c": -2.22,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-25T06:00:00-05:00",
+    "temp_f": 28,
+    "temp_c": -2.22,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },
