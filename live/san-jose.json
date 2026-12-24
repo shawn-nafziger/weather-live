@@ -11,29 +11,23 @@
   "lon": -121.9242,
   "history": "Same site as the official San Jose record"
  },
- "as_of_utc": "2026-12-24T07:08:12Z",
+ "as_of_utc": "2026-12-24T08:08:01Z",
  "now": {
-  "time_utc": "2026-12-24T06:35:00Z",
-  "temp_c": 6,
-  "temp_f": 42.8,
-  "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 0,
-  "humidity_pct": 65.4,
-  "wind_kmh": 5.54,
-  "description": "Clear"
+  "time_utc": "2026-12-24T06:53:00Z",
+  "temp_c": 6.1,
+  "temp_f": 43.0,
+  "precision": "tenths of a degree",
+  "dewpoint_c": 0.6,
+  "humidity_pct": 67.83,
+  "wind_kmh": 5.4,
+  "description": ""
  },
  "today_so_far": {
-  "date_local": "2026-12-23",
-  "readings": 18,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 13.3,
-  "high_f": 55.9,
-  "high_time_utc": "2026-12-23T21:53:00Z",
-  "low_c": 1.7,
-  "low_f": 35.1,
-  "low_time_utc": "2026-12-23T13:53:00Z"
+  "date_local": "2026-12-24",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "San Jose area (ThreadEx; airport)",
@@ -42,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-22",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 54,
    "low_f": 36,
    "high_rank": {
@@ -270,8 +264,8 @@
   "grid": "MTR/98,83",
   "periods": [
    {
-    "name": "Tonight",
-    "start": "2026-12-23T23:00:00-08:00",
+    "name": "Overnight",
+    "start": "2026-12-24T00:00:00-08:00",
     "is_daytime": false,
     "temp_f": 36,
     "temp_c": 2.22,
@@ -400,13 +394,6 @@
  "hourly": {
   "issued_utc": "2026-12-24T06:16:09Z",
   "hours": [
-   {
-    "start": "2026-12-23T23:00:00-08:00",
-    "temp_f": 38,
-    "temp_c": 3.33,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-24T00:00:00-08:00",
     "temp_f": 37,
@@ -733,6 +720,13 @@
     "start": "2026-12-25T22:00:00-08:00",
     "temp_f": 48,
     "temp_c": 8.89,
+    "precip_chance_pct": 23,
+    "short_forecast": "Slight Chance Light Rain"
+   },
+   {
+    "start": "2026-12-25T23:00:00-08:00",
+    "temp_f": 47,
+    "temp_c": 8.33,
     "precip_chance_pct": 23,
     "short_forecast": "Slight Chance Light Rain"
    }
