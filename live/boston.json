@@ -11,20 +11,20 @@
   "lon": -71.0106,
   "history": "Same site as the official Boston record"
  },
- "as_of_utc": "2026-12-24T11:07:57Z",
+ "as_of_utc": "2026-12-24T12:08:00Z",
  "now": {
-  "time_utc": "2026-12-24T10:35:00Z",
-  "temp_c": 12,
-  "temp_f": 53.6,
-  "precision": "nearest whole \u00b0C",
+  "time_utc": "2026-12-24T10:54:00Z",
+  "temp_c": 11.1,
+  "temp_f": 52.0,
+  "precision": "tenths of a degree",
   "dewpoint_c": 10,
-  "humidity_pct": 87.57,
-  "wind_kmh": 22.21,
+  "humidity_pct": 92.93,
+  "wind_kmh": 25.92,
   "description": "Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-24",
-  "readings": 3,
+  "readings": 4,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -41,45 +41,44 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-22",
-   "is_yesterday": false,
-   "high_f": 44,
+   "date": "2026-12-23",
+   "is_yesterday": true,
+   "high_f": 54,
    "low_f": 35,
    "high_rank": {
-    "value_f": 44,
-    "warm_rank": 45,
-    "cool_rank": 106,
-    "years": 155,
+    "value_f": 54,
+    "warm_rank": 18,
+    "cool_rank": 136,
+    "years": 154,
     "first_year": 1872,
     "tied_years": [
-     1889,
-     1900,
-     1956,
-     2014,
-     2020
+     2003
     ],
     "standing": "warm",
-    "notable": false,
+    "notable": true,
     "since": 2022,
     "record": false,
-    "phrase": "typical for December 22"
+    "phrase": "18th warmest December 23 high (tied) of 154 since 1872, warmest since 2022"
    },
    "low_rank": {
     "value_f": 35,
     "warm_rank": 26,
-    "cool_rank": 126,
-    "years": 154,
+    "cool_rank": 124,
+    "years": 155,
     "first_year": 1872,
     "tied_years": [
-     1891,
-     1977,
-     2013
+     1899,
+     1907,
+     1932,
+     1949,
+     2016,
+     2019
     ],
     "standing": "warm",
     "notable": true,
-    "since": 2018,
+    "since": 2019,
     "record": false,
-    "phrase": "26th warmest December 22 low (tied) of 154 since 1872, warmest since 2018"
+    "phrase": "26th warmest December 23 low (tied) of 155 since 1872, warmest since 2019"
    }
   },
   "today_high_so_far": {
@@ -105,7 +104,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Thursday",
+    "period": "Today",
     "date": "2026-12-24",
     "high_f": 64,
     "would_rank": {
@@ -263,16 +262,7 @@
   "grid": "BOX/73,101",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-24T04:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 45,
-    "temp_c": 7.22,
-    "precip_chance_pct": 28,
-    "short_forecast": "Chance Light Rain"
-   },
-   {
-    "name": "Thursday",
+    "name": "Today",
     "start": "2026-12-24T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 64,
@@ -281,7 +271,7 @@
     "short_forecast": "Rain"
    },
    {
-    "name": "Thursday Night",
+    "name": "Tonight",
     "start": "2026-12-24T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 43,
@@ -387,19 +377,21 @@
     "temp_c": 3.89,
     "precip_chance_pct": 16,
     "short_forecast": "Slight Chance Rain And Snow then Mostly Sunny"
+   },
+   {
+    "name": "Wednesday Night",
+    "start": "2026-12-30T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 30,
+    "temp_c": -1.11,
+    "precip_chance_pct": 7,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-24T09:14:15Z",
   "hours": [
-   {
-    "start": "2026-12-24T06:00:00-05:00",
-    "temp_f": 53,
-    "temp_c": 11.67,
-    "precip_chance_pct": 36,
-    "short_forecast": "Chance Light Rain"
-   },
    {
     "start": "2026-12-24T07:00:00-05:00",
     "temp_f": 54,
@@ -728,6 +720,13 @@
     "temp_c": 1.11,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-26T06:00:00-05:00",
+    "temp_f": 34,
+    "temp_c": 1.11,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },

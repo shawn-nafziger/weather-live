@@ -11,38 +11,33 @@
   "lon": -84.6723,
   "history": "Same site as the official Cincinnati record"
  },
- "as_of_utc": "2026-12-24T11:07:57Z",
+ "as_of_utc": "2026-12-24T12:08:00Z",
  "now": {
-  "time_utc": "2026-12-24T10:35:00Z",
+  "time_utc": "2026-12-24T10:52:00Z",
   "temp_c": 0,
   "temp_f": 32.0,
-  "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -4,
-  "humidity_pct": 74.46,
-  "wind_kmh": 22.21,
+  "precision": "tenths of a degree",
+  "dewpoint_c": -5,
+  "humidity_pct": 69.06,
+  "wind_kmh": 24.12,
   "description": "Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-24",
-  "readings": 6,
+  "readings": 7,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
   "high_c": 8.9,
   "high_f": 48.0,
   "high_time_utc": "2026-12-24T05:52:00Z",
-  "low_c": 1.1,
-  "low_f": 34.0,
-  "low_time_utc": "2026-12-24T09:28:00Z",
+  "low_c": 0,
+  "low_f": 32.0,
+  "low_time_utc": "2026-12-24T10:52:00Z",
   "peak_between_reports": {
    "at_least_f": 52.7,
    "about_f": 53.6,
    "time_utc": "2026-12-24T05:00:00Z"
-  },
-  "dip_between_reports": {
-   "at_most_f": 32.9,
-   "about_f": 32.0,
-   "time_utc": "2026-12-24T10:25:00Z"
   }
  },
  "record": {
@@ -51,47 +46,45 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-22",
-   "is_yesterday": false,
-   "high_f": 64,
-   "low_f": 38,
+   "date": "2026-12-23",
+   "is_yesterday": true,
+   "high_f": 59,
+   "low_f": 46,
    "high_rank": {
-    "value_f": 64,
-    "warm_rank": 1,
-    "cool_rank": 154,
+    "value_f": 59,
+    "warm_rank": 15,
+    "cool_rank": 139,
     "years": 155,
     "first_year": 1872,
     "tied_years": [
-     1941
+     1956,
+     2020
     ],
     "standing": "warm",
     "notable": true,
-    "since": 1941,
-    "record": true,
-    "phrase": "ties the record for warmest December 22 high on record (155 years since 1872)"
+    "since": 2025,
+    "record": false,
+    "phrase": "15th warmest December 23 high (tied) of 155 since 1872, warmest since 2025"
    },
    "low_rank": {
-    "value_f": 38,
-    "warm_rank": 25,
-    "cool_rank": 127,
+    "value_f": 46,
+    "warm_rank": 11,
+    "cool_rank": 144,
     "years": 155,
     "first_year": 1872,
     "tied_years": [
-     1874,
-     1902,
-     1972,
-     2013
+     1982
     ],
     "standing": "warm",
     "notable": true,
-    "since": 2017,
+    "since": 2025,
     "record": false,
-    "phrase": "25th warmest December 22 low (tied) of 155 since 1872, warmest since 2017"
+    "phrase": "11th warmest December 23 low (tied) of 155 since 1872, warmest since 2025"
    }
   },
   "forecast_highs": [
    {
-    "period": "Thursday",
+    "period": "Today",
     "date": "2026-12-24",
     "high_f": 32,
     "would_rank": {
@@ -263,16 +256,7 @@
   "grid": "ILN/30,35",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-24T05:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 29,
-    "temp_c": -1.67,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
-   {
-    "name": "Thursday",
+    "name": "Today",
     "start": "2026-12-24T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 32,
@@ -281,7 +265,7 @@
     "short_forecast": "Mostly Cloudy then Slight Chance Snow Showers"
    },
    {
-    "name": "Thursday Night",
+    "name": "Tonight",
     "start": "2026-12-24T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 25,
@@ -387,19 +371,21 @@
     "temp_c": 3.33,
     "precip_chance_pct": 1,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "name": "Wednesday Night",
+    "start": "2026-12-30T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 26,
+    "temp_c": -3.33,
+    "precip_chance_pct": 3,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-24T09:00:31Z",
   "hours": [
-   {
-    "start": "2026-12-24T06:00:00-05:00",
-    "temp_f": 31,
-    "temp_c": -0.56,
-    "precip_chance_pct": 2,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-24T07:00:00-05:00",
     "temp_f": 29,
@@ -728,6 +714,13 @@
     "temp_c": 0.56,
     "precip_chance_pct": 0,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "start": "2026-12-26T06:00:00-05:00",
+    "temp_f": 34,
+    "temp_c": 1.11,
+    "precip_chance_pct": 0,
+    "short_forecast": "Partly Sunny"
    }
   ]
  },
