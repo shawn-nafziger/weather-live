@@ -11,20 +11,20 @@
   "lon": -76.684,
   "history": "Same site as the official Baltimore record"
  },
- "as_of_utc": "2026-12-24T22:07:53Z",
+ "as_of_utc": "2026-12-24T23:08:00Z",
  "now": {
-  "time_utc": "2026-12-24T21:35:00Z",
-  "temp_c": 19,
-  "temp_f": 66.2,
+  "time_utc": "2026-12-24T22:40:00Z",
+  "temp_c": 17,
+  "temp_f": 62.6,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 17,
-  "humidity_pct": 88.19,
-  "wind_kmh": 14.83,
+  "humidity_pct": 100,
+  "wind_kmh": 12.96,
   "description": "Light Rain"
  },
  "today_so_far": {
   "date_local": "2026-12-24",
-  "readings": 27,
+  "readings": 28,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -92,27 +92,6 @@
    "phrase": "already the 2nd warmest December 24 high of 155 since 1872, warmest since 2015"
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-24",
-    "high_f": 65,
-    "would_rank": {
-     "value_f": 65,
-     "warm_rank": 2,
-     "cool_rank": 152,
-     "years": 155,
-     "first_year": 1872,
-     "tied_years": [
-      1982,
-      1990
-     ],
-     "standing": "warm",
-     "notable": true,
-     "since": 2015,
-     "record": false,
-     "phrase": "2nd warmest December 24 high (tied) of 155 since 1872, warmest since 2015"
-    }
-   },
    {
     "period": "Christmas Day",
     "date": "2026-12-25",
@@ -256,6 +235,28 @@
      "record": false,
      "phrase": "typical for December 30"
     }
+   },
+   {
+    "period": "Thursday",
+    "date": "2026-12-31",
+    "high_f": 44,
+    "would_rank": {
+     "value_f": 44,
+     "warm_rank": 70,
+     "cool_rank": 83,
+     "years": 155,
+     "first_year": 1872,
+     "tied_years": [
+      1928,
+      1938,
+      1941
+     ],
+     "standing": "warm",
+     "notable": false,
+     "since": 2024,
+     "record": false,
+     "phrase": "typical for December 31"
+    }
    }
   ]
  },
@@ -263,15 +264,6 @@
   "issued_utc": "2026-12-24T20:53:40Z",
   "grid": "LWX/107,85",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-24T16:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 65,
-    "temp_c": 18.33,
-    "precip_chance_pct": 97,
-    "short_forecast": "Light Rain"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-24T18:00:00-05:00",
@@ -388,19 +380,21 @@
     "temp_c": -4.44,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "name": "Thursday",
+    "start": "2026-12-31T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 44,
+    "temp_c": 6.67,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-24T20:53:40Z",
   "hours": [
-   {
-    "start": "2026-12-24T17:00:00-05:00",
-    "temp_f": 58,
-    "temp_c": 14.44,
-    "precip_chance_pct": 97,
-    "short_forecast": "Light Rain"
-   },
    {
     "start": "2026-12-24T18:00:00-05:00",
     "temp_f": 55,
@@ -729,6 +723,13 @@
     "temp_c": 7.22,
     "precip_chance_pct": 0,
     "short_forecast": "Partly Sunny"
+   },
+   {
+    "start": "2026-12-26T17:00:00-05:00",
+    "temp_f": 44,
+    "temp_c": 6.67,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },
