@@ -11,20 +11,20 @@
   "lon": -75.2268,
   "history": "Same site as the official Philadelphia record"
  },
- "as_of_utc": "2026-12-23T23:08:16Z",
+ "as_of_utc": "2026-12-24T00:07:56Z",
  "now": {
-  "time_utc": "2026-12-23T22:30:00Z",
+  "time_utc": "2026-12-23T23:40:00Z",
   "temp_c": 17,
   "temp_f": 62.6,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 12,
   "humidity_pct": 72.4,
-  "wind_kmh": 20.38,
+  "wind_kmh": 22.21,
   "description": "Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-23",
-  "readings": 16,
+  "readings": 17,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -109,24 +109,6 @@
    "phrase": "already the 2nd warmest December 23 high (tied) of 153 since 1874, warmest since 2015"
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-23",
-    "high_f": 67,
-    "would_rank": {
-     "value_f": 67,
-     "warm_rank": 2,
-     "cool_rank": 152,
-     "years": 153,
-     "first_year": 1874,
-     "tied_years": [],
-     "standing": "warm",
-     "notable": true,
-     "since": 2015,
-     "record": false,
-     "phrase": "2nd warmest December 23 high of 153 since 1874, warmest since 2015"
-    }
-   },
    {
     "period": "Thursday",
     "date": "2026-12-24",
@@ -262,22 +244,36 @@
      "record": false,
      "phrase": "typical for December 29"
     }
+   },
+   {
+    "period": "Wednesday",
+    "date": "2026-12-30",
+    "high_f": 44,
+    "would_rank": {
+     "value_f": 44,
+     "warm_rank": 63,
+     "cool_rank": 87,
+     "years": 153,
+     "first_year": 1874,
+     "tied_years": [
+      1891,
+      1896,
+      1929,
+      1957
+     ],
+     "standing": "warm",
+     "notable": false,
+     "since": 2024,
+     "record": false,
+     "phrase": "typical for December 30"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-23T21:08:44Z",
+  "issued_utc": "2026-12-23T23:18:39Z",
   "grid": "PHI/48,75",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-23T16:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 67,
-    "temp_c": 19.44,
-    "precip_chance_pct": 11,
-    "short_forecast": "Cloudy"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-23T18:00:00-05:00",
@@ -394,19 +390,21 @@
     "temp_c": -0.56,
     "precip_chance_pct": 8,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "name": "Wednesday",
+    "start": "2026-12-30T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 44,
+    "temp_c": 6.67,
+    "precip_chance_pct": 8,
+    "short_forecast": "Sunny"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-23T21:08:44Z",
+  "issued_utc": "2026-12-23T23:18:39Z",
   "hours": [
-   {
-    "start": "2026-12-23T18:00:00-05:00",
-    "temp_f": 62,
-    "temp_c": 16.67,
-    "precip_chance_pct": 13,
-    "short_forecast": "Cloudy"
-   },
    {
     "start": "2026-12-23T19:00:00-05:00",
     "temp_f": 61,
@@ -735,6 +733,13 @@
     "temp_c": 2.22,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
+   },
+   {
+    "start": "2026-12-25T18:00:00-05:00",
+    "temp_f": 36,
+    "temp_c": 2.22,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },
