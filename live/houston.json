@@ -11,33 +11,33 @@
   "lon": -95.3607,
   "history": "Same site as the official Houston record"
  },
- "as_of_utc": "2026-12-24T00:07:56Z",
+ "as_of_utc": "2026-12-24T01:08:16Z",
  "now": {
-  "time_utc": "2026-12-23T23:40:00Z",
-  "temp_c": 11,
-  "temp_f": 51.8,
+  "time_utc": "2026-12-24T00:55:00Z",
+  "temp_c": 9,
+  "temp_f": 48.2,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": -1,
-  "humidity_pct": 43.34,
-  "wind_kmh": 27.79,
+  "humidity_pct": 49.55,
+  "wind_kmh": null,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-23",
-  "readings": 20,
+  "readings": 21,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
   "high_c": 22.2,
   "high_f": 72.0,
   "high_time_utc": "2026-12-23T06:53:00Z",
-  "low_c": 11.7,
-  "low_f": 53.1,
-  "low_time_utc": "2026-12-23T22:53:00Z",
+  "low_c": 10,
+  "low_f": 50.0,
+  "low_time_utc": "2026-12-23T23:53:00Z",
   "dip_between_reports": {
-   "at_most_f": 52.7,
-   "about_f": 51.8,
-   "time_utc": "2026-12-23T23:05:00Z"
+   "at_most_f": 49.1,
+   "about_f": 48.2,
+   "time_utc": "2026-12-24T00:50:00Z"
   }
  },
  "record": {
@@ -86,34 +86,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-23",
-    "high_f": 60,
-    "would_rank": {
-     "value_f": 60,
-     "warm_rank": 82,
-     "cool_rank": 44,
-     "years": 134,
-     "first_year": 1891,
-     "tied_years": [
-      1898,
-      1902,
-      1908,
-      1947,
-      1961,
-      1962,
-      1975,
-      1976,
-      2014
-     ],
-     "standing": "cool",
-     "notable": false,
-     "since": 2022,
-     "record": false,
-     "phrase": "typical for December 23"
-    }
-   },
    {
     "period": "Thursday",
     "date": "2026-12-24",
@@ -252,22 +224,36 @@
      "record": false,
      "phrase": "typical for December 29"
     }
+   },
+   {
+    "period": "Wednesday",
+    "date": "2026-12-30",
+    "high_f": 62,
+    "would_rank": {
+     "value_f": 62,
+     "warm_rank": 68,
+     "cool_rank": 62,
+     "years": 133,
+     "first_year": 1891,
+     "tied_years": [
+      1915,
+      1926,
+      1991,
+      2019
+     ],
+     "standing": "cool",
+     "notable": false,
+     "since": 2025,
+     "record": false,
+     "phrase": "typical for December 30"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-23T18:21:02Z",
+  "issued_utc": "2026-12-24T00:20:30Z",
   "grid": "HGX/63,104",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-23T12:00:00-06:00",
-    "is_daytime": true,
-    "temp_f": 60,
-    "temp_c": 15.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-23T18:00:00-06:00",
@@ -384,19 +370,21 @@
     "temp_c": 3.89,
     "precip_chance_pct": 13,
     "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "name": "Wednesday",
+    "start": "2026-12-30T06:00:00-06:00",
+    "is_daytime": true,
+    "temp_f": 62,
+    "temp_c": 16.67,
+    "precip_chance_pct": 19,
+    "short_forecast": "Slight Chance Rain Showers"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-23T18:21:02Z",
+  "issued_utc": "2026-12-24T00:20:30Z",
   "hours": [
-   {
-    "start": "2026-12-23T18:00:00-06:00",
-    "temp_f": 49,
-    "temp_c": 9.44,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
-   },
    {
     "start": "2026-12-23T19:00:00-06:00",
     "temp_f": 46,
@@ -725,6 +713,13 @@
     "temp_c": 13.33,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
+   },
+   {
+    "start": "2026-12-25T18:00:00-06:00",
+    "temp_f": 53,
+    "temp_c": 11.67,
+    "precip_chance_pct": 0,
+    "short_forecast": "Clear"
    }
   ]
  },

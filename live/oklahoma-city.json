@@ -11,38 +11,38 @@
   "lon": -97.6003,
   "history": "Same site as the official Oklahoma City record"
  },
- "as_of_utc": "2026-12-24T00:07:56Z",
+ "as_of_utc": "2026-12-24T01:08:16Z",
  "now": {
-  "time_utc": "2026-12-23T23:40:00Z",
-  "temp_c": 0,
-  "temp_f": 32.0,
+  "time_utc": "2026-12-24T00:55:00Z",
+  "temp_c": -1,
+  "temp_f": 30.2,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": null,
   "humidity_pct": null,
-  "wind_kmh": 24.08,
+  "wind_kmh": 22.21,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-23",
-  "readings": 16,
+  "readings": 17,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
   "high_c": 5,
   "high_f": 41.0,
   "high_time_utc": "2026-12-23T06:52:00Z",
-  "low_c": 0.6,
-  "low_f": 33.1,
-  "low_time_utc": "2026-12-23T14:52:00Z",
+  "low_c": 0,
+  "low_f": 32.0,
+  "low_time_utc": "2026-12-23T23:52:00Z",
   "peak_between_reports": {
    "at_least_f": 43.7,
    "about_f": 44.6,
    "time_utc": "2026-12-23T06:00:00Z"
   },
   "dip_between_reports": {
-   "at_most_f": 32.9,
-   "about_f": 32.0,
-   "time_utc": "2026-12-23T23:35:00Z"
+   "at_most_f": 31.1,
+   "about_f": 30.2,
+   "time_utc": "2026-12-24T00:55:00Z"
   }
  },
  "record": {
@@ -90,24 +90,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-23",
-    "high_f": 37,
-    "would_rank": {
-     "value_f": 37,
-     "warm_rank": 116,
-     "cool_rank": 22,
-     "years": 137,
-     "first_year": 1890,
-     "tied_years": [],
-     "standing": "cool",
-     "notable": true,
-     "since": 2022,
-     "record": false,
-     "phrase": "22nd coolest December 23 high of 137 since 1890, coolest since 2022"
-    }
-   },
    {
     "period": "Thursday",
     "date": "2026-12-24",
@@ -250,6 +232,27 @@
      "record": false,
      "phrase": "typical for December 29"
     }
+   },
+   {
+    "period": "Wednesday",
+    "date": "2026-12-30",
+    "high_f": 54,
+    "would_rank": {
+     "value_f": 54,
+     "warm_rank": 48,
+     "cool_rank": 88,
+     "years": 137,
+     "first_year": 1890,
+     "tied_years": [
+      1937,
+      2007
+     ],
+     "standing": "warm",
+     "notable": false,
+     "since": 2025,
+     "record": false,
+     "phrase": "typical for December 30"
+    }
    }
   ]
  },
@@ -257,15 +260,6 @@
   "issued_utc": "2026-12-23T18:26:23Z",
   "grid": "OUN/94,90",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-23T13:00:00-06:00",
-    "is_daytime": true,
-    "temp_f": 37,
-    "temp_c": 2.78,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-23T18:00:00-06:00",
@@ -382,19 +376,21 @@
     "temp_c": 0.0,
     "precip_chance_pct": 6,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "name": "Wednesday",
+    "start": "2026-12-30T06:00:00-06:00",
+    "is_daytime": true,
+    "temp_f": 54,
+    "temp_c": 12.22,
+    "precip_chance_pct": 1,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-23T18:26:23Z",
   "hours": [
-   {
-    "start": "2026-12-23T18:00:00-06:00",
-    "temp_f": 33,
-    "temp_c": 0.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
-   },
    {
     "start": "2026-12-23T19:00:00-06:00",
     "temp_f": 30,
@@ -723,6 +719,13 @@
     "temp_c": 11.11,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
+   },
+   {
+    "start": "2026-12-25T18:00:00-06:00",
+    "temp_f": 51,
+    "temp_c": 10.56,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },

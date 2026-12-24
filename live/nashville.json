@@ -11,20 +11,20 @@
   "lon": -86.6892,
   "history": "Same site as the official Nashville record"
  },
- "as_of_utc": "2026-12-24T00:07:56Z",
+ "as_of_utc": "2026-12-24T01:08:16Z",
  "now": {
-  "time_utc": "2026-12-23T23:30:00Z",
-  "temp_c": 14,
-  "temp_f": 57.2,
+  "time_utc": "2026-12-24T00:55:00Z",
+  "temp_c": 13,
+  "temp_f": 55.4,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 12,
-  "humidity_pct": 87.75,
-  "wind_kmh": 11.12,
-  "description": "Light Rain"
+  "dewpoint_c": 10,
+  "humidity_pct": 82.01,
+  "wind_kmh": 14.83,
+  "description": "Mostly Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-23",
-  "readings": 22,
+  "readings": 23,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -102,24 +102,6 @@
    "phrase": "already the 23rd warmest December 23 high (tied) of 154 since 1873, warmest since 2025"
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-23",
-    "high_f": 68,
-    "would_rank": {
-     "value_f": 68,
-     "warm_rank": 9,
-     "cool_rank": 146,
-     "years": 154,
-     "first_year": 1873,
-     "tied_years": [],
-     "standing": "warm",
-     "notable": true,
-     "since": 2025,
-     "record": false,
-     "phrase": "9th warmest December 23 high of 154 since 1873, warmest since 2025"
-    }
-   },
    {
     "period": "Thursday",
     "date": "2026-12-24",
@@ -261,22 +243,37 @@
      "record": false,
      "phrase": "typical for December 29"
     }
+   },
+   {
+    "period": "Wednesday",
+    "date": "2026-12-30",
+    "high_f": 47,
+    "would_rank": {
+     "value_f": 47,
+     "warm_rank": 82,
+     "cool_rank": 68,
+     "years": 154,
+     "first_year": 1873,
+     "tied_years": [
+      1877,
+      1924,
+      1945,
+      1954,
+      1981
+     ],
+     "standing": "cool",
+     "notable": false,
+     "since": 2025,
+     "record": false,
+     "phrase": "typical for December 30"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-23T23:36:21Z",
+  "issued_utc": "2026-12-24T00:06:34Z",
   "grid": "OHX/54,55",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-23T17:00:00-06:00",
-    "is_daytime": true,
-    "temp_f": 68,
-    "temp_c": 20.0,
-    "precip_chance_pct": 64,
-    "short_forecast": "Showers And Thunderstorms Likely"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-23T18:00:00-06:00",
@@ -393,19 +390,21 @@
     "temp_c": -3.89,
     "precip_chance_pct": 0,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "name": "Wednesday",
+    "start": "2026-12-30T06:00:00-06:00",
+    "is_daytime": true,
+    "temp_f": 47,
+    "temp_c": 8.33,
+    "precip_chance_pct": 2,
+    "short_forecast": "Partly Sunny"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-23T23:36:21Z",
+  "issued_utc": "2026-12-24T00:06:34Z",
   "hours": [
-   {
-    "start": "2026-12-23T18:00:00-06:00",
-    "temp_f": 61,
-    "temp_c": 16.11,
-    "precip_chance_pct": 31,
-    "short_forecast": "Chance Rain Showers"
-   },
    {
     "start": "2026-12-23T19:00:00-06:00",
     "temp_f": 58,
@@ -734,6 +733,13 @@
     "temp_c": 5.56,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
+   },
+   {
+    "start": "2026-12-25T18:00:00-06:00",
+    "temp_f": 40,
+    "temp_c": 4.44,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },
