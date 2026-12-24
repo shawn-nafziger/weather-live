@@ -11,34 +11,23 @@
   "lon": -75.2268,
   "history": "Same site as the official Philadelphia record"
  },
- "as_of_utc": "2026-12-24T04:08:07Z",
+ "as_of_utc": "2026-12-24T05:08:09Z",
  "now": {
-  "time_utc": "2026-12-24T03:30:00Z",
-  "temp_c": 18,
-  "temp_f": 64.4,
-  "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 14,
-  "humidity_pct": 77.46,
-  "wind_kmh": 24.08,
-  "description": "Light Rain"
+  "time_utc": "2026-12-24T04:43:00Z",
+  "temp_c": 16.7,
+  "temp_f": 62.1,
+  "precision": "tenths of a degree",
+  "dewpoint_c": 15,
+  "humidity_pct": 89.7,
+  "wind_kmh": 22.32,
+  "description": "Rain and Fog/Mist"
  },
  "today_so_far": {
-  "date_local": "2026-12-23",
-  "readings": 21,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 18.9,
-  "high_f": 66.0,
-  "high_time_utc": "2026-12-23T17:54:00Z",
-  "low_c": 5,
-  "low_f": 41.0,
-  "low_time_utc": "2026-12-23T09:54:00Z",
-  "dip_between_reports": {
-   "at_most_f": 40.1,
-   "about_f": 39.2,
-   "time_utc": "2026-12-23T05:25:00Z"
-  }
+  "date_local": "2026-12-24",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Philadelphia area (ThreadEx; airport)",
@@ -47,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-22",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 51,
    "low_f": 33,
    "high_rank": {
@@ -91,22 +80,6 @@
     "record": false,
     "phrase": "typical for December 22"
    }
-  },
-  "today_high_so_far": {
-   "value_f": 66,
-   "warm_rank": 2,
-   "cool_rank": 150,
-   "years": 153,
-   "first_year": 1874,
-   "tied_years": [
-    1891,
-    1990
-   ],
-   "standing": "warm",
-   "notable": true,
-   "since": 2015,
-   "record": false,
-   "phrase": "already the 2nd warmest December 23 high (tied) of 153 since 1874, warmest since 2015"
   },
   "forecast_highs": [
    {
@@ -405,13 +378,6 @@
  "hourly": {
   "issued_utc": "2026-12-23T23:18:39Z",
   "hours": [
-   {
-    "start": "2026-12-23T23:00:00-05:00",
-    "temp_f": 60,
-    "temp_c": 15.56,
-    "precip_chance_pct": 70,
-    "short_forecast": "Light Rain Likely"
-   },
    {
     "start": "2026-12-24T00:00:00-05:00",
     "temp_f": 60,
@@ -738,6 +704,13 @@
     "start": "2026-12-25T22:00:00-05:00",
     "temp_f": 36,
     "temp_c": 2.22,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-25T23:00:00-05:00",
+    "temp_f": 35,
+    "temp_c": 1.67,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
    }
