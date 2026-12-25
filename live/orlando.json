@@ -11,20 +11,20 @@
   "lon": -81.3241,
   "history": "Same site as the official Orlando record"
  },
- "as_of_utc": "2026-12-25T22:07:58Z",
+ "as_of_utc": "2026-12-25T23:08:00Z",
  "now": {
-  "time_utc": "2026-12-25T20:53:00Z",
-  "temp_c": 9,
-  "temp_f": 48.2,
+  "time_utc": "2026-12-25T21:53:00Z",
+  "temp_c": 8,
+  "temp_f": 46.4,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 0,
-  "humidity_pct": 53.29,
-  "wind_kmh": 16.56,
+  "dewpoint_c": -1,
+  "humidity_pct": 53.02,
+  "wind_kmh": 11.16,
   "description": ""
  },
  "today_so_far": {
   "date_local": "2026-12-25",
-  "readings": 14,
+  "readings": 15,
   "basis": "5-minute readings (whole \u00b0C, approximate)",
   "approximate": true,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -90,26 +90,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "Christmas Day",
-    "date": "2026-12-25",
-    "high_f": 49,
-    "would_rank": {
-     "value_f": 49,
-     "warm_rank": 127,
-     "cool_rank": 3,
-     "years": 130,
-     "first_year": 1893,
-     "tied_years": [
-      1961
-     ],
-     "standing": "cool",
-     "notable": true,
-     "since": 2022,
-     "record": false,
-     "phrase": "3rd coolest December 25 high (tied) of 130 since 1893, coolest since 2022"
-    }
-   },
    {
     "period": "Saturday",
     "date": "2026-12-26",
@@ -248,22 +228,39 @@
      "record": false,
      "phrase": "typical for December 31"
     }
+   },
+   {
+    "period": "New Year's Day",
+    "date": "2027-01-01",
+    "high_f": 70,
+    "would_rank": {
+     "value_f": 70,
+     "warm_rank": 86,
+     "cool_rank": 41,
+     "years": 133,
+     "first_year": 1892,
+     "tied_years": [
+      1954,
+      1960,
+      1961,
+      1970,
+      1990,
+      1996,
+      2009
+     ],
+     "standing": "cool",
+     "notable": false,
+     "since": 2026,
+     "record": false,
+     "phrase": "typical for January 1"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-25T19:14:46Z",
+  "issued_utc": "2026-12-25T22:14:50Z",
   "grid": "MLB/29,63",
   "periods": [
-   {
-    "name": "Christmas Day",
-    "start": "2026-12-25T15:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 49,
-    "temp_c": 9.44,
-    "precip_chance_pct": 1,
-    "short_forecast": "Partly Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-25T18:00:00-05:00",
@@ -380,19 +377,21 @@
     "temp_c": 10.56,
     "precip_chance_pct": 5,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "name": "New Year's Day",
+    "start": "2027-01-01T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 70,
+    "temp_c": 21.11,
+    "precip_chance_pct": 3,
+    "short_forecast": "Sunny"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-25T19:14:46Z",
+  "issued_utc": "2026-12-25T22:14:50Z",
   "hours": [
-   {
-    "start": "2026-12-25T17:00:00-05:00",
-    "temp_f": 49,
-    "temp_c": 9.44,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Sunny"
-   },
    {
     "start": "2026-12-25T18:00:00-05:00",
     "temp_f": 47,
@@ -719,6 +718,13 @@
     "start": "2026-12-27T16:00:00-05:00",
     "temp_f": 72,
     "temp_c": 22.22,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
+   },
+   {
+    "start": "2026-12-27T17:00:00-05:00",
+    "temp_f": 69,
+    "temp_c": 20.56,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    }

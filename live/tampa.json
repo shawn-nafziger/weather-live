@@ -11,20 +11,20 @@
   "lon": -82.5403,
   "history": "Same site as the official Tampa record"
  },
- "as_of_utc": "2026-12-25T22:07:58Z",
+ "as_of_utc": "2026-12-25T23:08:00Z",
  "now": {
-  "time_utc": "2026-12-25T21:50:00Z",
-  "temp_c": 9,
-  "temp_f": 48.2,
+  "time_utc": "2026-12-25T22:55:00Z",
+  "temp_c": 8,
+  "temp_f": 46.4,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -5,
-  "humidity_pct": 36.8,
-  "wind_kmh": 9.25,
-  "description": ""
+  "dewpoint_c": -4,
+  "humidity_pct": 42.46,
+  "wind_kmh": 7.42,
+  "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-25",
-  "readings": 12,
+  "readings": 13,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -85,24 +85,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "Christmas Day",
-    "date": "2026-12-25",
-    "high_f": 50,
-    "would_rank": {
-     "value_f": 50,
-     "warm_rank": 134,
-     "cool_rank": 4,
-     "years": 137,
-     "first_year": 1890,
-     "tied_years": [],
-     "standing": "cool",
-     "notable": true,
-     "since": 2022,
-     "record": false,
-     "phrase": "4th coolest December 25 high of 137 since 1890, coolest since 2022"
-    }
-   },
    {
     "period": "Saturday",
     "date": "2026-12-26",
@@ -241,6 +223,27 @@
      "record": false,
      "phrase": "typical for December 31"
     }
+   },
+   {
+    "period": "New Year's Day",
+    "date": "2027-01-01",
+    "high_f": 69,
+    "would_rank": {
+     "value_f": 69,
+     "warm_rank": 91,
+     "cool_rank": 44,
+     "years": 136,
+     "first_year": 1891,
+     "tied_years": [
+      1987,
+      1992
+     ],
+     "standing": "cool",
+     "notable": false,
+     "since": 2026,
+     "record": false,
+     "phrase": "typical for January 1"
+    }
    }
   ]
  },
@@ -248,15 +251,6 @@
   "issued_utc": "2026-12-25T20:46:52Z",
   "grid": "TBW/68,98",
   "periods": [
-   {
-    "name": "Christmas Day",
-    "start": "2026-12-25T16:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 50,
-    "temp_c": 10.0,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-25T18:00:00-05:00",
@@ -373,19 +367,21 @@
     "temp_c": 10.56,
     "precip_chance_pct": 3,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "name": "New Year's Day",
+    "start": "2027-01-01T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 69,
+    "temp_c": 20.56,
+    "precip_chance_pct": 2,
+    "short_forecast": "Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-25T20:46:52Z",
   "hours": [
-   {
-    "start": "2026-12-25T17:00:00-05:00",
-    "temp_f": 50,
-    "temp_c": 10.0,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-25T18:00:00-05:00",
     "temp_f": 48,
@@ -712,6 +708,13 @@
     "start": "2026-12-27T16:00:00-05:00",
     "temp_f": 70,
     "temp_c": 21.11,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
+   },
+   {
+    "start": "2026-12-27T17:00:00-05:00",
+    "temp_f": 68,
+    "temp_c": 20.0,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    }

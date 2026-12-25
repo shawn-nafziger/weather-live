@@ -11,20 +11,20 @@
   "lon": -82.8769,
   "history": "Same site as the official Columbus record"
  },
- "as_of_utc": "2026-12-25T22:07:58Z",
+ "as_of_utc": "2026-12-25T23:08:00Z",
  "now": {
-  "time_utc": "2026-12-25T21:50:00Z",
-  "temp_c": 2,
-  "temp_f": 35.6,
+  "time_utc": "2026-12-25T22:55:00Z",
+  "temp_c": 1,
+  "temp_f": 33.8,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -11,
-  "humidity_pct": 37.55,
-  "wind_kmh": null,
-  "description": ""
+  "dewpoint_c": -10,
+  "humidity_pct": 43.67,
+  "wind_kmh": 14.83,
+  "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-25",
-  "readings": 20,
+  "readings": 21,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -81,29 +81,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "Christmas Day",
-    "date": "2026-12-25",
-    "high_f": 34,
-    "would_rank": {
-     "value_f": 34,
-     "warm_rank": 82,
-     "cool_rank": 64,
-     "years": 149,
-     "first_year": 1878,
-     "tied_years": [
-      1909,
-      1962,
-      1975,
-      1991
-     ],
-     "standing": "cool",
-     "notable": false,
-     "since": 2022,
-     "record": false,
-     "phrase": "typical for December 25"
-    }
-   },
    {
     "period": "Saturday",
     "date": "2026-12-26",
@@ -240,6 +217,31 @@
      "record": false,
      "phrase": "typical for December 31"
     }
+   },
+   {
+    "period": "New Year's Day",
+    "date": "2027-01-01",
+    "high_f": 41,
+    "would_rank": {
+     "value_f": 41,
+     "warm_rank": 59,
+     "cool_rank": 85,
+     "years": 149,
+     "first_year": 1879,
+     "tied_years": [
+      1893,
+      1906,
+      1967,
+      1975,
+      1983,
+      2003
+     ],
+     "standing": "warm",
+     "notable": false,
+     "since": 2023,
+     "record": false,
+     "phrase": "typical for January 1"
+    }
    }
   ]
  },
@@ -247,15 +249,6 @@
   "issued_utc": "2026-12-25T21:09:50Z",
   "grid": "ILN/89,83",
   "periods": [
-   {
-    "name": "Christmas Day",
-    "start": "2026-12-25T16:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 34,
-    "temp_c": 1.11,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-25T18:00:00-05:00",
@@ -372,19 +365,21 @@
     "temp_c": -1.67,
     "precip_chance_pct": 12,
     "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "name": "New Year's Day",
+    "start": "2027-01-01T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 41,
+    "temp_c": 5.0,
+    "precip_chance_pct": 19,
+    "short_forecast": "Slight Chance Rain And Snow"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-25T21:09:50Z",
   "hours": [
-   {
-    "start": "2026-12-25T17:00:00-05:00",
-    "temp_f": 34,
-    "temp_c": 1.11,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "start": "2026-12-25T18:00:00-05:00",
     "temp_f": 34,
@@ -711,6 +706,13 @@
     "start": "2026-12-27T16:00:00-05:00",
     "temp_f": 40,
     "temp_c": 4.44,
+    "precip_chance_pct": 71,
+    "short_forecast": "Rain And Snow Likely"
+   },
+   {
+    "start": "2026-12-27T17:00:00-05:00",
+    "temp_f": 39,
+    "temp_c": 3.89,
     "precip_chance_pct": 71,
     "short_forecast": "Rain And Snow Likely"
    }

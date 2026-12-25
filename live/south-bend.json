@@ -11,20 +11,20 @@
   "lon": -86.3186,
   "history": "Same station as the official South Bend record (South Bend airport). Also the nearest official city record to Goshen, about 27 miles; a candidate for Goshen's hourly readings (question D2)"
  },
- "as_of_utc": "2026-12-25T22:07:58Z",
+ "as_of_utc": "2026-12-25T23:08:00Z",
  "now": {
-  "time_utc": "2026-12-25T21:50:00Z",
-  "temp_c": 0,
-  "temp_f": 32.0,
+  "time_utc": "2026-12-25T22:55:00Z",
+  "temp_c": -1,
+  "temp_f": 30.2,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -9,
-  "humidity_pct": 50.77,
-  "wind_kmh": 22.21,
+  "dewpoint_c": -8,
+  "humidity_pct": 59.03,
+  "wind_kmh": 16.67,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-25",
-  "readings": 14,
+  "readings": 15,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -82,31 +82,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "Christmas Day",
-    "date": "2026-12-25",
-    "high_f": 35,
-    "would_rank": {
-     "value_f": 35,
-     "warm_rank": 52,
-     "cool_rank": 75,
-     "years": 132,
-     "first_year": 1893,
-     "tied_years": [
-      1937,
-      1942,
-      1953,
-      1972,
-      1986,
-      2016
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2025,
-     "record": false,
-     "phrase": "typical for December 25"
-    }
-   },
    {
     "period": "Saturday",
     "date": "2026-12-26",
@@ -238,6 +213,31 @@
      "record": false,
      "phrase": "22nd warmest December 31 high (tied) of 132 since 1893, warmest since 2024"
     }
+   },
+   {
+    "period": "New Year's Day",
+    "date": "2027-01-01",
+    "high_f": 41,
+    "would_rank": {
+     "value_f": 41,
+     "warm_rank": 24,
+     "cool_rank": 102,
+     "years": 131,
+     "first_year": 1894,
+     "tied_years": [
+      1913,
+      1942,
+      1956,
+      1983,
+      1998,
+      2020
+     ],
+     "standing": "warm",
+     "notable": true,
+     "since": 2023,
+     "record": false,
+     "phrase": "24th warmest January 1 high (tied) of 131 since 1894, warmest since 2023"
+    }
    }
   ]
  },
@@ -245,15 +245,6 @@
   "issued_utc": "2026-12-25T20:44:44Z",
   "grid": "IWX/27,64",
   "periods": [
-   {
-    "name": "Christmas Day",
-    "start": "2026-12-25T16:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 35,
-    "temp_c": 1.67,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-25T18:00:00-05:00",
@@ -370,19 +361,21 @@
     "temp_c": -3.33,
     "precip_chance_pct": 17,
     "short_forecast": "Slight Chance Rain And Snow then Mostly Cloudy"
+   },
+   {
+    "name": "New Year's Day",
+    "start": "2027-01-01T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 41,
+    "temp_c": 5.0,
+    "precip_chance_pct": 10,
+    "short_forecast": "Partly Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-25T20:44:44Z",
   "hours": [
-   {
-    "start": "2026-12-25T17:00:00-05:00",
-    "temp_f": 33,
-    "temp_c": 0.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "start": "2026-12-25T18:00:00-05:00",
     "temp_f": 33,
@@ -709,6 +702,13 @@
     "start": "2026-12-27T16:00:00-05:00",
     "temp_f": 42,
     "temp_c": 5.56,
+    "precip_chance_pct": 24,
+    "short_forecast": "Slight Chance Light Rain"
+   },
+   {
+    "start": "2026-12-27T17:00:00-05:00",
+    "temp_f": 41,
+    "temp_c": 5.0,
     "precip_chance_pct": 24,
     "short_forecast": "Slight Chance Light Rain"
    }
