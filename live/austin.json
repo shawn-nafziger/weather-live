@@ -11,7 +11,7 @@
   "lon": -97.7605,
   "history": "Same site as the official Austin record"
  },
- "as_of_utc": "2026-12-25T11:08:08Z",
+ "as_of_utc": "2026-12-25T12:07:57Z",
  "now": {
   "time_utc": "2026-12-25T09:51:00Z",
   "temp_c": -2.2,
@@ -46,45 +46,48 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-23",
-   "is_yesterday": false,
-   "high_f": 64,
-   "low_f": 41,
+   "date": "2026-12-24",
+   "is_yesterday": true,
+   "high_f": 52,
+   "low_f": 31,
    "high_rank": {
-    "value_f": 64,
-    "warm_rank": 60,
-    "cool_rank": 67,
-    "years": 127,
-    "first_year": 1897,
-    "tied_years": [
-     1916
-    ],
-    "standing": "warm",
-    "notable": false,
-    "since": 2025,
-    "record": false,
-    "phrase": "typical for December 23"
-   },
-   "low_rank": {
-    "value_f": 41,
-    "warm_rank": 61,
-    "cool_rank": 62,
+    "value_f": 52,
+    "warm_rank": 96,
+    "cool_rank": 28,
     "years": 129,
     "first_year": 1897,
     "tied_years": [
-     1903,
-     1910,
-     1919,
-     1935,
+     1897,
+     1938,
      1944,
-     2001,
-     2011
+     1958,
+     2000,
+     2001
     ],
-    "standing": "warm",
+    "standing": "cool",
     "notable": false,
-    "since": 2025,
+    "since": 2022,
     "record": false,
-    "phrase": "typical for December 23"
+    "phrase": "typical for December 24"
+   },
+   "low_rank": {
+    "value_f": 31,
+    "warm_rank": 105,
+    "cool_rank": 20,
+    "years": 129,
+    "first_year": 1897,
+    "tied_years": [
+     1924,
+     1949,
+     1967,
+     1995,
+     2013
+    ],
+    "standing": "cool",
+    "notable": true,
+    "since": 2022,
+    "record": false,
+    "phrase": "20th coldest December 24 low (tied) of 129 since 1897, coldest since 2022"
    }
   },
   "forecast_highs": [
@@ -247,18 +250,9 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-25T10:32:48Z",
+  "issued_utc": "2026-12-25T11:42:25Z",
   "grid": "EWX/155,93",
   "periods": [
-   {
-    "name": "Overnight",
-    "start": "2026-12-25T04:00:00-06:00",
-    "is_daytime": false,
-    "temp_f": 29,
-    "temp_c": -1.67,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
    {
     "name": "Christmas Day",
     "start": "2026-12-25T06:00:00-06:00",
@@ -269,7 +263,7 @@
     "short_forecast": "Sunny"
    },
    {
-    "name": "Friday Night",
+    "name": "Tonight",
     "start": "2026-12-25T18:00:00-06:00",
     "is_daytime": false,
     "temp_f": 44,
@@ -375,19 +369,21 @@
     "temp_c": 21.67,
     "precip_chance_pct": 1,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "name": "Thursday Night",
+    "start": "2026-12-31T18:00:00-06:00",
+    "is_daytime": false,
+    "temp_f": 55,
+    "temp_c": 12.78,
+    "precip_chance_pct": 4,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-25T10:32:48Z",
+  "issued_utc": "2026-12-25T11:42:25Z",
   "hours": [
-   {
-    "start": "2026-12-25T05:00:00-06:00",
-    "temp_f": 30,
-    "temp_c": -1.11,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
    {
     "start": "2026-12-25T06:00:00-06:00",
     "temp_f": 30,
@@ -714,6 +710,13 @@
     "start": "2026-12-27T04:00:00-06:00",
     "temp_f": 44,
     "temp_c": 6.67,
+    "precip_chance_pct": 0,
+    "short_forecast": "Clear"
+   },
+   {
+    "start": "2026-12-27T05:00:00-06:00",
+    "temp_f": 43,
+    "temp_c": 6.11,
     "precip_chance_pct": 0,
     "short_forecast": "Clear"
    }

@@ -11,29 +11,29 @@
   "lon": -104.6562,
   "history": "Same site as the official Denver record"
  },
- "as_of_utc": "2026-12-25T11:08:08Z",
+ "as_of_utc": "2026-12-25T12:07:57Z",
  "now": {
-  "time_utc": "2026-12-25T10:10:00Z",
-  "temp_c": 4,
-  "temp_f": 39.2,
+  "time_utc": "2026-12-25T11:50:00Z",
+  "temp_c": 3,
+  "temp_f": 37.4,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -11,
-  "humidity_pct": 32.6,
-  "wind_kmh": 20.38,
-  "description": "Clear"
+  "dewpoint_c": -10,
+  "humidity_pct": 37.86,
+  "wind_kmh": 25.92,
+  "description": "Mostly Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-25",
-  "readings": 2,
+  "readings": 3,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
   "high_c": 3.9,
   "high_f": 39.0,
   "high_time_utc": "2026-12-25T07:53:00Z",
-  "low_c": 3.9,
-  "low_f": 39.0,
-  "low_time_utc": "2026-12-25T07:53:00Z",
+  "low_c": 2.8,
+  "low_f": 37.0,
+  "low_time_utc": "2026-12-25T10:53:00Z",
   "dip_between_reports": {
    "at_most_f": 36.5,
    "about_f": 35.6,
@@ -46,40 +46,45 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-23",
-   "is_yesterday": false,
-   "high_f": 24,
-   "low_f": 10,
+   "date": "2026-12-24",
+   "is_yesterday": true,
+   "high_f": 44,
+   "low_f": 9,
    "high_rank": {
-    "value_f": 24,
-    "warm_rank": 141,
-    "cool_rank": 14,
+    "value_f": 44,
+    "warm_rank": 81,
+    "cool_rank": 69,
     "years": 155,
     "first_year": 1872,
     "tied_years": [
-     1962
+     1874,
+     1905,
+     1951,
+     1956,
+     1989,
+     1995
+    ],
+    "standing": "cool",
+    "notable": false,
+    "since": 2023,
+    "record": false,
+    "phrase": "typical for December 24"
+   },
+   "low_rank": {
+    "value_f": 9,
+    "warm_rank": 125,
+    "cool_rank": 29,
+    "years": 155,
+    "first_year": 1872,
+    "tied_years": [
+     1970,
+     1981
     ],
     "standing": "cool",
     "notable": true,
     "since": 2022,
     "record": false,
-    "phrase": "14th coolest December 23 high (tied) of 155 since 1872, coolest since 2022"
-   },
-   "low_rank": {
-    "value_f": 10,
-    "warm_rank": 122,
-    "cool_rank": 32,
-    "years": 155,
-    "first_year": 1872,
-    "tied_years": [
-     1963,
-     2008
-    ],
-    "standing": "cool",
-    "notable": false,
-    "since": 2022,
-    "record": false,
-    "phrase": "typical for December 23"
+    "phrase": "29th coldest December 24 low (tied) of 155 since 1872, coldest since 2022"
    }
   },
   "forecast_highs": [
@@ -381,13 +386,6 @@
  "hourly": {
   "issued_utc": "2026-12-25T06:45:53Z",
   "hours": [
-   {
-    "start": "2026-12-25T04:00:00-07:00",
-    "temp_f": 28,
-    "temp_c": -2.22,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-25T05:00:00-07:00",
     "temp_f": 31,
@@ -712,6 +710,13 @@
    },
    {
     "start": "2026-12-27T03:00:00-07:00",
+    "temp_f": 27,
+    "temp_c": -2.78,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-27T04:00:00-07:00",
     "temp_f": 27,
     "temp_c": -2.78,
     "precip_chance_pct": 0,

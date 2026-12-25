@@ -11,15 +11,15 @@
   "lon": -85.7867,
   "history": "Provisional: Goshen Municipal Airport. The long record (GOSHEN 3SW) is a once-a-day volunteer station, so today's readings and the record come from different stations (question D2)"
  },
- "as_of_utc": "2026-12-25T11:08:08Z",
+ "as_of_utc": "2026-12-25T12:07:57Z",
  "now": {
-  "time_utc": "2026-12-25T10:10:00Z",
-  "temp_c": -7,
-  "temp_f": 19.4,
+  "time_utc": "2026-12-25T11:55:00Z",
+  "temp_c": -6,
+  "temp_f": 21.2,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": -11,
-  "humidity_pct": 73.14,
-  "wind_kmh": 29.63,
+  "humidity_pct": 67.75,
+  "wind_kmh": 27.79,
   "description": "Clear"
  },
  "today_so_far": {
@@ -46,35 +46,45 @@
   "available": true,
   "rank_today": false,
   "latest_final": {
-   "date": "2026-12-23",
-   "is_yesterday": false,
-   "high_f": 54,
-   "low_f": 45,
+   "date": "2026-12-24",
+   "is_yesterday": true,
+   "high_f": 51,
+   "low_f": 22,
    "high_rank": {
-    "value_f": 54,
-    "warm_rank": 4,
-    "cool_rank": 109,
-    "years": 112,
+    "value_f": 51,
+    "warm_rank": 11,
+    "cool_rank": 94,
+    "years": 107,
     "first_year": 1914,
-    "tied_years": [],
+    "tied_years": [
+     1955,
+     1957,
+     2023
+    ],
     "standing": "warm",
     "notable": true,
-    "since": 2015,
+    "since": 2023,
     "record": false,
-    "phrase": "4th warmest December 23 high of 112 since 1914, warmest since 2015"
+    "phrase": "11th warmest December 24 high (tied) of 107 since 1914, warmest since 2023"
    },
    "low_rank": {
-    "value_f": 45,
-    "warm_rank": 2,
-    "cool_rank": 108,
-    "years": 109,
+    "value_f": 22,
+    "warm_rank": 51,
+    "cool_rank": 55,
+    "years": 110,
     "first_year": 1914,
-    "tied_years": [],
+    "tied_years": [
+     1966,
+     1977,
+     2008,
+     2012,
+     2018
+    ],
     "standing": "warm",
-    "notable": true,
-    "since": 1941,
+    "notable": false,
+    "since": 2025,
     "record": false,
-    "phrase": "2nd warmest December 23 low of 109 since 1914, warmest since 1941"
+    "phrase": "typical for December 24"
    }
   },
   "note": "Today's readings come from a different station than this record, so today and the forecast aren't ranked against it."
@@ -84,25 +94,16 @@
   "grid": "IWX/45,57",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-25T05:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 19,
-    "temp_c": -7.22,
-    "precip_chance_pct": 9,
-    "short_forecast": "Chance Snow Showers"
-   },
-   {
     "name": "Christmas Day",
-    "start": "2026-12-25T06:00:00-05:00",
+    "start": "2026-12-25T07:00:00-05:00",
     "is_daytime": true,
     "temp_f": 34,
     "temp_c": 1.11,
-    "precip_chance_pct": 7,
+    "precip_chance_pct": 6,
     "short_forecast": "Sunny"
    },
    {
-    "name": "Friday Night",
+    "name": "Tonight",
     "start": "2026-12-25T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 29,
@@ -208,19 +209,21 @@
     "temp_c": 3.33,
     "precip_chance_pct": 7,
     "short_forecast": "Partly Sunny"
+   },
+   {
+    "name": "Thursday Night",
+    "start": "2026-12-31T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 25,
+    "temp_c": -3.89,
+    "precip_chance_pct": 10,
+    "short_forecast": "Mostly Cloudy"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-25T10:29:53Z",
   "hours": [
-   {
-    "start": "2026-12-25T06:00:00-05:00",
-    "temp_f": 20,
-    "temp_c": -6.67,
-    "precip_chance_pct": 7,
-    "short_forecast": "Mostly Sunny"
-   },
    {
     "start": "2026-12-25T07:00:00-05:00",
     "temp_f": 20,
@@ -547,6 +550,13 @@
     "start": "2026-12-27T05:00:00-05:00",
     "temp_f": 32,
     "temp_c": 0.0,
+    "precip_chance_pct": 66,
+    "short_forecast": "Light Snow Likely"
+   },
+   {
+    "start": "2026-12-27T06:00:00-05:00",
+    "temp_f": 31,
+    "temp_c": -0.56,
     "precip_chance_pct": 66,
     "short_forecast": "Light Snow Likely"
    }

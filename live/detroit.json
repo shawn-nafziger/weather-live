@@ -11,14 +11,14 @@
   "lon": -83.3308,
   "history": "Same site as the official Detroit record"
  },
- "as_of_utc": "2026-12-25T11:08:08Z",
+ "as_of_utc": "2026-12-25T12:07:57Z",
  "now": {
-  "time_utc": "2026-12-25T10:10:00Z",
-  "temp_c": -4,
-  "temp_f": 24.8,
+  "time_utc": "2026-12-25T11:55:00Z",
+  "temp_c": -5,
+  "temp_f": 23.0,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -9,
-  "humidity_pct": 68.19,
+  "dewpoint_c": -11,
+  "humidity_pct": 62.79,
   "wind_kmh": null,
   "description": "Light Snow"
  },
@@ -35,9 +35,9 @@
   "low_f": 27.0,
   "low_time_utc": "2026-12-25T05:53:00Z",
   "dip_between_reports": {
-   "at_most_f": 25.7,
-   "about_f": 24.8,
-   "time_utc": "2026-12-25T10:05:00Z"
+   "at_most_f": 23.9,
+   "about_f": 23.0,
+   "time_utc": "2026-12-25T11:50:00Z"
   }
  },
  "record": {
@@ -46,40 +46,40 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-23",
-   "is_yesterday": false,
+   "date": "2026-12-24",
+   "is_yesterday": true,
    "high_f": 55,
-   "low_f": 44,
+   "low_f": 26,
    "high_rank": {
     "value_f": 55,
-    "warm_rank": 3,
-    "cool_rank": 149,
+    "warm_rank": 8,
+    "cool_rank": 146,
     "years": 153,
     "first_year": 1874,
-    "tied_years": [
-     1941,
-     1957
-    ],
+    "tied_years": [],
     "standing": "warm",
     "notable": true,
     "since": 2015,
     "record": false,
-    "phrase": "3rd warmest December 23 high (tied) of 153 since 1874, warmest since 2015"
+    "phrase": "8th warmest December 24 high of 153 since 1874, warmest since 2015"
    },
    "low_rank": {
-    "value_f": 44,
-    "warm_rank": 2,
-    "cool_rank": 151,
+    "value_f": 26,
+    "warm_rank": 62,
+    "cool_rank": 88,
     "years": 153,
     "first_year": 1874,
     "tied_years": [
-     1931
+     1912,
+     1933,
+     1938,
+     2002
     ],
     "standing": "warm",
-    "notable": true,
-    "since": 1941,
+    "notable": false,
+    "since": 2025,
     "record": false,
-    "phrase": "2nd warmest December 23 low (tied) of 153 since 1874, warmest since 1941"
+    "phrase": "typical for December 24"
    }
   },
   "forecast_highs": [
@@ -273,15 +273,6 @@
   "grid": "DTX/57,28",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-25T04:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 23,
-    "temp_c": -5.0,
-    "precip_chance_pct": 23,
-    "short_forecast": "Scattered Snow Showers"
-   },
-   {
     "name": "Christmas Day",
     "start": "2026-12-25T06:00:00-05:00",
     "is_daytime": true,
@@ -291,7 +282,7 @@
     "short_forecast": "Scattered Snow Showers"
    },
    {
-    "name": "Friday Night",
+    "name": "Tonight",
     "start": "2026-12-25T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 29,
@@ -397,19 +388,21 @@
     "temp_c": 1.67,
     "precip_chance_pct": 3,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "name": "Thursday Night",
+    "start": "2026-12-31T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 25,
+    "temp_c": -3.89,
+    "precip_chance_pct": 8,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-25T09:13:02Z",
   "hours": [
-   {
-    "start": "2026-12-25T06:00:00-05:00",
-    "temp_f": 25,
-    "temp_c": -3.89,
-    "precip_chance_pct": 23,
-    "short_forecast": "Scattered Snow Showers"
-   },
    {
     "start": "2026-12-25T07:00:00-05:00",
     "temp_f": 24,
@@ -734,6 +727,13 @@
    },
    {
     "start": "2026-12-27T05:00:00-05:00",
+    "temp_f": 33,
+    "temp_c": 0.56,
+    "precip_chance_pct": 42,
+    "short_forecast": "Chance Rain And Snow"
+   },
+   {
+    "start": "2026-12-27T06:00:00-05:00",
     "temp_f": 33,
     "temp_c": 0.56,
     "precip_chance_pct": 42,
