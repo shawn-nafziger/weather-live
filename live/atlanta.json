@@ -11,29 +11,23 @@
   "lon": -84.4269,
   "history": "Same site as the official Atlanta record"
  },
- "as_of_utc": "2026-12-25T04:07:57Z",
+ "as_of_utc": "2026-12-25T05:08:01Z",
  "now": {
-  "time_utc": "2026-12-25T03:15:00Z",
+  "time_utc": "2026-12-25T04:50:00Z",
   "temp_c": 0,
   "temp_f": 32.0,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": -6,
   "humidity_pct": 64.01,
-  "wind_kmh": 14.83,
+  "wind_kmh": null,
   "description": "Clear"
  },
  "today_so_far": {
-  "date_local": "2026-12-24",
-  "readings": 22,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 17.8,
-  "high_f": 64.0,
-  "high_time_utc": "2026-12-24T05:52:00Z",
-  "low_c": 0,
-  "low_f": 32.0,
-  "low_time_utc": "2026-12-25T02:52:00Z"
+  "date_local": "2026-12-25",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Atlanta area (ThreadEx; airport)",
@@ -42,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-23",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 66,
    "low_f": 54,
    "high_rank": {
@@ -77,24 +71,6 @@
     "record": false,
     "phrase": "7th warmest December 23 low of 149 since 1878, warmest since 2015"
    }
-  },
-  "today_high_so_far": {
-   "value_f": 64,
-   "warm_rank": 23,
-   "cool_rank": 123,
-   "years": 149,
-   "first_year": 1878,
-   "tied_years": [
-    1883,
-    1918,
-    1921,
-    1965
-   ],
-   "standing": "warm",
-   "notable": true,
-   "since": 2025,
-   "record": false,
-   "phrase": "already the 23rd warmest December 24 high (tied) of 149 since 1878, warmest since 2025"
   },
   "forecast_highs": [
    {
@@ -416,13 +392,6 @@
  "hourly": {
   "issued_utc": "2026-12-24T23:21:29Z",
   "hours": [
-   {
-    "start": "2026-12-24T23:00:00-05:00",
-    "temp_f": 33,
-    "temp_c": 0.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy"
-   },
    {
     "start": "2026-12-25T00:00:00-05:00",
     "temp_f": 32,
@@ -749,6 +718,13 @@
     "start": "2026-12-26T22:00:00-05:00",
     "temp_f": 37,
     "temp_c": 2.78,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2026-12-26T23:00:00-05:00",
+    "temp_f": 36,
+    "temp_c": 2.22,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Cloudy"
    }

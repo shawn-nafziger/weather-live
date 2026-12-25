@@ -11,29 +11,23 @@
   "lon": -83.3308,
   "history": "Same site as the official Detroit record"
  },
- "as_of_utc": "2026-12-25T04:07:57Z",
+ "as_of_utc": "2026-12-25T05:08:01Z",
  "now": {
-  "time_utc": "2026-12-25T03:15:00Z",
+  "time_utc": "2026-12-25T04:50:00Z",
   "temp_c": -3,
   "temp_f": 26.6,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -11,
-  "humidity_pct": 54.05,
-  "wind_kmh": 40.75,
-  "description": "Light Snow"
+  "dewpoint_c": -10,
+  "humidity_pct": 58.51,
+  "wind_kmh": null,
+  "description": "Cloudy"
  },
  "today_so_far": {
-  "date_local": "2026-12-24",
-  "readings": 33,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 12.8,
-  "high_f": 55.0,
-  "high_time_utc": "2026-12-24T06:22:00Z",
-  "low_c": -3.3,
-  "low_f": 26.1,
-  "low_time_utc": "2026-12-25T02:34:00Z"
+  "date_local": "2026-12-25",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Detroit area (ThreadEx; Metro airport)",
@@ -42,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-23",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 55,
    "low_f": 44,
    "high_rank": {
@@ -76,19 +70,6 @@
     "record": false,
     "phrase": "2nd warmest December 23 low (tied) of 153 since 1874, warmest since 1941"
    }
-  },
-  "today_high_so_far": {
-   "value_f": 55,
-   "warm_rank": 8,
-   "cool_rank": 146,
-   "years": 153,
-   "first_year": 1874,
-   "tied_years": [],
-   "standing": "warm",
-   "notable": true,
-   "since": 2015,
-   "record": false,
-   "phrase": "already the 8th warmest December 24 high of 153 since 1874, warmest since 2015"
   },
   "forecast_highs": [
    {
@@ -284,12 +265,12 @@
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-24T23:00:00-05:00",
+    "start": "2026-12-24T22:00:00-05:00",
     "is_daytime": false,
     "temp_f": 22,
     "temp_c": -5.56,
-    "precip_chance_pct": 14,
-    "short_forecast": "Mostly Cloudy then Chance Snow Showers"
+    "precip_chance_pct": 16,
+    "short_forecast": "Chance Snow Showers"
    },
    {
     "name": "Christmas Day",
@@ -413,13 +394,6 @@
  "hourly": {
   "issued_utc": "2026-12-25T03:13:16Z",
   "hours": [
-   {
-    "start": "2026-12-24T23:00:00-05:00",
-    "temp_f": 28,
-    "temp_c": -2.22,
-    "precip_chance_pct": 14,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-25T00:00:00-05:00",
     "temp_f": 28,
@@ -746,6 +720,13 @@
     "start": "2026-12-26T22:00:00-05:00",
     "temp_f": 36,
     "temp_c": 2.22,
+    "precip_chance_pct": 11,
+    "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2026-12-26T23:00:00-05:00",
+    "temp_f": 35,
+    "temp_c": 1.67,
     "precip_chance_pct": 11,
     "short_forecast": "Mostly Cloudy"
    }

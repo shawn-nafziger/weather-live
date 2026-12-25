@@ -11,29 +11,23 @@
   "lon": -71.0106,
   "history": "Same site as the official Boston record"
  },
- "as_of_utc": "2026-12-25T04:07:57Z",
+ "as_of_utc": "2026-12-25T05:08:01Z",
  "now": {
-  "time_utc": "2026-12-25T03:39:00Z",
-  "temp_c": 15.6,
-  "temp_f": 60.1,
-  "precision": "tenths of a degree",
+  "time_utc": "2026-12-25T04:50:00Z",
+  "temp_c": 16,
+  "temp_f": 60.8,
+  "precision": "nearest whole \u00b0C",
   "dewpoint_c": 15,
-  "humidity_pct": 96.22,
-  "wind_kmh": 24.12,
-  "description": "Rain and Fog/Mist"
+  "humidity_pct": 93.79,
+  "wind_kmh": 27.79,
+  "description": "Light Rain"
  },
  "today_so_far": {
-  "date_local": "2026-12-24",
-  "readings": 34,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 16.7,
-  "high_f": 62.1,
-  "high_time_utc": "2026-12-24T23:54:00Z",
-  "low_c": 11.1,
-  "low_f": 52.0,
-  "low_time_utc": "2026-12-24T06:54:00Z"
+  "date_local": "2026-12-25",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Boston area (ThreadEx; Logan airport)",
@@ -42,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-23",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 54,
    "low_f": 35,
    "high_rank": {
@@ -80,19 +74,6 @@
     "record": false,
     "phrase": "26th warmest December 23 low (tied) of 155 since 1872, warmest since 2019"
    }
-  },
-  "today_high_so_far": {
-   "value_f": 62,
-   "warm_rank": 2,
-   "cool_rank": 154,
-   "years": 155,
-   "first_year": 1872,
-   "tied_years": [],
-   "standing": "warm",
-   "notable": true,
-   "since": 2015,
-   "record": false,
-   "phrase": "already the 2nd warmest December 24 high of 155 since 1872, warmest since 2015"
   },
   "forecast_highs": [
    {
@@ -389,15 +370,8 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-25T00:45:04Z",
+  "issued_utc": "2026-12-25T03:11:18Z",
   "hours": [
-   {
-    "start": "2026-12-24T23:00:00-05:00",
-    "temp_f": 62,
-    "temp_c": 16.67,
-    "precip_chance_pct": 100,
-    "short_forecast": "Rain"
-   },
    {
     "start": "2026-12-25T00:00:00-05:00",
     "temp_f": 62,
@@ -726,6 +700,13 @@
     "temp_c": 5.56,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2026-12-26T23:00:00-05:00",
+    "temp_f": 41,
+    "temp_c": 5.0,
+    "precip_chance_pct": 0,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
