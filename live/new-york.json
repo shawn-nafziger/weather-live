@@ -11,20 +11,20 @@
   "lon": -73.9667,
   "history": "Same site as the official New York record"
  },
- "as_of_utc": "2026-12-24T23:08:00Z",
+ "as_of_utc": "2026-12-25T00:07:58Z",
  "now": {
-  "time_utc": "2026-12-24T22:19:00Z",
+  "time_utc": "2026-12-24T23:23:00Z",
   "temp_c": 16.7,
   "temp_f": 62.1,
   "precision": "tenths of a degree",
-  "dewpoint_c": 16.1,
-  "humidity_pct": 96.25,
+  "dewpoint_c": 16.7,
+  "humidity_pct": 100,
   "wind_kmh": 5.4,
   "description": ""
  },
  "today_so_far": {
   "date_local": "2026-12-24",
-  "readings": 38,
+  "readings": 40,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -96,24 +96,6 @@
    "phrase": "already the 2nd warmest December 24 high of 158 since 1869, warmest since 2015"
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-24",
-    "high_f": 64,
-    "would_rank": {
-     "value_f": 64,
-     "warm_rank": 2,
-     "cool_rank": 157,
-     "years": 158,
-     "first_year": 1869,
-     "tied_years": [],
-     "standing": "warm",
-     "notable": true,
-     "since": 2015,
-     "record": false,
-     "phrase": "2nd warmest December 24 high of 158 since 1869, warmest since 2015"
-    }
-   },
    {
     "period": "Christmas Day",
     "date": "2026-12-25",
@@ -251,22 +233,37 @@
      "record": false,
      "phrase": "typical for December 30"
     }
+   },
+   {
+    "period": "Thursday",
+    "date": "2026-12-31",
+    "high_f": 41,
+    "would_rank": {
+     "value_f": 41,
+     "warm_rank": 69,
+     "cool_rank": 84,
+     "years": 157,
+     "first_year": 1869,
+     "tied_years": [
+      1923,
+      1944,
+      1950,
+      1981,
+      1987
+     ],
+     "standing": "warm",
+     "notable": false,
+     "since": 2024,
+     "record": false,
+     "phrase": "typical for December 31"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-24T22:05:30Z",
+  "issued_utc": "2026-12-24T23:14:18Z",
   "grid": "OKX/34,45",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-24T17:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 64,
-    "temp_c": 17.78,
-    "precip_chance_pct": 70,
-    "short_forecast": "Light Rain Likely"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-24T18:00:00-05:00",
@@ -383,19 +380,21 @@
     "temp_c": -1.11,
     "precip_chance_pct": 4,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "name": "Thursday",
+    "start": "2026-12-31T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 41,
+    "temp_c": 5.0,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-24T22:05:30Z",
   "hours": [
-   {
-    "start": "2026-12-24T18:00:00-05:00",
-    "temp_f": 62,
-    "temp_c": 16.67,
-    "precip_chance_pct": 70,
-    "short_forecast": "Light Rain Likely"
-   },
    {
     "start": "2026-12-24T19:00:00-05:00",
     "temp_f": 63,
@@ -724,6 +723,13 @@
     "temp_c": 7.22,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "start": "2026-12-26T18:00:00-05:00",
+    "temp_f": 45,
+    "temp_c": 7.22,
+    "precip_chance_pct": 0,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },

@@ -11,20 +11,20 @@
   "lon": -85.7365,
   "history": "Same site as the official Louisville record"
  },
- "as_of_utc": "2026-12-24T23:08:00Z",
+ "as_of_utc": "2026-12-25T00:07:58Z",
  "now": {
-  "time_utc": "2026-12-24T22:50:00Z",
-  "temp_c": 1,
-  "temp_f": 33.8,
+  "time_utc": "2026-12-24T23:25:00Z",
+  "temp_c": 0,
+  "temp_f": 32.0,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -9,
-  "humidity_pct": 47.24,
-  "wind_kmh": 22.21,
-  "description": "Cloudy"
+  "dewpoint_c": -8,
+  "humidity_pct": 54.89,
+  "wind_kmh": 25.92,
+  "description": "Light Snow"
  },
  "today_so_far": {
   "date_local": "2026-12-24",
-  "readings": 17,
+  "readings": 19,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -83,30 +83,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-24",
-    "high_f": 34,
-    "would_rank": {
-     "value_f": 34,
-     "warm_rank": 117,
-     "cool_rank": 34,
-     "years": 155,
-     "first_year": 1872,
-     "tied_years": [
-      1919,
-      1929,
-      1930,
-      1981,
-      2002
-     ],
-     "standing": "cool",
-     "notable": false,
-     "since": 2022,
-     "record": false,
-     "phrase": "typical for December 24"
-    }
-   },
    {
     "period": "Christmas Day",
     "date": "2026-12-25",
@@ -245,6 +221,29 @@
      "record": false,
      "phrase": "typical for December 30"
     }
+   },
+   {
+    "period": "Thursday",
+    "date": "2026-12-31",
+    "high_f": 44,
+    "would_rank": {
+     "value_f": 44,
+     "warm_rank": 78,
+     "cool_rank": 74,
+     "years": 155,
+     "first_year": 1872,
+     "tied_years": [
+      1952,
+      1979,
+      1991,
+      1995
+     ],
+     "standing": "cool",
+     "notable": false,
+     "since": 2025,
+     "record": false,
+     "phrase": "typical for December 31"
+    }
    }
   ]
  },
@@ -252,15 +251,6 @@
   "issued_utc": "2026-12-24T20:46:01Z",
   "grid": "LMK/51,74",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-24T16:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 34,
-    "temp_c": 1.11,
-    "precip_chance_pct": 19,
-    "short_forecast": "Chance Snow Showers"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-24T18:00:00-05:00",
@@ -377,19 +367,21 @@
     "temp_c": -2.22,
     "precip_chance_pct": 2,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "name": "Thursday",
+    "start": "2026-12-31T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 44,
+    "temp_c": 6.67,
+    "precip_chance_pct": 2,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-24T20:46:01Z",
   "hours": [
-   {
-    "start": "2026-12-24T18:00:00-05:00",
-    "temp_f": 33,
-    "temp_c": 0.56,
-    "precip_chance_pct": 27,
-    "short_forecast": "Chance Snow Showers"
-   },
    {
     "start": "2026-12-24T19:00:00-05:00",
     "temp_f": 32,
@@ -718,6 +710,13 @@
     "temp_c": 8.89,
     "precip_chance_pct": 0,
     "short_forecast": "Partly Sunny"
+   },
+   {
+    "start": "2026-12-26T18:00:00-05:00",
+    "temp_f": 47,
+    "temp_c": 8.33,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Cloudy"
    }
   ]
  },

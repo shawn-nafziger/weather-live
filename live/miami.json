@@ -11,16 +11,16 @@
   "lon": -80.3164,
   "history": "Same station as the official Miami record"
  },
- "as_of_utc": "2026-12-24T23:08:00Z",
+ "as_of_utc": "2026-12-25T00:07:58Z",
  "now": {
-  "time_utc": "2026-12-24T22:50:00Z",
+  "time_utc": "2026-12-24T23:05:00Z",
   "temp_c": 27,
   "temp_f": 80.6,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 24,
   "humidity_pct": 83.68,
-  "wind_kmh": 12.96,
-  "description": "Mostly Cloudy"
+  "wind_kmh": 16.67,
+  "description": "Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-24",
@@ -100,27 +100,6 @@
    "phrase": "already ties the record for warmest December 24 high on record (132 years since 1895)"
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-24",
-    "high_f": 86,
-    "would_rank": {
-     "value_f": 86,
-     "warm_rank": 1,
-     "cool_rank": 130,
-     "years": 132,
-     "first_year": 1895,
-     "tied_years": [
-      1990,
-      2013
-     ],
-     "standing": "warm",
-     "notable": true,
-     "since": 2013,
-     "record": true,
-     "phrase": "ties the record for warmest December 24 high on record (132 years since 1895)"
-    }
-   },
    {
     "period": "Christmas Day",
     "date": "2026-12-25",
@@ -274,6 +253,34 @@
      "record": false,
      "phrase": "typical for December 30"
     }
+   },
+   {
+    "period": "Thursday",
+    "date": "2026-12-31",
+    "high_f": 73,
+    "would_rank": {
+     "value_f": 73,
+     "warm_rank": 101,
+     "cool_rank": 22,
+     "years": 131,
+     "first_year": 1895,
+     "tied_years": [
+      1897,
+      1905,
+      1913,
+      1918,
+      1929,
+      1933,
+      1942,
+      1959,
+      1997
+     ],
+     "standing": "cool",
+     "notable": true,
+     "since": 2025,
+     "record": false,
+     "phrase": "22nd coolest December 31 high (tied) of 131 since 1895, coolest since 2025"
+    }
    }
   ]
  },
@@ -281,15 +288,6 @@
   "issued_utc": "2026-12-24T21:26:26Z",
   "grid": "MFL/105,51",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-24T17:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 86,
-    "temp_c": 30.0,
-    "precip_chance_pct": 3,
-    "short_forecast": "Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-24T18:00:00-05:00",
@@ -406,19 +404,21 @@
     "temp_c": 16.67,
     "precip_chance_pct": 21,
     "short_forecast": "Slight Chance Rain Showers"
+   },
+   {
+    "name": "Thursday",
+    "start": "2026-12-31T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 73,
+    "temp_c": 22.78,
+    "precip_chance_pct": 18,
+    "short_forecast": "Slight Chance Rain Showers"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-24T21:26:26Z",
   "hours": [
-   {
-    "start": "2026-12-24T18:00:00-05:00",
-    "temp_f": 80,
-    "temp_c": 26.67,
-    "precip_chance_pct": 7,
-    "short_forecast": "Partly Cloudy"
-   },
    {
     "start": "2026-12-24T19:00:00-05:00",
     "temp_f": 79,
@@ -747,6 +747,13 @@
     "temp_c": 22.78,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "start": "2026-12-26T18:00:00-05:00",
+    "temp_f": 72,
+    "temp_c": 22.22,
+    "precip_chance_pct": 0,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
