@@ -11,16 +11,16 @@
   "lon": -72.6825,
   "history": "Same site as the official Hartford record"
  },
- "as_of_utc": "2026-12-25T10:07:59Z",
+ "as_of_utc": "2026-12-25T11:08:08Z",
  "now": {
-  "time_utc": "2026-12-25T08:51:00Z",
-  "temp_c": 6.1,
-  "temp_f": 43.0,
-  "precision": "tenths of a degree",
-  "dewpoint_c": 4.4,
-  "humidity_pct": 88.86,
-  "wind_kmh": 9.36,
-  "description": "Light Rain"
+  "time_utc": "2026-12-25T10:15:00Z",
+  "temp_c": 6,
+  "temp_f": 42.8,
+  "precision": "nearest whole \u00b0C",
+  "dewpoint_c": 4,
+  "humidity_pct": 87.0,
+  "wind_kmh": 9.25,
+  "description": "Light Rain and Fog/Mist"
  },
  "today_so_far": {
   "date_local": "2026-12-25",
@@ -264,15 +264,6 @@
   "grid": "BOX/20,72",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-25T05:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 36,
-    "temp_c": 2.22,
-    "precip_chance_pct": 95,
-    "short_forecast": "Rain"
-   },
-   {
     "name": "Christmas Day",
     "start": "2026-12-25T06:00:00-05:00",
     "is_daytime": true,
@@ -282,7 +273,7 @@
     "short_forecast": "Rain And Snow Likely then Mostly Cloudy"
    },
    {
-    "name": "Friday Night",
+    "name": "Tonight",
     "start": "2026-12-25T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 26,
@@ -388,19 +379,21 @@
     "temp_c": 3.89,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
+   },
+   {
+    "name": "Thursday Night",
+    "start": "2026-12-31T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 21,
+    "temp_c": -6.11,
+    "precip_chance_pct": 2,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-25T09:13:17Z",
   "hours": [
-   {
-    "start": "2026-12-25T05:00:00-05:00",
-    "temp_f": 42,
-    "temp_c": 5.56,
-    "precip_chance_pct": 95,
-    "short_forecast": "Rain"
-   },
    {
     "start": "2026-12-25T06:00:00-05:00",
     "temp_f": 39,
@@ -727,6 +720,13 @@
     "start": "2026-12-27T04:00:00-05:00",
     "temp_f": 30,
     "temp_c": -1.11,
+    "precip_chance_pct": 0,
+    "short_forecast": "Partly Cloudy"
+   },
+   {
+    "start": "2026-12-27T05:00:00-05:00",
+    "temp_f": 28,
+    "temp_c": -2.22,
     "precip_chance_pct": 0,
     "short_forecast": "Partly Cloudy"
    }
