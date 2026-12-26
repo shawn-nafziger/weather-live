@@ -11,20 +11,20 @@
   "lon": -71.0106,
   "history": "Same site as the official Boston record"
  },
- "as_of_utc": "2026-12-26T22:44:03Z",
+ "as_of_utc": "2026-12-26T23:07:57Z",
  "now": {
-  "time_utc": "2026-12-26T21:20:00Z",
+  "time_utc": "2026-12-26T22:35:00Z",
   "temp_c": 7,
   "temp_f": 44.6,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -7,
-  "humidity_pct": 36.2,
-  "wind_kmh": 24.08,
+  "dewpoint_c": -6,
+  "humidity_pct": 39.08,
+  "wind_kmh": 20.38,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-26",
-  "readings": 14,
+  "readings": 15,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -96,30 +96,6 @@
    "phrase": "already the 30th warmest December 26 high (tied) of 153 since 1872, warmest since 2023"
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-26",
-    "high_f": 44,
-    "would_rank": {
-     "value_f": 44,
-     "warm_rank": 35,
-     "cool_rank": 114,
-     "years": 153,
-     "first_year": 1872,
-     "tied_years": [
-      1908,
-      1923,
-      1962,
-      1969,
-      1986
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2023,
-     "record": false,
-     "phrase": "typical for December 26"
-    }
-   },
    {
     "period": "Sunday",
     "date": "2026-12-27",
@@ -269,6 +245,33 @@
      "record": false,
      "phrase": "typical for January 1"
     }
+   },
+   {
+    "period": "Saturday",
+    "date": "2027-01-02",
+    "high_f": 41,
+    "would_rank": {
+     "value_f": 41,
+     "warm_rank": 54,
+     "cool_rank": 94,
+     "years": 155,
+     "first_year": 1873,
+     "tied_years": [
+      1902,
+      1932,
+      1937,
+      1964,
+      1973,
+      2015,
+      2017,
+      2024
+     ],
+     "standing": "warm",
+     "notable": false,
+     "since": 2025,
+     "record": false,
+     "phrase": "typical for January 2"
+    }
    }
   ]
  },
@@ -276,15 +279,6 @@
   "issued_utc": "2026-12-26T21:14:00Z",
   "grid": "BOX/73,101",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-26T17:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 44,
-    "temp_c": 6.67,
-    "precip_chance_pct": 1,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-26T18:00:00-05:00",
@@ -401,19 +395,21 @@
     "temp_c": -0.56,
     "precip_chance_pct": 14,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "name": "Saturday",
+    "start": "2027-01-02T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 41,
+    "temp_c": 5.0,
+    "precip_chance_pct": 18,
+    "short_forecast": "Slight Chance Light Snow"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-26T21:14:00Z",
   "hours": [
-   {
-    "start": "2026-12-26T17:00:00-05:00",
-    "temp_f": 44,
-    "temp_c": 6.67,
-    "precip_chance_pct": 1,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-26T18:00:00-05:00",
     "temp_f": 43,
@@ -740,6 +736,13 @@
     "start": "2026-12-28T16:00:00-05:00",
     "temp_f": 52,
     "temp_c": 11.11,
+    "precip_chance_pct": 100,
+    "short_forecast": "Rain"
+   },
+   {
+    "start": "2026-12-28T17:00:00-05:00",
+    "temp_f": 51,
+    "temp_c": 10.56,
     "precip_chance_pct": 100,
     "short_forecast": "Rain"
    }
