@@ -11,29 +11,23 @@
   "lon": -94.7306,
   "history": "Same site as the official Kansas City record"
  },
- "as_of_utc": "2026-12-26T05:07:57Z",
+ "as_of_utc": "2026-12-26T06:08:01Z",
  "now": {
-  "time_utc": "2026-12-26T03:53:00Z",
-  "temp_c": 5.6,
-  "temp_f": 42.1,
+  "time_utc": "2026-12-26T04:53:00Z",
+  "temp_c": 6.1,
+  "temp_f": 43.0,
   "precision": "tenths of a degree",
-  "dewpoint_c": -3.9,
-  "humidity_pct": 50.44,
+  "dewpoint_c": -3.3,
+  "humidity_pct": 50.96,
   "wind_kmh": 12.96,
   "description": ""
  },
  "today_so_far": {
-  "date_local": "2026-12-25",
-  "readings": 19,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 7.8,
-  "high_f": 46.0,
-  "high_time_utc": "2026-12-25T20:53:00Z",
-  "low_c": -8.3,
-  "low_f": 17.1,
-  "low_time_utc": "2026-12-25T06:53:00Z"
+  "date_local": "2026-12-26",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Kansas City area (ThreadEx; airport)",
@@ -42,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-24",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 29,
    "low_f": 20,
    "high_rank": {
@@ -235,17 +229,17 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-25T23:11:26Z",
+  "issued_utc": "2026-12-26T05:41:40Z",
   "grid": "EAX/38,60",
   "periods": [
    {
-    "name": "Tonight",
-    "start": "2026-12-25T18:00:00-06:00",
+    "name": "Overnight",
+    "start": "2026-12-26T00:00:00-06:00",
     "is_daytime": false,
     "temp_f": 32,
     "temp_c": 0.0,
     "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
+    "short_forecast": "Partly Cloudy"
    },
    {
     "name": "Saturday",
@@ -253,8 +247,8 @@
     "is_daytime": true,
     "temp_f": 46,
     "temp_c": 7.78,
-    "precip_chance_pct": 23,
-    "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+    "precip_chance_pct": 7,
+    "short_forecast": "Mostly Cloudy"
    },
    {
     "name": "Saturday Night",
@@ -262,7 +256,7 @@
     "is_daytime": false,
     "temp_f": 25,
     "temp_c": -3.89,
-    "precip_chance_pct": 29,
+    "precip_chance_pct": 31,
     "short_forecast": "Chance Light Rain then Partly Cloudy"
    },
    {
@@ -369,13 +363,6 @@
  "hourly": {
   "issued_utc": "2026-12-25T23:11:26Z",
   "hours": [
-   {
-    "start": "2026-12-25T23:00:00-06:00",
-    "temp_f": 38,
-    "temp_c": 3.33,
-    "precip_chance_pct": 0,
-    "short_forecast": "Cloudy"
-   },
    {
     "start": "2026-12-26T00:00:00-06:00",
     "temp_f": 37,
@@ -702,6 +689,13 @@
     "start": "2026-12-27T22:00:00-06:00",
     "temp_f": 35,
     "temp_c": 1.67,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2026-12-27T23:00:00-06:00",
+    "temp_f": 34,
+    "temp_c": 1.11,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Cloudy"
    }
