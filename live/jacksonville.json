@@ -11,20 +11,20 @@
   "lon": -81.6937,
   "history": "Same site as the official Jacksonville record"
  },
- "as_of_utc": "2026-12-25T23:08:00Z",
+ "as_of_utc": "2026-12-26T00:07:52Z",
  "now": {
-  "time_utc": "2026-12-25T22:55:00Z",
-  "temp_c": 7,
-  "temp_f": 44.6,
+  "time_utc": "2026-12-25T23:40:00Z",
+  "temp_c": 4,
+  "temp_f": 39.2,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": null,
-  "humidity_pct": null,
+  "dewpoint_c": -3,
+  "humidity_pct": 60.31,
   "wind_kmh": 5.54,
   "description": ""
  },
  "today_so_far": {
   "date_local": "2026-12-25",
-  "readings": 15,
+  "readings": 16,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -86,27 +86,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "Christmas Day",
-    "date": "2026-12-25",
-    "high_f": 51,
-    "would_rank": {
-     "value_f": 51,
-     "warm_rank": 143,
-     "cool_rank": 12,
-     "years": 156,
-     "first_year": 1871,
-     "tied_years": [
-      1905,
-      1920
-     ],
-     "standing": "cool",
-     "notable": true,
-     "since": 2022,
-     "record": false,
-     "phrase": "12th coolest December 25 high (tied) of 156 since 1871, coolest since 2022"
-    }
-   },
    {
     "period": "Saturday",
     "date": "2026-12-26",
@@ -251,6 +230,31 @@
      "record": false,
      "phrase": "typical for December 31"
     }
+   },
+   {
+    "period": "New Year's Day",
+    "date": "2027-01-01",
+    "high_f": 63,
+    "would_rank": {
+     "value_f": 63,
+     "warm_rank": 96,
+     "cool_rank": 55,
+     "years": 156,
+     "first_year": 1872,
+     "tied_years": [
+      1874,
+      1883,
+      1887,
+      1899,
+      1901,
+      1939
+     ],
+     "standing": "cool",
+     "notable": false,
+     "since": 2018,
+     "record": false,
+     "phrase": "typical for January 1"
+    }
    }
   ]
  },
@@ -258,15 +262,6 @@
   "issued_utc": "2026-12-25T22:01:38Z",
   "grid": "JAX/64,72",
   "periods": [
-   {
-    "name": "Christmas Day",
-    "start": "2026-12-25T17:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 51,
-    "temp_c": 10.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-25T18:00:00-05:00",
@@ -383,19 +378,21 @@
     "temp_c": 4.44,
     "precip_chance_pct": 6,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "name": "New Year's Day",
+    "start": "2027-01-01T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 63,
+    "temp_c": 17.22,
+    "precip_chance_pct": 4,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-25T22:01:38Z",
   "hours": [
-   {
-    "start": "2026-12-25T18:00:00-05:00",
-    "temp_f": 42,
-    "temp_c": 5.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
-   },
    {
     "start": "2026-12-25T19:00:00-05:00",
     "temp_f": 39,
@@ -724,6 +721,13 @@
     "temp_c": 17.78,
     "precip_chance_pct": 2,
     "short_forecast": "Sunny"
+   },
+   {
+    "start": "2026-12-27T18:00:00-05:00",
+    "temp_f": 61,
+    "temp_c": 16.11,
+    "precip_chance_pct": 2,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },

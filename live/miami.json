@@ -11,20 +11,20 @@
   "lon": -80.3164,
   "history": "Same station as the official Miami record"
  },
- "as_of_utc": "2026-12-25T23:08:00Z",
+ "as_of_utc": "2026-12-26T00:07:52Z",
  "now": {
-  "time_utc": "2026-12-25T22:50:00Z",
-  "temp_c": 14,
-  "temp_f": 57.2,
+  "time_utc": "2026-12-25T23:55:00Z",
+  "temp_c": 13,
+  "temp_f": 55.4,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 2,
-  "humidity_pct": 44.21,
-  "wind_kmh": 18.5,
+  "humidity_pct": 47.19,
+  "wind_kmh": 20.38,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-25",
-  "readings": 14,
+  "readings": 15,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -38,6 +38,11 @@
    "at_least_f": 61.7,
    "about_f": 62.6,
    "time_utc": "2026-12-25T05:30:00Z"
+  },
+  "dip_between_reports": {
+   "at_most_f": 56.3,
+   "about_f": 55.4,
+   "time_utc": "2026-12-25T23:15:00Z"
   }
  },
  "record": {
@@ -81,26 +86,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "Christmas Day",
-    "date": "2026-12-25",
-    "high_f": 63,
-    "would_rank": {
-     "value_f": 63,
-     "warm_rank": 124,
-     "cool_rank": 8,
-     "years": 132,
-     "first_year": 1895,
-     "tied_years": [
-      1961
-     ],
-     "standing": "cool",
-     "notable": true,
-     "since": 2022,
-     "record": false,
-     "phrase": "8th coolest December 25 high (tied) of 132 since 1895, coolest since 2022"
-    }
-   },
    {
     "period": "Saturday",
     "date": "2026-12-26",
@@ -261,6 +246,31 @@
      "record": false,
      "phrase": "typical for December 31"
     }
+   },
+   {
+    "period": "New Year's Day",
+    "date": "2027-01-01",
+    "high_f": 75,
+    "would_rank": {
+     "value_f": 75,
+     "warm_rank": 90,
+     "cool_rank": 36,
+     "years": 131,
+     "first_year": 1896,
+     "tied_years": [
+      1906,
+      1919,
+      1954,
+      1977,
+      1992,
+      2002
+     ],
+     "standing": "cool",
+     "notable": false,
+     "since": 2026,
+     "record": false,
+     "phrase": "typical for January 1"
+    }
    }
   ]
  },
@@ -268,15 +278,6 @@
   "issued_utc": "2026-12-25T20:46:55Z",
   "grid": "MFL/105,51",
   "periods": [
-   {
-    "name": "Christmas Day",
-    "start": "2026-12-25T16:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 63,
-    "temp_c": 17.22,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-25T18:00:00-05:00",
@@ -393,19 +394,21 @@
     "temp_c": 16.67,
     "precip_chance_pct": 12,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "name": "New Year's Day",
+    "start": "2027-01-01T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 75,
+    "temp_c": 23.89,
+    "precip_chance_pct": 8,
+    "short_forecast": "Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-25T20:46:55Z",
   "hours": [
-   {
-    "start": "2026-12-25T18:00:00-05:00",
-    "temp_f": 58,
-    "temp_c": 14.44,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
-   },
    {
     "start": "2026-12-25T19:00:00-05:00",
     "temp_f": 57,
@@ -732,6 +735,13 @@
     "start": "2026-12-27T17:00:00-05:00",
     "temp_f": 76,
     "temp_c": 24.44,
+    "precip_chance_pct": 28,
+    "short_forecast": "Chance Rain Showers"
+   },
+   {
+    "start": "2026-12-27T18:00:00-05:00",
+    "temp_f": 74,
+    "temp_c": 23.33,
     "precip_chance_pct": 28,
     "short_forecast": "Chance Rain Showers"
    }
