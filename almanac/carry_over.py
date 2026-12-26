@@ -26,7 +26,7 @@ sys.path.insert(0, str(HERE))
 from build import CITIES  # noqa: E402
 
 MIN_SHARE = 0.9
-SUBPAGES = ("records", "every-day", "frost-dates")   # branch pages under each place: <place>/<sub>/index.html
+SUBPAGES = ("records", "every-day", "frost-dates", "rainfall")   # branch pages under each place: <place>/<sub>/index.html
 
 
 FORECAST = re.compile(r'<section class="forecast".*?</section>', re.S)
