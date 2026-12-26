@@ -11,20 +11,20 @@
   "lon": -111.965,
   "history": "Same site as the official Salt Lake City record"
  },
- "as_of_utc": "2026-12-26T01:07:54Z",
+ "as_of_utc": "2026-12-26T02:07:57Z",
  "now": {
-  "time_utc": "2026-12-25T23:55:00Z",
-  "temp_c": 0,
-  "temp_f": 32.0,
+  "time_utc": "2026-12-26T01:30:00Z",
+  "temp_c": -1,
+  "temp_f": 30.2,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": -6,
-  "humidity_pct": 64.01,
-  "wind_kmh": 7.42,
+  "humidity_pct": 68.85,
+  "wind_kmh": 5.54,
   "description": "Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-25",
-  "readings": 14,
+  "readings": 15,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -91,33 +91,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "Christmas Day",
-    "date": "2026-12-25",
-    "high_f": 41,
-    "would_rank": {
-     "value_f": 41,
-     "warm_rank": 47,
-     "cool_rank": 99,
-     "years": 153,
-     "first_year": 1874,
-     "tied_years": [
-      1937,
-      1938,
-      1944,
-      1972,
-      1978,
-      2008,
-      2011,
-      2018
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2025,
-     "record": false,
-     "phrase": "typical for December 25"
-    }
-   },
    {
     "period": "Saturday",
     "date": "2026-12-26",
@@ -258,6 +231,24 @@
      "record": false,
      "phrase": "6th warmest December 31 high (tied) of 153 since 1874, warmest since 2005"
     }
+   },
+   {
+    "period": "New Year's Day",
+    "date": "2027-01-01",
+    "high_f": 49,
+    "would_rank": {
+     "value_f": 49,
+     "warm_rank": 10,
+     "cool_rank": 144,
+     "years": 153,
+     "first_year": 1875,
+     "tied_years": [],
+     "standing": "warm",
+     "notable": true,
+     "since": 1998,
+     "record": false,
+     "phrase": "10th warmest January 1 high of 153 since 1875, warmest since 1998"
+    }
    }
   ]
  },
@@ -265,15 +256,6 @@
   "issued_utc": "2026-12-25T18:31:25Z",
   "grid": "SLC/98,176",
   "periods": [
-   {
-    "name": "Christmas Day",
-    "start": "2026-12-25T16:00:00-07:00",
-    "is_daytime": true,
-    "temp_f": 41,
-    "temp_c": 5.0,
-    "precip_chance_pct": 33,
-    "short_forecast": "Chance Light Snow"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-25T18:00:00-07:00",
@@ -390,19 +372,21 @@
     "temp_c": 2.22,
     "precip_chance_pct": 53,
     "short_forecast": "Chance Light Rain"
+   },
+   {
+    "name": "New Year's Day",
+    "start": "2027-01-01T06:00:00-07:00",
+    "is_daytime": true,
+    "temp_f": 49,
+    "temp_c": 9.44,
+    "precip_chance_pct": 48,
+    "short_forecast": "Chance Light Rain"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-25T18:31:25Z",
   "hours": [
-   {
-    "start": "2026-12-25T18:00:00-07:00",
-    "temp_f": 36,
-    "temp_c": 2.22,
-    "precip_chance_pct": 33,
-    "short_forecast": "Chance Light Snow"
-   },
    {
     "start": "2026-12-25T19:00:00-07:00",
     "temp_f": 35,
@@ -731,6 +715,13 @@
     "temp_c": 2.22,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
+   },
+   {
+    "start": "2026-12-27T18:00:00-07:00",
+    "temp_f": 33,
+    "temp_c": 0.56,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },
