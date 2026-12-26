@@ -11,20 +11,20 @@
   "lon": -122.3136,
   "history": "Same station as the official Seattle record (Sea-Tac)"
  },
- "as_of_utc": "2026-12-26T02:07:57Z",
+ "as_of_utc": "2026-12-26T03:07:57Z",
  "now": {
-  "time_utc": "2026-12-26T01:25:00Z",
+  "time_utc": "2026-12-26T02:05:00Z",
   "temp_c": 7,
   "temp_f": 44.6,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 4,
-  "humidity_pct": 81.22,
-  "wind_kmh": 7.42,
-  "description": "Mostly Cloudy"
+  "dewpoint_c": 5,
+  "humidity_pct": 87.1,
+  "wind_kmh": 0,
+  "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-25",
-  "readings": 19,
+  "readings": 20,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -87,29 +87,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "Christmas Day",
-    "date": "2026-12-25",
-    "high_f": 48,
-    "would_rank": {
-     "value_f": 48,
-     "warm_rank": 23,
-     "cool_rank": 56,
-     "years": 82,
-     "first_year": 1945,
-     "tied_years": [
-      1950,
-      1998,
-      2001,
-      2023
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2023,
-     "record": false,
-     "phrase": "typical for December 25"
-    }
-   },
    {
     "period": "Saturday",
     "date": "2026-12-26",
@@ -257,6 +234,30 @@
      "record": false,
      "phrase": "typical for December 31"
     }
+   },
+   {
+    "period": "New Year's Day",
+    "date": "2027-01-01",
+    "high_f": 45,
+    "would_rank": {
+     "value_f": 45,
+     "warm_rank": 37,
+     "cool_rank": 42,
+     "years": 83,
+     "first_year": 1945,
+     "tied_years": [
+      1951,
+      1984,
+      1999,
+      2005,
+      2014
+     ],
+     "standing": "warm",
+     "notable": false,
+     "since": 2024,
+     "record": false,
+     "phrase": "typical for January 1"
+    }
    }
   ]
  },
@@ -264,15 +265,6 @@
   "issued_utc": "2026-12-25T18:26:52Z",
   "grid": "SEW/124,60",
   "periods": [
-   {
-    "name": "Christmas Day",
-    "start": "2026-12-25T10:00:00-08:00",
-    "is_daytime": true,
-    "temp_f": 48,
-    "temp_c": 8.89,
-    "precip_chance_pct": 7,
-    "short_forecast": "Mostly Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-25T18:00:00-08:00",
@@ -389,19 +381,21 @@
     "temp_c": 4.44,
     "precip_chance_pct": 36,
     "short_forecast": "Chance Light Rain"
+   },
+   {
+    "name": "New Year's Day",
+    "start": "2027-01-01T06:00:00-08:00",
+    "is_daytime": true,
+    "temp_f": 45,
+    "temp_c": 7.22,
+    "precip_chance_pct": 27,
+    "short_forecast": "Chance Light Rain"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-25T18:26:52Z",
   "hours": [
-   {
-    "start": "2026-12-25T18:00:00-08:00",
-    "temp_f": 43,
-    "temp_c": 6.11,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
-   },
    {
     "start": "2026-12-25T19:00:00-08:00",
     "temp_f": 41,
@@ -728,6 +722,13 @@
     "start": "2026-12-27T17:00:00-08:00",
     "temp_f": 46,
     "temp_c": 7.78,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2026-12-27T18:00:00-08:00",
+    "temp_f": 45,
+    "temp_c": 7.22,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Cloudy"
    }
