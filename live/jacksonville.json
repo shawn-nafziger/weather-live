@@ -11,20 +11,20 @@
   "lon": -81.6937,
   "history": "Same site as the official Jacksonville record"
  },
- "as_of_utc": "2026-12-26T11:07:53Z",
+ "as_of_utc": "2026-12-26T12:08:00Z",
  "now": {
-  "time_utc": "2026-12-26T10:50:00Z",
-  "temp_c": -1,
-  "temp_f": 30.2,
+  "time_utc": "2026-12-26T11:35:00Z",
+  "temp_c": 1,
+  "temp_f": 33.8,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -2,
-  "humidity_pct": 92.92,
-  "wind_kmh": 7.42,
+  "dewpoint_c": -3,
+  "humidity_pct": 74.64,
+  "wind_kmh": 9.25,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-26",
-  "readings": 4,
+  "readings": 5,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -41,53 +41,44 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-24",
-   "is_yesterday": false,
-   "high_f": 75,
-   "low_f": 46,
+   "date": "2026-12-25",
+   "is_yesterday": true,
+   "high_f": 49,
+   "low_f": 32,
    "high_rank": {
-    "value_f": 75,
-    "warm_rank": 27,
-    "cool_rank": 123,
+    "value_f": 49,
+    "warm_rank": 148,
+    "cool_rank": 8,
     "years": 156,
     "first_year": 1871,
     "tied_years": [
-     1891,
-     1924,
-     1934,
-     1941,
-     1955,
-     1986,
-     2009
-    ],
-    "standing": "warm",
-    "notable": true,
-    "since": 2025,
-    "record": false,
-    "phrase": "27th warmest December 24 high (tied) of 156 since 1871, warmest since 2025"
-   },
-   "low_rank": {
-    "value_f": 46,
-    "warm_rank": 95,
-    "cool_rank": 58,
-    "years": 156,
-    "first_year": 1871,
-    "tied_years": [
-     1899,
-     1907,
-     1953,
-     1992
+     1896
     ],
     "standing": "cool",
-    "notable": false,
+    "notable": true,
     "since": 2022,
     "record": false,
-    "phrase": "typical for December 24"
+    "phrase": "8th coolest December 25 high (tied) of 156 since 1871, coolest since 2022"
+   },
+   "low_rank": {
+    "value_f": 32,
+    "warm_rank": 140,
+    "cool_rank": 16,
+    "years": 156,
+    "first_year": 1871,
+    "tied_years": [
+     2000
+    ],
+    "standing": "cool",
+    "notable": true,
+    "since": 2022,
+    "record": false,
+    "phrase": "16th coldest December 25 low (tied) of 156 since 1871, coldest since 2022"
    }
   },
   "forecast_highs": [
    {
-    "period": "Saturday",
+    "period": "Today",
     "date": "2026-12-26",
     "high_f": 58,
     "would_rank": {
@@ -263,16 +254,7 @@
   "grid": "JAX/64,72",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-26T04:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 30,
-    "temp_c": -1.11,
-    "precip_chance_pct": 0,
-    "short_forecast": "Widespread Frost"
-   },
-   {
-    "name": "Saturday",
+    "name": "Today",
     "start": "2026-12-26T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 58,
@@ -281,7 +263,7 @@
     "short_forecast": "Widespread Frost then Sunny"
    },
    {
-    "name": "Saturday Night",
+    "name": "Tonight",
     "start": "2026-12-26T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 46,
@@ -387,19 +369,21 @@
     "temp_c": 16.67,
     "precip_chance_pct": 2,
     "short_forecast": "Sunny"
+   },
+   {
+    "name": "Friday Night",
+    "start": "2027-01-01T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 42,
+    "temp_c": 5.56,
+    "precip_chance_pct": 2,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-26T08:21:24Z",
   "hours": [
-   {
-    "start": "2026-12-26T06:00:00-05:00",
-    "temp_f": 31,
-    "temp_c": -0.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Widespread Frost"
-   },
    {
     "start": "2026-12-26T07:00:00-05:00",
     "temp_f": 31,
@@ -728,6 +712,13 @@
     "temp_c": 5.56,
     "precip_chance_pct": 0,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "start": "2026-12-28T06:00:00-05:00",
+    "temp_f": 41,
+    "temp_c": 5.0,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },

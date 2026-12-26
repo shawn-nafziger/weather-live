@@ -11,20 +11,20 @@
   "lon": -86.3186,
   "history": "Same station as the official South Bend record (South Bend airport). Also the nearest official city record to Goshen, about 27 miles; a candidate for Goshen's hourly readings (question D2)"
  },
- "as_of_utc": "2026-12-26T11:07:53Z",
+ "as_of_utc": "2026-12-26T12:08:00Z",
  "now": {
-  "time_utc": "2026-12-26T10:50:00Z",
+  "time_utc": "2026-12-26T11:35:00Z",
   "temp_c": 2,
   "temp_f": 35.6,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": -4,
   "humidity_pct": 64.48,
   "wind_kmh": null,
-  "description": "Clear"
+  "description": "Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-26",
-  "readings": 4,
+  "readings": 5,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -41,44 +41,49 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-24",
-   "is_yesterday": false,
-   "high_f": 32,
-   "low_f": 23,
+   "date": "2026-12-25",
+   "is_yesterday": true,
+   "high_f": 35,
+   "low_f": 20,
    "high_rank": {
-    "value_f": 32,
-    "warm_rank": 81,
-    "cool_rank": 50,
+    "value_f": 35,
+    "warm_rank": 52,
+    "cool_rank": 75,
     "years": 132,
     "first_year": 1893,
     "tied_years": [
-     1925,
-     1975
-    ],
-    "standing": "cool",
-    "notable": false,
-    "since": 2022,
-    "record": false,
-    "phrase": "typical for December 24"
-   },
-   "low_rank": {
-    "value_f": 23,
-    "warm_rank": 61,
-    "cool_rank": 67,
-    "years": 132,
-    "first_year": 1893,
-    "tied_years": [
-     1912,
-     1927,
-     1977,
-     1995,
-     2011
+     1937,
+     1942,
+     1953,
+     1972,
+     1986,
+     2016
     ],
     "standing": "warm",
     "notable": false,
     "since": 2025,
     "record": false,
-    "phrase": "typical for December 24"
+    "phrase": "typical for December 25"
+   },
+   "low_rank": {
+    "value_f": 20,
+    "warm_rank": 63,
+    "cool_rank": 63,
+    "years": 131,
+    "first_year": 1893,
+    "tied_years": [
+     1898,
+     1904,
+     1916,
+     1943,
+     1966,
+     2003
+    ],
+    "standing": "warm",
+    "notable": false,
+    "since": 2025,
+    "record": false,
+    "phrase": "typical for December 25"
    }
   },
   "forecast_highs": [
@@ -376,13 +381,6 @@
  "hourly": {
   "issued_utc": "2026-12-26T10:44:42Z",
   "hours": [
-   {
-    "start": "2026-12-26T06:00:00-05:00",
-    "temp_f": 36,
-    "temp_c": 2.22,
-    "precip_chance_pct": 3,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-26T07:00:00-05:00",
     "temp_f": 36,
@@ -711,6 +709,13 @@
     "temp_c": -3.33,
     "precip_chance_pct": 0,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "start": "2026-12-28T06:00:00-05:00",
+    "temp_f": 25,
+    "temp_c": -3.89,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },

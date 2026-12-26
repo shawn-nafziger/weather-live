@@ -11,20 +11,20 @@
   "lon": -77.3233,
   "history": "Same site as the official Richmond record"
  },
- "as_of_utc": "2026-12-26T11:07:53Z",
+ "as_of_utc": "2026-12-26T12:08:00Z",
  "now": {
-  "time_utc": "2026-12-26T10:50:00Z",
-  "temp_c": -1,
-  "temp_f": 30.2,
+  "time_utc": "2026-12-26T11:35:00Z",
+  "temp_c": -3,
+  "temp_f": 26.6,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -8,
-  "humidity_pct": 59.03,
-  "wind_kmh": 0,
+  "dewpoint_c": -7,
+  "humidity_pct": 73.9,
+  "wind_kmh": 5.54,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-26",
-  "readings": 4,
+  "readings": 5,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -46,42 +46,54 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-24",
-   "is_yesterday": false,
-   "high_f": 68,
-   "low_f": 52,
+   "date": "2026-12-25",
+   "is_yesterday": true,
+   "high_f": 52,
+   "low_f": 32,
    "high_rank": {
-    "value_f": 68,
-    "warm_rank": 6,
-    "cool_rank": 124,
+    "value_f": 52,
+    "warm_rank": 45,
+    "cool_rank": 82,
     "years": 130,
     "first_year": 1897,
     "tied_years": [
-     1974
+     1900,
+     1916,
+     1960,
+     2007
     ],
     "standing": "warm",
-    "notable": true,
-    "since": 2015,
+    "notable": false,
+    "since": 2025,
     "record": false,
-    "phrase": "6th warmest December 24 high (tied) of 130 since 1897, warmest since 2015"
+    "phrase": "typical for December 25"
    },
    "low_rank": {
-    "value_f": 52,
-    "warm_rank": 2,
-    "cool_rank": 129,
+    "value_f": 32,
+    "warm_rank": 48,
+    "cool_rank": 75,
     "years": 130,
     "first_year": 1897,
-    "tied_years": [],
+    "tied_years": [
+     1898,
+     1921,
+     1925,
+     1928,
+     1934,
+     1957,
+     2007,
+     2025
+    ],
     "standing": "warm",
-    "notable": true,
-    "since": 2015,
+    "notable": false,
+    "since": 2025,
     "record": false,
-    "phrase": "2nd warmest December 24 low of 130 since 1897, warmest since 2015"
+    "phrase": "typical for December 25"
    }
   },
   "forecast_highs": [
    {
-    "period": "Saturday",
+    "period": "Today",
     "date": "2026-12-26",
     "high_f": 51,
     "would_rank": {
@@ -253,16 +265,7 @@
   "grid": "AKQ/50,76",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-26T04:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 27,
-    "temp_c": -2.78,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
-   {
-    "name": "Saturday",
+    "name": "Today",
     "start": "2026-12-26T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 51,
@@ -271,7 +274,7 @@
     "short_forecast": "Mostly Sunny"
    },
    {
-    "name": "Saturday Night",
+    "name": "Tonight",
     "start": "2026-12-26T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 30,
@@ -377,19 +380,21 @@
     "temp_c": 10.0,
     "precip_chance_pct": 4,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "name": "Friday Night",
+    "start": "2027-01-01T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 30,
+    "temp_c": -1.11,
+    "precip_chance_pct": 12,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-26T09:08:21Z",
   "hours": [
-   {
-    "start": "2026-12-26T06:00:00-05:00",
-    "temp_f": 29,
-    "temp_c": -1.67,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "start": "2026-12-26T07:00:00-05:00",
     "temp_f": 28,
@@ -714,6 +719,13 @@
    },
    {
     "start": "2026-12-28T05:00:00-05:00",
+    "temp_f": 38,
+    "temp_c": 3.33,
+    "precip_chance_pct": 75,
+    "short_forecast": "Rain Showers"
+   },
+   {
+    "start": "2026-12-28T06:00:00-05:00",
     "temp_f": 38,
     "temp_c": 3.33,
     "precip_chance_pct": 75,
