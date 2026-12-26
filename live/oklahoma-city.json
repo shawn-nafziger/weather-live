@@ -11,20 +11,20 @@
   "lon": -97.6003,
   "history": "Same site as the official Oklahoma City record"
  },
- "as_of_utc": "2026-12-26T00:07:52Z",
+ "as_of_utc": "2026-12-26T01:04:00Z",
  "now": {
-  "time_utc": "2026-12-25T23:40:00Z",
-  "temp_c": 10,
-  "temp_f": 50.0,
-  "precision": "nearest whole \u00b0C",
+  "time_utc": "2026-12-25T23:52:00Z",
+  "temp_c": 8.9,
+  "temp_f": 48.0,
+  "precision": "tenths of a degree",
   "dewpoint_c": null,
   "humidity_pct": null,
-  "wind_kmh": 18.5,
+  "wind_kmh": 14.76,
   "description": ""
  },
  "today_so_far": {
   "date_local": "2026-12-25",
-  "readings": 14,
+  "readings": 15,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -79,30 +79,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "Christmas Day",
-    "date": "2026-12-25",
-    "high_f": 56,
-    "would_rank": {
-     "value_f": 56,
-     "warm_rank": 33,
-     "cool_rank": 100,
-     "years": 137,
-     "first_year": 1890,
-     "tied_years": [
-      1908,
-      1957,
-      1978,
-      1994,
-      2018
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2025,
-     "record": false,
-     "phrase": "typical for December 25"
-    }
-   },
    {
     "period": "Saturday",
     "date": "2026-12-26",
@@ -243,6 +219,32 @@
      "record": false,
      "phrase": "13th warmest December 31 high (tied) of 137 since 1890, warmest since 2025"
     }
+   },
+   {
+    "period": "New Year's Day",
+    "date": "2027-01-01",
+    "high_f": 63,
+    "would_rank": {
+     "value_f": 63,
+     "warm_rank": 12,
+     "cool_rank": 118,
+     "years": 136,
+     "first_year": 1891,
+     "tied_years": [
+      1897,
+      1902,
+      1905,
+      1923,
+      1930,
+      1965,
+      1997
+     ],
+     "standing": "warm",
+     "notable": true,
+     "since": 2026,
+     "record": false,
+     "phrase": "12th warmest January 1 high (tied) of 136 since 1891, warmest since 2026"
+    }
    }
   ]
  },
@@ -250,15 +252,6 @@
   "issued_utc": "2026-12-25T18:26:19Z",
   "grid": "OUN/94,90",
   "periods": [
-   {
-    "name": "Christmas Day",
-    "start": "2026-12-25T13:00:00-06:00",
-    "is_daytime": true,
-    "temp_f": 56,
-    "temp_c": 13.33,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-25T18:00:00-06:00",
@@ -375,19 +368,21 @@
     "temp_c": 6.11,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "name": "New Year's Day",
+    "start": "2027-01-01T06:00:00-06:00",
+    "is_daytime": true,
+    "temp_f": 63,
+    "temp_c": 17.22,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-25T18:26:19Z",
   "hours": [
-   {
-    "start": "2026-12-25T18:00:00-06:00",
-    "temp_f": 51,
-    "temp_c": 10.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
-   },
    {
     "start": "2026-12-25T19:00:00-06:00",
     "temp_f": 50,
@@ -716,6 +711,13 @@
     "temp_c": 11.67,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
+   },
+   {
+    "start": "2026-12-27T18:00:00-06:00",
+    "temp_f": 50,
+    "temp_c": 10.0,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },
