@@ -37,6 +37,7 @@ import everyday  # noqa: E402
 import forecast  # noqa: E402
 import prerender  # noqa: E402
 import frost  # noqa: E402
+import snow  # noqa: E402
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import history_store as store  # noqa: E402
@@ -840,14 +841,15 @@ def index_seo(n, description, asof):
     return head_seo(url, f"Weather Almanac: {n} US Cities and Their Records", description, [page, trail])
 
 
-def write_search_files(built, out_dir, recs=(), eds=(), fds=()):
+def write_search_files(built, out_dir, recs=(), eds=(), fds=(), sds=()):
     """sitemap.xml in the Almanac folder (tallorderdigital.com/weather/almanac/sitemap.xml), listed in the main
     site's robots.txt: the Almanac's front page, each city and each city's records and "Every day" pages."""
     asof = max(d["asof"] for d in built)
     rows = [(ALMANAC, asof), (ALMANAC + HOW_PATH, published("how-it-works"))] + sorted([(f"{ALMANAC}{d['slug']}/", d["asof"]) for d in built]
                                       + [(f"{ALMANAC}{r['slug']}/records/", r["asof"]) for r in recs]
                                       + [(f"{ALMANAC}{e['slug']}/every-day/", e["asof"]) for e in eds]
-                                      + [(f"{ALMANAC}{f['slug']}/frost-dates/", f["asof"]) for f in fds])
+                                      + [(f"{ALMANAC}{f['slug']}/frost-dates/", f["asof"]) for f in fds]
+                                      + [(f"{ALMANAC}{s['slug']}/snowfall/", s["asof"]) for s in sds])
     xml = "\n".join(['<?xml version="1.0" encoding="UTF-8"?>',
                       '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
                       *(f"  <url><loc>{u}</loc><lastmod>{m}</lastmod></url>" for u, m in rows),
@@ -938,7 +940,7 @@ def switch_html(slug):
     return f'<nav class="switch" aria-label="Choose the record">{links}</nav>'
 
 
-def render(data, has_records=False, has_everyday=False, forecast_html="", has_frost=False):
+def render(data, has_records=False, has_everyday=False, forecast_html="", has_frost=False, has_snow=False):
     tpl = (HERE / "template.html").read_text(encoding="utf-8")
     c, y = data["city"], data["yesterday"]
     asof = date.fromisoformat(data["asof"])
@@ -960,7 +962,7 @@ def render(data, has_records=False, has_everyday=False, forecast_html="", has_fr
         "RECORD_NAME": c["record_name"], "RECORD_KIND": c["record_kind"],
         "SLUG": data["slug"], "SWITCH": switch_html(data["slug"]), "MAIN": MAIN_SITE,
         # The city's pages as plain links, and a link from the record book to the records page (Nov 12, 2026)
-        "TABS": (records.tabs_html(data["slug"], "", "", has_everyday, has_frost).replace("{CITYNAME}", html.escape(c["name"]))
+        "TABS": (records.tabs_html(data["slug"], "", "", has_everyday, has_frost, snow=has_snow).replace("{CITYNAME}", html.escape(c["name"]))
                  if has_records else ""),
         "REC_LINK": (f'<p class="more"><a href="records/">Every date\'s record high and low in {html.escape(c["name"])} →</a></p>'
                      if has_records else ""),
@@ -982,13 +984,18 @@ def write_city(slug, out_dir, history=None, today=None, forecasts=None):
     write_records once every place has been tried, so its "nearby" links only point at pages that exist."""
     h = load(slug, history)
     data = build(slug, history, h=h)
-    rd, why, ed, why_ed, fd, why_fd = None, None, None, None, None, None
+    rd, why, ed, why_ed, fd, why_fd, sd, why_sd = None, None, None, None, None, None, None, None
     if records.has_branch_pages(slug, CITIES):
         # The frost-dates page (Dec 1, 2026): same branch-page rule; only where it freezes in half of springs.
         try:
             fd = frost.build_frost(data, h, today=today)
         except frost.FrostError as e:
             why_fd = str(e)
+        # The snowfall page (Dec 3, 2026): only where snow is measured, averages 6 inches and has 25 normal winters.
+        try:
+            sd = snow.build_snow(data, h, today=today)
+        except snow.SnowError as e:
+            why_sd = str(e)
         try:
             rd = records.build_records(data, h, CITIES, today=today)
         except records.RecordsError as e:
@@ -1001,23 +1008,30 @@ def write_city(slug, out_dir, history=None, today=None, forecasts=None):
     if rd is not None:
         rd["has_everyday"] = ed is not None
         rd["has_frost"] = fd is not None
+        rd["has_snow"] = sd is not None
     else:
-        fd = None   # branch pages hang off the records page's tabs
+        fd = sd = None   # branch pages hang off the records page's tabs
     if ed is not None:
         ed["has_frost"] = fd is not None
+        ed["has_snow"] = sd is not None
     if fd is not None:
         fd["has_everyday"] = ed is not None
+        fd["has_snow"] = sd is not None
+    if sd is not None:
+        sd["has_everyday"] = ed is not None
+        sd["has_frost"] = fd is not None
     out = out_dir / "almanac" / slug
     out.mkdir(parents=True, exist_ok=True)
     (out / "data.json").write_text(json.dumps(data, separators=(",", ":")), encoding="utf-8")
     fc_html = forecast.strip_html(forecast.load(forecasts, slug), h, same_date_rank, city_name=data["city"]["name"])
     data["_forecast"] = bool(fc_html)
     (out / "index.html").write_text(render(data, has_records=rd is not None, has_everyday=rd is not None and ed is not None,
-                                           forecast_html=fc_html, has_frost=fd is not None), encoding="utf-8")
+                                           forecast_html=fc_html, has_frost=fd is not None, has_snow=sd is not None), encoding="utf-8")
     data["_records_skip"] = why
     data["_everyday_skip"] = why_ed
     data["_everyday"] = ed
     data["_frost"], data["_frost_skip"] = fd, why_fd
+    data["_snow"], data["_snow_skip"] = sd, why_sd
     return data, rd
 
 
@@ -1095,11 +1109,53 @@ def write_frost(fd, out_dir, with_frost):
     others = sorted((miles_between(here, CITIES[s]), s) for s in with_frost if s != fd["slug"])[:6]
     nearby = "".join(f'<li><a href="../../{s}/frost-dates/">{html.escape(CITIES[s]["name"])}, {CITIES[s]["st"]} frost dates</a> · {d:,.0f} miles</li>'
                      for d, s in others)
-    tabs = records.tabs_html(fd["slug"], "frost-dates/", "../", fd.get("has_everyday", False), True).replace(
+    tabs = records.tabs_html(fd["slug"], "frost-dates/", "../", fd.get("has_everyday", False), True, snow=fd.get("has_snow", False)).replace(
         "{CITYNAME}", html.escape(fd["city"]["name"]))
     page = frost.render_frost(fd, frost_seo(fd), nearby, tabs, MAIN_SITE,
                               (HERE / "frost_template.html").read_text(encoding="utf-8"))
     out = out_dir / "almanac" / fd["slug"] / "frost-dates"
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "index.html").write_text(page, encoding="utf-8")
+
+
+def snow_seo(sd):
+    c, slug = sd["city"], sd["slug"]
+    city_url, url = f"{ALMANAC}{slug}/", f"{ALMANAC}{slug}/snowfall/"
+    place_name = f"{c['name']}, {c['state']}"
+    place = {"@type": "Place", "@id": city_url + "#place", "name": place_name,
+             "address": {"@type": "PostalAddress", "addressLocality": c["name"], "addressRegion": c["st"], "addressCountry": "US"},
+             "geo": {"@type": "GeoCoordinates", "latitude": c["lat"], "longitude": c["lon"]}}
+    first = min(sd["totals"])
+    dataset = {
+        "@type": "Dataset", "@id": url + "#dataset",
+        "name": f"{place_name} snowfall by winter and first snow dates, {first} to {sd['asof'][:4]}",
+        "description": (f"Inches of snow each winter, average snowfall by month (1991-2020) and the date of the first "
+                        f"measurable snow each winter in {place_name}, from {c['record_name']}. Updated daily."),
+        "url": url, "temporalCoverage": f"{first}-07-01/{sd['asof']}",
+        "spatialCoverage": {"@id": city_url + "#place"},
+        "variableMeasured": ["Snowfall per winter", "Average snowfall by month", "Date of the first measurable snow"],
+        "isBasedOn": NOAA, "creator": ORG, "publisher": ORG, "isAccessibleForFree": True, "dateModified": sd["asof"],
+    }
+    page = {"@type": "WebPage", "@id": url + "#webpage", "url": url, "name": sd["title"], "description": sd["description"],
+            "inLanguage": "en-US", "isPartOf": {"@id": MAIN_SITE + "#website"}, "publisher": ORG,
+            "about": {"@id": city_url + "#place"}, "mainEntity": {"@id": url + "#dataset"},
+            "datePublished": published("snowfall"), "dateModified": sd["asof"],
+            "breadcrumb": {"@id": url + "#breadcrumb"}}
+    return head_seo(url, sd["title"], sd["description"],
+                    [page, dataset, place, crumbs(url, [(place_name, city_url), ("Snowfall", url)])])
+
+
+def write_snow(sd, out_dir, with_snow):
+    sd["published_html"] = published_html(published("snowfall"))
+    here = CITIES[sd["slug"]]
+    others = sorted((miles_between(here, CITIES[s]), s) for s in with_snow if s != sd["slug"])[:6]
+    nearby = "".join(f'<li><a href="../../{s}/snowfall/">{html.escape(CITIES[s]["name"])}, {CITIES[s]["st"]} snowfall</a> · {d:,.0f} miles</li>'
+                     for d, s in others)
+    tabs = records.tabs_html(sd["slug"], "snowfall/", "../", sd.get("has_everyday", False), sd.get("has_frost", False), snow=True).replace(
+        "{CITYNAME}", html.escape(sd["city"]["name"]))
+    page = snow.render_snow(sd, snow_seo(sd), nearby, tabs, MAIN_SITE,
+                            (HERE / "snow_template.html").read_text(encoding="utf-8"))
+    out = out_dir / "almanac" / sd["slug"] / "snowfall"
     out.mkdir(parents=True, exist_ok=True)
     (out / "index.html").write_text(page, encoding="utf-8")
 
@@ -1222,7 +1278,7 @@ def main():
     if not a.all and not a.city:
         ap.error("name a city or use --all")
     slugs = [s for s in CITIES if store.exists(HISTORY_DIR, s)] if a.all else [a.city]
-    built, failed, recs, eds, fds = [], [], [], [], []
+    built, failed, recs, eds, fds, sds = [], [], [], [], [], []
     n_fc = 0
     for slug in slugs:
         try:
@@ -1247,6 +1303,12 @@ def main():
             why = data.pop("_frost_skip", None)
             if why:
                 print(f"{CITIES[slug]['name']:<14} no frost-dates page: {why}")
+            sd = data.pop("_snow", None)
+            if sd:
+                sds.append(sd)
+            why = data.pop("_snow_skip", None)
+            if why:
+                print(f"{CITIES[slug]['name']:<14} no snowfall page: {why}")
         except QualityError as e:
             failed.append(slug)
             print(f"{CITIES[slug]['name']:<14} REVIEW the record looks wrong, page not written: {e}")
@@ -1268,12 +1330,15 @@ def main():
     with_frost = {f["slug"] for f in fds}
     for fd in fds:
         write_frost(fd, out_dir, with_frost)
+    with_snow = {s["slug"] for s in sds}
+    for sd in sds:
+        write_snow(sd, out_dir, with_snow)
     if a.all and built:
         write_index(built, out_dir)
         write_how(built, out_dir)
-        write_search_files(built, out_dir, recs, eds, fds)
+        write_search_files(built, out_dir, recs, eds, fds, sds)
     print(f"{len(built)} of {len(slugs)} Almanac pages written to {out_dir}, {len(recs)} records pages, "
-          f"{len(eds)} every-day pages and {len(fds)} frost-dates pages; {n_fc} with a 7-day forecast.")
+          f"{len(eds)} every-day pages, {len(fds)} frost-dates pages and {len(sds)} snowfall pages; {n_fc} with a 7-day forecast.")
     return 1 if not built else 0
 
 
