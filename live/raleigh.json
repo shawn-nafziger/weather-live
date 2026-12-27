@@ -11,16 +11,16 @@
   "lon": -78.7819,
   "history": "Same site as the official Raleigh record"
  },
- "as_of_utc": "2026-12-27T11:07:59Z",
+ "as_of_utc": "2026-12-27T12:07:56Z",
  "now": {
-  "time_utc": "2026-12-27T09:51:00Z",
-  "temp_c": 0,
-  "temp_f": 32.0,
-  "precision": "tenths of a degree",
-  "dewpoint_c": -2.2,
-  "humidity_pct": 85.13,
+  "time_utc": "2026-12-27T11:20:00Z",
+  "temp_c": 1,
+  "temp_f": 33.8,
+  "precision": "nearest whole \u00b0C",
+  "dewpoint_c": -3,
+  "humidity_pct": 74.64,
   "wind_kmh": 0,
-  "description": "Mostly Cloudy"
+  "description": ""
  },
  "today_so_far": {
   "date_local": "2026-12-27",
@@ -46,49 +46,53 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-25",
-   "is_yesterday": false,
-   "high_f": 49,
-   "low_f": 32,
+   "date": "2026-12-26",
+   "is_yesterday": true,
+   "high_f": 53,
+   "low_f": 27,
    "high_rank": {
-    "value_f": 49,
-    "warm_rank": 81,
-    "cool_rank": 57,
-    "years": 140,
+    "value_f": 53,
+    "warm_rank": 52,
+    "cool_rank": 82,
+    "years": 138,
     "first_year": 1887,
     "tied_years": [
-     1912,
-     1954,
-     1975
-    ],
-    "standing": "cool",
-    "notable": false,
-    "since": 2022,
-    "record": false,
-    "phrase": "typical for December 25"
-   },
-   "low_rank": {
-    "value_f": 32,
-    "warm_rank": 66,
-    "cool_rank": 70,
-    "years": 139,
-    "first_year": 1887,
-    "tied_years": [
-     1887,
-     2010,
-     2019,
-     2024
+     1900,
+     1928,
+     1984,
+     2009,
+     2013
     ],
     "standing": "warm",
     "notable": false,
     "since": 2025,
     "record": false,
-    "phrase": "typical for December 25"
+    "phrase": "typical for December 26"
+   },
+   "low_rank": {
+    "value_f": 27,
+    "warm_rank": 89,
+    "cool_rank": 44,
+    "years": 138,
+    "first_year": 1887,
+    "tied_years": [
+     1905,
+     1910,
+     1953,
+     1984,
+     1992,
+     2017
+    ],
+    "standing": "cool",
+    "notable": false,
+    "since": 2022,
+    "record": false,
+    "phrase": "typical for December 26"
    }
   },
   "forecast_highs": [
    {
-    "period": "Sunday",
+    "period": "Today",
     "date": "2026-12-27",
     "high_f": 50,
     "would_rank": {
@@ -268,20 +272,11 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-27T09:27:18Z",
+  "issued_utc": "2026-12-27T11:17:21Z",
   "grid": "RAH/69,62",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-27T05:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 30,
-    "temp_c": -1.11,
-    "precip_chance_pct": 0,
-    "short_forecast": "Cloudy"
-   },
-   {
-    "name": "Sunday",
+    "name": "Today",
     "start": "2026-12-27T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 50,
@@ -290,7 +285,7 @@
     "short_forecast": "Cloudy then Rain"
    },
    {
-    "name": "Sunday Night",
+    "name": "Tonight",
     "start": "2026-12-27T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 34,
@@ -396,19 +391,21 @@
     "temp_c": 11.11,
     "precip_chance_pct": 8,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "name": "Saturday Night",
+    "start": "2027-01-02T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 31,
+    "temp_c": -0.56,
+    "precip_chance_pct": 1,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-27T09:27:18Z",
+  "issued_utc": "2026-12-27T11:17:21Z",
   "hours": [
-   {
-    "start": "2026-12-27T06:00:00-05:00",
-    "temp_f": 32,
-    "temp_c": 0.0,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-27T07:00:00-05:00",
     "temp_f": 32,
@@ -737,6 +734,13 @@
     "temp_c": 0.0,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-29T06:00:00-05:00",
+    "temp_f": 31,
+    "temp_c": -0.56,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },

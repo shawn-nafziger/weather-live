@@ -11,15 +11,15 @@
   "lon": -81.8519,
   "history": "Same site as the official Cleveland record"
  },
- "as_of_utc": "2026-12-27T11:07:59Z",
+ "as_of_utc": "2026-12-27T12:07:56Z",
  "now": {
-  "time_utc": "2026-12-27T10:55:00Z",
+  "time_utc": "2026-12-27T11:20:00Z",
   "temp_c": 1,
   "temp_f": 33.8,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": -4,
   "humidity_pct": 69.27,
-  "wind_kmh": 11.12,
+  "wind_kmh": 12.96,
   "description": ""
  },
  "today_so_far": {
@@ -46,50 +46,49 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-25",
-   "is_yesterday": false,
-   "high_f": 34,
-   "low_f": 26,
+   "date": "2026-12-26",
+   "is_yesterday": true,
+   "high_f": 45,
+   "low_f": 32,
    "high_rank": {
-    "value_f": 34,
-    "warm_rank": 84,
-    "cool_rank": 69,
-    "years": 156,
-    "first_year": 1871,
-    "tied_years": [
-     1898,
-     1916,
-     1944,
-     1952
-    ],
-    "standing": "cool",
-    "notable": false,
-    "since": 2022,
-    "record": false,
-    "phrase": "typical for December 25"
-   },
-   "low_rank": {
-    "value_f": 26,
-    "warm_rank": 62,
-    "cool_rank": 89,
+    "value_f": 45,
+    "warm_rank": 30,
+    "cool_rank": 123,
     "years": 154,
     "first_year": 1871,
     "tied_years": [
-     1885,
-     1909,
-     1929,
-     1974
+     1905,
+     1912
     ],
     "standing": "warm",
-    "notable": false,
+    "notable": true,
     "since": 2025,
     "record": false,
-    "phrase": "typical for December 25"
+    "phrase": "30th warmest December 26 high (tied) of 154 since 1871, warmest since 2025"
+   },
+   "low_rank": {
+    "value_f": 32,
+    "warm_rank": 29,
+    "cool_rank": 121,
+    "years": 154,
+    "first_year": 1872,
+    "tied_years": [
+     1901,
+     1923,
+     1954,
+     1997,
+     2005
+    ],
+    "standing": "warm",
+    "notable": true,
+    "since": 2024,
+    "record": false,
+    "phrase": "29th warmest December 26 low (tied) of 154 since 1872, warmest since 2024"
    }
   },
   "forecast_highs": [
    {
-    "period": "Sunday",
+    "period": "Today",
     "date": "2026-12-27",
     "high_f": 44,
     "would_rank": {
@@ -262,17 +261,8 @@
   "grid": "CLE/78,60",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-27T04:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 31,
-    "temp_c": -0.56,
-    "precip_chance_pct": 2,
-    "short_forecast": "Mostly Cloudy"
-   },
-   {
-    "name": "Sunday",
-    "start": "2026-12-27T06:00:00-05:00",
+    "name": "Today",
+    "start": "2026-12-27T07:00:00-05:00",
     "is_daytime": true,
     "temp_f": 44,
     "temp_c": 6.67,
@@ -280,7 +270,7 @@
     "short_forecast": "Cloudy then Slight Chance Light Rain"
    },
    {
-    "name": "Sunday Night",
+    "name": "Tonight",
     "start": "2026-12-27T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 35,
@@ -386,19 +376,21 @@
     "temp_c": 5.56,
     "precip_chance_pct": 5,
     "short_forecast": "Partly Sunny"
+   },
+   {
+    "name": "Saturday Night",
+    "start": "2027-01-02T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 31,
+    "temp_c": -0.56,
+    "precip_chance_pct": 5,
+    "short_forecast": "Mostly Cloudy"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-27T08:31:10Z",
   "hours": [
-   {
-    "start": "2026-12-27T06:00:00-05:00",
-    "temp_f": 32,
-    "temp_c": 0.0,
-    "precip_chance_pct": 2,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-27T07:00:00-05:00",
     "temp_f": 33,
@@ -725,6 +717,13 @@
     "start": "2026-12-29T05:00:00-05:00",
     "temp_f": 35,
     "temp_c": 1.67,
+    "precip_chance_pct": 1,
+    "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2026-12-29T06:00:00-05:00",
+    "temp_f": 34,
+    "temp_c": 1.11,
     "precip_chance_pct": 1,
     "short_forecast": "Mostly Cloudy"
    }

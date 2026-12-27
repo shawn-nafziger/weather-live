@@ -11,15 +11,15 @@
   "lon": -83.3308,
   "history": "Same site as the official Detroit record"
  },
- "as_of_utc": "2026-12-27T11:07:59Z",
+ "as_of_utc": "2026-12-27T12:07:56Z",
  "now": {
-  "time_utc": "2026-12-27T10:55:00Z",
+  "time_utc": "2026-12-27T11:20:00Z",
   "temp_c": 2,
   "temp_f": 35.6,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": -1,
   "humidity_pct": 80.52,
-  "wind_kmh": 5.54,
+  "wind_kmh": 0,
   "description": "Cloudy"
  },
  "today_so_far": {
@@ -41,52 +41,51 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-25",
-   "is_yesterday": false,
-   "high_f": 32,
-   "low_f": 23,
+   "date": "2026-12-26",
+   "is_yesterday": true,
+   "high_f": 46,
+   "low_f": 31,
    "high_rank": {
-    "value_f": 32,
-    "warm_rank": 82,
-    "cool_rank": 67,
+    "value_f": 46,
+    "warm_rank": 14,
+    "cool_rank": 136,
     "years": 153,
     "first_year": 1874,
     "tied_years": [
-     1894,
-     1913,
-     1916,
-     2002,
-     2003
-    ],
-    "standing": "cool",
-    "notable": false,
-    "since": 2022,
-    "record": false,
-    "phrase": "typical for December 25"
-   },
-   "low_rank": {
-    "value_f": 23,
-    "warm_rank": 74,
-    "cool_rank": 75,
-    "years": 153,
-    "first_year": 1874,
-    "tied_years": [
-     1885,
-     1916,
-     1931,
-     1971,
-     1976
+     1875,
+     1883,
+     1905,
+     1941
     ],
     "standing": "warm",
-    "notable": false,
-    "since": 2025,
+    "notable": true,
+    "since": 2023,
     "record": false,
-    "phrase": "typical for December 25"
+    "phrase": "14th warmest December 26 high (tied) of 153 since 1874, warmest since 2023"
+   },
+   "low_rank": {
+    "value_f": 31,
+    "warm_rank": 25,
+    "cool_rank": 124,
+    "years": 153,
+    "first_year": 1874,
+    "tied_years": [
+     1911,
+     1957,
+     1982,
+     1986,
+     2011
+    ],
+    "standing": "warm",
+    "notable": true,
+    "since": 2024,
+    "record": false,
+    "phrase": "25th warmest December 26 low (tied) of 153 since 1874, warmest since 2024"
    }
   },
   "forecast_highs": [
    {
-    "period": "Sunday",
+    "period": "Today",
     "date": "2026-12-27",
     "high_f": 42,
     "would_rank": {
@@ -253,16 +252,7 @@
   "grid": "DTX/57,28",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-27T04:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 32,
-    "temp_c": 0.0,
-    "precip_chance_pct": 6,
-    "short_forecast": "Cloudy"
-   },
-   {
-    "name": "Sunday",
+    "name": "Today",
     "start": "2026-12-27T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 42,
@@ -271,7 +261,7 @@
     "short_forecast": "Light Rain Likely"
    },
    {
-    "name": "Sunday Night",
+    "name": "Tonight",
     "start": "2026-12-27T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 33,
@@ -377,19 +367,21 @@
     "temp_c": 5.0,
     "precip_chance_pct": 3,
     "short_forecast": "Partly Sunny"
+   },
+   {
+    "name": "Saturday Night",
+    "start": "2027-01-02T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 31,
+    "temp_c": -0.56,
+    "precip_chance_pct": 4,
+    "short_forecast": "Mostly Cloudy"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-27T08:24:05Z",
   "hours": [
-   {
-    "start": "2026-12-27T06:00:00-05:00",
-    "temp_f": 34,
-    "temp_c": 1.11,
-    "precip_chance_pct": 4,
-    "short_forecast": "Cloudy"
-   },
    {
     "start": "2026-12-27T07:00:00-05:00",
     "temp_f": 34,
@@ -714,6 +706,13 @@
    },
    {
     "start": "2026-12-29T05:00:00-05:00",
+    "temp_f": 31,
+    "temp_c": -0.56,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2026-12-29T06:00:00-05:00",
     "temp_f": 31,
     "temp_c": -0.56,
     "precip_chance_pct": 0,

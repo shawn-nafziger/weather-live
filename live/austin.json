@@ -11,15 +11,15 @@
   "lon": -97.7605,
   "history": "Same site as the official Austin record"
  },
- "as_of_utc": "2026-12-27T11:07:59Z",
+ "as_of_utc": "2026-12-27T12:07:56Z",
  "now": {
-  "time_utc": "2026-12-27T09:51:00Z",
-  "temp_c": 10,
-  "temp_f": 50.0,
-  "precision": "tenths of a degree",
-  "dewpoint_c": -1.1,
-  "humidity_pct": 45.99,
-  "wind_kmh": 12.96,
+  "time_utc": "2026-12-27T10:51:00Z",
+  "temp_c": 9.4,
+  "temp_f": 48.9,
+  "precision": "nearest whole \u00b0C",
+  "dewpoint_c": -0.6,
+  "humidity_pct": 49.66,
+  "wind_kmh": 18.36,
   "description": ""
  },
  "today_so_far": {
@@ -33,7 +33,12 @@
   "high_time_utc": "2026-12-27T06:51:00Z",
   "low_c": 10,
   "low_f": 50.0,
-  "low_time_utc": "2026-12-27T09:51:00Z"
+  "low_time_utc": "2026-12-27T09:51:00Z",
+  "dip_between_reports": {
+   "at_most_f": 49.8,
+   "about_f": 48.9,
+   "time_utc": "2026-12-27T10:51:00Z"
+  }
  },
  "record": {
   "series": "Austin area (ThreadEx; Camp Mabry)",
@@ -41,37 +46,40 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-25",
-   "is_yesterday": false,
-   "high_f": 63,
-   "low_f": 27,
+   "date": "2026-12-26",
+   "is_yesterday": true,
+   "high_f": 75,
+   "low_f": 44,
    "high_rank": {
-    "value_f": 63,
-    "warm_rank": 49,
-    "cool_rank": 81,
+    "value_f": 75,
+    "warm_rank": 13,
+    "cool_rank": 115,
     "years": 129,
     "first_year": 1897,
-    "tied_years": [],
+    "tied_years": [
+     1904,
+     1981
+    ],
+    "standing": "warm",
+    "notable": true,
+    "since": 2025,
+    "record": false,
+    "phrase": "13th warmest December 26 high (tied) of 129 since 1897, warmest since 2025"
+   },
+   "low_rank": {
+    "value_f": 44,
+    "warm_rank": 35,
+    "cool_rank": 93,
+    "years": 128,
+    "first_year": 1897,
+    "tied_years": [
+     1920
+    ],
     "standing": "warm",
     "notable": false,
     "since": 2025,
     "record": false,
-    "phrase": "typical for December 25"
-   },
-   "low_rank": {
-    "value_f": 27,
-    "warm_rank": 121,
-    "cool_rank": 8,
-    "years": 129,
-    "first_year": 1897,
-    "tied_years": [
-     1953
-    ],
-    "standing": "cool",
-    "notable": true,
-    "since": 2022,
-    "record": false,
-    "phrase": "8th coldest December 25 low (tied) of 129 since 1897, coldest since 2022"
+    "phrase": "typical for December 26"
    }
   },
   "forecast_highs": [
@@ -240,12 +248,12 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-27T07:44:24Z",
+  "issued_utc": "2026-12-27T10:32:44Z",
   "grid": "EWX/155,93",
   "periods": [
    {
     "name": "Overnight",
-    "start": "2026-12-27T03:00:00-06:00",
+    "start": "2026-12-27T05:00:00-06:00",
     "is_daytime": false,
     "temp_f": 42,
     "temp_c": 5.56,
@@ -372,15 +380,8 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-27T10:32:44Z",
+  "issued_utc": "2026-12-27T11:44:26Z",
   "hours": [
-   {
-    "start": "2026-12-27T05:00:00-06:00",
-    "temp_f": 45,
-    "temp_c": 7.22,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
    {
     "start": "2026-12-27T06:00:00-06:00",
     "temp_f": 44,
@@ -707,6 +708,13 @@
     "start": "2026-12-29T04:00:00-06:00",
     "temp_f": 37,
     "temp_c": 2.78,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-29T05:00:00-06:00",
+    "temp_f": 36,
+    "temp_c": 2.22,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
    }
