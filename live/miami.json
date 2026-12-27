@@ -11,20 +11,20 @@
   "lon": -80.3164,
   "history": "Same station as the official Miami record"
  },
- "as_of_utc": "2026-12-27T07:07:53Z",
+ "as_of_utc": "2026-12-27T08:07:57Z",
  "now": {
-  "time_utc": "2026-12-27T06:30:00Z",
+  "time_utc": "2026-12-27T07:55:00Z",
   "temp_c": 22,
   "temp_f": 71.6,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 16,
   "humidity_pct": 68.77,
-  "wind_kmh": 14.83,
-  "description": "Mostly Clear"
+  "wind_kmh": 12.96,
+  "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-27",
-  "readings": 1,
+  "readings": 2,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -111,23 +111,25 @@
    {
     "period": "Monday",
     "date": "2026-12-28",
-    "high_f": 74,
+    "high_f": 72,
     "would_rank": {
-     "value_f": 74,
-     "warm_rank": 95,
-     "cool_rank": 35,
+     "value_f": 72,
+     "warm_rank": 106,
+     "cool_rank": 22,
      "years": 132,
      "first_year": 1895,
      "tied_years": [
-      1919,
-      1939,
-      1956
+      1927,
+      1930,
+      1970,
+      1975,
+      1976
      ],
      "standing": "cool",
-     "notable": false,
+     "notable": true,
      "since": 2023,
      "record": false,
-     "phrase": "typical for December 28"
+     "phrase": "22nd coolest December 28 high (tied) of 132 since 1895, coolest since 2023"
     }
    },
    {
@@ -155,16 +157,24 @@
    {
     "period": "Wednesday",
     "date": "2026-12-30",
-    "high_f": 74,
+    "high_f": 75,
     "would_rank": {
-     "value_f": 74,
-     "warm_rank": 91,
-     "cool_rank": 39,
+     "value_f": 75,
+     "warm_rank": 81,
+     "cool_rank": 41,
      "years": 131,
      "first_year": 1895,
      "tied_years": [
-      1939,
-      1976
+      1903,
+      1914,
+      1920,
+      1921,
+      1927,
+      1941,
+      1942,
+      1962,
+      1999,
+      2010
      ],
      "standing": "cool",
      "notable": false,
@@ -204,20 +214,21 @@
    {
     "period": "New Year's Day",
     "date": "2027-01-01",
-    "high_f": 75,
+    "high_f": 74,
     "would_rank": {
-     "value_f": 75,
-     "warm_rank": 90,
-     "cool_rank": 36,
+     "value_f": 74,
+     "warm_rank": 96,
+     "cool_rank": 29,
      "years": 131,
      "first_year": 1896,
      "tied_years": [
-      1906,
-      1919,
-      1954,
-      1977,
-      1992,
-      2002
+      1900,
+      1909,
+      1917,
+      1936,
+      1940,
+      1956,
+      1976
      ],
      "standing": "cool",
      "notable": false,
@@ -229,26 +240,19 @@
    {
     "period": "Saturday",
     "date": "2027-01-02",
-    "high_f": 75,
+    "high_f": 74,
     "would_rank": {
-     "value_f": 75,
-     "warm_rank": 84,
-     "cool_rank": 36,
+     "value_f": 74,
+     "warm_rank": 96,
+     "cool_rank": 31,
      "years": 131,
      "first_year": 1896,
      "tied_years": [
-      1897,
-      1909,
-      1910,
-      1917,
-      1936,
-      1940,
-      1953,
-      1961,
-      1971,
-      1976,
-      1978,
-      2002
+      1914,
+      1926,
+      1935,
+      1956,
+      1969
      ],
      "standing": "cool",
      "notable": false,
@@ -260,17 +264,17 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-27T06:02:03Z",
+  "issued_utc": "2026-12-27T06:31:35Z",
   "grid": "MFL/105,51",
   "periods": [
    {
     "name": "Overnight",
-    "start": "2026-12-27T01:00:00-05:00",
+    "start": "2026-12-27T02:00:00-05:00",
     "is_daytime": false,
-    "temp_f": 67,
-    "temp_c": 19.44,
-    "precip_chance_pct": 2,
-    "short_forecast": "Mostly Cloudy"
+    "temp_f": 68,
+    "temp_c": 20.0,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
    },
    {
     "name": "Sunday",
@@ -278,24 +282,24 @@
     "is_daytime": true,
     "temp_f": 79,
     "temp_c": 26.11,
-    "precip_chance_pct": 33,
-    "short_forecast": "Scattered Rain Showers"
+    "precip_chance_pct": 28,
+    "short_forecast": "Mostly Sunny then Chance Rain Showers"
    },
    {
     "name": "Sunday Night",
     "start": "2026-12-27T18:00:00-05:00",
     "is_daytime": false,
-    "temp_f": 63,
-    "temp_c": 17.22,
-    "precip_chance_pct": 6,
-    "short_forecast": "Partly Cloudy"
+    "temp_f": 62,
+    "temp_c": 16.67,
+    "precip_chance_pct": 22,
+    "short_forecast": "Slight Chance Rain Showers then Mostly Clear"
    },
    {
     "name": "Monday",
     "start": "2026-12-28T06:00:00-05:00",
     "is_daytime": true,
-    "temp_f": 74,
-    "temp_c": 23.33,
+    "temp_f": 72,
+    "temp_c": 22.22,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    },
@@ -303,8 +307,8 @@
     "name": "Monday Night",
     "start": "2026-12-28T18:00:00-05:00",
     "is_daytime": false,
-    "temp_f": 58,
-    "temp_c": 14.44,
+    "temp_f": 57,
+    "temp_c": 13.89,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
    },
@@ -314,15 +318,15 @@
     "is_daytime": true,
     "temp_f": 73,
     "temp_c": 22.78,
-    "precip_chance_pct": 1,
-    "short_forecast": "Mostly Sunny"
+    "precip_chance_pct": 2,
+    "short_forecast": "Sunny"
    },
    {
     "name": "Tuesday Night",
     "start": "2026-12-29T18:00:00-05:00",
     "is_daytime": false,
-    "temp_f": 60,
-    "temp_c": 15.56,
+    "temp_f": 61,
+    "temp_c": 16.11,
     "precip_chance_pct": 4,
     "short_forecast": "Partly Cloudy"
    },
@@ -330,19 +334,19 @@
     "name": "Wednesday",
     "start": "2026-12-30T06:00:00-05:00",
     "is_daytime": true,
-    "temp_f": 74,
-    "temp_c": 23.33,
-    "precip_chance_pct": 15,
-    "short_forecast": "Mostly Sunny then Slight Chance Rain Showers"
+    "temp_f": 75,
+    "temp_c": 23.89,
+    "precip_chance_pct": 23,
+    "short_forecast": "Slight Chance Rain Showers"
    },
    {
     "name": "Wednesday Night",
     "start": "2026-12-30T18:00:00-05:00",
     "is_daytime": false,
-    "temp_f": 65,
-    "temp_c": 18.33,
-    "precip_chance_pct": 16,
-    "short_forecast": "Slight Chance Rain Showers"
+    "temp_f": 66,
+    "temp_c": 18.89,
+    "precip_chance_pct": 32,
+    "short_forecast": "Chance Rain Showers"
    },
    {
     "name": "Thursday",
@@ -350,24 +354,24 @@
     "is_daytime": true,
     "temp_f": 77,
     "temp_c": 25.0,
-    "precip_chance_pct": 19,
-    "short_forecast": "Slight Chance Rain Showers"
+    "precip_chance_pct": 32,
+    "short_forecast": "Chance Rain Showers"
    },
    {
     "name": "Thursday Night",
     "start": "2026-12-31T18:00:00-05:00",
     "is_daytime": false,
-    "temp_f": 64,
-    "temp_c": 17.78,
-    "precip_chance_pct": 19,
+    "temp_f": 63,
+    "temp_c": 17.22,
+    "precip_chance_pct": 21,
     "short_forecast": "Slight Chance Rain Showers then Mostly Clear"
    },
    {
     "name": "New Year's Day",
     "start": "2027-01-01T06:00:00-05:00",
     "is_daytime": true,
-    "temp_f": 75,
-    "temp_c": 23.89,
+    "temp_f": 74,
+    "temp_c": 23.33,
     "precip_chance_pct": 5,
     "short_forecast": "Sunny"
    },
@@ -375,18 +379,18 @@
     "name": "Friday Night",
     "start": "2027-01-01T18:00:00-05:00",
     "is_daytime": false,
-    "temp_f": 61,
-    "temp_c": 16.11,
-    "precip_chance_pct": 5,
+    "temp_f": 60,
+    "temp_c": 15.56,
+    "precip_chance_pct": 2,
     "short_forecast": "Mostly Clear"
    },
    {
     "name": "Saturday",
     "start": "2027-01-02T06:00:00-05:00",
     "is_daytime": true,
-    "temp_f": 75,
-    "temp_c": 23.89,
-    "precip_chance_pct": 4,
+    "temp_f": 74,
+    "temp_c": 23.33,
+    "precip_chance_pct": 3,
     "short_forecast": "Sunny"
    }
   ]
@@ -394,13 +398,6 @@
  "hourly": {
   "issued_utc": "2026-12-27T06:31:35Z",
   "hours": [
-   {
-    "start": "2026-12-27T02:00:00-05:00",
-    "temp_f": 70,
-    "temp_c": 21.11,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy"
-   },
    {
     "start": "2026-12-27T03:00:00-05:00",
     "temp_f": 70,
@@ -729,6 +726,13 @@
     "temp_c": 15.0,
     "precip_chance_pct": 0,
     "short_forecast": "Clear"
+   },
+   {
+    "start": "2026-12-29T02:00:00-05:00",
+    "temp_f": 58,
+    "temp_c": 14.44,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },
