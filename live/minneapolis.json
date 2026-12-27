@@ -11,20 +11,20 @@
   "lon": -93.2289,
   "history": "Same site as the official Minneapolis record"
  },
- "as_of_utc": "2026-12-27T00:07:54Z",
+ "as_of_utc": "2026-12-27T01:08:02Z",
  "now": {
-  "time_utc": "2026-12-26T23:50:00Z",
-  "temp_c": 1,
-  "temp_f": 33.8,
-  "precision": "nearest whole \u00b0C",
+  "time_utc": "2026-12-26T23:53:00Z",
+  "temp_c": 0.6,
+  "temp_f": 33.1,
+  "precision": "tenths of a degree",
   "dewpoint_c": -5,
-  "humidity_pct": 64.25,
-  "wind_kmh": 9.25,
-  "description": "Clear"
+  "humidity_pct": 66.13,
+  "wind_kmh": 9.36,
+  "description": "Mostly Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-26",
-  "readings": 15,
+  "readings": 16,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -109,46 +109,21 @@
   },
   "forecast_highs": [
    {
-    "period": "This Afternoon",
-    "date": "2026-12-26",
-    "high_f": 32,
-    "would_rank": {
-     "value_f": 32,
-     "warm_rank": 47,
-     "cool_rank": 103,
-     "years": 155,
-     "first_year": 1872,
-     "tied_years": [
-      1942,
-      1973,
-      1979,
-      1991,
-      2014,
-      2015
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2025,
-     "record": false,
-     "phrase": "typical for December 26"
-    }
-   },
-   {
     "period": "Sunday",
     "date": "2026-12-27",
-    "high_f": 30,
+    "high_f": 34,
     "would_rank": {
-     "value_f": 30,
-     "warm_rank": 52,
-     "cool_rank": 99,
+     "value_f": 34,
+     "warm_rank": 34,
+     "cool_rank": 117,
      "years": 155,
      "first_year": 1872,
      "tied_years": [
-      1939,
-      1942,
-      1947,
-      1991,
-      1998
+      1903,
+      1948,
+      1988,
+      1989,
+      2021
      ],
      "standing": "warm",
      "notable": false,
@@ -287,28 +262,41 @@
      "record": false,
      "phrase": "13th warmest January 1 high (tied) of 155 since 1873, warmest since 2020"
     }
+   },
+   {
+    "period": "Saturday",
+    "date": "2027-01-02",
+    "high_f": 39,
+    "would_rank": {
+     "value_f": 39,
+     "warm_rank": 8,
+     "cool_rank": 145,
+     "years": 155,
+     "first_year": 1873,
+     "tied_years": [
+      1926,
+      1933,
+      1964
+     ],
+     "standing": "warm",
+     "notable": true,
+     "since": 1998,
+     "record": false,
+     "phrase": "8th warmest January 2 high (tied) of 155 since 1873, warmest since 1998"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-26T23:16:34Z",
+  "issued_utc": "2026-12-26T23:46:17Z",
   "grid": "MPX/110,68",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-26T17:00:00-06:00",
-    "is_daytime": true,
-    "temp_f": 32,
-    "temp_c": 0.0,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-26T18:00:00-06:00",
     "is_daytime": false,
-    "temp_f": 13,
-    "temp_c": -10.56,
+    "temp_f": 18,
+    "temp_c": -7.78,
     "precip_chance_pct": 1,
     "short_forecast": "Partly Cloudy"
    },
@@ -316,19 +304,19 @@
     "name": "Sunday",
     "start": "2026-12-27T06:00:00-06:00",
     "is_daytime": true,
-    "temp_f": 30,
-    "temp_c": -1.11,
+    "temp_f": 34,
+    "temp_c": 1.11,
     "precip_chance_pct": 0,
-    "short_forecast": "Patchy Fog then Sunny"
+    "short_forecast": "Sunny"
    },
    {
     "name": "Sunday Night",
     "start": "2026-12-27T18:00:00-06:00",
     "is_daytime": false,
-    "temp_f": 23,
-    "temp_c": -5.0,
-    "precip_chance_pct": 14,
-    "short_forecast": "Mostly Cloudy"
+    "temp_f": 25,
+    "temp_c": -3.89,
+    "precip_chance_pct": 17,
+    "short_forecast": "Mostly Cloudy then Slight Chance Light Snow"
    },
    {
     "name": "Monday",
@@ -336,8 +324,8 @@
     "is_daytime": true,
     "temp_f": 34,
     "temp_c": 1.11,
-    "precip_chance_pct": 27,
-    "short_forecast": "Mostly Cloudy then Chance Light Snow"
+    "precip_chance_pct": 33,
+    "short_forecast": "Chance Light Snow"
    },
    {
     "name": "Monday Night",
@@ -345,8 +333,8 @@
     "is_daytime": false,
     "temp_f": 21,
     "temp_c": -6.11,
-    "precip_chance_pct": 27,
-    "short_forecast": "Chance Light Snow"
+    "precip_chance_pct": 20,
+    "short_forecast": "Slight Chance Light Snow then Mostly Cloudy"
    },
    {
     "name": "Tuesday",
@@ -354,8 +342,8 @@
     "is_daytime": true,
     "temp_f": 31,
     "temp_c": -0.56,
-    "precip_chance_pct": 16,
-    "short_forecast": "Slight Chance Light Snow then Mostly Cloudy"
+    "precip_chance_pct": 6,
+    "short_forecast": "Mostly Cloudy"
    },
    {
     "name": "Tuesday Night",
@@ -419,19 +407,21 @@
     "temp_c": -1.11,
     "precip_chance_pct": 5,
     "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "name": "Saturday",
+    "start": "2027-01-02T06:00:00-06:00",
+    "is_daytime": true,
+    "temp_f": 39,
+    "temp_c": 3.89,
+    "precip_chance_pct": 10,
+    "short_forecast": "Mostly Cloudy"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-26T23:46:17Z",
   "hours": [
-   {
-    "start": "2026-12-26T18:00:00-06:00",
-    "temp_f": 31,
-    "temp_c": -0.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-26T19:00:00-06:00",
     "temp_f": 30,
@@ -758,6 +748,13 @@
     "start": "2026-12-28T17:00:00-06:00",
     "temp_f": 32,
     "temp_c": 0.0,
+    "precip_chance_pct": 20,
+    "short_forecast": "Slight Chance Light Snow"
+   },
+   {
+    "start": "2026-12-28T18:00:00-06:00",
+    "temp_f": 31,
+    "temp_c": -0.56,
     "precip_chance_pct": 20,
     "short_forecast": "Slight Chance Light Snow"
    }

@@ -11,20 +11,20 @@
   "lon": -110.9564,
   "history": "Same site as the official Tucson record"
  },
- "as_of_utc": "2026-12-27T00:07:54Z",
+ "as_of_utc": "2026-12-27T01:08:02Z",
  "now": {
-  "time_utc": "2026-12-26T23:50:00Z",
-  "temp_c": 19,
-  "temp_f": 66.2,
-  "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -9,
-  "humidity_pct": 14.15,
-  "wind_kmh": 5.54,
+  "time_utc": "2026-12-26T23:53:00Z",
+  "temp_c": 19.4,
+  "temp_f": 66.9,
+  "precision": "tenths of a degree",
+  "dewpoint_c": -9.4,
+  "humidity_pct": 13.37,
+  "wind_kmh": 5.4,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-26",
-  "readings": 15,
+  "readings": 16,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -86,32 +86,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-26",
-    "high_f": 69,
-    "would_rank": {
-     "value_f": 69,
-     "warm_rank": 35,
-     "cool_rank": 92,
-     "years": 133,
-     "first_year": 1894,
-     "tied_years": [
-      1896,
-      1901,
-      1953,
-      1956,
-      1963,
-      1978,
-      1996
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2025,
-     "record": false,
-     "phrase": "typical for December 26"
-    }
-   },
    {
     "period": "Sunday",
     "date": "2026-12-27",
@@ -262,6 +236,28 @@
      "record": false,
      "phrase": "22nd warmest January 1 high (tied) of 133 since 1895, warmest since 2025"
     }
+   },
+   {
+    "period": "Saturday",
+    "date": "2027-01-02",
+    "high_f": 55,
+    "would_rank": {
+     "value_f": 55,
+     "warm_rank": 106,
+     "cool_rank": 25,
+     "years": 133,
+     "first_year": 1895,
+     "tied_years": [
+      1949,
+      1985,
+      2023
+     ],
+     "standing": "cool",
+     "notable": true,
+     "since": 2023,
+     "record": false,
+     "phrase": "25th coolest January 2 high (tied) of 133 since 1895, coolest since 2023"
+    }
    }
   ]
  },
@@ -269,15 +265,6 @@
   "issued_utc": "2026-12-26T18:32:40Z",
   "grid": "TWC/91,45",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-26T12:00:00-07:00",
-    "is_daytime": true,
-    "temp_f": 69,
-    "temp_c": 20.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-26T18:00:00-07:00",
@@ -394,19 +381,21 @@
     "temp_c": 5.56,
     "precip_chance_pct": 80,
     "short_forecast": "Rain Showers"
+   },
+   {
+    "name": "Saturday",
+    "start": "2027-01-02T06:00:00-07:00",
+    "is_daytime": true,
+    "temp_f": 55,
+    "temp_c": 12.78,
+    "precip_chance_pct": 80,
+    "short_forecast": "Rain Showers"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-26T18:32:40Z",
   "hours": [
-   {
-    "start": "2026-12-26T17:00:00-07:00",
-    "temp_f": 65,
-    "temp_c": 18.33,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "start": "2026-12-26T18:00:00-07:00",
     "temp_f": 60,
@@ -733,6 +722,13 @@
     "start": "2026-12-28T16:00:00-07:00",
     "temp_f": 69,
     "temp_c": 20.56,
+    "precip_chance_pct": 0,
+    "short_forecast": "Partly Sunny"
+   },
+   {
+    "start": "2026-12-28T17:00:00-07:00",
+    "temp_f": 67,
+    "temp_c": 19.44,
     "precip_chance_pct": 0,
     "short_forecast": "Partly Sunny"
    }
