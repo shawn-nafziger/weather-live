@@ -11,20 +11,20 @@
   "lon": -72.6825,
   "history": "Same site as the official Hartford record"
  },
- "as_of_utc": "2026-12-27T23:07:58Z",
+ "as_of_utc": "2026-12-28T00:01:37Z",
  "now": {
-  "time_utc": "2026-12-27T22:30:00Z",
-  "temp_c": 5,
-  "temp_f": 41.0,
+  "time_utc": "2026-12-27T23:40:00Z",
+  "temp_c": 4,
+  "temp_f": 39.2,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -3,
-  "humidity_pct": 56.24,
+  "dewpoint_c": -2,
+  "humidity_pct": 64.95,
   "wind_kmh": 0,
-  "description": "Mostly Cloudy"
+  "description": "Mostly Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-27",
-  "readings": 15,
+  "readings": 16,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -86,27 +86,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-27",
-    "high_f": 46,
-    "would_rank": {
-     "value_f": 46,
-     "warm_rank": 20,
-     "cool_rank": 101,
-     "years": 122,
-     "first_year": 1905,
-     "tied_years": [
-      1973,
-      2023
-     ],
-     "standing": "warm",
-     "notable": true,
-     "since": 2023,
-     "record": false,
-     "phrase": "20th warmest December 27 high (tied) of 122 since 1905, warmest since 2023"
-    }
-   },
    {
     "period": "Monday",
     "date": "2026-12-28",
@@ -237,6 +216,29 @@
      "record": false,
      "phrase": "typical for January 2"
     }
+   },
+   {
+    "period": "Sunday",
+    "date": "2027-01-03",
+    "high_f": 43,
+    "would_rank": {
+     "value_f": 43,
+     "warm_rank": 24,
+     "cool_rank": 96,
+     "years": 123,
+     "first_year": 1905,
+     "tied_years": [
+      1909,
+      1955,
+      1959,
+      2016
+     ],
+     "standing": "warm",
+     "notable": true,
+     "since": 2020,
+     "record": false,
+     "phrase": "24th warmest January 3 high (tied) of 123 since 1905, warmest since 2020"
+    }
    }
   ]
  },
@@ -245,17 +247,8 @@
   "grid": "BOX/20,72",
   "periods": [
    {
-    "name": "This Afternoon",
-    "start": "2026-12-27T17:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 46,
-    "temp_c": 7.78,
-    "precip_chance_pct": 1,
-    "short_forecast": "Cloudy"
-   },
-   {
     "name": "Tonight",
-    "start": "2026-12-27T18:00:00-05:00",
+    "start": "2026-12-27T19:00:00-05:00",
     "is_daytime": false,
     "temp_f": 34,
     "temp_c": 1.11,
@@ -369,19 +362,21 @@
     "temp_c": -4.44,
     "precip_chance_pct": 9,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "name": "Sunday",
+    "start": "2027-01-03T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 43,
+    "temp_c": 6.11,
+    "precip_chance_pct": 4,
+    "short_forecast": "Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-27T21:14:43Z",
   "hours": [
-   {
-    "start": "2026-12-27T18:00:00-05:00",
-    "temp_f": 41,
-    "temp_c": 5.0,
-    "precip_chance_pct": 1,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-27T19:00:00-05:00",
     "temp_f": 41,
@@ -710,6 +705,13 @@
     "temp_c": 3.89,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "start": "2026-12-29T18:00:00-05:00",
+    "temp_f": 38,
+    "temp_c": 3.33,
+    "precip_chance_pct": 0,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },

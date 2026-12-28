@@ -11,20 +11,20 @@
   "lon": -71.4277,
   "history": "Same site as the official Providence record"
  },
- "as_of_utc": "2026-12-27T23:07:58Z",
+ "as_of_utc": "2026-12-28T00:01:37Z",
  "now": {
-  "time_utc": "2026-12-27T22:30:00Z",
+  "time_utc": "2026-12-27T23:40:00Z",
   "temp_c": 6,
   "temp_f": 42.8,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 2,
-  "humidity_pct": 75.52,
+  "dewpoint_c": 3,
+  "humidity_pct": 81.08,
   "wind_kmh": 0,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-27",
-  "readings": 14,
+  "readings": 15,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -94,29 +94,6 @@
    "phrase": "already the 12th warmest December 27 high (tied) of 123 since 1904, warmest since 2019"
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-27",
-    "high_f": 49,
-    "would_rank": {
-     "value_f": 49,
-     "warm_rank": 16,
-     "cool_rank": 104,
-     "years": 123,
-     "first_year": 1904,
-     "tied_years": [
-      1905,
-      1907,
-      1941,
-      2023
-     ],
-     "standing": "warm",
-     "notable": true,
-     "since": 2023,
-     "record": false,
-     "phrase": "16th warmest December 27 high (tied) of 123 since 1904, warmest since 2023"
-    }
-   },
    {
     "period": "Monday",
     "date": "2026-12-28",
@@ -251,6 +228,27 @@
      "record": false,
      "phrase": "typical for January 2"
     }
+   },
+   {
+    "period": "Sunday",
+    "date": "2027-01-03",
+    "high_f": 43,
+    "would_rank": {
+     "value_f": 43,
+     "warm_rank": 35,
+     "cool_rank": 87,
+     "years": 123,
+     "first_year": 1905,
+     "tied_years": [
+      1955,
+      1959
+     ],
+     "standing": "warm",
+     "notable": false,
+     "since": 2024,
+     "record": false,
+     "phrase": "typical for January 3"
+    }
    }
   ]
  },
@@ -258,15 +256,6 @@
   "issued_utc": "2026-12-27T21:14:43Z",
   "grid": "BOX/64,70",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-27T16:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 49,
-    "temp_c": 9.44,
-    "precip_chance_pct": 1,
-    "short_forecast": "Cloudy"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-27T18:00:00-05:00",
@@ -383,19 +372,21 @@
     "temp_c": -3.33,
     "precip_chance_pct": 17,
     "short_forecast": "Slight Chance Rain And Snow then Partly Cloudy"
+   },
+   {
+    "name": "Sunday",
+    "start": "2027-01-03T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 43,
+    "temp_c": 6.11,
+    "precip_chance_pct": 4,
+    "short_forecast": "Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-27T21:14:43Z",
   "hours": [
-   {
-    "start": "2026-12-27T18:00:00-05:00",
-    "temp_f": 43,
-    "temp_c": 6.11,
-    "precip_chance_pct": 1,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-27T19:00:00-05:00",
     "temp_f": 44,
@@ -724,6 +715,13 @@
     "temp_c": 5.56,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "start": "2026-12-29T18:00:00-05:00",
+    "temp_f": 40,
+    "temp_c": 4.44,
+    "precip_chance_pct": 0,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
