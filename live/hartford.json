@@ -11,20 +11,20 @@
   "lon": -72.6825,
   "history": "Same site as the official Hartford record"
  },
- "as_of_utc": "2026-12-28T09:08:01Z",
+ "as_of_utc": "2026-12-28T10:08:04Z",
  "now": {
-  "time_utc": "2026-12-28T08:35:00Z",
-  "temp_c": 4,
-  "temp_f": 39.2,
+  "time_utc": "2026-12-28T09:35:00Z",
+  "temp_c": 3,
+  "temp_f": 37.4,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -1,
-  "humidity_pct": 69.89,
-  "wind_kmh": 20.38,
-  "description": "Light Rain"
+  "dewpoint_c": 2,
+  "humidity_pct": 93.14,
+  "wind_kmh": 18.5,
+  "description": "Light Rain and Fog/Mist"
  },
  "today_so_far": {
   "date_local": "2026-12-28",
-  "readings": 3,
+  "readings": 4,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -196,19 +196,19 @@
    {
     "period": "Saturday",
     "date": "2027-01-02",
-    "high_f": 40,
+    "high_f": 41,
     "would_rank": {
-     "value_f": 40,
-     "warm_rank": 40,
-     "cool_rank": 79,
+     "value_f": 41,
+     "warm_rank": 35,
+     "cool_rank": 84,
      "years": 123,
      "first_year": 1905,
      "tied_years": [
-      1917,
-      1954,
-      1995,
-      2015,
-      2016
+      1936,
+      1951,
+      1953,
+      1990,
+      2005
      ],
      "standing": "warm",
      "notable": false,
@@ -242,12 +242,12 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-28T05:38:34Z",
+  "issued_utc": "2026-12-28T09:15:09Z",
   "grid": "BOX/20,72",
   "periods": [
    {
     "name": "Overnight",
-    "start": "2026-12-28T04:00:00-05:00",
+    "start": "2026-12-28T05:00:00-05:00",
     "is_daytime": false,
     "temp_f": 35,
     "temp_c": 1.67,
@@ -321,10 +321,10 @@
     "name": "Thursday Night",
     "start": "2026-12-31T18:00:00-05:00",
     "is_daytime": false,
-    "temp_f": 26,
-    "temp_c": -3.33,
+    "temp_f": 25,
+    "temp_c": -3.89,
     "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy"
+    "short_forecast": "Mostly Clear"
    },
    {
     "name": "New Year's Day",
@@ -332,7 +332,7 @@
     "is_daytime": true,
     "temp_f": 44,
     "temp_c": 6.67,
-    "precip_chance_pct": 0,
+    "precip_chance_pct": 1,
     "short_forecast": "Mostly Sunny"
    },
    {
@@ -341,24 +341,24 @@
     "is_daytime": false,
     "temp_f": 25,
     "temp_c": -3.89,
-    "precip_chance_pct": 8,
+    "precip_chance_pct": 10,
     "short_forecast": "Partly Cloudy"
    },
    {
     "name": "Saturday",
     "start": "2027-01-02T06:00:00-05:00",
     "is_daytime": true,
-    "temp_f": 40,
-    "temp_c": 4.44,
-    "precip_chance_pct": 13,
+    "temp_f": 41,
+    "temp_c": 5.0,
+    "precip_chance_pct": 12,
     "short_forecast": "Mostly Sunny"
    },
    {
     "name": "Saturday Night",
     "start": "2027-01-02T18:00:00-05:00",
     "is_daytime": false,
-    "temp_f": 24,
-    "temp_c": -4.44,
+    "temp_f": 23,
+    "temp_c": -5.0,
     "precip_chance_pct": 11,
     "short_forecast": "Partly Cloudy"
    },
@@ -374,15 +374,8 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-28T05:38:34Z",
+  "issued_utc": "2026-12-28T09:15:09Z",
   "hours": [
-   {
-    "start": "2026-12-28T04:00:00-05:00",
-    "temp_f": 38,
-    "temp_c": 3.33,
-    "precip_chance_pct": 44,
-    "short_forecast": "Chance Light Rain"
-   },
    {
     "start": "2026-12-28T05:00:00-05:00",
     "temp_f": 40,
@@ -711,6 +704,13 @@
     "temp_c": 0.56,
     "precip_chance_pct": 14,
     "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2026-12-30T04:00:00-05:00",
+    "temp_f": 32,
+    "temp_c": 0.0,
+    "precip_chance_pct": 16,
+    "short_forecast": "Slight Chance Light Snow"
    }
   ]
  },
