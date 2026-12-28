@@ -11,20 +11,20 @@
   "lon": -117.1831,
   "history": "Same site as the official San Diego record"
  },
- "as_of_utc": "2026-12-28T14:07:58Z",
+ "as_of_utc": "2026-12-28T15:08:07Z",
  "now": {
-  "time_utc": "2026-12-28T13:30:00Z",
-  "temp_c": 10,
-  "temp_f": 50.0,
+  "time_utc": "2026-12-28T14:55:00Z",
+  "temp_c": 12,
+  "temp_f": 53.6,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 3,
-  "humidity_pct": 61.78,
-  "wind_kmh": 9.25,
+  "dewpoint_c": 1,
+  "humidity_pct": 46.9,
+  "wind_kmh": 0,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-28",
-  "readings": 2,
+  "readings": 3,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -35,9 +35,9 @@
   "low_f": 48.0,
   "low_time_utc": "2026-12-28T09:51:00Z",
   "peak_between_reports": {
-   "at_least_f": 50.9,
-   "about_f": 51.8,
-   "time_utc": "2026-12-28T08:00:00Z"
+   "at_least_f": 52.7,
+   "about_f": 53.6,
+   "time_utc": "2026-12-28T14:05:00Z"
   },
   "dip_between_reports": {
    "at_most_f": 47.3,
@@ -99,7 +99,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Monday",
+    "period": "Today",
     "date": "2026-12-28",
     "high_f": 72,
     "would_rank": {
@@ -300,16 +300,7 @@
   "grid": "SGX/56,15",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-28T00:00:00-08:00",
-    "is_daytime": false,
-    "temp_f": 49,
-    "temp_c": 9.44,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
-   },
-   {
-    "name": "Monday",
+    "name": "Today",
     "start": "2026-12-28T06:00:00-08:00",
     "is_daytime": true,
     "temp_f": 72,
@@ -318,7 +309,7 @@
     "short_forecast": "Mostly Sunny then Slight Chance Rain Showers"
    },
    {
-    "name": "Monday Night",
+    "name": "Tonight",
     "start": "2026-12-28T18:00:00-08:00",
     "is_daytime": false,
     "temp_f": 54,
@@ -424,19 +415,21 @@
     "temp_c": 17.78,
     "precip_chance_pct": 5,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "name": "Sunday Night",
+    "start": "2027-01-03T18:00:00-08:00",
+    "is_daytime": false,
+    "temp_f": 45,
+    "temp_c": 7.22,
+    "precip_chance_pct": 15,
+    "short_forecast": "Partly Cloudy then Slight Chance Rain Showers"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-28T08:14:52Z",
   "hours": [
-   {
-    "start": "2026-12-28T06:00:00-08:00",
-    "temp_f": 49,
-    "temp_c": 9.44,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Sunny"
-   },
    {
     "start": "2026-12-28T07:00:00-08:00",
     "temp_f": 50,
@@ -761,6 +754,13 @@
    },
    {
     "start": "2026-12-30T05:00:00-08:00",
+    "temp_f": 53,
+    "temp_c": 11.67,
+    "precip_chance_pct": 35,
+    "short_forecast": "Chance Rain Showers"
+   },
+   {
+    "start": "2026-12-30T06:00:00-08:00",
     "temp_f": 53,
     "temp_c": 11.67,
     "precip_chance_pct": 35,
