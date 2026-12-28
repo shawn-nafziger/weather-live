@@ -11,16 +11,16 @@
   "lon": -82.8769,
   "history": "Same site as the official Columbus record"
  },
- "as_of_utc": "2026-12-28T11:07:58Z",
+ "as_of_utc": "2026-12-28T12:08:02Z",
  "now": {
-  "time_utc": "2026-12-28T10:15:00Z",
-  "temp_c": 3,
-  "temp_f": 37.4,
+  "time_utc": "2026-12-28T11:50:00Z",
+  "temp_c": 2,
+  "temp_f": 35.6,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 1,
-  "humidity_pct": 86.7,
-  "wind_kmh": null,
-  "description": "Cloudy"
+  "humidity_pct": 93.09,
+  "wind_kmh": 24.08,
+  "description": "Fog/Mist"
  },
  "today_so_far": {
   "date_local": "2026-12-28",
@@ -41,49 +41,55 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-26",
-   "is_yesterday": false,
-   "high_f": 50,
+   "date": "2026-12-27",
+   "is_yesterday": true,
+   "high_f": 45,
    "low_f": 31,
    "high_rank": {
-    "value_f": 50,
-    "warm_rank": 22,
-    "cool_rank": 126,
-    "years": 149,
-    "first_year": 1878,
-    "tied_years": [
-     1881,
-     1941
-    ],
-    "standing": "warm",
-    "notable": true,
-    "since": 2025,
-    "record": false,
-    "phrase": "22nd warmest December 26 high (tied) of 149 since 1878, warmest since 2025"
-   },
-   "low_rank": {
-    "value_f": 31,
-    "warm_rank": 38,
+    "value_f": 45,
+    "warm_rank": 40,
     "cool_rank": 107,
     "years": 149,
     "first_year": 1878,
     "tied_years": [
-     1928,
-     1954,
-     1960,
-     1975,
-     2009
+     1915,
+     2013,
+     2025
     ],
     "standing": "warm",
     "notable": false,
     "since": 2025,
     "record": false,
-    "phrase": "typical for December 26"
+    "phrase": "typical for December 27"
+   },
+   "low_rank": {
+    "value_f": 31,
+    "warm_rank": 40,
+    "cool_rank": 100,
+    "years": 149,
+    "first_year": 1878,
+    "tied_years": [
+     1908,
+     1919,
+     1932,
+     1949,
+     1957,
+     1964,
+     1968,
+     1974,
+     1986,
+     2006
+    ],
+    "standing": "warm",
+    "notable": false,
+    "since": 2025,
+    "record": false,
+    "phrase": "typical for December 27"
    }
   },
   "forecast_highs": [
    {
-    "period": "Monday",
+    "period": "Today",
     "date": "2026-12-28",
     "high_f": 45,
     "would_rank": {
@@ -252,16 +258,7 @@
   "grid": "ILN/89,83",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-28T04:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 35,
-    "temp_c": 1.67,
-    "precip_chance_pct": 1,
-    "short_forecast": "Mostly Cloudy"
-   },
-   {
-    "name": "Monday",
+    "name": "Today",
     "start": "2026-12-28T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 45,
@@ -270,7 +267,7 @@
     "short_forecast": "Mostly Cloudy"
    },
    {
-    "name": "Monday Night",
+    "name": "Tonight",
     "start": "2026-12-28T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 30,
@@ -376,19 +373,21 @@
     "temp_c": 7.22,
     "precip_chance_pct": 9,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "name": "Sunday Night",
+    "start": "2027-01-03T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 33,
+    "temp_c": 0.56,
+    "precip_chance_pct": 15,
+    "short_forecast": "Partly Cloudy then Slight Chance Rain And Snow"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-28T09:00:30Z",
   "hours": [
-   {
-    "start": "2026-12-28T06:00:00-05:00",
-    "temp_f": 36,
-    "temp_c": 2.22,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-28T07:00:00-05:00",
     "temp_f": 36,
@@ -717,6 +716,13 @@
     "temp_c": -2.78,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-30T06:00:00-05:00",
+    "temp_f": 27,
+    "temp_c": -2.78,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },

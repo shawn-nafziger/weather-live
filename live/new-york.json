@@ -11,20 +11,20 @@
   "lon": -73.9667,
   "history": "Same site as the official New York record"
  },
- "as_of_utc": "2026-12-28T11:07:58Z",
+ "as_of_utc": "2026-12-28T12:08:02Z",
  "now": {
-  "time_utc": "2026-12-28T10:29:00Z",
+  "time_utc": "2026-12-28T11:36:00Z",
   "temp_c": 6.7,
   "temp_f": 44.1,
   "precision": "tenths of a degree",
   "dewpoint_c": 5.6,
   "humidity_pct": 92.69,
-  "wind_kmh": 22.32,
-  "description": "Cloudy"
+  "wind_kmh": 20.52,
+  "description": "Light Rain and Fog/Mist"
  },
  "today_so_far": {
   "date_local": "2026-12-28",
-  "readings": 10,
+  "readings": 13,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -41,53 +41,56 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-26",
-   "is_yesterday": false,
+   "date": "2026-12-27",
+   "is_yesterday": true,
    "high_f": 47,
-   "low_f": 34,
+   "low_f": 35,
    "high_rank": {
     "value_f": 47,
-    "warm_rank": 32,
+    "warm_rank": 30,
     "cool_rank": 124,
     "years": 158,
     "first_year": 1869,
     "tied_years": [
-     1869,
-     1937,
-     1965
+     1874,
+     1904,
+     1928,
+     1941,
+     1982
     ],
     "standing": "warm",
     "notable": true,
     "since": 2023,
     "record": false,
-    "phrase": "32nd warmest December 26 high (tied) of 158 since 1869, warmest since 2023"
+    "phrase": "30th warmest December 27 high (tied) of 158 since 1869, warmest since 2023"
    },
    "low_rank": {
-    "value_f": 34,
-    "warm_rank": 39,
-    "cool_rank": 112,
+    "value_f": 35,
+    "warm_rank": 35,
+    "cool_rank": 115,
     "years": 158,
     "first_year": 1869,
     "tied_years": [
-     1869,
-     1873,
-     1882,
-     1901,
-     1928,
-     1930,
-     1941,
-     1959
+     1877,
+     1905,
+     1912,
+     1936,
+     1957,
+     1972,
+     1979,
+     1981,
+     1994
     ],
     "standing": "warm",
     "notable": false,
     "since": 2023,
     "record": false,
-    "phrase": "typical for December 26"
+    "phrase": "typical for December 27"
    }
   },
   "forecast_highs": [
    {
-    "period": "Monday",
+    "period": "Today",
     "date": "2026-12-28",
     "high_f": 50,
     "would_rank": {
@@ -268,16 +271,7 @@
   "grid": "OKX/34,45",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-28T02:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 44,
-    "temp_c": 6.67,
-    "precip_chance_pct": 96,
-    "short_forecast": "Light Rain"
-   },
-   {
-    "name": "Monday",
+    "name": "Today",
     "start": "2026-12-28T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 50,
@@ -286,7 +280,7 @@
     "short_forecast": "Rain"
    },
    {
-    "name": "Monday Night",
+    "name": "Tonight",
     "start": "2026-12-28T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 42,
@@ -392,19 +386,21 @@
     "temp_c": 6.67,
     "precip_chance_pct": 10,
     "short_forecast": "Sunny"
+   },
+   {
+    "name": "Sunday Night",
+    "start": "2027-01-03T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 32,
+    "temp_c": 0.0,
+    "precip_chance_pct": 3,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-28T06:55:02Z",
   "hours": [
-   {
-    "start": "2026-12-28T06:00:00-05:00",
-    "temp_f": 46,
-    "temp_c": 7.78,
-    "precip_chance_pct": 96,
-    "short_forecast": "Light Rain"
-   },
    {
     "start": "2026-12-28T07:00:00-05:00",
     "temp_f": 46,
@@ -729,6 +725,13 @@
    },
    {
     "start": "2026-12-30T05:00:00-05:00",
+    "temp_f": 39,
+    "temp_c": 3.89,
+    "precip_chance_pct": 42,
+    "short_forecast": "Chance Light Snow"
+   },
+   {
+    "start": "2026-12-30T06:00:00-05:00",
     "temp_f": 39,
     "temp_c": 3.89,
     "precip_chance_pct": 42,
