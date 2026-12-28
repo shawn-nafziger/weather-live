@@ -11,20 +11,20 @@
   "lon": -86.745,
   "history": "Same site as the official Birmingham record"
  },
- "as_of_utc": "2026-12-28T00:07:56Z",
+ "as_of_utc": "2026-12-28T01:07:59Z",
  "now": {
-  "time_utc": "2026-12-27T23:40:00Z",
-  "temp_c": 8,
-  "temp_f": 46.4,
-  "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 6,
-  "humidity_pct": 87.19,
-  "wind_kmh": 14.83,
+  "time_utc": "2026-12-28T00:37:00Z",
+  "temp_c": 7.8,
+  "temp_f": 46.0,
+  "precision": "tenths of a degree",
+  "dewpoint_c": 5.6,
+  "humidity_pct": 85.98,
+  "wind_kmh": 14.76,
   "description": "Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-27",
-  "readings": 19,
+  "readings": 21,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -87,17 +87,19 @@
    {
     "period": "Monday",
     "date": "2026-12-28",
-    "high_f": 52,
+    "high_f": 50,
     "would_rank": {
-     "value_f": 52,
-     "warm_rank": 83,
-     "cool_rank": 46,
+     "value_f": 50,
+     "warm_rank": 92,
+     "cool_rank": 35,
      "years": 131,
      "first_year": 1895,
      "tied_years": [
-      1897,
-      1951,
-      1978
+      1912,
+      1917,
+      1962,
+      1983,
+      1998
      ],
      "standing": "cool",
      "notable": false,
@@ -248,15 +250,15 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-27T23:21:02Z",
+  "issued_utc": "2026-12-28T00:01:17Z",
   "grid": "BMX/61,87",
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-27T18:00:00-06:00",
+    "start": "2026-12-27T19:00:00-06:00",
     "is_daytime": false,
-    "temp_f": 35,
-    "temp_c": 1.67,
+    "temp_f": 37,
+    "temp_c": 2.78,
     "precip_chance_pct": 0,
     "short_forecast": "Cloudy"
    },
@@ -264,8 +266,8 @@
     "name": "Monday",
     "start": "2026-12-28T06:00:00-06:00",
     "is_daytime": true,
-    "temp_f": 52,
-    "temp_c": 11.11,
+    "temp_f": 50,
+    "temp_c": 10.0,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Cloudy"
    },
@@ -380,61 +382,54 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-27T23:21:02Z",
+  "issued_utc": "2026-12-28T00:01:17Z",
   "hours": [
    {
-    "start": "2026-12-27T18:00:00-06:00",
-    "temp_f": 48,
-    "temp_c": 8.89,
-    "precip_chance_pct": 0,
-    "short_forecast": "Cloudy"
-   },
-   {
     "start": "2026-12-27T19:00:00-06:00",
-    "temp_f": 45,
-    "temp_c": 7.22,
+    "temp_f": 41,
+    "temp_c": 5.0,
     "precip_chance_pct": 0,
     "short_forecast": "Cloudy"
    },
    {
     "start": "2026-12-27T20:00:00-06:00",
-    "temp_f": 44,
-    "temp_c": 6.67,
+    "temp_f": 41,
+    "temp_c": 5.0,
     "precip_chance_pct": 0,
     "short_forecast": "Cloudy"
    },
    {
     "start": "2026-12-27T21:00:00-06:00",
-    "temp_f": 43,
-    "temp_c": 6.11,
-    "precip_chance_pct": 0,
-    "short_forecast": "Cloudy"
-   },
-   {
-    "start": "2026-12-27T22:00:00-06:00",
-    "temp_f": 41,
-    "temp_c": 5.0,
-    "precip_chance_pct": 0,
-    "short_forecast": "Cloudy"
-   },
-   {
-    "start": "2026-12-27T23:00:00-06:00",
-    "temp_f": 41,
-    "temp_c": 5.0,
-    "precip_chance_pct": 0,
-    "short_forecast": "Cloudy"
-   },
-   {
-    "start": "2026-12-28T00:00:00-06:00",
     "temp_f": 40,
     "temp_c": 4.44,
     "precip_chance_pct": 0,
     "short_forecast": "Cloudy"
    },
    {
-    "start": "2026-12-28T01:00:00-06:00",
+    "start": "2026-12-27T22:00:00-06:00",
+    "temp_f": 40,
+    "temp_c": 4.44,
+    "precip_chance_pct": 0,
+    "short_forecast": "Cloudy"
+   },
+   {
+    "start": "2026-12-27T23:00:00-06:00",
     "temp_f": 39,
     "temp_c": 3.89,
+    "precip_chance_pct": 0,
+    "short_forecast": "Cloudy"
+   },
+   {
+    "start": "2026-12-28T00:00:00-06:00",
+    "temp_f": 39,
+    "temp_c": 3.89,
+    "precip_chance_pct": 0,
+    "short_forecast": "Cloudy"
+   },
+   {
+    "start": "2026-12-28T01:00:00-06:00",
+    "temp_f": 38,
+    "temp_c": 3.33,
     "precip_chance_pct": 0,
     "short_forecast": "Cloudy"
    },
@@ -461,22 +456,22 @@
    },
    {
     "start": "2026-12-28T05:00:00-06:00",
-    "temp_f": 36,
-    "temp_c": 2.22,
+    "temp_f": 37,
+    "temp_c": 2.78,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Cloudy"
    },
    {
     "start": "2026-12-28T06:00:00-06:00",
-    "temp_f": 36,
-    "temp_c": 2.22,
+    "temp_f": 37,
+    "temp_c": 2.78,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Cloudy"
    },
    {
     "start": "2026-12-28T07:00:00-06:00",
-    "temp_f": 35,
-    "temp_c": 1.67,
+    "temp_f": 37,
+    "temp_c": 2.78,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Cloudy"
    },
@@ -489,15 +484,15 @@
    },
    {
     "start": "2026-12-28T09:00:00-06:00",
-    "temp_f": 40,
-    "temp_c": 4.44,
+    "temp_f": 41,
+    "temp_c": 5.0,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Cloudy"
    },
    {
     "start": "2026-12-28T10:00:00-06:00",
-    "temp_f": 43,
-    "temp_c": 6.11,
+    "temp_f": 44,
+    "temp_c": 6.67,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Cloudy"
    },
@@ -510,57 +505,57 @@
    },
    {
     "start": "2026-12-28T12:00:00-06:00",
+    "temp_f": 48,
+    "temp_c": 8.89,
+    "precip_chance_pct": 0,
+    "short_forecast": "Partly Sunny"
+   },
+   {
+    "start": "2026-12-28T13:00:00-06:00",
     "temp_f": 49,
     "temp_c": 9.44,
     "precip_chance_pct": 0,
     "short_forecast": "Partly Sunny"
    },
    {
-    "start": "2026-12-28T13:00:00-06:00",
+    "start": "2026-12-28T14:00:00-06:00",
     "temp_f": 50,
     "temp_c": 10.0,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Sunny"
-   },
-   {
-    "start": "2026-12-28T14:00:00-06:00",
-    "temp_f": 51,
-    "temp_c": 10.56,
     "precip_chance_pct": 0,
     "short_forecast": "Partly Sunny"
    },
    {
     "start": "2026-12-28T15:00:00-06:00",
-    "temp_f": 52,
-    "temp_c": 11.11,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Sunny"
-   },
-   {
-    "start": "2026-12-28T16:00:00-06:00",
     "temp_f": 50,
     "temp_c": 10.0,
     "precip_chance_pct": 0,
     "short_forecast": "Partly Sunny"
    },
    {
+    "start": "2026-12-28T16:00:00-06:00",
+    "temp_f": 48,
+    "temp_c": 8.89,
+    "precip_chance_pct": 0,
+    "short_forecast": "Partly Sunny"
+   },
+   {
     "start": "2026-12-28T17:00:00-06:00",
-    "temp_f": 47,
-    "temp_c": 8.33,
+    "temp_f": 46,
+    "temp_c": 7.78,
     "precip_chance_pct": 0,
     "short_forecast": "Partly Sunny"
    },
    {
     "start": "2026-12-28T18:00:00-06:00",
-    "temp_f": 44,
-    "temp_c": 6.67,
+    "temp_f": 42,
+    "temp_c": 5.56,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Cloudy"
    },
    {
     "start": "2026-12-28T19:00:00-06:00",
-    "temp_f": 40,
-    "temp_c": 4.44,
+    "temp_f": 39,
+    "temp_c": 3.89,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Cloudy"
    },
@@ -717,6 +712,13 @@
     "temp_c": 8.89,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
+   },
+   {
+    "start": "2026-12-29T18:00:00-06:00",
+    "temp_f": 45,
+    "temp_c": 7.22,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },
