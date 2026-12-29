@@ -11,26 +11,26 @@
   "lon": -81.6937,
   "history": "Same site as the official Jacksonville record"
  },
- "as_of_utc": "2026-12-29T14:07:57Z",
+ "as_of_utc": "2026-12-29T15:08:00Z",
  "now": {
-  "time_utc": "2026-12-29T12:56:00Z",
-  "temp_c": 2.8,
-  "temp_f": 37.0,
-  "precision": "tenths of a degree",
-  "dewpoint_c": 2.2,
-  "humidity_pct": 95.83,
-  "wind_kmh": 7.56,
-  "description": ""
+  "time_utc": "2026-12-29T14:00:00Z",
+  "temp_c": 6,
+  "temp_f": 42.8,
+  "precision": "nearest whole \u00b0C",
+  "dewpoint_c": 5,
+  "humidity_pct": 93.3,
+  "wind_kmh": 11.12,
+  "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-29",
-  "readings": 8,
+  "readings": 9,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 3.9,
-  "high_f": 39.0,
-  "high_time_utc": "2026-12-29T07:56:00Z",
+  "high_c": 6.1,
+  "high_f": 43.0,
+  "high_time_utc": "2026-12-29T13:56:00Z",
   "low_c": 2.8,
   "low_f": 37.0,
   "low_time_utc": "2026-12-29T11:56:00Z",
@@ -94,21 +94,26 @@
    {
     "period": "Today",
     "date": "2026-12-29",
-    "high_f": 57,
+    "high_f": 60,
     "would_rank": {
-     "value_f": 57,
-     "warm_rank": 127,
-     "cool_rank": 29,
+     "value_f": 60,
+     "warm_rank": 111,
+     "cool_rank": 40,
      "years": 156,
      "first_year": 1871,
      "tied_years": [
-      1919
+      1890,
+      1952,
+      1955,
+      1970,
+      1999,
+      2010
      ],
      "standing": "cool",
-     "notable": true,
+     "notable": false,
      "since": 2023,
      "record": false,
-     "phrase": "29th coolest December 29 high (tied) of 156 since 1871, coolest since 2023"
+     "phrase": "typical for December 29"
     }
    },
    {
@@ -261,17 +266,17 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-29T13:21:21Z",
+  "issued_utc": "2026-12-29T14:41:12Z",
   "grid": "JAX/64,72",
   "periods": [
    {
     "name": "Today",
-    "start": "2026-12-29T08:00:00-05:00",
+    "start": "2026-12-29T10:00:00-05:00",
     "is_daytime": true,
-    "temp_f": 57,
-    "temp_c": 13.89,
+    "temp_f": 60,
+    "temp_c": 15.56,
     "precip_chance_pct": 0,
-    "short_forecast": "Widespread Frost then Sunny"
+    "short_forecast": "Sunny"
    },
    {
     "name": "Tonight",
@@ -280,7 +285,7 @@
     "temp_f": 33,
     "temp_c": 0.56,
     "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy then Areas Of Frost"
+    "short_forecast": "Mostly Clear then Areas Of Frost"
    },
    {
     "name": "Wednesday",
@@ -289,7 +294,7 @@
     "temp_f": 55,
     "temp_c": 12.78,
     "precip_chance_pct": 0,
-    "short_forecast": "Areas Of Frost then Partly Sunny"
+    "short_forecast": "Widespread Frost then Partly Sunny"
    },
    {
     "name": "Wednesday Night",
@@ -395,13 +400,6 @@
  "hourly": {
   "issued_utc": "2026-12-29T13:21:21Z",
   "hours": [
-   {
-    "start": "2026-12-29T09:00:00-05:00",
-    "temp_f": 41,
-    "temp_c": 5.0,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "start": "2026-12-29T10:00:00-05:00",
     "temp_f": 46,
@@ -730,6 +728,13 @@
     "temp_c": 5.0,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "start": "2026-12-31T09:00:00-05:00",
+    "temp_f": 44,
+    "temp_c": 6.67,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },
