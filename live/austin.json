@@ -11,20 +11,20 @@
   "lon": -97.7605,
   "history": "Same site as the official Austin record"
  },
- "as_of_utc": "2026-12-29T00:08:04Z",
+ "as_of_utc": "2026-12-29T00:41:10Z",
  "now": {
-  "time_utc": "2026-12-28T22:51:00Z",
-  "temp_c": 16.7,
-  "temp_f": 62.1,
+  "time_utc": "2026-12-28T23:51:00Z",
+  "temp_c": 14.4,
+  "temp_f": 57.9,
   "precision": "tenths of a degree",
-  "dewpoint_c": -0.6,
-  "humidity_pct": 30.83,
-  "wind_kmh": 5.4,
+  "dewpoint_c": 0,
+  "humidity_pct": 37.31,
+  "wind_kmh": 0,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-28",
-  "readings": 12,
+  "readings": 13,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -83,28 +83,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-28",
-    "high_f": 63,
-    "would_rank": {
-     "value_f": 63,
-     "warm_rank": 58,
-     "cool_rank": 69,
-     "years": 129,
-     "first_year": 1897,
-     "tied_years": [
-      1897,
-      2001,
-      2012
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2025,
-     "record": false,
-     "phrase": "typical for December 28"
-    }
-   },
    {
     "period": "Tuesday",
     "date": "2026-12-29",
@@ -240,22 +218,34 @@
      "record": false,
      "phrase": "22nd warmest January 3 high (tied) of 130 since 1898, warmest since 2026"
     }
+   },
+   {
+    "period": "Monday",
+    "date": "2027-01-04",
+    "high_f": 72,
+    "would_rank": {
+     "value_f": 72,
+     "warm_rank": 23,
+     "cool_rank": 106,
+     "years": 130,
+     "first_year": 1898,
+     "tied_years": [
+      1918,
+      1923
+     ],
+     "standing": "warm",
+     "notable": true,
+     "since": 2023,
+     "record": false,
+     "phrase": "23rd warmest January 4 high (tied) of 130 since 1898, warmest since 2023"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-28T22:32:27Z",
+  "issued_utc": "2026-12-28T23:42:37Z",
   "grid": "EWX/155,93",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-28T17:00:00-06:00",
-    "is_daytime": true,
-    "temp_f": 63,
-    "temp_c": 17.22,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-28T18:00:00-06:00",
@@ -372,6 +362,15 @@
     "temp_c": 10.0,
     "precip_chance_pct": 3,
     "short_forecast": "Clear"
+   },
+   {
+    "name": "Monday",
+    "start": "2027-01-04T06:00:00-06:00",
+    "is_daytime": true,
+    "temp_f": 72,
+    "temp_c": 22.22,
+    "precip_chance_pct": 1,
+    "short_forecast": "Sunny"
    }
   ]
  },
