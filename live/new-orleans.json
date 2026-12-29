@@ -11,20 +11,20 @@
   "lon": -90.2508,
   "history": "Same site as the official New Orleans record"
  },
- "as_of_utc": "2026-12-29T12:08:09Z",
+ "as_of_utc": "2026-12-29T13:08:09Z",
  "now": {
-  "time_utc": "2026-12-29T11:40:00Z",
+  "time_utc": "2026-12-29T12:40:00Z",
   "temp_c": 3,
   "temp_f": 37.4,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 3,
-  "humidity_pct": 100,
-  "wind_kmh": 5.54,
+  "dewpoint_c": 2,
+  "humidity_pct": 93.14,
+  "wind_kmh": 0,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-29",
-  "readings": 5,
+  "readings": 6,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -38,6 +38,11 @@
    "at_least_f": 47.3,
    "about_f": 48.2,
    "time_utc": "2026-12-29T06:00:00Z"
+  },
+  "dip_between_reports": {
+   "at_most_f": 36.5,
+   "about_f": 35.6,
+   "time_utc": "2026-12-29T12:05:00Z"
   }
  },
  "record": {
@@ -83,7 +88,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Tuesday",
+    "period": "Today",
     "date": "2026-12-29",
     "high_f": 59,
     "would_rank": {
@@ -237,16 +242,7 @@
   "grid": "LIX/61,90",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-29T05:00:00-06:00",
-    "is_daytime": false,
-    "temp_f": 40,
-    "temp_c": 4.44,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
-   {
-    "name": "Tuesday",
+    "name": "Today",
     "start": "2026-12-29T06:00:00-06:00",
     "is_daytime": true,
     "temp_f": 59,
@@ -255,7 +251,7 @@
     "short_forecast": "Sunny"
    },
    {
-    "name": "Tuesday Night",
+    "name": "Tonight",
     "start": "2026-12-29T18:00:00-06:00",
     "is_daytime": false,
     "temp_f": 41,
@@ -361,19 +357,21 @@
     "temp_c": 21.11,
     "precip_chance_pct": 53,
     "short_forecast": "Chance Showers And Thunderstorms"
+   },
+   {
+    "name": "Monday Night",
+    "start": "2027-01-04T18:00:00-06:00",
+    "is_daytime": false,
+    "temp_f": 55,
+    "temp_c": 12.78,
+    "precip_chance_pct": 13,
+    "short_forecast": "Mostly Cloudy"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-29T10:45:27Z",
   "hours": [
-   {
-    "start": "2026-12-29T06:00:00-06:00",
-    "temp_f": 40,
-    "temp_c": 4.44,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "start": "2026-12-29T07:00:00-06:00",
     "temp_f": 40,
@@ -702,6 +700,13 @@
     "temp_c": 6.67,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-31T06:00:00-06:00",
+    "temp_f": 45,
+    "temp_c": 7.22,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },

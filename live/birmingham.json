@@ -11,20 +11,20 @@
   "lon": -86.745,
   "history": "Same site as the official Birmingham record"
  },
- "as_of_utc": "2026-12-29T12:08:09Z",
+ "as_of_utc": "2026-12-29T13:08:09Z",
  "now": {
-  "time_utc": "2026-12-29T10:53:00Z",
-  "temp_c": -3.3,
-  "temp_f": 26.1,
-  "precision": "tenths of a degree",
-  "dewpoint_c": -3.9,
-  "humidity_pct": 95.62,
+  "time_utc": "2026-12-29T12:40:00Z",
+  "temp_c": -3,
+  "temp_f": 26.6,
+  "precision": "nearest whole \u00b0C",
+  "dewpoint_c": -4,
+  "humidity_pct": 92.81,
   "wind_kmh": 0,
-  "description": ""
+  "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-29",
-  "readings": 5,
+  "readings": 6,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -85,7 +85,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Tuesday",
+    "period": "Today",
     "date": "2026-12-29",
     "high_f": 53,
     "would_rank": {
@@ -247,17 +247,8 @@
   "grid": "BMX/61,87",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-29T05:00:00-06:00",
-    "is_daytime": false,
-    "temp_f": 28,
-    "temp_c": -2.22,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
-   },
-   {
-    "name": "Tuesday",
-    "start": "2026-12-29T06:00:00-06:00",
+    "name": "Today",
+    "start": "2026-12-29T07:00:00-06:00",
     "is_daytime": true,
     "temp_f": 53,
     "temp_c": 11.67,
@@ -265,7 +256,7 @@
     "short_forecast": "Sunny"
    },
    {
-    "name": "Tuesday Night",
+    "name": "Tonight",
     "start": "2026-12-29T18:00:00-06:00",
     "is_daytime": false,
     "temp_f": 27,
@@ -371,19 +362,21 @@
     "temp_c": 14.44,
     "precip_chance_pct": 80,
     "short_forecast": "Light Rain"
+   },
+   {
+    "name": "Monday Night",
+    "start": "2027-01-04T18:00:00-06:00",
+    "is_daytime": false,
+    "temp_f": 46,
+    "temp_c": 7.78,
+    "precip_chance_pct": 58,
+    "short_forecast": "Light Rain Likely"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-29T11:01:42Z",
   "hours": [
-   {
-    "start": "2026-12-29T06:00:00-06:00",
-    "temp_f": 31,
-    "temp_c": -0.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "start": "2026-12-29T07:00:00-06:00",
     "temp_f": 32,
@@ -712,6 +705,13 @@
     "temp_c": -2.22,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-31T06:00:00-06:00",
+    "temp_f": 27,
+    "temp_c": -2.78,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },
