@@ -11,20 +11,20 @@
   "lon": -84.4269,
   "history": "Same site as the official Atlanta record"
  },
- "as_of_utc": "2026-12-29T11:08:00Z",
+ "as_of_utc": "2026-12-29T12:08:09Z",
  "now": {
-  "time_utc": "2026-12-29T10:45:00Z",
-  "temp_c": 1,
-  "temp_f": 33.8,
-  "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -1,
-  "humidity_pct": 86.5,
-  "wind_kmh": null,
-  "description": "Clear"
+  "time_utc": "2026-12-29T10:52:00Z",
+  "temp_c": 0.6,
+  "temp_f": 33.1,
+  "precision": "tenths of a degree",
+  "dewpoint_c": -1.1,
+  "humidity_pct": 88.38,
+  "wind_kmh": 16.56,
+  "description": ""
  },
  "today_so_far": {
   "date_local": "2026-12-29",
-  "readings": 5,
+  "readings": 6,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -41,52 +41,47 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-27",
-   "is_yesterday": false,
-   "high_f": 44,
-   "low_f": 38,
+   "date": "2026-12-28",
+   "is_yesterday": true,
+   "high_f": 48,
+   "low_f": 35,
    "high_rank": {
-    "value_f": 44,
-    "warm_rank": 121,
-    "cool_rank": 25,
+    "value_f": 48,
+    "warm_rank": 92,
+    "cool_rank": 55,
     "years": 149,
     "first_year": 1878,
     "tied_years": [
-     1903,
-     1950,
-     1980,
-     2017
+     1922,
+     1941,
+     1966
     ],
     "standing": "cool",
-    "notable": true,
+    "notable": false,
     "since": 2017,
     "record": false,
-    "phrase": "25th coolest December 27 high (tied) of 149 since 1878, coolest since 2017"
+    "phrase": "typical for December 28"
    },
    "low_rank": {
-    "value_f": 38,
-    "warm_rank": 46,
-    "cool_rank": 98,
+    "value_f": 35,
+    "warm_rank": 72,
+    "cool_rank": 76,
     "years": 149,
     "first_year": 1878,
     "tied_years": [
-     1888,
-     1915,
-     1939,
-     1952,
-     1993,
-     2014
+     1926,
+     2011
     ],
     "standing": "warm",
     "notable": false,
     "since": 2025,
     "record": false,
-    "phrase": "typical for December 27"
+    "phrase": "typical for December 28"
    }
   },
   "forecast_highs": [
    {
-    "period": "Tuesday",
+    "period": "Today",
     "date": "2026-12-29",
     "high_f": 49,
     "would_rank": {
@@ -254,16 +249,7 @@
   "grid": "FFC/50,82",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-29T01:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 32,
-    "temp_c": 0.0,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy"
-   },
-   {
-    "name": "Tuesday",
+    "name": "Today",
     "start": "2026-12-29T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 49,
@@ -272,7 +258,7 @@
     "short_forecast": "Partly Sunny"
    },
    {
-    "name": "Tuesday Night",
+    "name": "Tonight",
     "start": "2026-12-29T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 32,
@@ -378,19 +364,21 @@
     "temp_c": 10.0,
     "precip_chance_pct": 57,
     "short_forecast": "Rain Showers Likely"
+   },
+   {
+    "name": "Monday Night",
+    "start": "2027-01-04T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 43,
+    "temp_c": 6.11,
+    "precip_chance_pct": 62,
+    "short_forecast": "Rain Showers Likely"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-29T06:26:18Z",
   "hours": [
-   {
-    "start": "2026-12-29T06:00:00-05:00",
-    "temp_f": 33,
-    "temp_c": 0.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Sunny"
-   },
    {
     "start": "2026-12-29T07:00:00-05:00",
     "temp_f": 33,
@@ -719,6 +707,13 @@
     "temp_c": -1.11,
     "precip_chance_pct": 0,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "start": "2026-12-31T06:00:00-05:00",
+    "temp_f": 30,
+    "temp_c": -1.11,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },

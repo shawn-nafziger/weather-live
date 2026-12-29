@@ -11,20 +11,20 @@
   "lon": -80.2145,
   "history": "Same site as the official Pittsburgh record"
  },
- "as_of_utc": "2026-12-29T11:08:00Z",
+ "as_of_utc": "2026-12-29T12:08:09Z",
  "now": {
-  "time_utc": "2026-12-29T10:45:00Z",
-  "temp_c": -1,
-  "temp_f": 30.2,
-  "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -3,
-  "humidity_pct": 86.29,
-  "wind_kmh": 9.25,
-  "description": "Cloudy"
+  "time_utc": "2026-12-29T10:51:00Z",
+  "temp_c": -0.6,
+  "temp_f": 30.9,
+  "precision": "tenths of a degree",
+  "dewpoint_c": -3.3,
+  "humidity_pct": 81.96,
+  "wind_kmh": 11.16,
+  "description": ""
  },
  "today_so_far": {
   "date_local": "2026-12-29",
-  "readings": 7,
+  "readings": 8,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -46,47 +46,55 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-27",
-   "is_yesterday": false,
-   "high_f": 45,
-   "low_f": 29,
+   "date": "2026-12-28",
+   "is_yesterday": true,
+   "high_f": 43,
+   "low_f": 33,
    "high_rank": {
-    "value_f": 45,
-    "warm_rank": 36,
-    "cool_rank": 114,
+    "value_f": 43,
+    "warm_rank": 50,
+    "cool_rank": 95,
     "years": 152,
     "first_year": 1875,
     "tied_years": [
-     1883,
-     1915,
-     1942
-    ],
-    "standing": "warm",
-    "notable": false,
-    "since": 2024,
-    "record": false,
-    "phrase": "typical for December 27"
-   },
-   "low_rank": {
-    "value_f": 29,
-    "warm_rank": 52,
-    "cool_rank": 100,
-    "years": 153,
-    "first_year": 1874,
-    "tied_years": [
-     1875,
-     1930
+     1887,
+     1896,
+     1937,
+     1948,
+     1949,
+     1953,
+     1980,
+     1992
     ],
     "standing": "warm",
     "notable": false,
     "since": 2025,
     "record": false,
-    "phrase": "typical for December 27"
+    "phrase": "typical for December 28"
+   },
+   "low_rank": {
+    "value_f": 33,
+    "warm_rank": 30,
+    "cool_rank": 119,
+    "years": 153,
+    "first_year": 1874,
+    "tied_years": [
+     1882,
+     1929,
+     1932,
+     1973,
+     2005
+    ],
+    "standing": "warm",
+    "notable": true,
+    "since": 2025,
+    "record": false,
+    "phrase": "30th warmest December 28 low (tied) of 153 since 1874, warmest since 2025"
    }
   },
   "forecast_highs": [
    {
-    "period": "Tuesday",
+    "period": "Today",
     "date": "2026-12-29",
     "high_f": 40,
     "would_rank": {
@@ -258,20 +266,11 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-29T08:56:15Z",
+  "issued_utc": "2026-12-29T10:26:52Z",
   "grid": "PBZ/70,67",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-29T04:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 30,
-    "temp_c": -1.11,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
-   {
-    "name": "Tuesday",
+    "name": "Today",
     "start": "2026-12-29T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 40,
@@ -280,7 +279,7 @@
     "short_forecast": "Mostly Cloudy"
    },
    {
-    "name": "Tuesday Night",
+    "name": "Tonight",
     "start": "2026-12-29T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 28,
@@ -386,19 +385,21 @@
     "temp_c": 7.78,
     "precip_chance_pct": 13,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "name": "Monday Night",
+    "start": "2027-01-04T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 34,
+    "temp_c": 1.11,
+    "precip_chance_pct": 35,
+    "short_forecast": "Chance Light Rain"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-29T10:26:52Z",
   "hours": [
-   {
-    "start": "2026-12-29T06:00:00-05:00",
-    "temp_f": 31,
-    "temp_c": -0.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Sunny"
-   },
    {
     "start": "2026-12-29T07:00:00-05:00",
     "temp_f": 31,
@@ -727,6 +728,13 @@
     "temp_c": -3.89,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-31T06:00:00-05:00",
+    "temp_f": 24,
+    "temp_c": -4.44,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },

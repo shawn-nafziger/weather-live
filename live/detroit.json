@@ -11,20 +11,20 @@
   "lon": -83.3308,
   "history": "Same site as the official Detroit record"
  },
- "as_of_utc": "2026-12-29T11:08:00Z",
+ "as_of_utc": "2026-12-29T12:08:09Z",
  "now": {
-  "time_utc": "2026-12-29T10:45:00Z",
-  "temp_c": -1,
-  "temp_f": 30.2,
-  "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -2,
-  "humidity_pct": 92.92,
-  "wind_kmh": 14.83,
-  "description": "Clear"
+  "time_utc": "2026-12-29T10:53:00Z",
+  "temp_c": -0.6,
+  "temp_f": 30.9,
+  "precision": "tenths of a degree",
+  "dewpoint_c": -2.2,
+  "humidity_pct": 88.92,
+  "wind_kmh": 16.56,
+  "description": ""
  },
  "today_so_far": {
   "date_local": "2026-12-29",
-  "readings": 5,
+  "readings": 6,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -46,53 +46,48 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-27",
-   "is_yesterday": false,
-   "high_f": 45,
-   "low_f": 32,
+   "date": "2026-12-28",
+   "is_yesterday": true,
+   "high_f": 46,
+   "low_f": 30,
    "high_rank": {
-    "value_f": 45,
+    "value_f": 46,
     "warm_rank": 17,
-    "cool_rank": 134,
+    "cool_rank": 136,
     "years": 153,
     "first_year": 1874,
     "tied_years": [
-     1883,
-     1923,
-     1982
+     1884
     ],
     "standing": "warm",
     "notable": true,
-    "since": 2024,
+    "since": 2025,
     "record": false,
-    "phrase": "17th warmest December 27 high (tied) of 153 since 1874, warmest since 2024"
+    "phrase": "17th warmest December 28 high (tied) of 153 since 1874, warmest since 2025"
    },
    "low_rank": {
-    "value_f": 32,
-    "warm_rank": 21,
-    "cool_rank": 125,
+    "value_f": 30,
+    "warm_rank": 33,
+    "cool_rank": 116,
     "years": 153,
     "first_year": 1874,
     "tied_years": [
-     1901,
-     1941,
-     1949,
-     1971,
-     1973,
-     1986,
-     2005,
-     2021
+     1930,
+     1937,
+     1959,
+     1972,
+     2016
     ],
     "standing": "warm",
-    "notable": true,
-    "since": 2024,
+    "notable": false,
+    "since": 2025,
     "record": false,
-    "phrase": "21st warmest December 27 low (tied) of 153 since 1874, warmest since 2024"
+    "phrase": "typical for December 28"
    }
   },
   "forecast_highs": [
    {
-    "period": "Tuesday",
+    "period": "Today",
     "date": "2026-12-29",
     "high_f": 42,
     "would_rank": {
@@ -260,16 +255,7 @@
   "grid": "DTX/57,28",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-29T03:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 30,
-    "temp_c": -1.11,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy"
-   },
-   {
-    "name": "Tuesday",
+    "name": "Today",
     "start": "2026-12-29T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 42,
@@ -278,7 +264,7 @@
     "short_forecast": "Mostly Cloudy"
    },
    {
-    "name": "Tuesday Night",
+    "name": "Tonight",
     "start": "2026-12-29T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 27,
@@ -384,19 +370,21 @@
     "temp_c": 6.11,
     "precip_chance_pct": 23,
     "short_forecast": "Partly Sunny then Slight Chance Light Rain"
+   },
+   {
+    "name": "Monday Night",
+    "start": "2027-01-04T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 35,
+    "temp_c": 1.67,
+    "precip_chance_pct": 35,
+    "short_forecast": "Chance Light Rain"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-29T08:24:02Z",
   "hours": [
-   {
-    "start": "2026-12-29T06:00:00-05:00",
-    "temp_f": 31,
-    "temp_c": -0.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-29T07:00:00-05:00",
     "temp_f": 31,
@@ -725,6 +713,13 @@
     "temp_c": -3.89,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2026-12-31T06:00:00-05:00",
+    "temp_f": 25,
+    "temp_c": -3.89,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },
