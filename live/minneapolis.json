@@ -11,29 +11,23 @@
   "lon": -93.2289,
   "history": "Same site as the official Minneapolis record"
  },
- "as_of_utc": "2026-12-29T05:08:00Z",
+ "as_of_utc": "2026-12-29T06:08:04Z",
  "now": {
-  "time_utc": "2026-12-29T04:55:00Z",
+  "time_utc": "2026-12-29T05:35:00Z",
   "temp_c": 1,
   "temp_f": 33.8,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -1,
-  "humidity_pct": 86.5,
-  "wind_kmh": 11.12,
+  "dewpoint_c": 0,
+  "humidity_pct": 93.03,
+  "wind_kmh": 7.42,
   "description": "Cloudy"
  },
  "today_so_far": {
-  "date_local": "2026-12-28",
-  "readings": 28,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 2.2,
-  "high_f": 36.0,
-  "high_time_utc": "2026-12-28T16:53:00Z",
-  "low_c": -1.7,
-  "low_f": 28.9,
-  "low_time_utc": "2026-12-28T06:53:00Z"
+  "date_local": "2026-12-29",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Minneapolis area (ThreadEx; airport)",
@@ -42,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-27",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 40,
    "low_f": 17,
    "high_rank": {
@@ -82,24 +76,6 @@
     "record": false,
     "phrase": "typical for December 27"
    }
-  },
-  "today_high_so_far": {
-   "value_f": 36,
-   "warm_rank": 27,
-   "cool_rank": 125,
-   "years": 155,
-   "first_year": 1872,
-   "tied_years": [
-    1908,
-    1953,
-    2016,
-    2023
-   ],
-   "standing": "warm",
-   "notable": true,
-   "since": 2024,
-   "record": false,
-   "phrase": "already the 27th warmest December 28 high (tied) of 155 since 1872, warmest since 2024"
   },
   "forecast_highs": [
    {
@@ -270,12 +246,12 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-29T03:21:34Z",
+  "issued_utc": "2026-12-29T05:21:04Z",
   "grid": "MPX/110,68",
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-28T22:00:00-06:00",
+    "start": "2026-12-28T23:00:00-06:00",
     "is_daytime": false,
     "temp_f": 27,
     "temp_c": -2.78,
@@ -402,15 +378,8 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-29T03:21:34Z",
+  "issued_utc": "2026-12-29T05:21:04Z",
   "hours": [
-   {
-    "start": "2026-12-28T23:00:00-06:00",
-    "temp_f": 32,
-    "temp_c": 0.0,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-29T00:00:00-06:00",
     "temp_f": 30,
@@ -737,6 +706,13 @@
     "start": "2026-12-30T22:00:00-06:00",
     "temp_f": 28,
     "temp_c": -2.22,
+    "precip_chance_pct": 0,
+    "short_forecast": "Partly Cloudy"
+   },
+   {
+    "start": "2026-12-30T23:00:00-06:00",
+    "temp_f": 27,
+    "temp_c": -2.78,
     "precip_chance_pct": 0,
     "short_forecast": "Partly Cloudy"
    }
