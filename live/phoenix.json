@@ -11,7 +11,7 @@
   "lon": -112.0035,
   "history": "Same station as the official Phoenix record (Sky Harbor since 1933)"
  },
- "as_of_utc": "2026-12-30T13:07:51Z",
+ "as_of_utc": "2026-12-30T14:07:53Z",
  "now": {
   "time_utc": "2026-12-30T12:55:00Z",
   "temp_c": 9,
@@ -24,7 +24,7 @@
  },
  "today_so_far": {
   "date_local": "2026-12-30",
-  "readings": 5,
+  "readings": 6,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -89,7 +89,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Wednesday",
+    "period": "Today",
     "date": "2026-12-30",
     "high_f": 70,
     "would_rank": {
@@ -269,16 +269,7 @@
   "grid": "PSR/161,57",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-30T05:00:00-07:00",
-    "is_daytime": false,
-    "temp_f": 46,
-    "temp_c": 7.78,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
-   {
-    "name": "Wednesday",
+    "name": "Today",
     "start": "2026-12-30T06:00:00-07:00",
     "is_daytime": true,
     "temp_f": 70,
@@ -287,7 +278,7 @@
     "short_forecast": "Mostly Sunny"
    },
    {
-    "name": "Wednesday Night",
+    "name": "Tonight",
     "start": "2026-12-30T18:00:00-07:00",
     "is_daytime": false,
     "temp_f": 48,
@@ -393,19 +384,21 @@
     "temp_c": 18.33,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "name": "Tuesday Night",
+    "start": "2027-01-05T18:00:00-07:00",
+    "is_daytime": false,
+    "temp_f": 42,
+    "temp_c": 5.56,
+    "precip_chance_pct": 0,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-30T11:06:24Z",
   "hours": [
-   {
-    "start": "2026-12-30T06:00:00-07:00",
-    "temp_f": 47,
-    "temp_c": 8.33,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Sunny"
-   },
    {
     "start": "2026-12-30T07:00:00-07:00",
     "temp_f": 46,
@@ -734,6 +727,13 @@
     "temp_c": 9.44,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2027-01-01T06:00:00-07:00",
+    "temp_f": 48,
+    "temp_c": 8.89,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },
