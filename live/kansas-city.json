@@ -11,9 +11,9 @@
   "lon": -94.7306,
   "history": "Same site as the official Kansas City record"
  },
- "as_of_utc": "2026-12-30T00:07:54Z",
+ "as_of_utc": "2026-12-30T01:08:06Z",
  "now": {
-  "time_utc": "2026-12-29T23:27:00Z",
+  "time_utc": "2026-12-29T23:53:00Z",
   "temp_c": 1.1,
   "temp_f": 34.0,
   "precision": "tenths of a degree",
@@ -24,7 +24,7 @@
  },
  "today_so_far": {
   "date_local": "2026-12-29",
-  "readings": 27,
+  "readings": 28,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -86,31 +86,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-29",
-    "high_f": 41,
-    "would_rank": {
-     "value_f": 41,
-     "warm_rank": 62,
-     "cool_rank": 71,
-     "years": 138,
-     "first_year": 1888,
-     "tied_years": [
-      1918,
-      1930,
-      1960,
-      1995,
-      1998,
-      2014
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2024,
-     "record": false,
-     "phrase": "typical for December 29"
-    }
-   },
    {
     "period": "Wednesday",
     "date": "2026-12-30",
@@ -232,22 +207,35 @@
      "record": false,
      "phrase": "15th warmest January 4 high (tied) of 138 since 1889, warmest since 2007"
     }
+   },
+   {
+    "period": "Tuesday",
+    "date": "2027-01-05",
+    "high_f": 53,
+    "would_rank": {
+     "value_f": 53,
+     "warm_rank": 15,
+     "cool_rank": 122,
+     "years": 139,
+     "first_year": 1889,
+     "tied_years": [
+      1939,
+      1946,
+      2020
+     ],
+     "standing": "warm",
+     "notable": true,
+     "since": 2026,
+     "record": false,
+     "phrase": "15th warmest January 5 high (tied) of 139 since 1889, warmest since 2026"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-29T19:11:21Z",
+  "issued_utc": "2026-12-29T23:11:31Z",
   "grid": "EAX/38,60",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-29T15:00:00-06:00",
-    "is_daytime": true,
-    "temp_f": 41,
-    "temp_c": 5.0,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-29T18:00:00-06:00",
@@ -255,7 +243,7 @@
     "temp_f": 31,
     "temp_c": -0.56,
     "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy then Areas Of Fog"
+    "short_forecast": "Widespread Fog"
    },
    {
     "name": "Wednesday",
@@ -364,19 +352,21 @@
     "temp_c": 5.0,
     "precip_chance_pct": 20,
     "short_forecast": "Slight Chance Light Rain then Mostly Cloudy"
+   },
+   {
+    "name": "Tuesday",
+    "start": "2027-01-05T06:00:00-06:00",
+    "is_daytime": true,
+    "temp_f": 53,
+    "temp_c": 11.67,
+    "precip_chance_pct": 14,
+    "short_forecast": "Mostly Cloudy"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-29T23:11:31Z",
   "hours": [
-   {
-    "start": "2026-12-29T18:00:00-06:00",
-    "temp_f": 37,
-    "temp_c": 2.78,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy"
-   },
    {
     "start": "2026-12-29T19:00:00-06:00",
     "temp_f": 35,
@@ -705,6 +695,13 @@
     "temp_c": 10.56,
     "precip_chance_pct": 0,
     "short_forecast": "Partly Sunny"
+   },
+   {
+    "start": "2026-12-31T18:00:00-06:00",
+    "temp_f": 49,
+    "temp_c": 9.44,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Cloudy"
    }
   ]
  },
