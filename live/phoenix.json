@@ -11,20 +11,20 @@
   "lon": -112.0035,
   "history": "Same station as the official Phoenix record (Sky Harbor since 1933)"
  },
- "as_of_utc": "2026-12-30T05:07:55Z",
+ "as_of_utc": "2026-12-30T06:07:55Z",
  "now": {
-  "time_utc": "2026-12-30T04:50:00Z",
+  "time_utc": "2026-12-30T05:05:00Z",
   "temp_c": 13,
   "temp_f": 55.4,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -2,
-  "humidity_pct": 35.31,
-  "wind_kmh": 7.42,
-  "description": ""
+  "dewpoint_c": -1,
+  "humidity_pct": 38.0,
+  "wind_kmh": 11.12,
+  "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-29",
-  "readings": 18,
+  "readings": 19,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -275,16 +275,16 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-29T23:02:42Z",
+  "issued_utc": "2026-12-30T05:22:49Z",
   "grid": "PSR/161,57",
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-29T18:00:00-07:00",
+    "start": "2026-12-29T22:00:00-07:00",
     "is_daytime": false,
     "temp_f": 46,
     "temp_c": 7.78,
-    "precip_chance_pct": 1,
+    "precip_chance_pct": 0,
     "short_forecast": "Mostly Cloudy"
    },
    {
@@ -302,7 +302,7 @@
     "is_daytime": false,
     "temp_f": 49,
     "temp_c": 9.44,
-    "precip_chance_pct": 0,
+    "precip_chance_pct": 1,
     "short_forecast": "Mostly Cloudy"
    },
    {
@@ -312,7 +312,7 @@
     "temp_f": 70,
     "temp_c": 21.11,
     "precip_chance_pct": 0,
-    "short_forecast": "Mostly Sunny"
+    "short_forecast": "Partly Sunny"
    },
    {
     "name": "Thursday Night",
@@ -320,8 +320,8 @@
     "is_daytime": false,
     "temp_f": 48,
     "temp_c": 8.89,
-    "precip_chance_pct": 1,
-    "short_forecast": "Mostly Clear"
+    "precip_chance_pct": 0,
+    "short_forecast": "Partly Cloudy"
    },
    {
     "name": "New Year's Day",
@@ -329,7 +329,7 @@
     "is_daytime": true,
     "temp_f": 76,
     "temp_c": 24.44,
-    "precip_chance_pct": 60,
+    "precip_chance_pct": 56,
     "short_forecast": "Mostly Sunny then Rain Showers Likely"
    },
    {
@@ -347,7 +347,7 @@
     "is_daytime": true,
     "temp_f": 64,
     "temp_c": 17.78,
-    "precip_chance_pct": 78,
+    "precip_chance_pct": 82,
     "short_forecast": "Showers And Thunderstorms"
    },
    {
@@ -356,8 +356,8 @@
     "is_daytime": false,
     "temp_f": 44,
     "temp_c": 6.67,
-    "precip_chance_pct": 23,
-    "short_forecast": "Slight Chance Rain Showers then Patchy Fog"
+    "precip_chance_pct": 13,
+    "short_forecast": "Partly Cloudy then Patchy Fog"
    },
    {
     "name": "Sunday",
@@ -366,7 +366,7 @@
     "temp_f": 64,
     "temp_c": 17.78,
     "precip_chance_pct": 2,
-    "short_forecast": "Patchy Fog then Mostly Sunny"
+    "short_forecast": "Patchy Fog then Sunny"
    },
    {
     "name": "Sunday Night",
@@ -374,7 +374,7 @@
     "is_daytime": false,
     "temp_f": 43,
     "temp_c": 6.11,
-    "precip_chance_pct": 3,
+    "precip_chance_pct": 5,
     "short_forecast": "Partly Cloudy"
    },
    {
@@ -383,7 +383,7 @@
     "is_daytime": true,
     "temp_f": 64,
     "temp_c": 17.78,
-    "precip_chance_pct": 4,
+    "precip_chance_pct": 6,
     "short_forecast": "Mostly Sunny"
    },
    {
@@ -392,8 +392,8 @@
     "is_daytime": false,
     "temp_f": 44,
     "temp_c": 6.67,
-    "precip_chance_pct": 4,
-    "short_forecast": "Partly Cloudy"
+    "precip_chance_pct": 5,
+    "short_forecast": "Mostly Cloudy"
    },
    {
     "name": "Tuesday",
@@ -401,7 +401,7 @@
     "is_daytime": true,
     "temp_f": 65,
     "temp_c": 18.33,
-    "precip_chance_pct": 3,
+    "precip_chance_pct": 0,
     "short_forecast": "Mostly Sunny"
    }
   ]
@@ -409,13 +409,6 @@
  "hourly": {
   "issued_utc": "2026-12-29T23:02:42Z",
   "hours": [
-   {
-    "start": "2026-12-29T22:00:00-07:00",
-    "temp_f": 54,
-    "temp_c": 12.22,
-    "precip_chance_pct": 1,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-29T23:00:00-07:00",
     "temp_f": 53,
@@ -744,6 +737,13 @@
     "temp_c": 13.89,
     "precip_chance_pct": 0,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "start": "2026-12-31T22:00:00-07:00",
+    "temp_f": 56,
+    "temp_c": 13.33,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },

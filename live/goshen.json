@@ -11,23 +11,29 @@
   "lon": -85.7867,
   "history": "Provisional: Goshen Municipal Airport. The long record (GOSHEN 3SW) is a once-a-day volunteer station, so today's readings and the record come from different stations (question D2)"
  },
- "as_of_utc": "2026-12-30T05:07:55Z",
+ "as_of_utc": "2026-12-30T06:07:55Z",
  "now": {
-  "time_utc": "2026-12-30T03:55:00Z",
-  "temp_c": -2,
-  "temp_f": 28.4,
+  "time_utc": "2026-12-30T05:55:00Z",
+  "temp_c": -3,
+  "temp_f": 26.6,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -3,
-  "humidity_pct": 92.86,
-  "wind_kmh": 7.42,
+  "dewpoint_c": -5,
+  "humidity_pct": 86.08,
+  "wind_kmh": 9.25,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-30",
-  "readings": 0,
+  "readings": 3,
   "basis": "5-minute readings (whole \u00b0C, approximate)",
   "approximate": true,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
+  "high_c": -2,
+  "high_f": 28.4,
+  "high_time_utc": "2026-12-30T05:00:00Z",
+  "low_c": -3,
+  "low_f": 26.6,
+  "low_time_utc": "2026-12-30T05:55:00Z"
  },
  "record": {
   "series": "GOSHEN 3SW (COOP 123418)",
@@ -73,12 +79,12 @@
   "note": "Today's readings come from a different station than this record, so today and the forecast aren't ranked against it."
  },
  "forecast": {
-  "issued_utc": "2026-12-30T03:00:31Z",
+  "issued_utc": "2026-12-30T05:15:01Z",
   "grid": "IWX/45,57",
   "periods": [
    {
     "name": "Overnight",
-    "start": "2026-12-30T00:00:00-05:00",
+    "start": "2026-12-30T01:00:00-05:00",
     "is_daytime": false,
     "temp_f": 23,
     "temp_c": -5.0,
@@ -205,15 +211,8 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-30T03:00:31Z",
+  "issued_utc": "2026-12-30T05:15:01Z",
   "hours": [
-   {
-    "start": "2026-12-30T00:00:00-05:00",
-    "temp_f": 30,
-    "temp_c": -1.11,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-30T01:00:00-05:00",
     "temp_f": 28,
@@ -345,7 +344,7 @@
     "temp_f": 34,
     "temp_c": 1.11,
     "precip_chance_pct": 0,
-    "short_forecast": "Clear"
+    "short_forecast": "Mostly Clear"
    },
    {
     "start": "2026-12-30T20:00:00-05:00",
@@ -359,14 +358,14 @@
     "temp_f": 30,
     "temp_c": -1.11,
     "precip_chance_pct": 0,
-    "short_forecast": "Clear"
+    "short_forecast": "Mostly Clear"
    },
    {
     "start": "2026-12-30T22:00:00-05:00",
     "temp_f": 29,
     "temp_c": -1.67,
     "precip_chance_pct": 0,
-    "short_forecast": "Clear"
+    "short_forecast": "Mostly Clear"
    },
    {
     "start": "2026-12-30T23:00:00-05:00",
@@ -380,7 +379,7 @@
     "temp_f": 28,
     "temp_c": -2.22,
     "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
+    "short_forecast": "Partly Cloudy"
    },
    {
     "start": "2026-12-31T01:00:00-05:00",
@@ -401,14 +400,14 @@
     "temp_f": 26,
     "temp_c": -3.33,
     "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
+    "short_forecast": "Partly Cloudy"
    },
    {
     "start": "2026-12-31T04:00:00-05:00",
     "temp_f": 26,
     "temp_c": -3.33,
     "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
+    "short_forecast": "Partly Cloudy"
    },
    {
     "start": "2026-12-31T05:00:00-05:00",
@@ -429,21 +428,21 @@
     "temp_f": 25,
     "temp_c": -3.89,
     "precip_chance_pct": 0,
-    "short_forecast": "Partly Sunny"
+    "short_forecast": "Mostly Sunny"
    },
    {
     "start": "2026-12-31T08:00:00-05:00",
     "temp_f": 26,
     "temp_c": -3.33,
     "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
+    "short_forecast": "Mostly Sunny"
    },
    {
     "start": "2026-12-31T09:00:00-05:00",
     "temp_f": 29,
     "temp_c": -1.67,
     "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
+    "short_forecast": "Partly Sunny"
    },
    {
     "start": "2026-12-31T10:00:00-05:00",
@@ -457,7 +456,7 @@
     "temp_f": 35,
     "temp_c": 1.67,
     "precip_chance_pct": 0,
-    "short_forecast": "Partly Sunny"
+    "short_forecast": "Mostly Cloudy"
    },
    {
     "start": "2026-12-31T12:00:00-05:00",
@@ -540,6 +539,13 @@
     "start": "2026-12-31T23:00:00-05:00",
     "temp_f": 36,
     "temp_c": 2.22,
+    "precip_chance_pct": 1,
+    "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2027-01-01T00:00:00-05:00",
+    "temp_f": 35,
+    "temp_c": 1.67,
     "precip_chance_pct": 1,
     "short_forecast": "Mostly Cloudy"
    }
