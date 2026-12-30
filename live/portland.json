@@ -11,9 +11,9 @@
   "lon": -122.6092,
   "history": "Same site as the official Portland record"
  },
- "as_of_utc": "2026-12-30T07:07:58Z",
+ "as_of_utc": "2026-12-30T08:07:57Z",
  "now": {
-  "time_utc": "2026-12-30T06:15:00Z",
+  "time_utc": "2026-12-30T07:55:00Z",
   "temp_c": 8,
   "temp_f": 46.4,
   "precision": "nearest whole \u00b0C",
@@ -23,17 +23,11 @@
   "description": "Cloudy"
  },
  "today_so_far": {
-  "date_local": "2026-12-29",
-  "readings": 25,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 8.3,
-  "high_f": 46.9,
-  "high_time_utc": "2026-12-30T04:53:00Z",
-  "low_c": 5.6,
-  "low_f": 42.1,
-  "low_time_utc": "2026-12-29T08:53:00Z"
+  "date_local": "2026-12-30",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Portland area (ThreadEx; airport)",
@@ -42,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-28",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 50,
    "low_f": 42,
    "high_rank": {
@@ -232,16 +226,19 @@
    {
     "period": "Tuesday",
     "date": "2027-01-05",
-    "high_f": 50,
+    "high_f": 49,
     "would_rank": {
-     "value_f": 50,
-     "warm_rank": 23,
-     "cool_rank": 63,
+     "value_f": 49,
+     "warm_rank": 25,
+     "cool_rank": 58,
      "years": 87,
      "first_year": 1941,
      "tied_years": [
-      2006,
-      2026
+      1962,
+      1984,
+      2003,
+      2014,
+      2020
      ],
      "standing": "warm",
      "notable": false,
@@ -253,16 +250,16 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-30T06:02:41Z",
+  "issued_utc": "2026-12-30T06:40:55Z",
   "grid": "PQR/116,107",
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-29T22:00:00-08:00",
+    "start": "2026-12-29T23:00:00-08:00",
     "is_daytime": false,
     "temp_f": 40,
     "temp_c": 4.44,
-    "precip_chance_pct": 30,
+    "precip_chance_pct": 26,
     "short_forecast": "Chance Light Rain"
    },
    {
@@ -325,7 +322,7 @@
     "is_daytime": true,
     "temp_f": 46,
     "temp_c": 7.78,
-    "precip_chance_pct": 19,
+    "precip_chance_pct": 18,
     "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
    },
    {
@@ -334,7 +331,7 @@
     "is_daytime": false,
     "temp_f": 40,
     "temp_c": 4.44,
-    "precip_chance_pct": 96,
+    "precip_chance_pct": 94,
     "short_forecast": "Light Rain"
    },
    {
@@ -343,7 +340,7 @@
     "is_daytime": true,
     "temp_f": 47,
     "temp_c": 8.33,
-    "precip_chance_pct": 96,
+    "precip_chance_pct": 94,
     "short_forecast": "Light Rain"
    },
    {
@@ -352,7 +349,7 @@
     "is_daytime": false,
     "temp_f": 40,
     "temp_c": 4.44,
-    "precip_chance_pct": 77,
+    "precip_chance_pct": 76,
     "short_forecast": "Light Rain"
    },
    {
@@ -377,23 +374,16 @@
     "name": "Tuesday",
     "start": "2027-01-05T06:00:00-08:00",
     "is_daytime": true,
-    "temp_f": 50,
-    "temp_c": 10.0,
+    "temp_f": 49,
+    "temp_c": 9.44,
     "precip_chance_pct": 83,
     "short_forecast": "Light Rain"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-30T06:02:41Z",
+  "issued_utc": "2026-12-30T06:40:55Z",
   "hours": [
-   {
-    "start": "2026-12-29T23:00:00-08:00",
-    "temp_f": 45,
-    "temp_c": 7.22,
-    "precip_chance_pct": 23,
-    "short_forecast": "Slight Chance Light Rain"
-   },
    {
     "start": "2026-12-30T00:00:00-08:00",
     "temp_f": 44,
@@ -718,6 +708,13 @@
    },
    {
     "start": "2026-12-31T22:00:00-08:00",
+    "temp_f": 41,
+    "temp_c": 5.0,
+    "precip_chance_pct": 3,
+    "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2026-12-31T23:00:00-08:00",
     "temp_f": 41,
     "temp_c": 5.0,
     "precip_chance_pct": 3,
