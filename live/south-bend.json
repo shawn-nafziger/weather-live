@@ -11,9 +11,9 @@
   "lon": -86.3186,
   "history": "Same station as the official South Bend record (South Bend airport). Also the nearest official city record to Goshen, about 27 miles; a candidate for Goshen's hourly readings (question D2)"
  },
- "as_of_utc": "2026-12-30T11:07:56Z",
+ "as_of_utc": "2026-12-30T12:07:54Z",
  "now": {
-  "time_utc": "2026-12-30T10:00:00Z",
+  "time_utc": "2026-12-30T11:30:00Z",
   "temp_c": -6,
   "temp_f": 21.2,
   "precision": "nearest whole \u00b0C",
@@ -24,7 +24,7 @@
  },
  "today_so_far": {
   "date_local": "2026-12-30",
-  "readings": 2,
+  "readings": 3,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -51,45 +51,50 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-28",
-   "is_yesterday": false,
-   "high_f": 42,
-   "low_f": 21,
+   "date": "2026-12-29",
+   "is_yesterday": true,
+   "high_f": 41,
+   "low_f": 22,
    "high_rank": {
-    "value_f": 42,
-    "warm_rank": 29,
-    "cool_rank": 101,
+    "value_f": 41,
+    "warm_rank": 25,
+    "cool_rank": 98,
     "years": 131,
     "first_year": 1893,
     "tied_years": [
-     1955,
-     2016
+     1896,
+     1912,
+     1931,
+     1948,
+     1951,
+     1977,
+     1996,
+     2013,
+     2023
     ],
     "standing": "warm",
-    "notable": false,
-    "since": 2025,
+    "notable": true,
+    "since": 2024,
     "record": false,
-    "phrase": "typical for December 28"
+    "phrase": "25th warmest December 29 high (tied) of 131 since 1893, warmest since 2024"
    },
    "low_rank": {
-    "value_f": 21,
-    "warm_rank": 70,
-    "cool_rank": 56,
+    "value_f": 22,
+    "warm_rank": 73,
+    "cool_rank": 55,
     "years": 131,
     "first_year": 1893,
     "tied_years": [
-     1947,
-     1964,
-     1971,
-     2014,
-     2016,
-     2020
+     1956,
+     1960,
+     1982,
+     2013
     ],
     "standing": "cool",
     "notable": false,
-    "since": 2020,
+    "since": 2025,
     "record": false,
-    "phrase": "typical for December 28"
+    "phrase": "typical for December 29"
    }
   },
   "forecast_highs": [
@@ -377,15 +382,8 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-30T10:30:10Z",
+  "issued_utc": "2026-12-30T11:14:52Z",
   "hours": [
-   {
-    "start": "2026-12-30T06:00:00-05:00",
-    "temp_f": 23,
-    "temp_c": -5.0,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-30T07:00:00-05:00",
     "temp_f": 25,
@@ -712,6 +710,13 @@
     "start": "2027-01-01T05:00:00-05:00",
     "temp_f": 34,
     "temp_c": 1.11,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2027-01-01T06:00:00-05:00",
+    "temp_f": 33,
+    "temp_c": 0.56,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Cloudy"
    }

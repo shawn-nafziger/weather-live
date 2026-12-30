@@ -11,38 +11,33 @@
   "lon": -84.6723,
   "history": "Same site as the official Cincinnati record"
  },
- "as_of_utc": "2026-12-30T11:07:56Z",
+ "as_of_utc": "2026-12-30T12:07:54Z",
  "now": {
-  "time_utc": "2026-12-30T10:00:00Z",
-  "temp_c": -6,
-  "temp_f": 21.2,
-  "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -6,
-  "humidity_pct": 100,
-  "wind_kmh": 11.12,
+  "time_utc": "2026-12-30T10:52:00Z",
+  "temp_c": -5.6,
+  "temp_f": 21.9,
+  "precision": "tenths of a degree",
+  "dewpoint_c": -6.1,
+  "humidity_pct": 96.26,
+  "wind_kmh": 11.16,
   "description": "Fog/Mist"
  },
  "today_so_far": {
   "date_local": "2026-12-30",
-  "readings": 5,
+  "readings": 6,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
   "high_c": -3.9,
   "high_f": 25.0,
   "high_time_utc": "2026-12-30T08:36:00Z",
-  "low_c": -5,
-  "low_f": 23.0,
-  "low_time_utc": "2026-12-30T08:52:00Z",
+  "low_c": -5.6,
+  "low_f": 21.9,
+  "low_time_utc": "2026-12-30T10:52:00Z",
   "peak_between_reports": {
    "at_least_f": 25.7,
    "about_f": 26.6,
    "time_utc": "2026-12-30T05:00:00Z"
-  },
-  "dip_between_reports": {
-   "at_most_f": 22.1,
-   "about_f": 21.2,
-   "time_utc": "2026-12-30T10:00:00Z"
   }
  },
  "record": {
@@ -51,53 +46,52 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-28",
-   "is_yesterday": false,
-   "high_f": 46,
-   "low_f": 32,
+   "date": "2026-12-29",
+   "is_yesterday": true,
+   "high_f": 40,
+   "low_f": 26,
    "high_rank": {
-    "value_f": 46,
-    "warm_rank": 51,
-    "cool_rank": 102,
+    "value_f": 40,
+    "warm_rank": 77,
+    "cool_rank": 73,
     "years": 155,
     "first_year": 1872,
     "tied_years": [
-     1905,
-     1992,
-     2007
+     1929,
+     1932,
+     1962,
+     1994,
+     2007,
+     2010
     ],
-    "standing": "warm",
+    "standing": "cool",
     "notable": false,
-    "since": 2025,
+    "since": 2023,
     "record": false,
-    "phrase": "typical for December 28"
+    "phrase": "typical for December 29"
    },
    "low_rank": {
-    "value_f": 32,
-    "warm_rank": 40,
-    "cool_rank": 108,
+    "value_f": 26,
+    "warm_rank": 79,
+    "cool_rank": 73,
     "years": 155,
     "first_year": 1872,
     "tied_years": [
-     1879,
-     1923,
-     1929,
-     1945,
-     1974,
-     2006,
-     2007,
-     2014
+     1882,
+     1888,
+     1908,
+     1946
     ],
-    "standing": "warm",
+    "standing": "cool",
     "notable": false,
     "since": 2025,
     "record": false,
-    "phrase": "typical for December 28"
+    "phrase": "typical for December 29"
    }
   },
   "forecast_highs": [
    {
-    "period": "Wednesday",
+    "period": "Today",
     "date": "2026-12-30",
     "high_f": 42,
     "would_rank": {
@@ -259,16 +253,7 @@
   "grid": "ILN/30,35",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-30T04:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 23,
-    "temp_c": -5.0,
-    "precip_chance_pct": 0,
-    "short_forecast": "Patchy Fog"
-   },
-   {
-    "name": "Wednesday",
+    "name": "Today",
     "start": "2026-12-30T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 42,
@@ -277,7 +262,7 @@
     "short_forecast": "Patchy Fog then Sunny"
    },
    {
-    "name": "Wednesday Night",
+    "name": "Tonight",
     "start": "2026-12-30T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 23,
@@ -383,19 +368,21 @@
     "temp_c": 11.67,
     "precip_chance_pct": 33,
     "short_forecast": "Chance Light Rain"
+   },
+   {
+    "name": "Tuesday Night",
+    "start": "2027-01-05T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 41,
+    "temp_c": 5.0,
+    "precip_chance_pct": 43,
+    "short_forecast": "Chance Light Rain"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-30T09:00:31Z",
   "hours": [
-   {
-    "start": "2026-12-30T06:00:00-05:00",
-    "temp_f": 25,
-    "temp_c": -3.89,
-    "precip_chance_pct": 0,
-    "short_forecast": "Patchy Fog"
-   },
    {
     "start": "2026-12-30T07:00:00-05:00",
     "temp_f": 25,
@@ -720,6 +707,13 @@
    },
    {
     "start": "2027-01-01T05:00:00-05:00",
+    "temp_f": 34,
+    "temp_c": 1.11,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2027-01-01T06:00:00-05:00",
     "temp_f": 34,
     "temp_c": 1.11,
     "precip_chance_pct": 0,

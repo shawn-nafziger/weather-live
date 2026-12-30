@@ -11,20 +11,20 @@
   "lon": -75.2268,
   "history": "Same site as the official Philadelphia record"
  },
- "as_of_utc": "2026-12-30T11:07:56Z",
+ "as_of_utc": "2026-12-30T12:07:54Z",
  "now": {
-  "time_utc": "2026-12-30T10:55:00Z",
+  "time_utc": "2026-12-30T11:30:00Z",
   "temp_c": 3,
   "temp_f": 37.4,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 1,
-  "humidity_pct": 86.7,
+  "dewpoint_c": 0,
+  "humidity_pct": 80.66,
   "wind_kmh": 14.83,
   "description": "Mostly Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-30",
-  "readings": 8,
+  "readings": 9,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -46,47 +46,50 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-28",
-   "is_yesterday": false,
-   "high_f": 46,
-   "low_f": 43,
+   "date": "2026-12-29",
+   "is_yesterday": true,
+   "high_f": 48,
+   "low_f": 41,
    "high_rank": {
-    "value_f": 46,
-    "warm_rank": 51,
-    "cool_rank": 99,
+    "value_f": 48,
+    "warm_rank": 41,
+    "cool_rank": 108,
     "years": 153,
     "first_year": 1874,
     "tied_years": [
-     1910,
-     1915,
-     1991,
-     2016
+     1877,
+     1906,
+     1966,
+     2014,
+     2019
     ],
     "standing": "warm",
     "notable": false,
-    "since": 2024,
+    "since": 2025,
     "record": false,
-    "phrase": "typical for December 28"
+    "phrase": "typical for December 29"
    },
    "low_rank": {
-    "value_f": 43,
-    "warm_rank": 6,
-    "cool_rank": 147,
+    "value_f": 41,
+    "warm_rank": 10,
+    "cool_rank": 141,
     "years": 153,
     "first_year": 1874,
     "tied_years": [
-     1982
+     1901,
+     1927,
+     2015
     ],
     "standing": "warm",
     "notable": true,
-    "since": 2023,
+    "since": 2024,
     "record": false,
-    "phrase": "6th warmest December 28 low (tied) of 153 since 1874, warmest since 2023"
+    "phrase": "10th warmest December 29 low (tied) of 153 since 1874, warmest since 2024"
    }
   },
   "forecast_highs": [
    {
-    "period": "Wednesday",
+    "period": "Today",
     "date": "2026-12-30",
     "high_f": 44,
     "would_rank": {
@@ -254,16 +257,7 @@
   "grid": "PHI/48,75",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-30T04:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 34,
-    "temp_c": 1.11,
-    "precip_chance_pct": 41,
-    "short_forecast": "Chance Rain And Snow"
-   },
-   {
-    "name": "Wednesday",
+    "name": "Today",
     "start": "2026-12-30T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 44,
@@ -272,7 +266,7 @@
     "short_forecast": "Mostly Sunny"
    },
    {
-    "name": "Wednesday Night",
+    "name": "Tonight",
     "start": "2026-12-30T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 27,
@@ -378,19 +372,21 @@
     "temp_c": 7.78,
     "precip_chance_pct": 23,
     "short_forecast": "Slight Chance Rain And Snow"
+   },
+   {
+    "name": "Tuesday Night",
+    "start": "2027-01-05T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 34,
+    "temp_c": 1.11,
+    "precip_chance_pct": 22,
+    "short_forecast": "Slight Chance Light Rain then Slight Chance Rain And Snow"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-30T09:08:27Z",
   "hours": [
-   {
-    "start": "2026-12-30T06:00:00-05:00",
-    "temp_f": 35,
-    "temp_c": 1.67,
-    "precip_chance_pct": 3,
-    "short_forecast": "Partly Sunny"
-   },
    {
     "start": "2026-12-30T07:00:00-05:00",
     "temp_f": 34,
@@ -719,6 +715,13 @@
     "temp_c": -2.78,
     "precip_chance_pct": 0,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "start": "2027-01-01T06:00:00-05:00",
+    "temp_f": 27,
+    "temp_c": -2.78,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },

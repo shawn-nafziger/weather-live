@@ -11,20 +11,20 @@
   "lon": -93.2289,
   "history": "Same site as the official Minneapolis record"
  },
- "as_of_utc": "2026-12-30T11:07:56Z",
+ "as_of_utc": "2026-12-30T12:07:54Z",
  "now": {
-  "time_utc": "2026-12-30T10:55:00Z",
+  "time_utc": "2026-12-30T11:30:00Z",
   "temp_c": -1,
   "temp_f": 30.2,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": -3,
   "humidity_pct": 86.29,
   "wind_kmh": 12.96,
-  "description": "Fog/Mist"
+  "description": "Cloudy"
  },
  "today_so_far": {
   "date_local": "2026-12-30",
-  "readings": 4,
+  "readings": 5,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -41,40 +41,43 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-28",
-   "is_yesterday": false,
-   "high_f": 37,
-   "low_f": 28,
+   "date": "2026-12-29",
+   "is_yesterday": true,
+   "high_f": 34,
+   "low_f": 31,
    "high_rank": {
-    "value_f": 37,
-    "warm_rank": 25,
-    "cool_rank": 129,
+    "value_f": 34,
+    "warm_rank": 36,
+    "cool_rank": 117,
     "years": 155,
     "first_year": 1872,
     "tied_years": [
-     1959,
-     1989
+     1907,
+     1975,
+     1991
     ],
     "standing": "warm",
-    "notable": true,
+    "notable": false,
     "since": 2024,
     "record": false,
-    "phrase": "25th warmest December 28 high (tied) of 155 since 1872, warmest since 2024"
+    "phrase": "typical for December 29"
    },
    "low_rank": {
-    "value_f": 28,
-    "warm_rank": 10,
-    "cool_rank": 145,
+    "value_f": 31,
+    "warm_rank": 9,
+    "cool_rank": 144,
     "years": 155,
     "first_year": 1872,
     "tied_years": [
-     1959
+     1940,
+     1986,
+     2024
     ],
     "standing": "warm",
     "notable": true,
     "since": 2024,
     "record": false,
-    "phrase": "10th warmest December 28 low (tied) of 155 since 1872, warmest since 2024"
+    "phrase": "9th warmest December 29 low (tied) of 155 since 1872, warmest since 2024"
    }
   },
   "forecast_highs": [
@@ -228,12 +231,12 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-30T08:51:40Z",
+  "issued_utc": "2026-12-30T10:31:34Z",
   "grid": "MPX/110,68",
   "periods": [
    {
     "name": "Overnight",
-    "start": "2026-12-30T03:00:00-06:00",
+    "start": "2026-12-30T04:00:00-06:00",
     "is_daytime": false,
     "temp_f": 28,
     "temp_c": -2.22,
@@ -360,15 +363,8 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-30T08:51:40Z",
+  "issued_utc": "2026-12-30T10:31:34Z",
   "hours": [
-   {
-    "start": "2026-12-30T05:00:00-06:00",
-    "temp_f": 29,
-    "temp_c": -1.67,
-    "precip_chance_pct": 0,
-    "short_forecast": "Areas Of Freezing Fog"
-   },
    {
     "start": "2026-12-30T06:00:00-06:00",
     "temp_f": 29,
@@ -693,6 +689,13 @@
    },
    {
     "start": "2027-01-01T04:00:00-06:00",
+    "temp_f": 27,
+    "temp_c": -2.78,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2027-01-01T05:00:00-06:00",
     "temp_f": 27,
     "temp_c": -2.78,
     "precip_chance_pct": 0,
