@@ -11,20 +11,20 @@
   "lon": -110.9564,
   "history": "Same site as the official Tucson record"
  },
- "as_of_utc": "2026-12-31T13:08:04Z",
+ "as_of_utc": "2026-12-31T14:07:56Z",
  "now": {
-  "time_utc": "2026-12-31T12:50:00Z",
+  "time_utc": "2026-12-31T13:30:00Z",
   "temp_c": 7,
   "temp_f": 44.6,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 1,
   "humidity_pct": 65.63,
-  "wind_kmh": 9.25,
+  "wind_kmh": 12.96,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-31",
-  "readings": 4,
+  "readings": 5,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -89,7 +89,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Thursday",
+    "period": "Today",
     "date": "2026-12-31",
     "high_f": 74,
     "would_rank": {
@@ -246,16 +246,7 @@
   "grid": "TWC/91,45",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-31T04:00:00-07:00",
-    "is_daytime": false,
-    "temp_f": 42,
-    "temp_c": 5.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
-   {
-    "name": "Thursday",
+    "name": "Today",
     "start": "2026-12-31T06:00:00-07:00",
     "is_daytime": true,
     "temp_f": 74,
@@ -264,7 +255,7 @@
     "short_forecast": "Partly Sunny"
    },
    {
-    "name": "Thursday Night",
+    "name": "Tonight",
     "start": "2026-12-31T18:00:00-07:00",
     "is_daytime": false,
     "temp_f": 43,
@@ -370,19 +361,21 @@
     "temp_c": 20.56,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
+   },
+   {
+    "name": "Wednesday Night",
+    "start": "2027-01-06T18:00:00-07:00",
+    "is_daytime": false,
+    "temp_f": 40,
+    "temp_c": 4.44,
+    "precip_chance_pct": 0,
+    "short_forecast": "Clear"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-31T10:27:59Z",
   "hours": [
-   {
-    "start": "2026-12-31T06:00:00-07:00",
-    "temp_f": 43,
-    "temp_c": 6.11,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Sunny"
-   },
    {
     "start": "2026-12-31T07:00:00-07:00",
     "temp_f": 43,
@@ -709,6 +702,13 @@
     "start": "2027-01-02T05:00:00-07:00",
     "temp_f": 49,
     "temp_c": 9.44,
+    "precip_chance_pct": 97,
+    "short_forecast": "Rain Showers"
+   },
+   {
+    "start": "2027-01-02T06:00:00-07:00",
+    "temp_f": 48,
+    "temp_c": 8.89,
     "precip_chance_pct": 97,
     "short_forecast": "Rain Showers"
    }
