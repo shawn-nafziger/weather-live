@@ -11,20 +11,20 @@
   "lon": -71.4277,
   "history": "Same site as the official Providence record"
  },
- "as_of_utc": "2026-12-31T22:07:53Z",
+ "as_of_utc": "2026-12-31T23:08:00Z",
  "now": {
-  "time_utc": "2026-12-31T21:15:00Z",
-  "temp_c": 5,
-  "temp_f": 41.0,
+  "time_utc": "2026-12-31T22:50:00Z",
+  "temp_c": 4,
+  "temp_f": 39.2,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": -9,
-  "humidity_pct": 35.59,
+  "humidity_pct": 38.17,
   "wind_kmh": 11.12,
-  "description": ""
+  "description": "Mostly Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-31",
-  "readings": 12,
+  "readings": 13,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -94,35 +94,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-31",
-    "high_f": 41,
-    "would_rank": {
-     "value_f": 41,
-     "warm_rank": 45,
-     "cool_rank": 69,
-     "years": 123,
-     "first_year": 1904,
-     "tied_years": [
-      1905,
-      1907,
-      1926,
-      1945,
-      1977,
-      1979,
-      1982,
-      1986,
-      1987,
-      2019
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2024,
-     "record": false,
-     "phrase": "typical for December 31"
-    }
-   },
    {
     "period": "New Year's Day",
     "date": "2027-01-01",
@@ -261,6 +232,30 @@
      "record": false,
      "phrase": "23rd warmest January 6 high (tied) of 123 since 1905, warmest since 2014"
     }
+   },
+   {
+    "period": "Thursday",
+    "date": "2027-01-07",
+    "high_f": 50,
+    "would_rank": {
+     "value_f": 50,
+     "warm_rank": 17,
+     "cool_rank": 102,
+     "years": 123,
+     "first_year": 1905,
+     "tied_years": [
+      1905,
+      1935,
+      1937,
+      1961,
+      1998
+     ],
+     "standing": "warm",
+     "notable": true,
+     "since": 2012,
+     "record": false,
+     "phrase": "17th warmest January 7 high (tied) of 123 since 1905, warmest since 2012"
+    }
    }
   ]
  },
@@ -268,15 +263,6 @@
   "issued_utc": "2026-12-31T21:15:29Z",
   "grid": "BOX/64,70",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-31T17:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 41,
-    "temp_c": 5.0,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-31T18:00:00-05:00",
@@ -393,19 +379,21 @@
     "temp_c": 0.0,
     "precip_chance_pct": 20,
     "short_forecast": "Mostly Cloudy then Slight Chance Rain And Snow"
+   },
+   {
+    "name": "Thursday",
+    "start": "2027-01-07T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 50,
+    "temp_c": 10.0,
+    "precip_chance_pct": 39,
+    "short_forecast": "Chance Rain And Snow"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-31T21:15:29Z",
   "hours": [
-   {
-    "start": "2026-12-31T17:00:00-05:00",
-    "temp_f": 36,
-    "temp_c": 2.22,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "start": "2026-12-31T18:00:00-05:00",
     "temp_f": 34,
@@ -733,6 +721,13 @@
     "temp_f": 39,
     "temp_c": 3.89,
     "precip_chance_pct": 16,
+    "short_forecast": "Slight Chance Light Snow"
+   },
+   {
+    "start": "2027-01-02T17:00:00-05:00",
+    "temp_f": 37,
+    "temp_c": 2.78,
+    "precip_chance_pct": 15,
     "short_forecast": "Slight Chance Light Snow"
    }
   ]

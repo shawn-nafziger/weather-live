@@ -11,20 +11,20 @@
   "lon": -72.6825,
   "history": "Same site as the official Hartford record"
  },
- "as_of_utc": "2026-12-31T22:07:53Z",
+ "as_of_utc": "2026-12-31T23:08:00Z",
  "now": {
-  "time_utc": "2026-12-31T21:15:00Z",
-  "temp_c": 4,
-  "temp_f": 39.2,
+  "time_utc": "2026-12-31T22:50:00Z",
+  "temp_c": 2,
+  "temp_f": 35.6,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -8,
-  "humidity_pct": 41.26,
+  "dewpoint_c": -7,
+  "humidity_pct": 51.35,
   "wind_kmh": 16.67,
-  "description": "Clear"
+  "description": ""
  },
  "today_so_far": {
   "date_local": "2026-12-31",
-  "readings": 12,
+  "readings": 13,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -88,29 +88,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-31",
-    "high_f": 40,
-    "would_rank": {
-     "value_f": 40,
-     "warm_rank": 40,
-     "cool_rank": 79,
-     "years": 122,
-     "first_year": 1905,
-     "tied_years": [
-      1921,
-      1926,
-      1975,
-      1979
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2024,
-     "record": false,
-     "phrase": "typical for December 31"
-    }
-   },
    {
     "period": "New Year's Day",
     "date": "2027-01-01",
@@ -255,6 +232,27 @@
      "record": false,
      "phrase": "22nd warmest January 6 high (tied) of 123 since 1905, warmest since 2019"
     }
+   },
+   {
+    "period": "Thursday",
+    "date": "2027-01-07",
+    "high_f": 46,
+    "would_rank": {
+     "value_f": 46,
+     "warm_rank": 17,
+     "cool_rank": 105,
+     "years": 123,
+     "first_year": 1905,
+     "tied_years": [
+      1917,
+      1961
+     ],
+     "standing": "warm",
+     "notable": true,
+     "since": 2012,
+     "record": false,
+     "phrase": "17th warmest January 7 high (tied) of 123 since 1905, warmest since 2012"
+    }
    }
   ]
  },
@@ -262,15 +260,6 @@
   "issued_utc": "2026-12-31T21:15:29Z",
   "grid": "BOX/20,72",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-31T17:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 40,
-    "temp_c": 4.44,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-31T18:00:00-05:00",
@@ -387,19 +376,21 @@
     "temp_c": -1.67,
     "precip_chance_pct": 29,
     "short_forecast": "Chance Rain And Snow"
+   },
+   {
+    "name": "Thursday",
+    "start": "2027-01-07T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 46,
+    "temp_c": 7.78,
+    "precip_chance_pct": 44,
+    "short_forecast": "Chance Rain And Snow"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-31T21:15:29Z",
   "hours": [
-   {
-    "start": "2026-12-31T17:00:00-05:00",
-    "temp_f": 35,
-    "temp_c": 1.67,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "start": "2026-12-31T18:00:00-05:00",
     "temp_f": 33,
@@ -726,6 +717,13 @@
     "start": "2027-01-02T16:00:00-05:00",
     "temp_f": 37,
     "temp_c": 2.78,
+    "precip_chance_pct": 2,
+    "short_forecast": "Sunny"
+   },
+   {
+    "start": "2027-01-02T17:00:00-05:00",
+    "temp_f": 35,
+    "temp_c": 1.67,
     "precip_chance_pct": 2,
     "short_forecast": "Sunny"
    }
