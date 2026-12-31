@@ -11,34 +11,23 @@
   "lon": -83.3308,
   "history": "Same site as the official Detroit record"
  },
- "as_of_utc": "2026-12-31T04:07:58Z",
+ "as_of_utc": "2026-12-31T05:07:58Z",
  "now": {
-  "time_utc": "2026-12-31T03:20:00Z",
-  "temp_c": -1,
-  "temp_f": 30.2,
+  "time_utc": "2026-12-31T04:55:00Z",
+  "temp_c": -3,
+  "temp_f": 26.6,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": -4,
-  "humidity_pct": 80.08,
+  "humidity_pct": 92.81,
   "wind_kmh": 0,
   "description": "Clear"
  },
  "today_so_far": {
-  "date_local": "2026-12-30",
-  "readings": 12,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 5,
-  "high_f": 41.0,
-  "high_time_utc": "2026-12-30T19:53:00Z",
-  "low_c": -3.3,
-  "low_f": 26.1,
-  "low_time_utc": "2026-12-30T10:53:00Z",
-  "peak_between_reports": {
-   "at_least_f": 41.9,
-   "about_f": 42.8,
-   "time_utc": "2026-12-30T19:40:00Z"
-  }
+  "date_local": "2026-12-31",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Detroit area (ThreadEx; Metro airport)",
@@ -47,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-29",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 42,
    "low_f": 29,
    "high_rank": {
@@ -84,22 +73,6 @@
     "record": false,
     "phrase": "typical for December 29"
    }
-  },
-  "today_high_so_far": {
-   "value_f": 41,
-   "warm_rank": 27,
-   "cool_rank": 125,
-   "years": 153,
-   "first_year": 1874,
-   "tied_years": [
-    1896,
-    1904
-   ],
-   "standing": "warm",
-   "notable": true,
-   "since": 2024,
-   "record": false,
-   "phrase": "already the 27th warmest December 30 high (tied) of 153 since 1874, warmest since 2024"
   },
   "forecast_highs": [
    {
@@ -387,13 +360,6 @@
  "hourly": {
   "issued_utc": "2026-12-31T02:35:24Z",
   "hours": [
-   {
-    "start": "2026-12-30T23:00:00-05:00",
-    "temp_f": 30,
-    "temp_c": -1.11,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
-   },
    {
     "start": "2026-12-31T00:00:00-05:00",
     "temp_f": 29,
@@ -720,6 +686,13 @@
     "start": "2027-01-01T22:00:00-05:00",
     "temp_f": 37,
     "temp_c": 2.78,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2027-01-01T23:00:00-05:00",
+    "temp_f": 36,
+    "temp_c": 2.22,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Cloudy"
    }
