@@ -11,7 +11,7 @@
   "lon": -93.2289,
   "history": "Same site as the official Minneapolis record"
  },
- "as_of_utc": "2026-12-31T03:38:31Z",
+ "as_of_utc": "2026-12-31T04:07:58Z",
  "now": {
   "time_utc": "2026-12-31T03:20:00Z",
   "temp_c": -1,
@@ -24,7 +24,7 @@
  },
  "today_so_far": {
   "date_local": "2026-12-30",
-  "readings": 22,
+  "readings": 23,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -84,19 +84,21 @@
    {
     "period": "Thursday",
     "date": "2026-12-31",
-    "high_f": 39,
+    "high_f": 38,
     "would_rank": {
-     "value_f": 39,
+     "value_f": 38,
      "warm_rank": 16,
-     "cool_rank": 140,
+     "cool_rank": 139,
      "years": 155,
      "first_year": 1872,
-     "tied_years": [],
+     "tied_years": [
+      1902
+     ],
      "standing": "warm",
      "notable": true,
      "since": 2011,
      "record": false,
-     "phrase": "16th warmest December 31 high of 155 since 1872, warmest since 2011"
+     "phrase": "16th warmest December 31 high (tied) of 155 since 1872, warmest since 2011"
     }
    },
    {
@@ -219,12 +221,12 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-31T02:26:33Z",
+  "issued_utc": "2026-12-31T03:51:42Z",
   "grid": "MPX/110,68",
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-30T20:00:00-06:00",
+    "start": "2026-12-30T21:00:00-06:00",
     "is_daytime": false,
     "temp_f": 27,
     "temp_c": -2.78,
@@ -235,19 +237,19 @@
     "name": "Thursday",
     "start": "2026-12-31T06:00:00-06:00",
     "is_daytime": true,
-    "temp_f": 39,
-    "temp_c": 3.89,
+    "temp_f": 38,
+    "temp_c": 3.33,
     "precip_chance_pct": 0,
-    "short_forecast": "Patchy Freezing Fog then Partly Sunny"
+    "short_forecast": "Partly Sunny"
    },
    {
     "name": "Thursday Night",
     "start": "2026-12-31T18:00:00-06:00",
     "is_daytime": false,
-    "temp_f": 27,
-    "temp_c": -2.78,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
+    "temp_f": 28,
+    "temp_c": -2.22,
+    "precip_chance_pct": 1,
+    "short_forecast": "Partly Cloudy"
    },
    {
     "name": "New Year's Day",
@@ -353,13 +355,6 @@
  "hourly": {
   "issued_utc": "2026-12-31T02:26:33Z",
   "hours": [
-   {
-    "start": "2026-12-30T21:00:00-06:00",
-    "temp_f": 30,
-    "temp_c": -1.11,
-    "precip_chance_pct": 0,
-    "short_forecast": "Cloudy"
-   },
    {
     "start": "2026-12-30T22:00:00-06:00",
     "temp_f": 30,
@@ -686,6 +681,13 @@
     "start": "2027-01-01T20:00:00-06:00",
     "temp_f": 34,
     "temp_c": 1.11,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2027-01-01T21:00:00-06:00",
+    "temp_f": 33,
+    "temp_c": 0.56,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Cloudy"
    }
