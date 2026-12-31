@@ -11,7 +11,7 @@
   "lon": -95.3607,
   "history": "Same site as the official Houston record"
  },
- "as_of_utc": "2026-12-31T00:07:55Z",
+ "as_of_utc": "2026-12-31T01:07:59Z",
  "now": {
   "time_utc": "2026-12-30T23:15:00Z",
   "temp_c": 16,
@@ -84,27 +84,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-30",
-    "high_f": 65,
-    "would_rank": {
-     "value_f": 65,
-     "warm_rank": 61,
-     "cool_rank": 71,
-     "years": 133,
-     "first_year": 1891,
-     "tied_years": [
-      1980,
-      1995
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2024,
-     "record": false,
-     "phrase": "typical for December 30"
-    }
-   },
    {
     "period": "Thursday",
     "date": "2026-12-31",
@@ -239,22 +218,36 @@
      "record": false,
      "phrase": "23rd warmest January 5 high (tied) of 134 since 1892, warmest since 2026"
     }
+   },
+   {
+    "period": "Wednesday",
+    "date": "2027-01-06",
+    "high_f": 68,
+    "would_rank": {
+     "value_f": 68,
+     "warm_rank": 47,
+     "cool_rank": 84,
+     "years": 134,
+     "first_year": 1893,
+     "tied_years": [
+      1913,
+      1936,
+      1969,
+      1981
+     ],
+     "standing": "warm",
+     "notable": false,
+     "since": 2026,
+     "record": false,
+     "phrase": "typical for January 6"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-30T18:56:06Z",
+  "issued_utc": "2026-12-31T00:11:08Z",
   "grid": "HGX/63,104",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-30T15:00:00-06:00",
-    "is_daytime": true,
-    "temp_f": 65,
-    "temp_c": 18.33,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-30T18:00:00-06:00",
@@ -371,25 +364,27 @@
     "temp_c": 10.56,
     "precip_chance_pct": 15,
     "short_forecast": "Slight Chance Rain Showers"
+   },
+   {
+    "name": "Wednesday",
+    "start": "2027-01-06T06:00:00-06:00",
+    "is_daytime": true,
+    "temp_f": 68,
+    "temp_c": 20.0,
+    "precip_chance_pct": 10,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-30T18:56:06Z",
+  "issued_utc": "2026-12-31T00:20:22Z",
   "hours": [
    {
-    "start": "2026-12-30T18:00:00-06:00",
-    "temp_f": 59,
-    "temp_c": 15.0,
+    "start": "2026-12-30T19:00:00-06:00",
+    "temp_f": 55,
+    "temp_c": 12.78,
     "precip_chance_pct": 0,
     "short_forecast": "Partly Cloudy"
-   },
-   {
-    "start": "2026-12-30T19:00:00-06:00",
-    "temp_f": 57,
-    "temp_c": 13.89,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
    },
    {
     "start": "2026-12-30T20:00:00-06:00",
@@ -407,15 +402,15 @@
    },
    {
     "start": "2026-12-30T22:00:00-06:00",
-    "temp_f": 51,
-    "temp_c": 10.56,
+    "temp_f": 50,
+    "temp_c": 10.0,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
    },
    {
     "start": "2026-12-30T23:00:00-06:00",
-    "temp_f": 50,
-    "temp_c": 10.0,
+    "temp_f": 49,
+    "temp_c": 9.44,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
    },
@@ -712,6 +707,13 @@
     "temp_c": 23.33,
     "precip_chance_pct": 11,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "start": "2027-01-01T18:00:00-06:00",
+    "temp_f": 72,
+    "temp_c": 22.22,
+    "precip_chance_pct": 0,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
