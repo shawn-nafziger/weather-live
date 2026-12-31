@@ -11,29 +11,23 @@
   "lon": -90.2508,
   "history": "Same site as the official New Orleans record"
  },
- "as_of_utc": "2026-12-31T05:07:58Z",
+ "as_of_utc": "2026-12-31T06:07:56Z",
  "now": {
-  "time_utc": "2026-12-31T03:20:00Z",
-  "temp_c": 7,
-  "temp_f": 44.6,
+  "time_utc": "2026-12-31T05:10:00Z",
+  "temp_c": 6,
+  "temp_f": 42.8,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 5,
-  "humidity_pct": 87.1,
+  "dewpoint_c": 4,
+  "humidity_pct": 87.0,
   "wind_kmh": 0,
   "description": "Clear"
  },
  "today_so_far": {
-  "date_local": "2026-12-30",
-  "readings": 15,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 15,
-  "high_f": 59.0,
-  "high_time_utc": "2026-12-30T18:53:00Z",
-  "low_c": 7.2,
-  "low_f": 45.0,
-  "low_time_utc": "2026-12-31T02:53:00Z"
+  "date_local": "2026-12-31",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "New Orleans area (ThreadEx; airport)",
@@ -42,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-29",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 62,
    "low_f": 36,
    "high_rank": {
@@ -228,16 +222,16 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-30T23:15:37Z",
+  "issued_utc": "2026-12-31T05:15:39Z",
   "grid": "LIX/61,90",
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-30T18:00:00-06:00",
+    "start": "2026-12-30T23:00:00-06:00",
     "is_daytime": false,
     "temp_f": 43,
     "temp_c": 6.11,
-    "precip_chance_pct": 1,
+    "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
    },
    {
@@ -360,15 +354,8 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-30T23:15:37Z",
+  "issued_utc": "2026-12-31T05:15:39Z",
   "hours": [
-   {
-    "start": "2026-12-30T23:00:00-06:00",
-    "temp_f": 46,
-    "temp_c": 7.78,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
    {
     "start": "2026-12-31T00:00:00-06:00",
     "temp_f": 46,
@@ -388,14 +375,14 @@
     "temp_f": 45,
     "temp_c": 7.22,
     "precip_chance_pct": 0,
-    "short_forecast": "Clear"
+    "short_forecast": "Mostly Clear"
    },
    {
     "start": "2026-12-31T03:00:00-06:00",
     "temp_f": 45,
     "temp_c": 7.22,
     "precip_chance_pct": 0,
-    "short_forecast": "Clear"
+    "short_forecast": "Mostly Clear"
    },
    {
     "start": "2026-12-31T04:00:00-06:00",
@@ -507,7 +494,7 @@
     "temp_f": 52,
     "temp_c": 11.11,
     "precip_chance_pct": 0,
-    "short_forecast": "Clear"
+    "short_forecast": "Mostly Clear"
    },
    {
     "start": "2026-12-31T20:00:00-06:00",
@@ -521,7 +508,7 @@
     "temp_f": 50,
     "temp_c": 10.0,
     "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
+    "short_forecast": "Clear"
    },
    {
     "start": "2026-12-31T22:00:00-06:00",
@@ -535,7 +522,7 @@
     "temp_f": 49,
     "temp_c": 9.44,
     "precip_chance_pct": 0,
-    "short_forecast": "Clear"
+    "short_forecast": "Mostly Clear"
    },
    {
     "start": "2027-01-01T00:00:00-06:00",
@@ -598,14 +585,14 @@
     "temp_f": 53,
     "temp_c": 11.67,
     "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
+    "short_forecast": "Mostly Sunny"
    },
    {
     "start": "2027-01-01T09:00:00-06:00",
     "temp_f": 57,
     "temp_c": 13.89,
     "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
+    "short_forecast": "Mostly Sunny"
    },
    {
     "start": "2027-01-01T10:00:00-06:00",
@@ -640,14 +627,14 @@
     "temp_f": 70,
     "temp_c": 21.11,
     "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
+    "short_forecast": "Mostly Sunny"
    },
    {
     "start": "2027-01-01T15:00:00-06:00",
     "temp_f": 69,
     "temp_c": 20.56,
     "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
+    "short_forecast": "Mostly Sunny"
    },
    {
     "start": "2027-01-01T16:00:00-06:00",
@@ -697,6 +684,13 @@
     "temp_c": 13.33,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2027-01-01T23:00:00-06:00",
+    "temp_f": 55,
+    "temp_c": 12.78,
+    "precip_chance_pct": 0,
+    "short_forecast": "Clear"
    }
   ]
  },
