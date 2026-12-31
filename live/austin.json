@@ -11,7 +11,7 @@
   "lon": -97.7605,
   "history": "Same site as the official Austin record"
  },
- "as_of_utc": "2026-12-31T11:40:31Z",
+ "as_of_utc": "2026-12-31T12:07:58Z",
  "now": {
   "time_utc": "2026-12-31T10:51:00Z",
   "temp_c": 11.7,
@@ -46,51 +46,45 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-29",
-   "is_yesterday": false,
-   "high_f": 57,
+   "date": "2026-12-30",
+   "is_yesterday": true,
+   "high_f": 67,
    "low_f": 37,
    "high_rank": {
-    "value_f": 57,
-    "warm_rank": 85,
-    "cool_rank": 40,
+    "value_f": 67,
+    "warm_rank": 46,
+    "cool_rank": 82,
     "years": 129,
     "first_year": 1897,
     "tied_years": [
      1911,
-     1932,
-     1941,
-     1977,
-     1979
+     1961
+    ],
+    "standing": "warm",
+    "notable": false,
+    "since": 2024,
+    "record": false,
+    "phrase": "typical for December 30"
+   },
+   "low_rank": {
+    "value_f": 37,
+    "warm_rank": 87,
+    "cool_rank": 42,
+    "years": 129,
+    "first_year": 1897,
+    "tied_years": [
+     2025
     ],
     "standing": "cool",
     "notable": false,
     "since": 2025,
     "record": false,
-    "phrase": "typical for December 29"
-   },
-   "low_rank": {
-    "value_f": 37,
-    "warm_rank": 81,
-    "cool_rank": 45,
-    "years": 129,
-    "first_year": 1897,
-    "tied_years": [
-     1935,
-     1997,
-     2011,
-     2015
-    ],
-    "standing": "cool",
-    "notable": false,
-    "since": 2023,
-    "record": false,
-    "phrase": "typical for December 29"
+    "phrase": "typical for December 30"
    }
   },
   "forecast_highs": [
    {
-    "period": "Thursday",
+    "period": "Today",
     "date": "2026-12-31",
     "high_f": 70,
     "would_rank": {
@@ -245,20 +239,11 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-31T10:42:35Z",
+  "issued_utc": "2026-12-31T11:42:25Z",
   "grid": "EWX/155,93",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-31T05:00:00-06:00",
-    "is_daytime": false,
-    "temp_f": 47,
-    "temp_c": 8.33,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
-   {
-    "name": "Thursday",
+    "name": "Today",
     "start": "2026-12-31T06:00:00-06:00",
     "is_daytime": true,
     "temp_f": 70,
@@ -267,7 +252,7 @@
     "short_forecast": "Areas Of Fog then Partly Sunny"
    },
    {
-    "name": "Thursday Night",
+    "name": "Tonight",
     "start": "2026-12-31T18:00:00-06:00",
     "is_daytime": false,
     "temp_f": 59,
@@ -373,19 +358,21 @@
     "temp_c": 20.56,
     "precip_chance_pct": 4,
     "short_forecast": "Sunny"
+   },
+   {
+    "name": "Wednesday Night",
+    "start": "2027-01-06T18:00:00-06:00",
+    "is_daytime": false,
+    "temp_f": 44,
+    "temp_c": 6.67,
+    "precip_chance_pct": 2,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-31T10:42:35Z",
   "hours": [
-   {
-    "start": "2026-12-31T05:00:00-06:00",
-    "temp_f": 47,
-    "temp_c": 8.33,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-31T06:00:00-06:00",
     "temp_f": 48,
@@ -710,6 +697,13 @@
    },
    {
     "start": "2027-01-02T04:00:00-06:00",
+    "temp_f": 65,
+    "temp_c": 18.33,
+    "precip_chance_pct": 14,
+    "short_forecast": "Slight Chance Drizzle"
+   },
+   {
+    "start": "2027-01-02T05:00:00-06:00",
     "temp_f": 65,
     "temp_c": 18.33,
     "precip_chance_pct": 14,

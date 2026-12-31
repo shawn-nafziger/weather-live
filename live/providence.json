@@ -11,7 +11,7 @@
   "lon": -71.4277,
   "history": "Same site as the official Providence record"
  },
- "as_of_utc": "2026-12-31T11:40:31Z",
+ "as_of_utc": "2026-12-31T12:07:58Z",
  "now": {
   "time_utc": "2026-12-31T11:30:00Z",
   "temp_c": -3,
@@ -51,53 +51,56 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-29",
-   "is_yesterday": false,
-   "high_f": 49,
-   "low_f": 33,
+   "date": "2026-12-30",
+   "is_yesterday": true,
+   "high_f": 42,
+   "low_f": 31,
    "high_rank": {
-    "value_f": 49,
-    "warm_rank": 17,
-    "cool_rank": 105,
+    "value_f": 42,
+    "warm_rank": 39,
+    "cool_rank": 79,
     "years": 123,
     "first_year": 1904,
     "tied_years": [
-     1926,
-     1991
+     1936,
+     1952,
+     2006,
+     2010,
+     2016,
+     2021
+    ],
+    "standing": "warm",
+    "notable": false,
+    "since": 2024,
+    "record": false,
+    "phrase": "typical for December 30"
+   },
+   "low_rank": {
+    "value_f": 31,
+    "warm_rank": 24,
+    "cool_rank": 92,
+    "years": 123,
+    "first_year": 1904,
+    "tied_years": [
+     1929,
+     1936,
+     1950,
+     1953,
+     1969,
+     1986,
+     1999,
+     2022
     ],
     "standing": "warm",
     "notable": true,
     "since": 2024,
     "record": false,
-    "phrase": "17th warmest December 29 high (tied) of 123 since 1904, warmest since 2024"
-   },
-   "low_rank": {
-    "value_f": 33,
-    "warm_rank": 18,
-    "cool_rank": 97,
-    "years": 123,
-    "first_year": 1904,
-    "tied_years": [
-     1928,
-     1929,
-     1932,
-     1942,
-     1990,
-     2007,
-     2018,
-     2019,
-     2025
-    ],
-    "standing": "warm",
-    "notable": true,
-    "since": 2025,
-    "record": false,
-    "phrase": "18th warmest December 29 low (tied) of 123 since 1904, warmest since 2025"
+    "phrase": "24th warmest December 30 low (tied) of 123 since 1904, warmest since 2024"
    }
   },
   "forecast_highs": [
    {
-    "period": "Thursday",
+    "period": "Today",
     "date": "2026-12-31",
     "high_f": 42,
     "would_rank": {
@@ -270,16 +273,7 @@
   "grid": "BOX/64,70",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-31T05:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 25,
-    "temp_c": -3.89,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
-   {
-    "name": "Thursday",
+    "name": "Today",
     "start": "2026-12-31T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 42,
@@ -288,7 +282,7 @@
     "short_forecast": "Mostly Sunny"
    },
    {
-    "name": "Thursday Night",
+    "name": "Tonight",
     "start": "2026-12-31T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 24,
@@ -394,19 +388,21 @@
     "temp_c": 8.33,
     "precip_chance_pct": 8,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "name": "Wednesday Night",
+    "start": "2027-01-06T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 31,
+    "temp_c": -0.56,
+    "precip_chance_pct": 17,
+    "short_forecast": "Partly Cloudy then Slight Chance Light Rain"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-31T09:14:12Z",
   "hours": [
-   {
-    "start": "2026-12-31T06:00:00-05:00",
-    "temp_f": 27,
-    "temp_c": -2.78,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "start": "2026-12-31T07:00:00-05:00",
     "temp_f": 28,
@@ -735,6 +731,13 @@
     "temp_c": 0.0,
     "precip_chance_pct": 13,
     "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2027-01-02T06:00:00-05:00",
+    "temp_f": 30,
+    "temp_c": -1.11,
+    "precip_chance_pct": 22,
+    "short_forecast": "Slight Chance Light Snow"
    }
   ]
  },
