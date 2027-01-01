@@ -11,16 +11,16 @@
   "lon": -111.965,
   "history": "Same site as the official Salt Lake City record"
  },
- "as_of_utc": "2027-01-01T13:08:09Z",
+ "as_of_utc": "2027-01-01T14:08:05Z",
  "now": {
-  "time_utc": "2027-01-01T12:40:00Z",
+  "time_utc": "2027-01-01T13:40:00Z",
   "temp_c": 3,
   "temp_f": 37.4,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 2,
-  "humidity_pct": 93.14,
-  "wind_kmh": 9.25,
-  "description": "Cloudy"
+  "dewpoint_c": 3,
+  "humidity_pct": 100,
+  "wind_kmh": 16.67,
+  "description": "Light Rain"
  },
  "today_so_far": {
   "date_local": "2027-01-01",
@@ -246,17 +246,8 @@
   "grid": "SLC/98,176",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2027-01-01T05:00:00-07:00",
-    "is_daytime": false,
-    "temp_f": 39,
-    "temp_c": 3.89,
-    "precip_chance_pct": 57,
-    "short_forecast": "Rain And Snow Likely"
-   },
-   {
     "name": "New Year's Day",
-    "start": "2027-01-01T06:00:00-07:00",
+    "start": "2027-01-01T07:00:00-07:00",
     "is_daytime": true,
     "temp_f": 53,
     "temp_c": 11.67,
@@ -264,7 +255,7 @@
     "short_forecast": "Rain And Snow Likely then Mostly Cloudy"
    },
    {
-    "name": "Friday Night",
+    "name": "Tonight",
     "start": "2027-01-01T18:00:00-07:00",
     "is_daytime": false,
     "temp_f": 38,
@@ -370,19 +361,21 @@
     "temp_c": 10.56,
     "precip_chance_pct": 55,
     "short_forecast": "Light Rain Likely"
+   },
+   {
+    "name": "Thursday Night",
+    "start": "2027-01-07T18:00:00-07:00",
+    "is_daytime": false,
+    "temp_f": 34,
+    "temp_c": 1.11,
+    "precip_chance_pct": 55,
+    "short_forecast": "Rain And Snow Likely then Chance Rain And Snow"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2027-01-01T12:11:36Z",
   "hours": [
-   {
-    "start": "2027-01-01T06:00:00-07:00",
-    "temp_f": 42,
-    "temp_c": 5.56,
-    "precip_chance_pct": 57,
-    "short_forecast": "Rain And Snow Likely"
-   },
    {
     "start": "2027-01-01T07:00:00-07:00",
     "temp_f": 41,
@@ -711,6 +704,13 @@
     "temp_c": -1.11,
     "precip_chance_pct": 2,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "start": "2027-01-03T06:00:00-07:00",
+    "temp_f": 29,
+    "temp_c": -1.67,
+    "precip_chance_pct": 2,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },
