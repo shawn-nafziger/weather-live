@@ -11,20 +11,20 @@
   "lon": -80.3164,
   "history": "Same station as the official Miami record"
  },
- "as_of_utc": "2026-12-31T23:08:00Z",
+ "as_of_utc": "2027-01-01T00:07:57Z",
  "now": {
-  "time_utc": "2026-12-31T22:50:00Z",
-  "temp_c": 22,
-  "temp_f": 71.6,
+  "time_utc": "2026-12-31T23:55:00Z",
+  "temp_c": 21,
+  "temp_f": 69.8,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 12,
-  "humidity_pct": 53.06,
-  "wind_kmh": 14.83,
-  "description": "Mostly Clear"
+  "humidity_pct": 56.41,
+  "wind_kmh": 9.25,
+  "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2026-12-31",
-  "readings": 14,
+  "readings": 15,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -78,27 +78,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-31",
-    "high_f": 72,
-    "would_rank": {
-     "value_f": 72,
-     "warm_rank": 110,
-     "cool_rank": 20,
-     "years": 131,
-     "first_year": 1895,
-     "tied_years": [
-      1961,
-      1962
-     ],
-     "standing": "cool",
-     "notable": true,
-     "since": 2025,
-     "record": false,
-     "phrase": "20th coolest December 31 high (tied) of 131 since 1895, coolest since 2025"
-    }
-   },
    {
     "period": "New Year's Day",
     "date": "2027-01-01",
@@ -237,6 +216,33 @@
      "record": false,
      "phrase": "typical for January 6"
     }
+   },
+   {
+    "period": "Thursday",
+    "date": "2027-01-07",
+    "high_f": 75,
+    "would_rank": {
+     "value_f": 75,
+     "warm_rank": 76,
+     "cool_rank": 48,
+     "years": 131,
+     "first_year": 1896,
+     "tied_years": [
+      1902,
+      1925,
+      1929,
+      1949,
+      1951,
+      1956,
+      1965,
+      2012
+     ],
+     "standing": "cool",
+     "notable": false,
+     "since": 2025,
+     "record": false,
+     "phrase": "typical for January 7"
+    }
    }
   ]
  },
@@ -244,15 +250,6 @@
   "issued_utc": "2026-12-31T21:17:09Z",
   "grid": "MFL/105,51",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-31T16:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 72,
-    "temp_c": 22.22,
-    "precip_chance_pct": 3,
-    "short_forecast": "Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-31T18:00:00-05:00",
@@ -369,19 +366,21 @@
     "temp_c": 17.22,
     "precip_chance_pct": 46,
     "short_forecast": "Chance Showers And Thunderstorms"
+   },
+   {
+    "name": "Thursday",
+    "start": "2027-01-07T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 75,
+    "temp_c": 23.89,
+    "precip_chance_pct": 20,
+    "short_forecast": "Slight Chance Rain Showers"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-31T21:17:09Z",
   "hours": [
-   {
-    "start": "2026-12-31T18:00:00-05:00",
-    "temp_f": 67,
-    "temp_c": 19.44,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
-   },
    {
     "start": "2026-12-31T19:00:00-05:00",
     "temp_f": 66,
@@ -710,6 +709,13 @@
     "temp_c": 21.67,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
+   },
+   {
+    "start": "2027-01-02T18:00:00-05:00",
+    "temp_f": 69,
+    "temp_c": 20.56,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },

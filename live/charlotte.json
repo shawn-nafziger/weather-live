@@ -11,20 +11,20 @@
   "lon": -80.9614,
   "history": "Same site as the official Charlotte record"
  },
- "as_of_utc": "2026-12-31T23:08:00Z",
+ "as_of_utc": "2027-01-01T00:07:57Z",
  "now": {
-  "time_utc": "2026-12-31T21:52:00Z",
-  "temp_c": 7.8,
-  "temp_f": 46.0,
+  "time_utc": "2026-12-31T22:52:00Z",
+  "temp_c": 5.6,
+  "temp_f": 42.1,
   "precision": "tenths of a degree",
-  "dewpoint_c": -4.4,
-  "humidity_pct": 41.77,
-  "wind_kmh": 0,
+  "dewpoint_c": -3.9,
+  "humidity_pct": 50.44,
+  "wind_kmh": 5.4,
   "description": ""
  },
  "today_so_far": {
   "date_local": "2026-12-31",
-  "readings": 13,
+  "readings": 14,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -88,29 +88,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-31",
-    "high_f": 48,
-    "would_rank": {
-     "value_f": 48,
-     "warm_rank": 94,
-     "cool_rank": 52,
-     "years": 149,
-     "first_year": 1878,
-     "tied_years": [
-      1902,
-      1939,
-      1959,
-      1998
-     ],
-     "standing": "cool",
-     "notable": false,
-     "since": 2017,
-     "record": false,
-     "phrase": "typical for December 31"
-    }
-   },
    {
     "period": "New Year's Day",
     "date": "2027-01-01",
@@ -260,22 +237,39 @@
      "record": false,
      "phrase": "typical for January 6"
     }
+   },
+   {
+    "period": "Thursday",
+    "date": "2027-01-07",
+    "high_f": 58,
+    "would_rank": {
+     "value_f": 58,
+     "warm_rank": 35,
+     "cool_rank": 108,
+     "years": 149,
+     "first_year": 1879,
+     "tied_years": [
+      1898,
+      1917,
+      1925,
+      1966,
+      1987,
+      2016,
+      2019
+     ],
+     "standing": "warm",
+     "notable": false,
+     "since": 2026,
+     "record": false,
+     "phrase": "typical for January 7"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-31T18:23:15Z",
+  "issued_utc": "2026-12-31T23:23:17Z",
   "grid": "GSP/115,64",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-31T14:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 48,
-    "temp_c": 8.89,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-31T18:00:00-05:00",
@@ -392,19 +386,21 @@
     "temp_c": 5.56,
     "precip_chance_pct": 57,
     "short_forecast": "Light Rain Likely"
+   },
+   {
+    "name": "Thursday",
+    "start": "2027-01-07T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 58,
+    "temp_c": 14.44,
+    "precip_chance_pct": 30,
+    "short_forecast": "Chance Light Rain"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-31T18:23:15Z",
   "hours": [
-   {
-    "start": "2026-12-31T18:00:00-05:00",
-    "temp_f": 42,
-    "temp_c": 5.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2026-12-31T19:00:00-05:00",
     "temp_f": 38,
@@ -733,6 +729,13 @@
     "temp_c": 13.89,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "start": "2027-01-02T18:00:00-05:00",
+    "temp_f": 54,
+    "temp_c": 12.22,
+    "precip_chance_pct": 0,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
