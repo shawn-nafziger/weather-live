@@ -11,20 +11,20 @@
   "lon": -80.3164,
   "history": "Same station as the official Miami record"
  },
- "as_of_utc": "2027-01-01T11:07:52Z",
+ "as_of_utc": "2027-01-01T12:07:49Z",
  "now": {
-  "time_utc": "2027-01-01T10:30:00Z",
+  "time_utc": "2027-01-01T11:35:00Z",
   "temp_c": 14,
   "temp_f": 57.2,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 13,
-  "humidity_pct": 93.7,
+  "dewpoint_c": 12,
+  "humidity_pct": 87.75,
   "wind_kmh": 0,
   "description": "Mostly Clear"
  },
  "today_so_far": {
   "date_local": "2027-01-01",
-  "readings": 5,
+  "readings": 6,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -46,40 +46,46 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-30",
-   "is_yesterday": false,
-   "high_f": 63,
-   "low_f": 57,
+   "date": "2026-12-31",
+   "is_yesterday": true,
+   "high_f": 74,
+   "low_f": 58,
    "high_rank": {
-    "value_f": 63,
-    "warm_rank": 125,
-    "cool_rank": 7,
-    "years": 131,
-    "first_year": 1895,
-    "tied_years": [],
-    "standing": "cool",
-    "notable": true,
-    "since": 2000,
-    "record": false,
-    "phrase": "7th coolest December 30 high of 131 since 1895, coolest since 2000"
-   },
-   "low_rank": {
-    "value_f": 57,
-    "warm_rank": 86,
-    "cool_rank": 42,
+    "value_f": 74,
+    "warm_rank": 95,
+    "cool_rank": 31,
     "years": 131,
     "first_year": 1895,
     "tied_years": [
-     1905,
-     1940,
-     1941,
-     2023
+     1921,
+     1922,
+     1955,
+     1956,
+     1967,
+     1991
     ],
     "standing": "cool",
     "notable": false,
     "since": 2025,
     "record": false,
-    "phrase": "typical for December 30"
+    "phrase": "typical for December 31"
+   },
+   "low_rank": {
+    "value_f": 58,
+    "warm_rank": 88,
+    "cool_rank": 41,
+    "years": 131,
+    "first_year": 1895,
+    "tied_years": [
+     1937,
+     1991,
+     1993
+    ],
+    "standing": "cool",
+    "notable": false,
+    "since": 2025,
+    "record": false,
+    "phrase": "typical for December 31"
    }
   },
   "forecast_highs": [
@@ -393,13 +399,6 @@
  "hourly": {
   "issued_utc": "2027-01-01T08:01:54Z",
   "hours": [
-   {
-    "start": "2027-01-01T06:00:00-05:00",
-    "temp_f": 58,
-    "temp_c": 14.44,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "start": "2027-01-01T07:00:00-05:00",
     "temp_f": 58,
@@ -728,6 +727,13 @@
     "temp_c": 12.22,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2027-01-03T06:00:00-05:00",
+    "temp_f": 54,
+    "temp_c": 12.22,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },

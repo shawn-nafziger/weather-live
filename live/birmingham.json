@@ -11,9 +11,9 @@
   "lon": -86.745,
   "history": "Same site as the official Birmingham record"
  },
- "as_of_utc": "2027-01-01T11:07:52Z",
+ "as_of_utc": "2027-01-01T12:07:49Z",
  "now": {
-  "time_utc": "2027-01-01T10:30:00Z",
+  "time_utc": "2027-01-01T11:35:00Z",
   "temp_c": -1,
   "temp_f": 30.2,
   "precision": "nearest whole \u00b0C",
@@ -24,7 +24,7 @@
  },
  "today_so_far": {
   "date_local": "2027-01-01",
-  "readings": 4,
+  "readings": 5,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -41,43 +41,44 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-30",
-   "is_yesterday": false,
-   "high_f": 52,
-   "low_f": 29,
+   "date": "2026-12-31",
+   "is_yesterday": true,
+   "high_f": 59,
+   "low_f": 23,
    "high_rank": {
-    "value_f": 52,
-    "warm_rank": 71,
-    "cool_rank": 59,
+    "value_f": 59,
+    "warm_rank": 53,
+    "cool_rank": 76,
     "years": 132,
     "first_year": 1895,
     "tied_years": [
-     1900,
-     1968,
-     1994
+     1915,
+     1921,
+     1927,
+     1980
     ],
-    "standing": "cool",
+    "standing": "warm",
     "notable": false,
-    "since": 2025,
+    "since": 2024,
     "record": false,
-    "phrase": "typical for December 30"
+    "phrase": "typical for December 31"
    },
    "low_rank": {
-    "value_f": 29,
-    "warm_rank": 98,
-    "cool_rank": 31,
+    "value_f": 23,
+    "warm_rank": 122,
+    "cool_rank": 7,
     "years": 131,
     "first_year": 1896,
     "tied_years": [
-     1955,
-     1957,
-     1968
+     1899,
+     1948,
+     2025
     ],
     "standing": "cool",
-    "notable": false,
+    "notable": true,
     "since": 2025,
     "record": false,
-    "phrase": "typical for December 30"
+    "phrase": "7th coldest December 31 low (tied) of 131 since 1896, coldest since 2025"
    }
   },
   "forecast_highs": [
@@ -247,18 +248,9 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2027-01-01T06:26:11Z",
+  "issued_utc": "2027-01-01T11:06:11Z",
   "grid": "BMX/61,87",
   "periods": [
-   {
-    "name": "Overnight",
-    "start": "2027-01-01T04:00:00-06:00",
-    "is_daytime": false,
-    "temp_f": 31,
-    "temp_c": -0.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy"
-   },
    {
     "name": "New Year's Day",
     "start": "2027-01-01T06:00:00-06:00",
@@ -269,7 +261,7 @@
     "short_forecast": "Mostly Sunny"
    },
    {
-    "name": "Friday Night",
+    "name": "Tonight",
     "start": "2027-01-01T18:00:00-06:00",
     "is_daytime": false,
     "temp_f": 47,
@@ -375,19 +367,21 @@
     "temp_c": 16.67,
     "precip_chance_pct": 12,
     "short_forecast": "Partly Sunny"
+   },
+   {
+    "name": "Thursday Night",
+    "start": "2027-01-07T18:00:00-06:00",
+    "is_daytime": false,
+    "temp_f": 42,
+    "temp_c": 5.56,
+    "precip_chance_pct": 7,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2027-01-01T06:26:11Z",
+  "issued_utc": "2027-01-01T11:06:11Z",
   "hours": [
-   {
-    "start": "2027-01-01T05:00:00-06:00",
-    "temp_f": 31,
-    "temp_c": -0.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy"
-   },
    {
     "start": "2027-01-01T06:00:00-06:00",
     "temp_f": 32,
@@ -714,6 +708,13 @@
     "start": "2027-01-03T04:00:00-06:00",
     "temp_f": 50,
     "temp_c": 10.0,
+    "precip_chance_pct": 33,
+    "short_forecast": "Chance Light Rain"
+   },
+   {
+    "start": "2027-01-03T05:00:00-06:00",
+    "temp_f": 49,
+    "temp_c": 9.44,
     "precip_chance_pct": 33,
     "short_forecast": "Chance Light Rain"
    }

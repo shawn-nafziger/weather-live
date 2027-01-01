@@ -11,20 +11,20 @@
   "lon": -82.8769,
   "history": "Same site as the official Columbus record"
  },
- "as_of_utc": "2027-01-01T11:07:52Z",
+ "as_of_utc": "2027-01-01T12:07:49Z",
  "now": {
-  "time_utc": "2027-01-01T10:30:00Z",
-  "temp_c": -3,
-  "temp_f": 26.6,
+  "time_utc": "2027-01-01T11:35:00Z",
+  "temp_c": -2,
+  "temp_f": 28.4,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -4,
-  "humidity_pct": 92.81,
-  "wind_kmh": 0,
-  "description": "Fog/Mist"
+  "dewpoint_c": -3,
+  "humidity_pct": 92.86,
+  "wind_kmh": 5.54,
+  "description": "Cloudy"
  },
  "today_so_far": {
   "date_local": "2027-01-01",
-  "readings": 5,
+  "readings": 6,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -41,43 +41,45 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-30",
-   "is_yesterday": false,
-   "high_f": 41,
-   "low_f": 25,
+   "date": "2026-12-31",
+   "is_yesterday": true,
+   "high_f": 32,
+   "low_f": 23,
    "high_rank": {
-    "value_f": 41,
-    "warm_rank": 60,
-    "cool_rank": 86,
+    "value_f": 32,
+    "warm_rank": 114,
+    "cool_rank": 31,
     "years": 149,
     "first_year": 1878,
     "tied_years": [
-     1882,
-     1905,
-     2003,
-     2005
+     1908,
+     1909,
+     1930,
+     1950,
+     1990
     ],
-    "standing": "warm",
+    "standing": "cool",
     "notable": false,
-    "since": 2024,
+    "since": 2017,
     "record": false,
-    "phrase": "typical for December 30"
+    "phrase": "typical for December 31"
    },
    "low_rank": {
-    "value_f": 25,
-    "warm_rank": 85,
-    "cool_rank": 63,
+    "value_f": 23,
+    "warm_rank": 90,
+    "cool_rank": 57,
     "years": 149,
     "first_year": 1878,
     "tied_years": [
-     1948,
-     1997
+     1889,
+     1893,
+     2013
     ],
     "standing": "cool",
     "notable": false,
     "since": 2025,
     "record": false,
-    "phrase": "typical for December 30"
+    "phrase": "typical for December 31"
    }
   },
   "forecast_highs": [
@@ -241,15 +243,6 @@
   "grid": "ILN/89,83",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2027-01-01T04:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 28,
-    "temp_c": -2.22,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
-   {
     "name": "New Year's Day",
     "start": "2027-01-01T06:00:00-05:00",
     "is_daytime": true,
@@ -259,7 +252,7 @@
     "short_forecast": "Mostly Cloudy"
    },
    {
-    "name": "Friday Night",
+    "name": "Tonight",
     "start": "2027-01-01T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 30,
@@ -365,19 +358,21 @@
     "temp_c": 11.11,
     "precip_chance_pct": 23,
     "short_forecast": "Slight Chance Light Rain"
+   },
+   {
+    "name": "Thursday Night",
+    "start": "2027-01-07T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 39,
+    "temp_c": 3.89,
+    "precip_chance_pct": 17,
+    "short_forecast": "Slight Chance Light Rain"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2027-01-01T09:00:26Z",
   "hours": [
-   {
-    "start": "2027-01-01T06:00:00-05:00",
-    "temp_f": 29,
-    "temp_c": -1.67,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2027-01-01T07:00:00-05:00",
     "temp_f": 30,
@@ -706,6 +701,13 @@
     "temp_c": -3.33,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2027-01-03T06:00:00-05:00",
+    "temp_f": 26,
+    "temp_c": -3.33,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },

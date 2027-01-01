@@ -11,20 +11,20 @@
   "lon": -76.684,
   "history": "Same site as the official Baltimore record"
  },
- "as_of_utc": "2027-01-01T11:07:52Z",
+ "as_of_utc": "2027-01-01T12:07:49Z",
  "now": {
-  "time_utc": "2027-01-01T10:30:00Z",
-  "temp_c": -3,
-  "temp_f": 26.6,
+  "time_utc": "2027-01-01T11:35:00Z",
+  "temp_c": -4,
+  "temp_f": 24.8,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": -5,
-  "humidity_pct": 86.08,
+  "humidity_pct": 92.75,
   "wind_kmh": 0,
   "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2027-01-01",
-  "readings": 5,
+  "readings": 6,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -41,51 +41,49 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-30",
-   "is_yesterday": false,
-   "high_f": 46,
-   "low_f": 31,
+   "date": "2026-12-31",
+   "is_yesterday": true,
+   "high_f": 49,
+   "low_f": 25,
    "high_rank": {
-    "value_f": 46,
-    "warm_rank": 60,
-    "cool_rank": 88,
-    "years": 154,
-    "first_year": 1872,
-    "tied_years": [
-     1883,
-     1888,
-     1905,
-     1906,
-     1936,
-     1959,
-     1977
-    ],
-    "standing": "warm",
-    "notable": false,
-    "since": 2024,
-    "record": false,
-    "phrase": "typical for December 30"
-   },
-   "low_rank": {
-    "value_f": 31,
-    "warm_rank": 61,
-    "cool_rank": 88,
+    "value_f": 49,
+    "warm_rank": 40,
+    "cool_rank": 111,
     "years": 155,
     "first_year": 1872,
     "tied_years": [
-     1915,
-     1929,
-     1953,
-     1975,
-     1989,
-     1991,
+     1900,
+     1901,
+     1921,
+     1951,
      2018
     ],
     "standing": "warm",
     "notable": false,
     "since": 2024,
     "record": false,
-    "phrase": "typical for December 30"
+    "phrase": "typical for December 31"
+   },
+   "low_rank": {
+    "value_f": 25,
+    "warm_rank": 98,
+    "cool_rank": 51,
+    "years": 155,
+    "first_year": 1872,
+    "tied_years": [
+     1921,
+     1946,
+     1957,
+     2003,
+     2013,
+     2016,
+     2025
+    ],
+    "standing": "cool",
+    "notable": false,
+    "since": 2025,
+    "record": false,
+    "phrase": "typical for December 31"
    }
   },
   "forecast_highs": [
@@ -263,15 +261,6 @@
   "grid": "LWX/107,85",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2027-01-01T04:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 23,
-    "temp_c": -5.0,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
-   },
-   {
     "name": "New Year's Day",
     "start": "2027-01-01T06:00:00-05:00",
     "is_daytime": true,
@@ -281,7 +270,7 @@
     "short_forecast": "Mostly Sunny"
    },
    {
-    "name": "Friday Night",
+    "name": "Tonight",
     "start": "2027-01-01T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 33,
@@ -387,19 +376,21 @@
     "temp_c": 11.67,
     "precip_chance_pct": 44,
     "short_forecast": "Chance Light Rain"
+   },
+   {
+    "name": "Thursday Night",
+    "start": "2027-01-07T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 38,
+    "temp_c": 3.33,
+    "precip_chance_pct": 28,
+    "short_forecast": "Chance Light Rain"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2027-01-01T08:53:14Z",
+  "issued_utc": "2027-01-01T11:53:04Z",
   "hours": [
-   {
-    "start": "2027-01-01T06:00:00-05:00",
-    "temp_f": 25,
-    "temp_c": -3.89,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "start": "2027-01-01T07:00:00-05:00",
     "temp_f": 27,
@@ -728,6 +719,13 @@
     "temp_c": -2.78,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2027-01-03T06:00:00-05:00",
+    "temp_f": 26,
+    "temp_c": -3.33,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },
