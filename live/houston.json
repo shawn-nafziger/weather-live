@@ -11,20 +11,20 @@
   "lon": -95.3607,
   "history": "Same site as the official Houston record"
  },
- "as_of_utc": "2027-01-01T04:07:56Z",
+ "as_of_utc": "2027-01-01T05:07:58Z",
  "now": {
-  "time_utc": "2027-01-01T03:30:00Z",
+  "time_utc": "2027-01-01T04:20:00Z",
   "temp_c": 16,
   "temp_f": 60.8,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 15,
   "humidity_pct": 93.79,
-  "wind_kmh": 11.12,
+  "wind_kmh": 9.25,
   "description": "Fog/Mist"
  },
  "today_so_far": {
   "date_local": "2026-12-31",
-  "readings": 16,
+  "readings": 17,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -86,21 +86,22 @@
    {
     "period": "New Year's Day",
     "date": "2027-01-01",
-    "high_f": 77,
+    "high_f": 76,
     "would_rank": {
-     "value_f": 77,
-     "warm_rank": 10,
-     "cool_rank": 125,
+     "value_f": 76,
+     "warm_rank": 11,
+     "cool_rank": 123,
      "years": 135,
      "first_year": 1892,
      "tied_years": [
-      1965
+      1941,
+      1999
      ],
      "standing": "warm",
      "notable": true,
      "since": 2023,
      "record": false,
-     "phrase": "10th warmest January 1 high (tied) of 135 since 1892, warmest since 2023"
+     "phrase": "11th warmest January 1 high (tied) of 135 since 1892, warmest since 2023"
     }
    },
    {
@@ -239,35 +240,35 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2027-01-01T00:20:30Z",
+  "issued_utc": "2027-01-01T03:56:17Z",
   "grid": "HGX/63,104",
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-31T20:00:00-06:00",
+    "start": "2026-12-31T22:00:00-06:00",
     "is_daytime": false,
-    "temp_f": 59,
-    "temp_c": 15.0,
-    "precip_chance_pct": 3,
-    "short_forecast": "Mostly Cloudy then Patchy Fog"
+    "temp_f": 61,
+    "temp_c": 16.11,
+    "precip_chance_pct": 1,
+    "short_forecast": "Partly Cloudy then Areas Of Fog"
    },
    {
     "name": "New Year's Day",
     "start": "2027-01-01T06:00:00-06:00",
     "is_daytime": true,
-    "temp_f": 77,
-    "temp_c": 25.0,
-    "precip_chance_pct": 24,
-    "short_forecast": "Patchy Fog then Slight Chance Rain Showers"
+    "temp_f": 76,
+    "temp_c": 24.44,
+    "precip_chance_pct": 31,
+    "short_forecast": "Areas Of Fog then Chance Rain Showers"
    },
    {
     "name": "Friday Night",
     "start": "2027-01-01T18:00:00-06:00",
     "is_daytime": false,
-    "temp_f": 62,
-    "temp_c": 16.67,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy then Patchy Fog"
+    "temp_f": 64,
+    "temp_c": 17.78,
+    "precip_chance_pct": 3,
+    "short_forecast": "Partly Cloudy"
    },
    {
     "name": "Saturday",
@@ -275,8 +276,8 @@
     "is_daytime": true,
     "temp_f": 77,
     "temp_c": 25.0,
-    "precip_chance_pct": 14,
-    "short_forecast": "Patchy Fog then Mostly Sunny"
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    },
    {
     "name": "Saturday Night",
@@ -284,7 +285,7 @@
     "is_daytime": false,
     "temp_f": 65,
     "temp_c": 18.33,
-    "precip_chance_pct": 14,
+    "precip_chance_pct": 8,
     "short_forecast": "Mostly Cloudy"
    },
    {
@@ -293,17 +294,17 @@
     "is_daytime": true,
     "temp_f": 75,
     "temp_c": 23.89,
-    "precip_chance_pct": 97,
+    "precip_chance_pct": 83,
     "short_forecast": "Showers And Thunderstorms"
    },
    {
     "name": "Sunday Night",
     "start": "2027-01-03T18:00:00-06:00",
     "is_daytime": false,
-    "temp_f": 56,
-    "temp_c": 13.33,
-    "precip_chance_pct": 56,
-    "short_forecast": "Showers And Thunderstorms Likely"
+    "temp_f": 55,
+    "temp_c": 12.78,
+    "precip_chance_pct": 55,
+    "short_forecast": "Showers And Thunderstorms Likely then Partly Cloudy"
    },
    {
     "name": "Monday",
@@ -373,13 +374,6 @@
  "hourly": {
   "issued_utc": "2027-01-01T03:56:17Z",
   "hours": [
-   {
-    "start": "2026-12-31T22:00:00-06:00",
-    "temp_f": 61,
-    "temp_c": 16.11,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy"
-   },
    {
     "start": "2026-12-31T23:00:00-06:00",
     "temp_f": 62,
@@ -708,6 +702,13 @@
     "temp_c": 19.44,
     "precip_chance_pct": 1,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "start": "2027-01-02T22:00:00-06:00",
+    "temp_f": 67,
+    "temp_c": 19.44,
+    "precip_chance_pct": 1,
+    "short_forecast": "Mostly Cloudy"
    }
   ]
  },
