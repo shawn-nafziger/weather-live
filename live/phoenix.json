@@ -11,16 +11,16 @@
   "lon": -112.0035,
   "history": "Same station as the official Phoenix record (Sky Harbor since 1933)"
  },
- "as_of_utc": "2027-01-01T01:07:53Z",
+ "as_of_utc": "2027-01-01T02:08:03Z",
  "now": {
-  "time_utc": "2027-01-01T00:35:00Z",
+  "time_utc": "2027-01-01T01:50:00Z",
   "temp_c": 19,
   "temp_f": 66.2,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 6,
   "humidity_pct": 42.6,
-  "wind_kmh": 7.42,
-  "description": "Clear"
+  "wind_kmh": 11.12,
+  "description": ""
  },
  "today_so_far": {
   "date_local": "2026-12-31",
@@ -117,27 +117,6 @@
    "phrase": "already the 25th warmest December 31 high (tied) of 132 since 1895, warmest since 2024"
   },
   "forecast_highs": [
-   {
-    "period": "This Afternoon",
-    "date": "2026-12-31",
-    "high_f": 71,
-    "would_rank": {
-     "value_f": 71,
-     "warm_rank": 23,
-     "cool_rank": 108,
-     "years": 132,
-     "first_year": 1895,
-     "tied_years": [
-      1903,
-      1926
-     ],
-     "standing": "warm",
-     "notable": true,
-     "since": 2024,
-     "record": false,
-     "phrase": "23rd warmest December 31 high (tied) of 132 since 1895, warmest since 2024"
-    }
-   },
    {
     "period": "New Year's Day",
     "date": "2027-01-01",
@@ -288,6 +267,31 @@
      "record": false,
      "phrase": "20th warmest January 6 high (tied) of 132 since 1896, warmest since 2025"
     }
+   },
+   {
+    "period": "Thursday",
+    "date": "2027-01-07",
+    "high_f": 71,
+    "would_rank": {
+     "value_f": 71,
+     "warm_rank": 21,
+     "cool_rank": 106,
+     "years": 132,
+     "first_year": 1896,
+     "tied_years": [
+      1896,
+      1958,
+      1978,
+      1984,
+      2012,
+      2021
+     ],
+     "standing": "warm",
+     "notable": true,
+     "since": 2022,
+     "record": false,
+     "phrase": "21st warmest January 7 high (tied) of 132 since 1896, warmest since 2022"
+    }
    }
   ]
  },
@@ -295,15 +299,6 @@
   "issued_utc": "2026-12-31T23:06:46Z",
   "grid": "PSR/161,57",
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-31T16:00:00-07:00",
-    "is_daytime": true,
-    "temp_f": 71,
-    "temp_c": 21.67,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2026-12-31T18:00:00-07:00",
@@ -420,19 +415,21 @@
     "temp_c": 7.22,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
+   },
+   {
+    "name": "Thursday",
+    "start": "2027-01-07T06:00:00-07:00",
+    "is_daytime": true,
+    "temp_f": 71,
+    "temp_c": 21.67,
+    "precip_chance_pct": 4,
+    "short_forecast": "Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2026-12-31T23:06:46Z",
   "hours": [
-   {
-    "start": "2026-12-31T18:00:00-07:00",
-    "temp_f": 66,
-    "temp_c": 18.89,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy"
-   },
    {
     "start": "2026-12-31T19:00:00-07:00",
     "temp_f": 63,
@@ -761,6 +758,13 @@
     "temp_c": 16.67,
     "precip_chance_pct": 11,
     "short_forecast": "Mostly Sunny"
+   },
+   {
+    "start": "2027-01-02T18:00:00-07:00",
+    "temp_f": 59,
+    "temp_c": 15.0,
+    "precip_chance_pct": 11,
+    "short_forecast": "Partly Cloudy"
    }
   ]
  },
