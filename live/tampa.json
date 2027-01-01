@@ -11,29 +11,34 @@
   "lon": -82.5403,
   "history": "Same site as the official Tampa record"
  },
- "as_of_utc": "2027-01-01T06:07:54Z",
+ "as_of_utc": "2027-01-01T07:07:59Z",
  "now": {
-  "time_utc": "2027-01-01T05:35:00Z",
+  "time_utc": "2027-01-01T06:55:00Z",
   "temp_c": 10,
   "temp_f": 50.0,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 7,
-  "humidity_pct": 81.62,
-  "wind_kmh": 9.25,
-  "description": "Haze"
+  "dewpoint_c": 6,
+  "humidity_pct": 76.19,
+  "wind_kmh": 11.12,
+  "description": "Clear"
  },
  "today_so_far": {
   "date_local": "2027-01-01",
-  "readings": 5,
-  "basis": "5-minute readings (whole \u00b0C, approximate)",
-  "approximate": true,
+  "readings": 1,
+  "basis": "hourly reports (tenths of a degree)",
+  "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 11,
-  "high_f": 51.8,
-  "high_time_utc": "2027-01-01T05:00:00Z",
+  "high_c": 10,
+  "high_f": 50.0,
+  "high_time_utc": "2027-01-01T05:53:00Z",
   "low_c": 10,
   "low_f": 50.0,
-  "low_time_utc": "2027-01-01T05:30:00Z"
+  "low_time_utc": "2027-01-01T05:53:00Z",
+  "peak_between_reports": {
+   "at_least_f": 50.9,
+   "about_f": 51.8,
+   "time_utc": "2027-01-01T05:00:00Z"
+  }
  },
  "record": {
   "series": "Tampa area (ThreadEx; airport)",
@@ -83,21 +88,27 @@
    {
     "period": "New Year's Day",
     "date": "2027-01-01",
-    "high_f": 67,
+    "high_f": 68,
     "would_rank": {
-     "value_f": 67,
-     "warm_rank": 102,
-     "cool_rank": 32,
+     "value_f": 68,
+     "warm_rank": 93,
+     "cool_rank": 35,
      "years": 136,
      "first_year": 1891,
      "tied_years": [
-      1913,
-      1961,
-      2010
+      1912,
+      1922,
+      1923,
+      1940,
+      1960,
+      1976,
+      1990,
+      2002,
+      2026
      ],
      "standing": "cool",
      "notable": false,
-     "since": 2018,
+     "since": 2026,
      "record": false,
      "phrase": "typical for January 1"
     }
@@ -105,19 +116,17 @@
    {
     "period": "Saturday",
     "date": "2027-01-02",
-    "high_f": 67,
+    "high_f": 66,
     "would_rank": {
-     "value_f": 67,
-     "warm_rank": 100,
-     "cool_rank": 33,
+     "value_f": 66,
+     "warm_rank": 105,
+     "cool_rank": 30,
      "years": 137,
      "first_year": 1891,
      "tied_years": [
-      1892,
-      1931,
-      1948,
-      1971,
-      2012
+      1920,
+      2002,
+      2024
      ],
      "standing": "cool",
      "notable": false,
@@ -155,17 +164,19 @@
    {
     "period": "Monday",
     "date": "2027-01-04",
-    "high_f": 74,
+    "high_f": 72,
     "would_rank": {
-     "value_f": 74,
-     "warm_rank": 53,
-     "cool_rank": 82,
+     "value_f": 72,
+     "warm_rank": 58,
+     "cool_rank": 75,
      "years": 137,
      "first_year": 1891,
      "tied_years": [
-      1894,
-      1946,
-      2020
+      1906,
+      1931,
+      1932,
+      1964,
+      1989
      ],
      "standing": "warm",
      "notable": false,
@@ -204,20 +215,19 @@
    {
     "period": "Wednesday",
     "date": "2027-01-06",
-    "high_f": 73,
+    "high_f": 74,
     "would_rank": {
-     "value_f": 73,
-     "warm_rank": 54,
-     "cool_rank": 78,
+     "value_f": 74,
+     "warm_rank": 49,
+     "cool_rank": 84,
      "years": 137,
      "first_year": 1891,
      "tied_years": [
-      1910,
-      1938,
-      1955,
-      1975,
-      2019,
-      2025
+      1900,
+      1987,
+      1993,
+      2015,
+      2022
      ],
      "standing": "warm",
      "notable": false,
@@ -256,12 +266,12 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-31T19:11:58Z",
+  "issued_utc": "2027-01-01T06:21:11Z",
   "grid": "TBW/68,98",
   "periods": [
    {
-    "name": "Tonight",
-    "start": "2026-12-31T18:00:00-05:00",
+    "name": "Overnight",
+    "start": "2027-01-01T02:00:00-05:00",
     "is_daytime": false,
     "temp_f": 46,
     "temp_c": 7.78,
@@ -272,8 +282,8 @@
     "name": "New Year's Day",
     "start": "2027-01-01T06:00:00-05:00",
     "is_daytime": true,
-    "temp_f": 67,
-    "temp_c": 19.44,
+    "temp_f": 68,
+    "temp_c": 20.0,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    },
@@ -290,8 +300,8 @@
     "name": "Saturday",
     "start": "2027-01-02T06:00:00-05:00",
     "is_daytime": true,
-    "temp_f": 67,
-    "temp_c": 19.44,
+    "temp_f": 66,
+    "temp_c": 18.89,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
    },
@@ -302,7 +312,7 @@
     "temp_f": 47,
     "temp_c": 8.33,
     "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
+    "short_forecast": "Clear"
    },
    {
     "name": "Sunday",
@@ -317,27 +327,27 @@
     "name": "Sunday Night",
     "start": "2027-01-03T18:00:00-05:00",
     "is_daytime": false,
-    "temp_f": 56,
-    "temp_c": 13.33,
+    "temp_f": 55,
+    "temp_c": 12.78,
     "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
+    "short_forecast": "Partly Cloudy"
    },
    {
     "name": "Monday",
     "start": "2027-01-04T06:00:00-05:00",
     "is_daytime": true,
-    "temp_f": 74,
-    "temp_c": 23.33,
-    "precip_chance_pct": 2,
-    "short_forecast": "Mostly Sunny"
+    "temp_f": 72,
+    "temp_c": 22.22,
+    "precip_chance_pct": 4,
+    "short_forecast": "Partly Sunny"
    },
    {
     "name": "Monday Night",
     "start": "2027-01-04T18:00:00-05:00",
     "is_daytime": false,
-    "temp_f": 62,
-    "temp_c": 16.67,
-    "precip_chance_pct": 5,
+    "temp_f": 60,
+    "temp_c": 15.56,
+    "precip_chance_pct": 4,
     "short_forecast": "Mostly Cloudy"
    },
    {
@@ -346,25 +356,25 @@
     "is_daytime": true,
     "temp_f": 74,
     "temp_c": 23.33,
-    "precip_chance_pct": 24,
-    "short_forecast": "Mostly Cloudy then Isolated Rain Showers"
+    "precip_chance_pct": 12,
+    "short_forecast": "Mostly Cloudy"
    },
    {
     "name": "Tuesday Night",
     "start": "2027-01-05T18:00:00-05:00",
     "is_daytime": false,
-    "temp_f": 62,
-    "temp_c": 16.67,
-    "precip_chance_pct": 39,
+    "temp_f": 60,
+    "temp_c": 15.56,
+    "precip_chance_pct": 25,
     "short_forecast": "Scattered Rain Showers"
    },
    {
     "name": "Wednesday",
     "start": "2027-01-06T06:00:00-05:00",
     "is_daytime": true,
-    "temp_f": 73,
-    "temp_c": 22.78,
-    "precip_chance_pct": 28,
+    "temp_f": 74,
+    "temp_c": 23.33,
+    "precip_chance_pct": 25,
     "short_forecast": "Scattered Rain Showers"
    },
    {
@@ -373,8 +383,8 @@
     "is_daytime": false,
     "temp_f": 60,
     "temp_c": 15.56,
-    "precip_chance_pct": 28,
-    "short_forecast": "Scattered Rain Showers"
+    "precip_chance_pct": 23,
+    "short_forecast": "Isolated Rain Showers"
    },
    {
     "name": "Thursday",
@@ -382,21 +392,14 @@
     "is_daytime": true,
     "temp_f": 70,
     "temp_c": 21.11,
-    "precip_chance_pct": 17,
+    "precip_chance_pct": 22,
     "short_forecast": "Isolated Rain Showers then Partly Sunny"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2027-01-01T05:41:30Z",
+  "issued_utc": "2027-01-01T06:21:11Z",
   "hours": [
-   {
-    "start": "2027-01-01T01:00:00-05:00",
-    "temp_f": 47,
-    "temp_c": 8.33,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
    {
     "start": "2027-01-01T02:00:00-05:00",
     "temp_f": 46,
@@ -723,6 +726,13 @@
     "start": "2027-01-03T00:00:00-05:00",
     "temp_f": 48,
     "temp_c": 8.89,
+    "precip_chance_pct": 0,
+    "short_forecast": "Clear"
+   },
+   {
+    "start": "2027-01-03T01:00:00-05:00",
+    "temp_f": 47,
+    "temp_c": 8.33,
     "precip_chance_pct": 0,
     "short_forecast": "Clear"
    }

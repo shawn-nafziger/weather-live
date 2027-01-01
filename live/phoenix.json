@@ -11,34 +11,23 @@
   "lon": -112.0035,
   "history": "Same station as the official Phoenix record (Sky Harbor since 1933)"
  },
- "as_of_utc": "2027-01-01T06:07:54Z",
+ "as_of_utc": "2027-01-01T07:07:59Z",
  "now": {
-  "time_utc": "2027-01-01T05:35:00Z",
+  "time_utc": "2027-01-01T06:55:00Z",
   "temp_c": 13,
   "temp_f": 55.4,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 6,
-  "humidity_pct": 62.48,
-  "wind_kmh": 9.25,
-  "description": ""
+  "dewpoint_c": 5,
+  "humidity_pct": 58.3,
+  "wind_kmh": 0,
+  "description": "Clear"
  },
  "today_so_far": {
-  "date_local": "2026-12-31",
-  "readings": 17,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 21.1,
-  "high_f": 70.0,
-  "high_time_utc": "2026-12-31T21:51:00Z",
-  "low_c": 10,
-  "low_f": 50.0,
-  "low_time_utc": "2026-12-31T13:51:00Z",
-  "peak_between_reports": {
-   "at_least_f": 70.7,
-   "about_f": 71.6,
-   "time_utc": "2026-12-31T22:10:00Z"
-  }
+  "date_local": "2027-01-01",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Phoenix area (ThreadEx, Sky Harbor since 1933)",
@@ -47,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-30",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 70,
    "low_f": 47,
    "high_rank": {
@@ -95,26 +84,6 @@
     "record": false,
     "phrase": "18th warmest December 30 low (tied) of 132 since 1895, warmest since 2025"
    }
-  },
-  "today_high_so_far": {
-   "value_f": 70,
-   "warm_rank": 25,
-   "cool_rank": 102,
-   "years": 132,
-   "first_year": 1895,
-   "tied_years": [
-    1899,
-    1909,
-    1921,
-    1968,
-    1981,
-    2017
-   ],
-   "standing": "warm",
-   "notable": true,
-   "since": 2024,
-   "record": false,
-   "phrase": "already the 25th warmest December 31 high (tied) of 132 since 1895, warmest since 2024"
   },
   "forecast_highs": [
    {
@@ -296,12 +265,12 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2026-12-31T23:06:46Z",
+  "issued_utc": "2027-01-01T05:47:00Z",
   "grid": "PSR/161,57",
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-31T18:00:00-07:00",
+    "start": "2026-12-31T23:00:00-07:00",
     "is_daytime": false,
     "temp_f": 48,
     "temp_c": 8.89,
@@ -428,15 +397,8 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-31T23:06:46Z",
+  "issued_utc": "2027-01-01T05:47:00Z",
   "hours": [
-   {
-    "start": "2026-12-31T23:00:00-07:00",
-    "temp_f": 55,
-    "temp_c": 12.78,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
-   },
    {
     "start": "2027-01-01T00:00:00-07:00",
     "temp_f": 54,
@@ -764,6 +726,13 @@
     "temp_f": 51,
     "temp_c": 10.56,
     "precip_chance_pct": 11,
+    "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2027-01-02T23:00:00-07:00",
+    "temp_f": 50,
+    "temp_c": 10.0,
+    "precip_chance_pct": 1,
     "short_forecast": "Mostly Clear"
    }
   ]
