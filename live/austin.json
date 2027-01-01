@@ -11,7 +11,7 @@
   "lon": -97.7605,
   "history": "Same site as the official Austin record"
  },
- "as_of_utc": "2027-01-01T00:07:57Z",
+ "as_of_utc": "2027-01-01T00:22:47Z",
  "now": {
   "time_utc": "2026-12-31T22:51:00Z",
   "temp_c": 20.6,
@@ -103,6 +103,31 @@
    "phrase": "already the 19th warmest December 31 high (tied) of 129 since 1897, warmest since 2025"
   },
   "forecast_highs": [
+   {
+    "period": "This Afternoon",
+    "date": "2026-12-31",
+    "high_f": 72,
+    "would_rank": {
+     "value_f": 72,
+     "warm_rank": 19,
+     "cool_rank": 105,
+     "years": 129,
+     "first_year": 1897,
+     "tied_years": [
+      1942,
+      1980,
+      1984,
+      1996,
+      2023,
+      2025
+     ],
+     "standing": "warm",
+     "notable": true,
+     "since": 2025,
+     "record": false,
+     "phrase": "19th warmest December 31 high (tied) of 129 since 1897, warmest since 2025"
+    }
+   },
    {
     "period": "New Year's Day",
     "date": "2027-01-01",
@@ -231,28 +256,6 @@
      "record": false,
      "phrase": "25th warmest January 6 high (tied) of 130 since 1898, warmest since 2026"
     }
-   },
-   {
-    "period": "Thursday",
-    "date": "2027-01-07",
-    "high_f": 74,
-    "would_rank": {
-     "value_f": 74,
-     "warm_rank": 19,
-     "cool_rank": 109,
-     "years": 130,
-     "first_year": 1898,
-     "tied_years": [
-      1901,
-      1999,
-      2009
-     ],
-     "standing": "warm",
-     "notable": true,
-     "since": 2026,
-     "record": false,
-     "phrase": "19th warmest January 7 high (tied) of 130 since 1898, warmest since 2026"
-    }
    }
   ]
  },
@@ -260,6 +263,15 @@
   "issued_utc": "2026-12-31T23:44:44Z",
   "grid": "EWX/155,93",
   "periods": [
+   {
+    "name": "This Afternoon",
+    "start": "2026-12-31T17:00:00-06:00",
+    "is_daytime": true,
+    "temp_f": 72,
+    "temp_c": 22.22,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
+   },
    {
     "name": "Tonight",
     "start": "2026-12-31T18:00:00-06:00",
@@ -376,20 +388,11 @@
     "temp_c": 8.89,
     "precip_chance_pct": 3,
     "short_forecast": "Mostly Clear"
-   },
-   {
-    "name": "Thursday",
-    "start": "2027-01-07T06:00:00-06:00",
-    "is_daytime": true,
-    "temp_f": 74,
-    "temp_c": 23.33,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2026-12-31T22:42:19Z",
+  "issued_utc": "2026-12-31T23:44:44Z",
   "hours": [
    {
     "start": "2026-12-31T18:00:00-06:00",
