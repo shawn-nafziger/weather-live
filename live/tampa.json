@@ -11,9 +11,9 @@
   "lon": -82.5403,
   "history": "Same site as the official Tampa record"
  },
- "as_of_utc": "2027-01-02T04:07:54Z",
+ "as_of_utc": "2027-01-02T05:07:53Z",
  "now": {
-  "time_utc": "2027-01-02T03:55:00Z",
+  "time_utc": "2027-01-02T04:40:00Z",
   "temp_c": 12,
   "temp_f": 53.6,
   "precision": "nearest whole \u00b0C",
@@ -23,22 +23,11 @@
   "description": "Clear"
  },
  "today_so_far": {
-  "date_local": "2027-01-01",
-  "readings": 15,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 20,
-  "high_f": 68.0,
-  "high_time_utc": "2027-01-01T17:53:00Z",
-  "low_c": 8.9,
-  "low_f": 48.0,
-  "low_time_utc": "2027-01-01T09:53:00Z",
-  "dip_between_reports": {
-   "at_most_f": 47.3,
-   "about_f": 46.4,
-   "time_utc": "2027-01-01T12:05:00Z"
-  }
+  "date_local": "2027-01-02",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Tampa area (ThreadEx; airport)",
@@ -47,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-31",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 67,
    "low_f": 46,
    "high_rank": {
@@ -263,12 +252,12 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2027-01-01T20:01:48Z",
+  "issued_utc": "2027-01-02T04:56:49Z",
   "grid": "TBW/68,98",
   "periods": [
    {
-    "name": "Tonight",
-    "start": "2027-01-01T18:00:00-05:00",
+    "name": "Overnight",
+    "start": "2027-01-02T00:00:00-05:00",
     "is_daytime": false,
     "temp_f": 46,
     "temp_c": 7.78,
@@ -397,13 +386,6 @@
  "hourly": {
   "issued_utc": "2027-01-01T20:01:48Z",
   "hours": [
-   {
-    "start": "2027-01-01T23:00:00-05:00",
-    "temp_f": 51,
-    "temp_c": 10.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
    {
     "start": "2027-01-02T00:00:00-05:00",
     "temp_f": 50,
@@ -730,6 +712,13 @@
     "start": "2027-01-03T22:00:00-05:00",
     "temp_f": 57,
     "temp_c": 13.89,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2027-01-03T23:00:00-05:00",
+    "temp_f": 56,
+    "temp_c": 13.33,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
    }
