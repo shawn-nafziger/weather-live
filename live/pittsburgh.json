@@ -11,20 +11,20 @@
   "lon": -80.2145,
   "history": "Same site as the official Pittsburgh record"
  },
- "as_of_utc": "2027-01-02T11:07:53Z",
+ "as_of_utc": "2027-01-02T12:07:57Z",
  "now": {
-  "time_utc": "2027-01-02T10:55:00Z",
-  "temp_c": 1,
-  "temp_f": 33.8,
-  "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -2,
-  "humidity_pct": 80.38,
-  "wind_kmh": 18.5,
-  "description": "Light Snow"
+  "time_utc": "2027-01-02T11:15:00Z",
+  "temp_c": 1.1,
+  "temp_f": 34.0,
+  "precision": "tenths of a degree",
+  "dewpoint_c": -1.7,
+  "humidity_pct": 81.58,
+  "wind_kmh": 16.56,
+  "description": "Cloudy"
  },
  "today_so_far": {
   "date_local": "2027-01-02",
-  "readings": 8,
+  "readings": 10,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -41,47 +41,48 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-31",
-   "is_yesterday": false,
-   "high_f": 42,
-   "low_f": 21,
+   "date": "2027-01-01",
+   "is_yesterday": true,
+   "high_f": 38,
+   "low_f": 22,
    "high_rank": {
-    "value_f": 42,
-    "warm_rank": 61,
-    "cool_rank": 86,
-    "years": 152,
+    "value_f": 38,
+    "warm_rank": 79,
+    "cool_rank": 66,
+    "years": 150,
     "first_year": 1875,
     "tied_years": [
-     1889,
      1915,
-     1934,
-     1944,
-     2007,
-     2020
-    ],
-    "standing": "warm",
-    "notable": false,
-    "since": 2024,
-    "record": false,
-    "phrase": "typical for December 31"
-   },
-   "low_rank": {
-    "value_f": 21,
-    "warm_rank": 101,
-    "cool_rank": 49,
-    "years": 153,
-    "first_year": 1874,
-    "tied_years": [
-     1924,
-     1927,
-     1943,
-     1991
+     1926,
+     1960,
+     1989,
+     2020,
+     2024
     ],
     "standing": "cool",
     "notable": false,
-    "since": 2025,
+    "since": 2026,
     "record": false,
-    "phrase": "typical for December 31"
+    "phrase": "typical for January 1"
+   },
+   "low_rank": {
+    "value_f": 22,
+    "warm_rank": 92,
+    "cool_rank": 57,
+    "years": 153,
+    "first_year": 1875,
+    "tied_years": [
+     1903,
+     1914,
+     1983,
+     1986,
+     2000
+    ],
+    "standing": "cool",
+    "notable": false,
+    "since": 2026,
+    "record": false,
+    "phrase": "typical for January 1"
    }
   },
   "forecast_highs": [
@@ -241,17 +242,17 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2027-01-02T10:21:10Z",
+  "issued_utc": "2027-01-02T11:21:15Z",
   "grid": "PBZ/70,67",
   "periods": [
    {
     "name": "Today",
-    "start": "2027-01-02T06:00:00-05:00",
+    "start": "2027-01-02T07:00:00-05:00",
     "is_daytime": true,
     "temp_f": 41,
     "temp_c": 5.0,
-    "precip_chance_pct": 15,
-    "short_forecast": "Slight Chance Light Snow then Mostly Sunny"
+    "precip_chance_pct": 14,
+    "short_forecast": "Chance Snow Showers then Mostly Sunny"
    },
    {
     "name": "Tonight",
@@ -373,33 +374,26 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2027-01-02T10:21:10Z",
+  "issued_utc": "2027-01-02T11:21:15Z",
   "hours": [
    {
-    "start": "2027-01-02T06:00:00-05:00",
-    "temp_f": 33,
-    "temp_c": 0.56,
-    "precip_chance_pct": 15,
-    "short_forecast": "Slight Chance Light Snow"
-   },
-   {
     "start": "2027-01-02T07:00:00-05:00",
-    "temp_f": 33,
-    "temp_c": 0.56,
+    "temp_f": 34,
+    "temp_c": 1.11,
     "precip_chance_pct": 14,
     "short_forecast": "Chance Snow Showers"
    },
    {
     "start": "2027-01-02T08:00:00-05:00",
-    "temp_f": 33,
-    "temp_c": 0.56,
+    "temp_f": 34,
+    "temp_c": 1.11,
     "precip_chance_pct": 14,
     "short_forecast": "Chance Snow Showers"
    },
    {
     "start": "2027-01-02T09:00:00-05:00",
-    "temp_f": 34,
-    "temp_c": 1.11,
+    "temp_f": 35,
+    "temp_c": 1.67,
     "precip_chance_pct": 4,
     "short_forecast": "Mostly Cloudy"
    },
@@ -710,6 +704,13 @@
     "temp_c": -4.44,
     "precip_chance_pct": 0,
     "short_forecast": "Clear"
+   },
+   {
+    "start": "2027-01-04T06:00:00-05:00",
+    "temp_f": 24,
+    "temp_c": -4.44,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },

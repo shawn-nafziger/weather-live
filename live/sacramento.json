@@ -11,34 +11,29 @@
   "lon": -121.496,
   "history": "About 9 km from the official Sacramento record's site, so today and the forecast aren't ranked against it"
  },
- "as_of_utc": "2027-01-02T11:07:53Z",
+ "as_of_utc": "2027-01-02T12:07:57Z",
  "now": {
-  "time_utc": "2027-01-02T10:55:00Z",
+  "time_utc": "2027-01-02T11:35:00Z",
   "temp_c": 3,
   "temp_f": 37.4,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 3,
   "humidity_pct": 100,
-  "wind_kmh": 0,
-  "description": "Clear"
+  "wind_kmh": 5.54,
+  "description": "Fog/Mist"
  },
  "today_so_far": {
   "date_local": "2027-01-02",
-  "readings": 4,
+  "readings": 5,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
   "high_c": 4.4,
   "high_f": 39.9,
   "high_time_utc": "2027-01-02T08:22:00Z",
-  "low_c": 3.9,
-  "low_f": 39.0,
-  "low_time_utc": "2027-01-02T08:53:00Z",
-  "dip_between_reports": {
-   "at_most_f": 38.3,
-   "about_f": 37.4,
-   "time_utc": "2027-01-02T10:55:00Z"
-  }
+  "low_c": 3.3,
+  "low_f": 37.9,
+  "low_time_utc": "2027-01-02T10:53:00Z"
  },
  "record": {
   "series": "Sacramento area (ThreadEx; downtown)",
@@ -46,51 +41,56 @@
   "available": true,
   "rank_today": false,
   "latest_final": {
-   "date": "2026-12-31",
-   "is_yesterday": false,
-   "high_f": 56,
-   "low_f": 46,
+   "date": "2027-01-01",
+   "is_yesterday": true,
+   "high_f": 51,
+   "low_f": 39,
    "high_rank": {
-    "value_f": 56,
-    "warm_rank": 24,
-    "cool_rank": 115,
-    "years": 149,
-    "first_year": 1877,
+    "value_f": 51,
+    "warm_rank": 77,
+    "cool_rank": 63,
+    "years": 150,
+    "first_year": 1878,
     "tied_years": [
-     1896,
-     1922,
-     1972,
-     1976,
+     1878,
+     1890,
+     1895,
+     1923,
+     1956,
+     1970,
+     1974,
      1977,
-     1989,
      1995,
-     1997,
-     2014,
-     2019,
-     2024
+     2015,
+     2022
     ],
-    "standing": "warm",
-    "notable": true,
-    "since": 2024,
+    "standing": "cool",
+    "notable": false,
+    "since": 2022,
     "record": false,
-    "phrase": "24th warmest December 31 high (tied) of 149 since 1877, warmest since 2024"
+    "phrase": "typical for January 1"
    },
    "low_rank": {
-    "value_f": 46,
-    "warm_rank": 12,
-    "cool_rank": 135,
-    "years": 149,
-    "first_year": 1877,
+    "value_f": 39,
+    "warm_rank": 56,
+    "cool_rank": 87,
+    "years": 150,
+    "first_year": 1878,
     "tied_years": [
-     1907,
-     1924,
-     1939
+     1879,
+     1894,
+     1895,
+     1899,
+     1903,
+     1932,
+     1936,
+     1981
     ],
     "standing": "warm",
-    "notable": true,
-    "since": 2023,
+    "notable": false,
+    "since": 2026,
     "record": false,
-    "phrase": "12th warmest December 31 low (tied) of 149 since 1877, warmest since 2023"
+    "phrase": "typical for January 1"
    }
   },
   "note": "Today's readings come from a different station than this record, so today and the forecast aren't ranked against it."
@@ -230,13 +230,6 @@
  "hourly": {
   "issued_utc": "2027-01-02T09:00:52Z",
   "hours": [
-   {
-    "start": "2027-01-02T03:00:00-08:00",
-    "temp_f": 39,
-    "temp_c": 3.89,
-    "precip_chance_pct": 1,
-    "short_forecast": "Areas Of Fog"
-   },
    {
     "start": "2027-01-02T04:00:00-08:00",
     "temp_f": 38,
@@ -561,6 +554,13 @@
    },
    {
     "start": "2027-01-04T02:00:00-08:00",
+    "temp_f": 45,
+    "temp_c": 7.22,
+    "precip_chance_pct": 30,
+    "short_forecast": "Chance Light Rain"
+   },
+   {
+    "start": "2027-01-04T03:00:00-08:00",
     "temp_f": 45,
     "temp_c": 7.22,
     "precip_chance_pct": 30,

@@ -11,9 +11,9 @@
   "lon": -76.684,
   "history": "Same site as the official Baltimore record"
  },
- "as_of_utc": "2027-01-02T11:07:53Z",
+ "as_of_utc": "2027-01-02T12:07:57Z",
  "now": {
-  "time_utc": "2027-01-02T10:55:00Z",
+  "time_utc": "2027-01-02T11:05:00Z",
   "temp_c": 4,
   "temp_f": 39.2,
   "precision": "nearest whole \u00b0C",
@@ -24,7 +24,7 @@
  },
  "today_so_far": {
   "date_local": "2027-01-02",
-  "readings": 5,
+  "readings": 6,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -41,49 +41,50 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-31",
-   "is_yesterday": false,
+   "date": "2027-01-01",
+   "is_yesterday": true,
    "high_f": 49,
-   "low_f": 25,
+   "low_f": 24,
    "high_rank": {
     "value_f": 49,
-    "warm_rank": 40,
+    "warm_rank": 41,
     "cool_rank": 111,
     "years": 155,
-    "first_year": 1872,
+    "first_year": 1873,
     "tied_years": [
-     1900,
-     1901,
-     1921,
-     1951,
-     2018
+     1888,
+     1893,
+     1983,
+     2020
     ],
     "standing": "warm",
     "notable": false,
-    "since": 2024,
+    "since": 2025,
     "record": false,
-    "phrase": "typical for December 31"
+    "phrase": "typical for January 1"
    },
    "low_rank": {
-    "value_f": 25,
-    "warm_rank": 98,
-    "cool_rank": 51,
+    "value_f": 24,
+    "warm_rank": 108,
+    "cool_rank": 39,
     "years": 155,
-    "first_year": 1872,
+    "first_year": 1873,
     "tied_years": [
-     1921,
+     1887,
+     1917,
+     1926,
      1946,
-     1957,
-     2003,
-     2013,
-     2016,
-     2025
+     1959,
+     1970,
+     1981,
+     1986,
+     2000
     ],
     "standing": "cool",
     "notable": false,
-    "since": 2025,
+    "since": 2026,
     "record": false,
-    "phrase": "typical for December 31"
+    "phrase": "typical for January 1"
    }
   },
   "forecast_highs": [
@@ -255,12 +256,12 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2027-01-02T10:54:43Z",
+  "issued_utc": "2027-01-02T11:54:35Z",
   "grid": "LWX/107,85",
   "periods": [
    {
     "name": "Today",
-    "start": "2027-01-02T06:00:00-05:00",
+    "start": "2027-01-02T07:00:00-05:00",
     "is_daytime": true,
     "temp_f": 43,
     "temp_c": 6.11,
@@ -387,20 +388,13 @@
   ]
  },
  "hourly": {
-  "issued_utc": "2027-01-02T10:11:53Z",
+  "issued_utc": "2027-01-02T10:54:43Z",
   "hours": [
-   {
-    "start": "2027-01-02T06:00:00-05:00",
-    "temp_f": 37,
-    "temp_c": 2.78,
-    "precip_chance_pct": 11,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2027-01-02T07:00:00-05:00",
     "temp_f": 37,
     "temp_c": 2.78,
-    "precip_chance_pct": 12,
+    "precip_chance_pct": 14,
     "short_forecast": "Mostly Cloudy"
    },
    {
@@ -408,14 +402,14 @@
     "temp_f": 37,
     "temp_c": 2.78,
     "precip_chance_pct": 57,
-    "short_forecast": "Chance Rain Showers"
+    "short_forecast": "Chance Rain And Snow Showers"
    },
    {
     "start": "2027-01-02T09:00:00-05:00",
     "temp_f": 38,
     "temp_c": 3.33,
     "precip_chance_pct": 58,
-    "short_forecast": "Chance Rain Showers"
+    "short_forecast": "Chance Rain And Snow Showers"
    },
    {
     "start": "2027-01-02T10:00:00-05:00",
@@ -724,6 +718,13 @@
     "temp_c": -3.33,
     "precip_chance_pct": 0,
     "short_forecast": "Clear"
+   },
+   {
+    "start": "2027-01-04T06:00:00-05:00",
+    "temp_f": 25,
+    "temp_c": -3.89,
+    "precip_chance_pct": 0,
+    "short_forecast": "Sunny"
    }
   ]
  },

@@ -11,34 +11,29 @@
   "lon": -85.7365,
   "history": "Same site as the official Louisville record"
  },
- "as_of_utc": "2027-01-02T11:07:53Z",
+ "as_of_utc": "2027-01-02T12:07:57Z",
  "now": {
-  "time_utc": "2027-01-02T10:55:00Z",
+  "time_utc": "2027-01-02T11:35:00Z",
   "temp_c": 7,
   "temp_f": 44.6,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 1,
   "humidity_pct": 65.63,
-  "wind_kmh": 14.83,
+  "wind_kmh": 11.12,
   "description": "Cloudy"
  },
  "today_so_far": {
   "date_local": "2027-01-02",
-  "readings": 6,
+  "readings": 7,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
   "high_c": 8.9,
   "high_f": 48.0,
   "high_time_utc": "2027-01-02T05:56:00Z",
-  "low_c": 7.8,
-  "low_f": 46.0,
-  "low_time_utc": "2027-01-02T09:56:00Z",
-  "dip_between_reports": {
-   "at_most_f": 45.5,
-   "about_f": 44.6,
-   "time_utc": "2027-01-02T10:05:00Z"
-  }
+  "low_c": 7.2,
+  "low_f": 45.0,
+  "low_time_utc": "2027-01-02T10:56:00Z"
  },
  "record": {
   "series": "Louisville area (ThreadEx; airport)",
@@ -46,51 +41,48 @@
   "available": true,
   "rank_today": true,
   "latest_final": {
-   "date": "2026-12-31",
-   "is_yesterday": false,
-   "high_f": 46,
-   "low_f": 23,
+   "date": "2027-01-01",
+   "is_yesterday": true,
+   "high_f": 52,
+   "low_f": 29,
    "high_rank": {
-    "value_f": 46,
-    "warm_rank": 67,
-    "cool_rank": 84,
+    "value_f": 52,
+    "warm_rank": 39,
+    "cool_rank": 114,
     "years": 155,
-    "first_year": 1872,
+    "first_year": 1873,
     "tied_years": [
-     1872,
-     1941,
-     1954,
-     1968,
-     2023
+     1880,
+     1950,
+     1997
     ],
     "standing": "warm",
     "notable": false,
-    "since": 2024,
+    "since": 2023,
     "record": false,
-    "phrase": "typical for December 31"
+    "phrase": "typical for January 1"
    },
    "low_rank": {
-    "value_f": 23,
-    "warm_rank": 110,
-    "cool_rank": 42,
+    "value_f": 29,
+    "warm_rank": 68,
+    "cool_rank": 85,
     "years": 155,
-    "first_year": 1872,
+    "first_year": 1873,
     "tied_years": [
-     1903,
-     1916,
-     1945,
-     2008
+     1923,
+     1936,
+     2014
     ],
-    "standing": "cool",
+    "standing": "warm",
     "notable": false,
-    "since": 2017,
+    "since": 2026,
     "record": false,
-    "phrase": "typical for December 31"
+    "phrase": "typical for January 1"
    }
   },
   "forecast_highs": [
    {
-    "period": "Saturday",
+    "period": "Today",
     "date": "2027-01-02",
     "high_f": 49,
     "would_rank": {
@@ -243,16 +235,7 @@
   "grid": "LMK/51,74",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2027-01-02T01:00:00-05:00",
-    "is_daytime": false,
-    "temp_f": 40,
-    "temp_c": 4.44,
-    "precip_chance_pct": 2,
-    "short_forecast": "Cloudy"
-   },
-   {
-    "name": "Saturday",
+    "name": "Today",
     "start": "2027-01-02T06:00:00-05:00",
     "is_daytime": true,
     "temp_f": 49,
@@ -261,7 +244,7 @@
     "short_forecast": "Partly Sunny"
    },
    {
-    "name": "Saturday Night",
+    "name": "Tonight",
     "start": "2027-01-02T18:00:00-05:00",
     "is_daytime": false,
     "temp_f": 30,
@@ -367,19 +350,21 @@
     "temp_c": 16.67,
     "precip_chance_pct": 13,
     "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "name": "Friday Night",
+    "start": "2027-01-08T18:00:00-05:00",
+    "is_daytime": false,
+    "temp_f": 44,
+    "temp_c": 6.67,
+    "precip_chance_pct": 26,
+    "short_forecast": "Chance Rain Showers"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2027-01-02T06:30:40Z",
   "hours": [
-   {
-    "start": "2027-01-02T06:00:00-05:00",
-    "temp_f": 42,
-    "temp_c": 5.56,
-    "precip_chance_pct": 0,
-    "short_forecast": "Cloudy"
-   },
    {
     "start": "2027-01-02T07:00:00-05:00",
     "temp_f": 41,
@@ -708,6 +693,13 @@
     "temp_c": 4.44,
     "precip_chance_pct": 4,
     "short_forecast": "Cloudy"
+   },
+   {
+    "start": "2027-01-04T06:00:00-05:00",
+    "temp_f": 40,
+    "temp_c": 4.44,
+    "precip_chance_pct": 4,
+    "short_forecast": "Mostly Cloudy"
    }
   ]
  },
