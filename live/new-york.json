@@ -11,20 +11,20 @@
   "lon": -73.9667,
   "history": "Same site as the official New York record"
  },
- "as_of_utc": "2027-01-01T23:08:02Z",
+ "as_of_utc": "2027-01-02T00:07:54Z",
  "now": {
-  "time_utc": "2027-01-01T21:51:00Z",
-  "temp_c": 5.6,
-  "temp_f": 42.1,
+  "time_utc": "2027-01-01T22:51:00Z",
+  "temp_c": 5,
+  "temp_f": 41.0,
   "precision": "tenths of a degree",
   "dewpoint_c": -5.6,
-  "humidity_pct": 44.37,
-  "wind_kmh": 0,
+  "humidity_pct": 46.26,
+  "wind_kmh": 7.56,
   "description": "Cloudy"
  },
  "today_so_far": {
   "date_local": "2027-01-01",
-  "readings": 12,
+  "readings": 13,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -83,29 +83,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "New Year's Day",
-    "date": "2027-01-01",
-    "high_f": 44,
-    "would_rank": {
-     "value_f": 44,
-     "warm_rank": 55,
-     "cool_rank": 101,
-     "years": 159,
-     "first_year": 1869,
-     "tied_years": [
-      1939,
-      1964,
-      1982,
-      1992
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2025,
-     "record": false,
-     "phrase": "typical for January 1"
-    }
-   },
    {
     "period": "Saturday",
     "date": "2027-01-02",
@@ -248,6 +225,24 @@
      "record": false,
      "phrase": "20th warmest January 7 high (tied) of 159 since 1869, warmest since 2012"
     }
+   },
+   {
+    "period": "Friday",
+    "date": "2027-01-08",
+    "high_f": 55,
+    "would_rank": {
+     "value_f": 55,
+     "warm_rank": 8,
+     "cool_rank": 151,
+     "years": 158,
+     "first_year": 1869,
+     "tied_years": [],
+     "standing": "warm",
+     "notable": true,
+     "since": 2008,
+     "record": false,
+     "phrase": "8th warmest January 8 high of 158 since 1869, warmest since 2008"
+    }
    }
   ]
  },
@@ -255,15 +250,6 @@
   "issued_utc": "2027-01-01T19:34:54Z",
   "grid": "OKX/34,45",
   "periods": [
-   {
-    "name": "New Year's Day",
-    "start": "2027-01-01T14:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 44,
-    "temp_c": 6.67,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2027-01-01T18:00:00-05:00",
@@ -380,19 +366,21 @@
     "temp_c": 5.56,
     "precip_chance_pct": 28,
     "short_forecast": "Chance Light Rain"
+   },
+   {
+    "name": "Friday",
+    "start": "2027-01-08T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 55,
+    "temp_c": 12.78,
+    "precip_chance_pct": 23,
+    "short_forecast": "Slight Chance Light Rain then Partly Sunny"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2027-01-01T19:34:54Z",
   "hours": [
-   {
-    "start": "2027-01-01T18:00:00-05:00",
-    "temp_f": 39,
-    "temp_c": 3.89,
-    "precip_chance_pct": 0,
-    "short_forecast": "Mostly Clear"
-   },
    {
     "start": "2027-01-01T19:00:00-05:00",
     "temp_f": 37,
@@ -721,6 +709,13 @@
     "temp_c": 2.78,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
+   },
+   {
+    "start": "2027-01-03T18:00:00-05:00",
+    "temp_f": 37,
+    "temp_c": 2.78,
+    "precip_chance_pct": 0,
+    "short_forecast": "Clear"
    }
   ]
  },

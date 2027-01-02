@@ -11,20 +11,20 @@
   "lon": -80.3164,
   "history": "Same station as the official Miami record"
  },
- "as_of_utc": "2027-01-01T23:08:02Z",
+ "as_of_utc": "2027-01-02T00:07:54Z",
  "now": {
-  "time_utc": "2027-01-01T22:40:00Z",
+  "time_utc": "2027-01-01T23:55:00Z",
   "temp_c": 21,
   "temp_f": 69.8,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": 11,
   "humidity_pct": 52.8,
-  "wind_kmh": 11.12,
-  "description": "Clear"
+  "wind_kmh": 5.54,
+  "description": "Mostly Clear"
  },
  "today_so_far": {
   "date_local": "2027-01-01",
-  "readings": 12,
+  "readings": 13,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -84,30 +84,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "New Year's Day",
-    "date": "2027-01-01",
-    "high_f": 73,
-    "would_rank": {
-     "value_f": 73,
-     "warm_rank": 103,
-     "cool_rank": 24,
-     "years": 131,
-     "first_year": 1896,
-     "tied_years": [
-      1914,
-      1951,
-      1963,
-      1972,
-      2024
-     ],
-     "standing": "cool",
-     "notable": true,
-     "since": 2026,
-     "record": false,
-     "phrase": "24th coolest January 1 high (tied) of 131 since 1896, coolest since 2026"
-    }
-   },
    {
     "period": "Saturday",
     "date": "2027-01-02",
@@ -256,22 +232,39 @@
      "record": false,
      "phrase": "typical for January 7"
     }
+   },
+   {
+    "period": "Friday",
+    "date": "2027-01-08",
+    "high_f": 74,
+    "would_rank": {
+     "value_f": 74,
+     "warm_rank": 87,
+     "cool_rank": 38,
+     "years": 131,
+     "first_year": 1896,
+     "tied_years": [
+      1900,
+      1928,
+      1954,
+      1968,
+      1985,
+      2004,
+      2010
+     ],
+     "standing": "cool",
+     "notable": false,
+     "since": 2025,
+     "record": false,
+     "phrase": "typical for January 8"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2027-01-01T19:41:30Z",
+  "issued_utc": "2027-01-01T23:47:14Z",
   "grid": "MFL/105,51",
   "periods": [
-   {
-    "name": "New Year's Day",
-    "start": "2027-01-01T15:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 73,
-    "temp_c": 22.78,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2027-01-01T18:00:00-05:00",
@@ -388,19 +381,21 @@
     "temp_c": 16.11,
     "precip_chance_pct": 19,
     "short_forecast": "Slight Chance Rain Showers then Partly Cloudy"
+   },
+   {
+    "name": "Friday",
+    "start": "2027-01-08T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 74,
+    "temp_c": 23.33,
+    "precip_chance_pct": 17,
+    "short_forecast": "Slight Chance Rain Showers"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2027-01-01T19:41:30Z",
   "hours": [
-   {
-    "start": "2027-01-01T18:00:00-05:00",
-    "temp_f": 68,
-    "temp_c": 20.0,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
    {
     "start": "2027-01-01T19:00:00-05:00",
     "temp_f": 67,
@@ -729,6 +724,13 @@
     "temp_c": 21.67,
     "precip_chance_pct": 0,
     "short_forecast": "Sunny"
+   },
+   {
+    "start": "2027-01-03T18:00:00-05:00",
+    "temp_f": 69,
+    "temp_c": 20.56,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
    }
   ]
  },

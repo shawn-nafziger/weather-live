@@ -11,16 +11,16 @@
   "lon": -84.4269,
   "history": "Same site as the official Atlanta record"
  },
- "as_of_utc": "2027-01-01T23:08:02Z",
+ "as_of_utc": "2027-01-02T00:07:54Z",
  "now": {
-  "time_utc": "2027-01-01T22:45:00Z",
-  "temp_c": 13,
-  "temp_f": 55.4,
+  "time_utc": "2027-01-01T23:55:00Z",
+  "temp_c": 12,
+  "temp_f": 53.6,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -3,
-  "humidity_pct": 32.79,
-  "wind_kmh": 7.42,
-  "description": "Mostly Cloudy"
+  "dewpoint_c": -1,
+  "humidity_pct": 40.57,
+  "wind_kmh": 0,
+  "description": "Cloudy"
  },
  "today_so_far": {
   "date_local": "2027-01-01",
@@ -90,33 +90,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "New Year's Day",
-    "date": "2027-01-01",
-    "high_f": 56,
-    "would_rank": {
-     "value_f": 56,
-     "warm_rank": 53,
-     "cool_rank": 89,
-     "years": 149,
-     "first_year": 1879,
-     "tied_years": [
-      1913,
-      1932,
-      1937,
-      1953,
-      1954,
-      1957,
-      1999,
-      2003
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2026,
-     "record": false,
-     "phrase": "typical for January 1"
-    }
-   },
    {
     "period": "Saturday",
     "date": "2027-01-02",
@@ -257,22 +230,39 @@
      "record": false,
      "phrase": "typical for January 7"
     }
+   },
+   {
+    "period": "Friday",
+    "date": "2027-01-08",
+    "high_f": 61,
+    "would_rank": {
+     "value_f": 61,
+     "warm_rank": 28,
+     "cool_rank": 115,
+     "years": 149,
+     "first_year": 1879,
+     "tied_years": [
+      1900,
+      1917,
+      1920,
+      1948,
+      1974,
+      2012,
+      2020
+     ],
+     "standing": "warm",
+     "notable": true,
+     "since": 2026,
+     "record": false,
+     "phrase": "28th warmest January 8 high (tied) of 149 since 1879, warmest since 2026"
+    }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2027-01-01T22:26:30Z",
+  "issued_utc": "2027-01-01T23:16:25Z",
   "grid": "FFC/50,82",
   "periods": [
-   {
-    "name": "New Year's Day",
-    "start": "2027-01-01T17:00:00-05:00",
-    "is_daytime": true,
-    "temp_f": 56,
-    "temp_c": 13.33,
-    "precip_chance_pct": 0,
-    "short_forecast": "Sunny"
-   },
    {
     "name": "Tonight",
     "start": "2027-01-01T18:00:00-05:00",
@@ -280,7 +270,7 @@
     "temp_f": 42,
     "temp_c": 5.56,
     "precip_chance_pct": 6,
-    "short_forecast": "Partly Cloudy"
+    "short_forecast": "Mostly Cloudy"
    },
    {
     "name": "Saturday",
@@ -389,60 +379,62 @@
     "temp_c": 6.11,
     "precip_chance_pct": 12,
     "short_forecast": "Partly Cloudy"
+   },
+   {
+    "name": "Friday",
+    "start": "2027-01-08T06:00:00-05:00",
+    "is_daytime": true,
+    "temp_f": 61,
+    "temp_c": 16.11,
+    "precip_chance_pct": 13,
+    "short_forecast": "Mostly Sunny"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2027-01-01T18:26:20Z",
+  "issued_utc": "2027-01-01T23:16:25Z",
   "hours": [
-   {
-    "start": "2027-01-01T18:00:00-05:00",
-    "temp_f": 50,
-    "temp_c": 10.0,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
    {
     "start": "2027-01-01T19:00:00-05:00",
     "temp_f": 47,
     "temp_c": 8.33,
-    "precip_chance_pct": 1,
-    "short_forecast": "Clear"
+    "precip_chance_pct": 6,
+    "short_forecast": "Mostly Cloudy"
    },
    {
     "start": "2027-01-01T20:00:00-05:00",
     "temp_f": 45,
     "temp_c": 7.22,
     "precip_chance_pct": 1,
-    "short_forecast": "Mostly Clear"
+    "short_forecast": "Mostly Cloudy"
    },
    {
     "start": "2027-01-01T21:00:00-05:00",
     "temp_f": 44,
     "temp_c": 6.67,
     "precip_chance_pct": 1,
-    "short_forecast": "Mostly Clear"
+    "short_forecast": "Mostly Cloudy"
    },
    {
     "start": "2027-01-01T22:00:00-05:00",
     "temp_f": 43,
     "temp_c": 6.11,
     "precip_chance_pct": 1,
-    "short_forecast": "Partly Cloudy"
+    "short_forecast": "Mostly Cloudy"
    },
    {
     "start": "2027-01-01T23:00:00-05:00",
     "temp_f": 43,
     "temp_c": 6.11,
     "precip_chance_pct": 1,
-    "short_forecast": "Partly Cloudy"
+    "short_forecast": "Mostly Cloudy"
    },
    {
     "start": "2027-01-02T00:00:00-05:00",
     "temp_f": 43,
     "temp_c": 6.11,
     "precip_chance_pct": 1,
-    "short_forecast": "Partly Cloudy"
+    "short_forecast": "Mostly Cloudy"
    },
    {
     "start": "2027-01-02T01:00:00-05:00",
@@ -484,7 +476,7 @@
     "temp_f": 43,
     "temp_c": 6.11,
     "precip_chance_pct": 2,
-    "short_forecast": "Partly Sunny"
+    "short_forecast": "Mostly Cloudy"
    },
    {
     "start": "2027-01-02T07:00:00-05:00",
@@ -498,21 +490,21 @@
     "temp_f": 44,
     "temp_c": 6.67,
     "precip_chance_pct": 6,
-    "short_forecast": "Mostly Cloudy"
+    "short_forecast": "Partly Sunny"
    },
    {
     "start": "2027-01-02T09:00:00-05:00",
     "temp_f": 46,
     "temp_c": 7.78,
     "precip_chance_pct": 9,
-    "short_forecast": "Mostly Cloudy"
+    "short_forecast": "Partly Sunny"
    },
    {
     "start": "2027-01-02T10:00:00-05:00",
     "temp_f": 48,
     "temp_c": 8.89,
     "precip_chance_pct": 9,
-    "short_forecast": "Mostly Cloudy"
+    "short_forecast": "Partly Sunny"
    },
    {
     "start": "2027-01-02T11:00:00-05:00",
@@ -568,35 +560,35 @@
     "temp_f": 56,
     "temp_c": 13.33,
     "precip_chance_pct": 2,
-    "short_forecast": "Mostly Cloudy"
+    "short_forecast": "Partly Cloudy"
    },
    {
     "start": "2027-01-02T19:00:00-05:00",
     "temp_f": 54,
     "temp_c": 12.22,
     "precip_chance_pct": 1,
-    "short_forecast": "Mostly Cloudy"
+    "short_forecast": "Partly Cloudy"
    },
    {
     "start": "2027-01-02T20:00:00-05:00",
     "temp_f": 52,
     "temp_c": 11.11,
     "precip_chance_pct": 1,
-    "short_forecast": "Mostly Cloudy"
+    "short_forecast": "Partly Cloudy"
    },
    {
     "start": "2027-01-02T21:00:00-05:00",
     "temp_f": 50,
     "temp_c": 10.0,
     "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy"
+    "short_forecast": "Mostly Cloudy"
    },
    {
     "start": "2027-01-02T22:00:00-05:00",
     "temp_f": 49,
     "temp_c": 9.44,
     "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy"
+    "short_forecast": "Mostly Cloudy"
    },
    {
     "start": "2027-01-02T23:00:00-05:00",
@@ -728,6 +720,13 @@
     "start": "2027-01-03T17:00:00-05:00",
     "temp_f": 50,
     "temp_c": 10.0,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Cloudy"
+   },
+   {
+    "start": "2027-01-03T18:00:00-05:00",
+    "temp_f": 48,
+    "temp_c": 8.89,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Cloudy"
    }
