@@ -11,7 +11,7 @@
   "lon": -71.0106,
   "history": "Same site as the official Boston record"
  },
- "as_of_utc": "2027-01-02T09:40:13Z",
+ "as_of_utc": "2027-01-02T10:07:58Z",
  "now": {
   "time_utc": "2027-01-02T09:20:00Z",
   "temp_c": -1,
@@ -254,30 +254,33 @@
    {
     "period": "Friday",
     "date": "2027-01-08",
-    "high_f": 50,
+    "high_f": 51,
     "would_rank": {
-     "value_f": 50,
-     "warm_rank": 13,
+     "value_f": 51,
+     "warm_rank": 11,
      "cool_rank": 142,
      "years": 154,
      "first_year": 1873,
-     "tied_years": [],
+     "tied_years": [
+      1935,
+      1967
+     ],
      "standing": "warm",
      "notable": true,
      "since": 2008,
      "record": false,
-     "phrase": "13th warmest January 8 high of 154 since 1873, warmest since 2008"
+     "phrase": "11th warmest January 8 high (tied) of 154 since 1873, warmest since 2008"
     }
    }
   ]
  },
  "forecast": {
-  "issued_utc": "2027-01-02T09:14:00Z",
+  "issued_utc": "2027-01-02T05:34:34Z",
   "grid": "BOX/73,101",
   "periods": [
    {
     "name": "Overnight",
-    "start": "2027-01-02T04:00:00-05:00",
+    "start": "2027-01-02T01:00:00-05:00",
     "is_daytime": false,
     "temp_f": 33,
     "temp_c": 0.56,
@@ -351,8 +354,8 @@
     "name": "Tuesday Night",
     "start": "2027-01-05T18:00:00-05:00",
     "is_daytime": false,
-    "temp_f": 35,
-    "temp_c": 1.67,
+    "temp_f": 32,
+    "temp_c": 0.0,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
    },
@@ -362,16 +365,16 @@
     "is_daytime": true,
     "temp_f": 47,
     "temp_c": 8.33,
-    "precip_chance_pct": 1,
+    "precip_chance_pct": 0,
     "short_forecast": "Mostly Sunny"
    },
    {
     "name": "Wednesday Night",
     "start": "2027-01-06T18:00:00-05:00",
     "is_daytime": false,
-    "temp_f": 39,
-    "temp_c": 3.89,
-    "precip_chance_pct": 13,
+    "temp_f": 37,
+    "temp_c": 2.78,
+    "precip_chance_pct": 10,
     "short_forecast": "Mostly Cloudy"
    },
    {
@@ -387,17 +390,17 @@
     "name": "Thursday Night",
     "start": "2027-01-07T18:00:00-05:00",
     "is_daytime": false,
-    "temp_f": 41,
-    "temp_c": 5.0,
-    "precip_chance_pct": 17,
+    "temp_f": 40,
+    "temp_c": 4.44,
+    "precip_chance_pct": 16,
     "short_forecast": "Slight Chance Light Rain then Mostly Cloudy"
    },
    {
     "name": "Friday",
     "start": "2027-01-08T06:00:00-05:00",
     "is_daytime": true,
-    "temp_f": 50,
-    "temp_c": 10.0,
+    "temp_f": 51,
+    "temp_c": 10.56,
     "precip_chance_pct": 15,
     "short_forecast": "Slight Chance Light Rain then Partly Sunny"
    }
@@ -406,13 +409,6 @@
  "hourly": {
   "issued_utc": "2027-01-02T09:14:00Z",
   "hours": [
-   {
-    "start": "2027-01-02T04:00:00-05:00",
-    "temp_f": 34,
-    "temp_c": 1.11,
-    "precip_chance_pct": 1,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2027-01-02T05:00:00-05:00",
     "temp_f": 34,
@@ -739,6 +735,13 @@
     "start": "2027-01-04T03:00:00-05:00",
     "temp_f": 33,
     "temp_c": 0.56,
+    "precip_chance_pct": 0,
+    "short_forecast": "Mostly Clear"
+   },
+   {
+    "start": "2027-01-04T04:00:00-05:00",
+    "temp_f": 32,
+    "temp_c": 0.0,
     "precip_chance_pct": 0,
     "short_forecast": "Mostly Clear"
    }
