@@ -11,39 +11,23 @@
   "lon": -97.022,
   "history": "Same site as the official Dallas record"
  },
- "as_of_utc": "2027-01-02T05:07:53Z",
+ "as_of_utc": "2027-01-02T06:08:10Z",
  "now": {
-  "time_utc": "2027-01-02T04:40:00Z",
-  "temp_c": 16,
-  "temp_f": 60.8,
+  "time_utc": "2027-01-02T05:50:00Z",
+  "temp_c": 15,
+  "temp_f": 59.0,
   "precision": "nearest whole \u00b0C",
-  "dewpoint_c": 14,
-  "humidity_pct": 87.93,
+  "dewpoint_c": 13,
+  "humidity_pct": 87.84,
   "wind_kmh": 7.42,
-  "description": "Clear"
+  "description": "Fog/Mist"
  },
  "today_so_far": {
-  "date_local": "2027-01-01",
-  "readings": 19,
-  "basis": "hourly reports (tenths of a degree)",
-  "approximate": false,
-  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 24.4,
-  "high_f": 75.9,
-  "high_time_utc": "2027-01-01T21:53:00Z",
-  "low_c": 12.8,
-  "low_f": 55.0,
-  "low_time_utc": "2027-01-01T09:53:00Z",
-  "peak_between_reports": {
-   "at_least_f": 76.1,
-   "about_f": 77.0,
-   "time_utc": "2027-01-01T20:00:00Z"
-  },
-  "dip_between_reports": {
-   "at_most_f": 54.5,
-   "about_f": 53.6,
-   "time_utc": "2027-01-01T11:20:00Z"
-  }
+  "date_local": "2027-01-02",
+  "readings": 0,
+  "basis": "5-minute readings (whole \u00b0C, approximate)",
+  "approximate": true,
+  "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two."
  },
  "record": {
   "series": "Dallas area (ThreadEx; DFW airport)",
@@ -52,7 +36,7 @@
   "rank_today": true,
   "latest_final": {
    "date": "2026-12-31",
-   "is_yesterday": true,
+   "is_yesterday": false,
    "high_f": 67,
    "low_f": 46,
    "high_rank": {
@@ -90,21 +74,6 @@
     "record": false,
     "phrase": "14th warmest December 31 low (tied) of 129 since 1898, warmest since 2022"
    }
-  },
-  "today_high_so_far": {
-   "value_f": 76,
-   "warm_rank": 5,
-   "cool_rank": 124,
-   "years": 129,
-   "first_year": 1899,
-   "tied_years": [
-    2000
-   ],
-   "standing": "warm",
-   "notable": true,
-   "since": 2023,
-   "record": false,
-   "phrase": "already the 5th warmest January 1 high (tied) of 129 since 1899, warmest since 2023"
   },
   "forecast_highs": [
    {
@@ -390,13 +359,6 @@
  "hourly": {
   "issued_utc": "2027-01-01T23:06:14Z",
   "hours": [
-   {
-    "start": "2027-01-01T23:00:00-06:00",
-    "temp_f": 63,
-    "temp_c": 17.22,
-    "precip_chance_pct": 0,
-    "short_forecast": "Clear"
-   },
    {
     "start": "2027-01-02T00:00:00-06:00",
     "temp_f": 63,
@@ -723,6 +685,13 @@
     "start": "2027-01-03T22:00:00-06:00",
     "temp_f": 58,
     "temp_c": 14.44,
+    "precip_chance_pct": 0,
+    "short_forecast": "Clear"
+   },
+   {
+    "start": "2027-01-03T23:00:00-06:00",
+    "temp_f": 56,
+    "temp_c": 13.33,
     "precip_chance_pct": 0,
     "short_forecast": "Clear"
    }
