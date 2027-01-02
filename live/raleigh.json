@@ -11,34 +11,29 @@
   "lon": -78.7819,
   "history": "Same site as the official Raleigh record"
  },
- "as_of_utc": "2027-01-02T07:07:53Z",
+ "as_of_utc": "2027-01-02T08:07:56Z",
  "now": {
-  "time_utc": "2027-01-02T06:15:00Z",
-  "temp_c": 4,
-  "temp_f": 39.2,
-  "precision": "nearest whole \u00b0C",
-  "dewpoint_c": -1,
-  "humidity_pct": 69.89,
-  "wind_kmh": 11.12,
+  "time_utc": "2027-01-02T06:51:00Z",
+  "temp_c": 3.9,
+  "temp_f": 39.0,
+  "precision": "tenths of a degree",
+  "dewpoint_c": -1.7,
+  "humidity_pct": 66.86,
+  "wind_kmh": 11.16,
   "description": "Partly Cloudy"
  },
  "today_so_far": {
   "date_local": "2027-01-02",
-  "readings": 1,
+  "readings": 2,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
-  "high_c": 3.3,
-  "high_f": 37.9,
-  "high_time_utc": "2027-01-02T05:51:00Z",
+  "high_c": 3.9,
+  "high_f": 39.0,
+  "high_time_utc": "2027-01-02T06:51:00Z",
   "low_c": 3.3,
   "low_f": 37.9,
-  "low_time_utc": "2027-01-02T05:51:00Z",
-  "peak_between_reports": {
-   "at_least_f": 38.3,
-   "about_f": 39.2,
-   "time_utc": "2027-01-02T06:10:00Z"
-  }
+  "low_time_utc": "2027-01-02T05:51:00Z"
  },
  "record": {
   "series": "Raleigh area (ThreadEx; Raleigh-Durham airport)",
@@ -264,17 +259,17 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2027-01-02T05:17:45Z",
+  "issued_utc": "2027-01-02T06:23:06Z",
   "grid": "RAH/69,62",
   "periods": [
    {
     "name": "Overnight",
-    "start": "2027-01-02T01:00:00-05:00",
+    "start": "2027-01-02T03:00:00-05:00",
     "is_daytime": false,
     "temp_f": 33,
     "temp_c": 0.56,
     "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy"
+    "short_forecast": "Mostly Cloudy"
    },
    {
     "name": "Saturday",
@@ -354,8 +349,8 @@
     "is_daytime": true,
     "temp_f": 55,
     "temp_c": 12.78,
-    "precip_chance_pct": 25,
-    "short_forecast": "Chance Rain Showers"
+    "precip_chance_pct": 24,
+    "short_forecast": "Slight Chance Rain Showers"
    },
    {
     "name": "Wednesday Night",
@@ -363,7 +358,7 @@
     "is_daytime": false,
     "temp_f": 41,
     "temp_c": 5.0,
-    "precip_chance_pct": 49,
+    "precip_chance_pct": 48,
     "short_forecast": "Chance Rain Showers"
    },
    {
@@ -372,7 +367,7 @@
     "is_daytime": true,
     "temp_f": 59,
     "temp_c": 15.0,
-    "precip_chance_pct": 49,
+    "precip_chance_pct": 46,
     "short_forecast": "Chance Rain Showers"
    },
    {
@@ -390,21 +385,14 @@
     "is_daytime": true,
     "temp_f": 61,
     "temp_c": 16.11,
-    "precip_chance_pct": 11,
+    "precip_chance_pct": 10,
     "short_forecast": "Mostly Sunny"
    }
   ]
  },
  "hourly": {
-  "issued_utc": "2027-01-02T05:17:45Z",
+  "issued_utc": "2027-01-02T06:23:06Z",
   "hours": [
-   {
-    "start": "2027-01-02T02:00:00-05:00",
-    "temp_f": 35,
-    "temp_c": 1.67,
-    "precip_chance_pct": 0,
-    "short_forecast": "Partly Cloudy"
-   },
    {
     "start": "2027-01-02T03:00:00-05:00",
     "temp_f": 33,
@@ -731,6 +719,13 @@
     "start": "2027-01-04T01:00:00-05:00",
     "temp_f": 30,
     "temp_c": -1.11,
+    "precip_chance_pct": 0,
+    "short_forecast": "Clear"
+   },
+   {
+    "start": "2027-01-04T02:00:00-05:00",
+    "temp_f": 29,
+    "temp_c": -1.67,
     "precip_chance_pct": 0,
     "short_forecast": "Clear"
    }
