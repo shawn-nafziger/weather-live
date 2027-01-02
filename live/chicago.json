@@ -11,20 +11,20 @@
   "lon": -87.9044,
   "history": "Same station as the official Chicago record (ThreadEx, O'Hare since 1980)"
  },
- "as_of_utc": "2027-01-02T12:07:57Z",
+ "as_of_utc": "2027-01-02T13:07:55Z",
  "now": {
-  "time_utc": "2027-01-02T11:05:00Z",
+  "time_utc": "2027-01-02T12:55:00Z",
   "temp_c": 3,
   "temp_f": 37.4,
   "precision": "nearest whole \u00b0C",
   "dewpoint_c": -2,
   "humidity_pct": 69.69,
-  "wind_kmh": 16.67,
+  "wind_kmh": 18.5,
   "description": "Cloudy"
  },
  "today_so_far": {
   "date_local": "2027-01-02",
-  "readings": 5,
+  "readings": 6,
   "basis": "hourly reports (tenths of a degree)",
   "approximate": false,
   "note": "So far today. The official high and low, posted the next morning, come from continuous readings and can differ by a degree or two.",
@@ -84,7 +84,7 @@
   },
   "forecast_highs": [
    {
-    "period": "Saturday",
+    "period": "Today",
     "date": "2027-01-02",
     "high_f": 41,
     "would_rank": {
@@ -234,29 +234,20 @@
   ]
  },
  "forecast": {
-  "issued_utc": "2027-01-02T09:30:41Z",
+  "issued_utc": "2027-01-02T12:46:05Z",
   "grid": "LOT/66,77",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2027-01-02T04:00:00-06:00",
-    "is_daytime": false,
-    "temp_f": 34,
-    "temp_c": 1.11,
-    "precip_chance_pct": 5,
-    "short_forecast": "Mostly Cloudy"
-   },
-   {
-    "name": "Saturday",
+    "name": "Today",
     "start": "2027-01-02T06:00:00-06:00",
     "is_daytime": true,
     "temp_f": 41,
     "temp_c": 5.0,
-    "precip_chance_pct": 4,
-    "short_forecast": "Mostly Sunny"
+    "precip_chance_pct": 0,
+    "short_forecast": "Partly Sunny"
    },
    {
-    "name": "Saturday Night",
+    "name": "Tonight",
     "start": "2027-01-02T18:00:00-06:00",
     "is_daytime": false,
     "temp_f": 31,
@@ -362,19 +353,21 @@
     "temp_c": 13.89,
     "precip_chance_pct": 11,
     "short_forecast": "Partly Sunny"
+   },
+   {
+    "name": "Friday Night",
+    "start": "2027-01-08T18:00:00-06:00",
+    "is_daytime": false,
+    "temp_f": 45,
+    "temp_c": 7.22,
+    "precip_chance_pct": 30,
+    "short_forecast": "Chance Rain"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2027-01-02T09:30:41Z",
   "hours": [
-   {
-    "start": "2027-01-02T06:00:00-06:00",
-    "temp_f": 34,
-    "temp_c": 1.11,
-    "precip_chance_pct": 4,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2027-01-02T07:00:00-06:00",
     "temp_f": 34,
@@ -703,6 +696,13 @@
     "temp_c": 4.44,
     "precip_chance_pct": 36,
     "short_forecast": "Chance Rain"
+   },
+   {
+    "start": "2027-01-04T06:00:00-06:00",
+    "temp_f": 40,
+    "temp_c": 4.44,
+    "precip_chance_pct": 73,
+    "short_forecast": "Rain Likely"
    }
   ]
  },
