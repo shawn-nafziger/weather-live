@@ -11,7 +11,7 @@
   "lon": -122.3136,
   "history": "Same station as the official Seattle record (Sea-Tac)"
  },
- "as_of_utc": "2027-01-02T02:44:46Z",
+ "as_of_utc": "2027-01-02T03:07:56Z",
  "now": {
   "time_utc": "2027-01-02T02:25:00Z",
   "temp_c": 6,
@@ -91,34 +91,6 @@
    }
   },
   "forecast_highs": [
-   {
-    "period": "New Year's Day",
-    "date": "2027-01-01",
-    "high_f": 46,
-    "would_rank": {
-     "value_f": 46,
-     "warm_rank": 28,
-     "cool_rank": 47,
-     "years": 83,
-     "first_year": 1945,
-     "tied_years": [
-      1945,
-      1957,
-      1967,
-      1990,
-      1995,
-      2003,
-      2009,
-      2016,
-      2023
-     ],
-     "standing": "warm",
-     "notable": false,
-     "since": 2024,
-     "record": false,
-     "phrase": "typical for January 1"
-    }
-   },
    {
     "period": "Saturday",
     "date": "2027-01-02",
@@ -256,6 +228,29 @@
      "record": false,
      "phrase": "10th warmest January 7 high (tied) of 83 since 1945, warmest since 2020"
     }
+   },
+   {
+    "period": "Friday",
+    "date": "2027-01-08",
+    "high_f": 52,
+    "would_rank": {
+     "value_f": 52,
+     "warm_rank": 7,
+     "cool_rank": 73,
+     "years": 83,
+     "first_year": 1945,
+     "tied_years": [
+      1966,
+      1984,
+      1986,
+      2002
+     ],
+     "standing": "warm",
+     "notable": true,
+     "since": 2013,
+     "record": false,
+     "phrase": "7th warmest January 8 high (tied) of 83 since 1945, warmest since 2013"
+    }
    }
   ]
  },
@@ -263,15 +258,6 @@
   "issued_utc": "2027-01-01T19:45:44Z",
   "grid": "SEW/124,60",
   "periods": [
-   {
-    "name": "New Year's Day",
-    "start": "2027-01-01T12:00:00-08:00",
-    "is_daytime": true,
-    "temp_f": 46,
-    "temp_c": 7.78,
-    "precip_chance_pct": 4,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "name": "Tonight",
     "start": "2027-01-01T18:00:00-08:00",
@@ -388,19 +374,21 @@
     "temp_c": 6.67,
     "precip_chance_pct": 91,
     "short_forecast": "Light Rain"
+   },
+   {
+    "name": "Friday",
+    "start": "2027-01-08T06:00:00-08:00",
+    "is_daytime": true,
+    "temp_f": 52,
+    "temp_c": 11.11,
+    "precip_chance_pct": 81,
+    "short_forecast": "Light Rain"
    }
   ]
  },
  "hourly": {
   "issued_utc": "2027-01-01T19:45:44Z",
   "hours": [
-   {
-    "start": "2027-01-01T18:00:00-08:00",
-    "temp_f": 42,
-    "temp_c": 5.56,
-    "precip_chance_pct": 2,
-    "short_forecast": "Mostly Cloudy"
-   },
    {
     "start": "2027-01-01T19:00:00-08:00",
     "temp_f": 41,
@@ -727,6 +715,13 @@
     "start": "2027-01-03T17:00:00-08:00",
     "temp_f": 42,
     "temp_c": 5.56,
+    "precip_chance_pct": 50,
+    "short_forecast": "Chance Light Rain"
+   },
+   {
+    "start": "2027-01-03T18:00:00-08:00",
+    "temp_f": 41,
+    "temp_c": 5.0,
     "precip_chance_pct": 50,
     "short_forecast": "Chance Light Rain"
    }
